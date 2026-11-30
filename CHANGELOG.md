@@ -1,4 +1,4 @@
-_Created: 13-06-2026 · Last updated: 05-11-2026_
+_Created: 13-06-2026 · Last updated: 30-11-2026_
 
 # Changelog
 
@@ -10,6 +10,8 @@ ready for a dated entry.
 
 ## [Unreleased]
 <!-- entries land in changelog_queue/ -- appended via tools/changelog_queue_consume.py, consumed by cut_release.py at release-cut (H3355); direct bullets here are hook-blocked -->
+
+## [1.0.3] - 2026-11-30
 
 ### Changed
 
