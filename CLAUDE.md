@@ -1,8 +1,8 @@
 # CLAUDE.md
 
-_Created: 06-05-2026 · Last updated: 08-11-2026 (Y6Y freshness truth-pass: state paragraph to live main #254, Zenodo DOI pinned, kosha-side H5465 landed; prev H5885 09-10-2026)_
+_Created: 06-05-2026 · Last updated: 01-12-2026 (H8662 truth-pass: tests/lint run commands added, `readme.md` link case fixed, v1.0.3 state; prev Y6Y 08-11-2026, H5885 09-10-2026)_
 
-Recent state (08-11-2026): per-repo `handoffs/` holds H5465+H5466 (moved in
+Recent state (as of 01-12-2026): per-repo `handoffs/` holds H5465+H5466 (moved in
 from Uprava, MG 24-09-2026 — PWG handoffs live here, #239); the H5465
 execution record (#241) is merged and closed 24-09, and the kosha side
 landed there as `pwg-ls-additions-215` (kosha #645) — nothing pending;
@@ -11,7 +11,11 @@ landed there as `pwg-ls-additions-215` (kosha #645) — nothing pending;
 `10.5281/zenodo.22170439` (#244). Since 18-10: H7274 verified-no-change
 freshness pass (#252), the org `data-validate` CI gate pilot (#247), the
 changelog duplicate-entry guard (#248), a PD comparison-doc link repoint
-(#251), and SC2164 `cd` guards at 19 sites (H7788, #254).
+(#251), and SC2164 `cd` guards at 19 sites (H7788, #254). Since then:
+v1.0.3 cut 30-11-2026 (`CHANGELOG.md` + `CITATION.cff`, Zenodo concept DOI
+unchanged) and the 05-11 nightly-bughunt report landed at the repo root —
+[`BUGHUNT-FINDINGS-PWG-05.11.2026.md`](https://github.com/sanskrit-lexicon/PWG/blob/main/BUGHUNT-FINDINGS-PWG-05.11.2026.md),
+report-only: 3 MEDIUM + 1 LOW, no HIGH.
 
 **PWG** is the correction and enrichment layer for the large Petersburger
 Wörterbuch (Böhtlingk & Roth, 1855–1875). Primary input is
@@ -23,7 +27,7 @@ digitised source — that is
 
 Landing page: [sanskrit-lexicon.github.io/PWG](https://sanskrit-lexicon.github.io/PWG/).
 Repo map, `<ls>` program, and scan-link conventions:
-[README.md](https://github.com/sanskrit-lexicon/PWG/blob/main/README.md).
+[readme.md](https://github.com/sanskrit-lexicon/PWG/blob/main/readme.md).
 
 ## What to run
 
@@ -95,6 +99,19 @@ each GitHub issue gets `pwgissues/issueNNN/` (analysis) + `issueNNNfix/`
 
 Full correction sequence (snapshot → apply → regenerate → validate):
 [csl-corrections/docs/correction-workflow.md](https://github.com/sanskrit-lexicon/csl-corrections/blob/main/docs/correction-workflow.md).
+
+## Tests and lint
+
+Run from the repo root — no install step beyond `pytest` / `ruff`:
+
+```sh
+python3 -m pytest tests/ -v   # 30 smoke tests, active pipeline only (0.5 s)
+ruff check .                  # config: ruff.toml, legacy Python-2 dirs excluded
+```
+
+Scope and fixture provenance: [tests/README.md](https://github.com/sanskrit-lexicon/PWG/blob/main/tests/README.md).
+CI: `ci.yml` (smoke tests), `data-validate.yml` (org reusable-gate pilot),
+`changelog-lint.yml`.
 
 ## Do not
 
