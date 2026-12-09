@@ -80,5 +80,14 @@ def test_abbrv4_frozen_match_split():
     recs = a4.match(crefs, bibrecs)
     matched = [r for r in recs if r.bibrec is not None]
     missed = [r for r in recs if r.bibrec is None]
-    assert (len(matched), sum(int(r.c) for r in matched)) == (4735, 309796)
-    assert (len(missed), sum(int(r.c) for r in missed)) == (4586, 34433)
+    assert (len(matched), sum(int(r.c) for r in matched)) == (4786, 312682)
+    assert (len(missed), sum(int(r.c) for r in missed)) == (4535, 31547)
+
+
+def test_abbrv4_aliases_and_normalization():
+    a4 = load("abbrv4")
+    exact, prefix = a4.aliases()
+    assert exact["Z."] == "Z. d. d. m. G."
+    assert exact["WILSON"] == "WILS."
+    assert ("HIOUEN", "HIOUEN-THSANG") in prefix
+    assert a4.normalize_abbrv("ĀŚV.  ŚR") == "āśv.śr"

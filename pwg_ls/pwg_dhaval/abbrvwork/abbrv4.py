@@ -2,12 +2,72 @@
 #!/usr/bin/env python
 # This Python file uses the following encoding: utf-8
 # abbrv3.py
+import os
 import re
 import codecs
 import datetime
 import sys
 
 from clean_proper import clean_one_properref  # Feb 16, 2016
+
+ALIAS_FILE = 'abbrvaliases.tsv'
+_ALIASES = None  # (exact dict, prefix list) loaded lazily from ALIAS_FILE
+NORM_INDEX = {}  # normalized bibliography code -> Bibrec, rebuilt by match()
+
+
+def aliases():
+    """Load (exact, prefix) aliases from abbrvaliases.tsv beside this script.
+
+    kind `exact` maps one cleaned abbreviation to a bibliography code;
+    kind `prefix` rows are tried in file order and the first prefix wins.
+    """
+    global _ALIASES
+    if _ALIASES is not None:
+        return _ALIASES
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), ALIAS_FILE)
+    exact = {}
+    prefix = []
+    with codecs.open(path, 'r', 'utf-8') as f:
+        for line in f:
+            line = line.rstrip('\r\n')
+            if not line or line.startswith('#'):
+                continue
+            fields = line.split('\t')
+            if len(fields) < 3:
+                raise ValueError('malformed alias line in %s: %r' % (path, line))
+            kind, source, target = fields[0], fields[1], fields[2]
+            if kind == 'exact':
+                exact[source] = target
+            elif kind == 'prefix':
+                prefix.append((source, target))
+            else:
+                raise ValueError('unknown alias kind %r in %s' % (kind, path))
+    _ALIASES = (exact, prefix)
+    return _ALIASES
+
+
+def normalize_abbrv(s):
+    """Case- and spacing-insensitive form used only as a matching fallback."""
+    s = s.strip()
+    s = re.sub(r'\s+', ' ', s)
+    s = re.sub(r'\.\s+', '.', s)
+    return s.lower()
+
+
+def build_norm_index():
+    """Index bibliography codes by normalize_abbrv; ambiguous keys are dropped."""
+    global NORM_INDEX
+    idx = {}
+    collisions = set()
+    for code, rec in Bibrec.d.items():
+        key = normalize_abbrv(code)
+        if key in idx and idx[key] is not rec:
+            collisions.add(key)
+        idx.setdefault(key, rec)
+    for key in collisions:
+        del idx[key]
+    NORM_INDEX = idx
+    return collisions
 def printtimestamp():
  return datetime.datetime.now()
 
@@ -70,111 +130,23 @@ class Match(object):
   self.bibrec = None
 
  def match_special_exact(self,bibrecs):
-  specials = {
-   u'BURNOUF, Intr.':u'BURN. Intr.',
-  }
+  exact, _ = aliases()
   abbrv = self.a
-  if abbrv not in specials:
+  if abbrv not in exact:
    return
-  abbrv1 = specials[abbrv]
+  abbrv1 = exact[abbrv]
   if abbrv1 not in Bibrec.d:
    out = "match_special_exact error 1:%s" %abbrv1
-   print(out.encode('utf-8'))
-   exit(1)
-  self.type = '=!'
-  self.bibrec = Bibrec.d[abbrv1]
-
- def match_special_error(self,bibrecs):
-  # Matches after correction to errors in pwg.txt
-  specials = {
-   '':'',
-  }
-  abbrv = self.a
-  if abbrv not in specials:
-   return
-  abbrv1 = specials[abbrv]
-  assert abbrv1 in Bibrec.d,"match_special_exact error 1:%s" %abbrv1.encode('utf-8')
+   print(out)
+   sys.exit(1)
   self.type = '=!'
   self.bibrec = Bibrec.d[abbrv1]
 
  def match_special_startswith(self,bibrecs):
-  specials = [
-   (u'MĀLATĪM',u'MĀLAT.'),
-   (u'MAITRYUP',u'MAITR. UP.'),
-   (u'SIDDH.K',u'SIDDH. K.'), (u'SIDDH K.',u'SIDDH. K.'),
-   (u'NIGH. PR',u'NIGH. PR.'),
-   (u'YAJ. V.',u'YAJ. V.'), (u'YAJURVEDA',u'YAJ. V.'),
-   (u'CATURBH.',u'CATURBH.'),
-   (u'KAIV. UP.','KAIV. UP.'),('KAIV. Up.',u'KAIV. UP.'),
-      (u'KAIVAIYOP.',u'KAIV. UP.'),
-   (u'HAUGHTON',u'HAUGHTON'),
-   (u'AMṚTAV',u'AMṚTAV. UP.'),(u'AMṚTAB',u'AMṚTAV. UP.'),
-   (u'H. an.',u'H. an.'),
-   (u'UTTARAR',u'UTT. RĀMAC.'),
-   (u'HIOUEN-THSANG I',u'HIOUEN-THSANG I'),
-    (u'HIOUEN- THSANG I',u'HIOUEN-THSANG I'),
-     (u'HIOUEN-THSANG',u'HIOUEN-THSANG'),
-     (u'HIOUEN- THSANG',u'HIOUEN-THSANG'),
-     (u'HIOUEN - THSANG',u'HIOUEN-THSANG'),
-     (u'HIOUEN',u'HIOUEN-THSANG'),
-    (u'ANUP',u'ANUP. S.'),
-    (u'ĀRUṆ. UP.',u'ĀRUṆ. UP.'),
-    (u'BHAV. P.',u'BHAV. P.'),
-    (u'BṚH. ĀR. UP. ed. POLEY',u'BṚH. ĀR. UP. (POL.)'),
-    (u'ŚATAR. UP.',u'ŚATAR. UP.'),
-    (u'ŚAUNAKA',u'ŚAUN. CAT.'),
-    (u'DATTAKAM',u'DATT. MĪM.'),
-    (u'JĀB. UP.',u'JĀB. UP.'),
-     (u'JĀB. Up.',u'JĀB. UP.'),
-     (u'JĀBĀLOP',u'JĀB. UP.'),
-    (u'GOT',u'GOT. S.'),
-    (u'WILSON, Hindu Th.',u'Hindu Th. (WILSON)'),
-    (u'LASSEN, Institt.',u'Institutt. (LASSEN)'),
-    (u'LASSEN. Institt.',u'Institutt. (LASSEN)'), # spelling
-    (u'LASSEN, Pentap.',u'Pent. (LASSEN)'),
-    (u'MBH. bei LASSEN',u'Pent. (LASSEN)'),
-    (u'YAJÑAD',u'YAJÑAD. (LOIS.)'),
-    (u'KOSEG.',u'KOS.'),
-    (u'SCHIEFNER, Lebensb.',u'Lebensb. (SCHIEFNER)'),
-    (u'SCHIEFNER. Lebensb.',u'Lebensb. (SCHIEFNER)'),
-    (u'MĀDHY',u'MĀDHY. Rec.'),
-    (u'MĀṆD. UP.',u'MĀṆD. UP.'),
-    (u'AINSLIE',u'Mat. ind. (AINSLIE)'),
-    (u'REINAUD, Mém.',u"Mém. sur l'Inde (REINAUD)"),
-    (u'REINAUD. Mém.',u"Mém. sur l'Inde (REINAUD)"),
-    (u'NIDĀNA',u'NIDĀNA-S.'),
-    (u'PADAP',u'Padap.'),
-    (u'RAGH. ed. Calc.',u'RAGH. (ed. Calc.)'),
-    (u'SADDH. L',u'SADDH. L.'),
-    (u'SADDH. P',u'SADDH. P. 4.'), # There is another version in bib
-    (u'SARVOP. S.',u'SARVOP. S.'),
-    (u'SIDDHĀNTAM',u'SIDDHĀNTAM.'),
-    (u'TS. ANUKR.',u'TS. ANUKR.'),
-    (u'Z. d. m. G.',u'Z. d. d. m. G.'),
-    (u'ZdmG',u'Z. d. d. m. G.'),
-    (u'ROTH Zur L',u'Zur L. u. G. d. w. (ROTH)'),
-    (u'DURGĀRCĀT',u'DURGĀRCĀT'), # mentioned indirectly.
-    (u'GILD. Bibl.',u'GILD. Bibl.'),
-    (u'GILD',u'GILD.'),
-    (u'GOBH',u'GOBH.'),
-    (u'KṢURIKOPAN',u'KṢUR. UP.'),
-    (u'NĀRĀYAṆACAKR',u'NĀRĀYAṆACAKR.'),
-    (u'PARAM',u'PARAM. UP.'),
-    (u'UP.',u'UP. und UPAK.'),
-    (u'UPAK.',u'UP. und UPAK.'),
-    (u'VĀR. P.',u'VĀR. P.'),
-    (u'VĀRĀHA-P',u'VĀR. P.'),
-    (u'VĀRĀHA P',u'VĀR. P.'),
-    (u'VIVĀDĀRṆ',u'VIVĀDĀRṆ.'),
-    (u'KĀPIŚĀV.',u'KĀPĪŚĀV.'), # spelling problem somewhere
-    (u'PĀŚAKAKEV',u'PĀŚAKAK.'), # not currently separate LS
-    (u'BANERYEA',u'BANERYEA und BANERYEA, Dial.'),
-    (u'Verz. d. B. H.',u'Verz. d. B. H.'),
-    (u'AK.',u'AK.'),
-  ]
+  _, prefix = aliases()
   abbrv = self.a
   abbrv1 = None
-  for old,new in specials:
+  for old,new in prefix:
    if abbrv.startswith(old):
     abbrv1 = new
     break
@@ -182,8 +154,8 @@ class Match(object):
    return
   if abbrv1 not in Bibrec.d:
    out = "match_special_startswith error 1:%s" %abbrv1
-   print(out.encode('utf-8'))
-   exit(1)
+   print(out)
+   sys.exit(1)
   self.type = '~!'
   self.bibrec = Bibrec.d[abbrv1]
 
@@ -201,6 +173,12 @@ class Match(object):
   # Special, startswith
   self.match_special_startswith(bibrecs)
   if self.type != None:
+   return
+  # Case- and spacing-insensitive exact match against bibliography codes
+  abbrv1 = normalize_abbrv(abbrv)
+  if abbrv1 in NORM_INDEX:
+   self.type='=N'
+   self.bibrec = NORM_INDEX[abbrv1]
    return
   # Approximate match, differing only by a period
   if (not abbrv.endswith('.')):
@@ -238,6 +216,9 @@ class Match(object):
    return
 def match(crefs,bibrecs):
  recs=[] # returned list of Match objects
+ collisions = build_norm_index()
+ if collisions:
+  print("normalized-code collisions (dropped):", len(collisions))
  for cref in crefs:
   # fields: 
   #   cleaned abbreviation in roman

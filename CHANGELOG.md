@@ -12,6 +12,7 @@ ready for a dated entry.
 <!-- entries land in changelog_queue/ -- appended via tools/changelog_queue_consume.py, consumed by cut_release.py at release-cut (H3355); direct bullets here are hook-blocked -->
 
 - **Abbreviation chain ported to Python 3** (W1 of [docs/ROADMAP_abbreviations_2026-12-09.md](https://github.com/sanskrit-lexicon/PWG/blob/main/docs/ROADMAP_abbreviations_2026-12-09.md)) — `abbrv0`–`abbrv4`, `clean_proper.py` and the shared `transcoder.py` now run on Python 3 with byte-identical outputs on the frozen 2016-17 inputs (4,735 matched / 309,796 instances; 4,586 misses / 34,433 instances), guarded by 6 new pytest cases; the roadmap documents the full multi-layer abbreviation program.
+- **Abbreviation matcher W2** — the ad-hoc alias tables moved from `abbrv4.py` into a reviewable `abbrvaliases.tsv` (77 migrated + 6 curated rows), a case/spacing-insensitive fallback was added, and `abbrv5_candidates.py` emits proposal TSVs; unmatched instances drop 34,433 → 31,547 (4,786 matched records / 312,682 instances, 0 regressions), with the top-20 triage in `abbrv_triage_2026-12-09.md`.
 
 ## [1.0.3] - 2026-11-30
 

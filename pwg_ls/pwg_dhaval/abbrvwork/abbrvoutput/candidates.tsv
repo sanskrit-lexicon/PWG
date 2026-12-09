@@ -1,0 +1,2690 @@
+# count	ref_roman	ref_as	method	proposal	bib_lineid
+5	A	A	levenshtein-2	H.	1.116
+5	A	A	levenshtein-2	M.	1.190
+1	A. LĀṬY.	A. LA10T2J.	contained	LĀṬY.	1.183
+1	A. LĀṬY.	A. LA10T2J.	levenshtein-3	HALĀY.	1.118
+1	A. P.	A. P.	levenshtein-2	AK.	1.010
+1	A. P.	A. P.	levenshtein-2	ARJ.	1.023
+1	A. ṚV.	A. R2V.	levenshtein-3	AMAR.	1.011
+1	A. ṚV.	A. R2V.	levenshtein-3	ARJ.	1.023
+1	A. SĀH. D. in LASSEN, Institt.	A. SA10H. D. in LASSEN, Institt.	contained	SĀH. D.	1.267
+2	A. Verz. d. B. H.	A. Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+1	A.:	A.:	levenshtein-2	AK.	1.010
+1	A.:	A.:	levenshtein-2	AV.	1.026
+4	Ā	A10	levenshtein-2	H.	1.116
+4	Ā	A10	levenshtein-2	M.	1.190
+1	Ā. P.	A10. P.	levenshtein-2	H. Ś.	1.123
+1	Ā. P.	A10. P.	levenshtein-2	KAP.	2.020
+1	Ā.:	A10.:	levenshtein-2	H.	1.116
+1	Ā.:	A10.:	levenshtein-2	M.	1.190
+1	ĀŚR. GṚHY.	A10C2R. GR2HJ.	levenshtein-1	ĀŚV. GṚHY.	1.002
+1	ĀŚR. GṚHY.	A10C2R. GR2HJ.	levenshtein-2	PĀR. GṚHY.	1.235
+1	ĀŚV	A10C2V	levenshtein-2	KĀŚ.	1.144
+1	ĀŚV	A10C2V	levenshtein-2	ś.	1.058
+1	ĀŚV. -ŚR.	A10C2V. -C2R.	levenshtein-1	ĀŚV. ŚR.	1.001
+2	ĀŚV. GṚH.	A10C2V. GR2H.	levenshtein-1	ĀŚV. GṚHY.	1.002
+2	ĀŚV. GṚH.	A10C2V. GR2H.	levenshtein-3	ĀŚV. ŚR.	1.001
+7	ĀŚV. GṚHY. PARIŚ.	A10C2V. GR2HJ. PARIC2.	contained	ĀŚV. GṚHY.	1.002
+1	ĀŚV. GṚHY. PARIŚIṢṬA	A10C2V. GR2HJ. PARIC2ISHT2A	contained	ĀŚV. GṚHY.	1.002
+2	ĀŚV. GṚHY. S.	A10C2V. GR2HJ. S.	contained	ĀŚV. GṚHY.	1.002
+1	ĀŚV. GṚHY. bei STENZLER S.	A10C2V. GR2HJ. bei STENZLER S.	contained	ĀŚV. GṚHY.	1.002
+1	ĀŚV. GṚHY. ed. ST.	A10C2V. GR2HJ. ed. ST.	contained	ĀŚV. GṚHY.	1.002
+2	ĀŚV. GRHY.	A10C2V. GRHJ.	levenshtein-1	ĀŚV. GṚHY.	1.002
+1	ĀHN.	A10HN.	levenshtein-2	an.	1.014
+1	ĀHN.	A10HN.	levenshtein-3	AK.	1.010
+1	ĀNANDAGIRI zu BṚH. ĀR. UP.	A10NANDAGIRI zu BR2H. A10R. UP.	contained	BṚH. ĀR. UP.	1.051
+1	ĀPASTAMBA im PRĀYAŚCITTAV. ŚKDR	A10PASTAMBA im PRA10JAC2K4ITTAV. C2KDR	contained	PRĀYAŚCITTAV.	1.241
+1	ĀPASTAMBA in Ind. St.	A10PASTAMBA in Ind. St.	contained	Ind. St.	1.135
+1	ĀPAst	A10PAst	prefix	ĀPAST.	1.022
+1	ĀPAst	A10PAst	levenshtein-1	ĀPAST.	1.022
+1	ĀPAst	A10PAst	levenshtein-3	KĀLAS.	1.148
+2	ĀRYABH.	A10RJABH.	levenshtein-3	DAŚABH.	3.002
+1	ĀRYABHAṬṬA in Journ. of the Am. Or. S.	A10RJABHAT2T2A in Journ. of the Am. Or. S.	contained	Journ. of the Am. Or. S.	3.004
+3	ĀRUṆIKOP. in Ind. St.	A10RUN2IKOP. in Ind. St.	contained	Ind. St.	1.135
+1	ĀTMOP. in Ind. St.	A10TMOP. in Ind. St.	contained	Ind. St.	1.135
+1	ĀTMOP. in Ind. St. II,	A10TMOP. in Ind. St. II,	contained	Ind. St.	1.135
+1	AŚOKĀV. in BURN. Intr.	AC2OKA10V. in BURN. Intr.	contained	BURN. Intr.	1.056
+1	AŚOKĀVAD. bei BURN. Intr.	AC2OKA10VAD. bei BURN. Intr.	contained	BURN. Intr.	1.056
+7	AŚV. ŚR.	AC2V. C2R.	levenshtein-1	ĀŚV. ŚR.	1.001
+7	AŚV. ŚR.	AC2V. C2R.	levenshtein-3	AIT. BR.	1.008
+3	AŚV. GṚHY.	AC2V. GR2HJ.	levenshtein-1	ĀŚV. GṚHY.	1.002
+3	AŚV. GṚHY.	AC2V. GR2HJ.	levenshtein-3	PĀR. GṚHY.	1.235
+2	ADBH. BR. bei WEBER, Omina	ADBH. BR. bei WEBER, Omina	contained	ADBH. BR.	1.003
+1	ADBH. BR. in Ind.	ADBH. BR. in Ind.	contained	ADBH. BR.	1.003
+1	ADBH. BR. in Ind. St	ADBH. BR. in Ind. St	contained	ADBH. BR.	1.003
+1	ADHYĀTMARĀMĀYAṆA Verz. d. B. H. No.	ADHJA10TMARA10MA10JAN2A Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	AESCH	AESCH	levenshtein-3	Sch.	1.275
+1	AESCH	AESCH	levenshtein-3	WEST.	1.330
+2	AJAYA	AG4AJA	levenshtein-3	AMAR.	1.011
+2	AJAYA	AG4AJA	levenshtein-3	avy.	1.029
+1	AJAYA bei AUFRECHT, HALĀY. Ind	AG4AJA bei AUFRECHT, HALA10J. Ind	contained	HALĀY.	1.118
+1	AJAYAPĀLA bei WILSON, DAŚAK.	AG4AJAPA10LA bei WILSON, DAC2AK.	contained	DAŚAK.	1.088
+2	AGNI-P. in SĀH. D.	AGNI-P. in SA10H. D.	contained	SĀH. D.	1.267
+1	AGNI-P.:	AGNI-P.:	levenshtein-3	AGNISV.	1.006
+3	AH.	AH.	levenshtein-1	AK.	1.010
+3	AH.	AH.	levenshtein-1	AV.	1.026
+2	AINSL.	AINSL.	levenshtein-3	AGNISV.	1.006
+2	AINSL.	AINSL.	levenshtein-3	INDR.	1.134
+1	AIT, BR.	AIT, BR.	levenshtein-2	AIT. BR.	1.008
+1	AIT, BR.	AIT, BR.	levenshtein-3	AIT. ĀR.	2.001
+1	AIT.	AIT.	levenshtein-1	HIT.	1.127
+1	AIT.	AIT.	levenshtein-1	MIT.	1.215
+1	AIT. BR. Auch im TĀṆḌYA-BRĀHMAṆA	AIT. BR. Auch im TA10N2D2JA-BRA10HMAN2A	contained	AIT. BR.	1.008
+1	AIT. BR. a. a. O	AIT. BR. a. a. O	contained	AIT. BR.	1.008
+1	AIT. BR.; vgl. P.	AIT. BR.; vgl. P.	contained	AIT. BR.	1.008
+1	AIṬ. BR.	AIT2. BR.	levenshtein-1	AIT. BR.	1.008
+1	AIṬ. BR.	AIT2. BR.	levenshtein-2	AIT. ĀR.	2.001
+2	AK,	AK,	levenshtein-1	AK.	1.010
+2	AK,	AK,	levenshtein-2	AV.	1.026
+1	AMAṚ.	AMAR2.	levenshtein-1	AMAR.	1.011
+1	AMAṚ.	AMAR2.	levenshtein-2	MAŚ.	1.191
+2	AMARAKOṢA COLEBR. Misc. Ess. II,	AMARAKOSHA COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+1	AMARAMĀLĀ bei BHAR. zu AK.	AMARAMA10LA10 bei BHAR. zu AK.	contained	BHAR.	1.038
+1	AMARAMĀLĀ beim Schol. zu BHAṬṬ.	AMARAMA10LA10 beim Schol. zu BHAT2T2.	contained	BHAṬṬ.	1.041
+19	AMṚTAN. UP. in Ind. St.	AMR2TAN. UP. in Ind. St.	contained	Ind. St.	1.135
+1	AMṚTANĀD. UP. in Ind. St.	AMR2TANA10D. UP. in Ind. St.	contained	Ind. St.	1.135
+2	AMṚTANĀDOP. in Ind. St.	AMR2TANA10DOP. in Ind. St.	contained	Ind. St.	1.135
+1	ANANDAL.	ANANDAL.	levenshtein-1	ĀNANDAL.	1.015
+1	ANANDAL.	ANANDAL.	levenshtein-2	ĀNANDAV.	1.016
+1	ANEKĀRTHA a. a. O. MBH.	ANEKA10RTHA a. a. O. MBH.	contained	MBH.	1.210
+1	ANUKR.). AV.	ANUKR.). AV.	contained	ANUKR.	1.020
+2	APAST.	APAST.	levenshtein-1	ĀPAST.	1.022
+2	APAST.	APAST.	levenshtein-3	AMAR.	1.011
+47	AṢṬĀV.	ASHT2A10V.	levenshtein-3	LĪLĀV.	2.025
+47	AṢṬĀV.	ASHT2A10V.	levenshtein-3	MAHĀV.	1.196
+1	AṢTĀV.	ASHTA10V.	levenshtein-3	AIT. ĀR.	2.001
+1	AṢTĀV.	ASHTA10V.	levenshtein-3	LĪLĀV.	2.025
+3	AUFR	AUFR	levenshtein-3	AK.	1.010
+3	AUFR	AUFR	levenshtein-3	AMAR.	1.011
+1	AUFRECHT auf PAT. zu P.	AUFRECHT auf PAT. zu P.	contained	PAT.	1.236
+1	AUFRECHT das Wort HALĀY.	AUFRECHT das Wort HALA10J.	contained	HALĀY.	1.118
+1	AUFRECHT in HALĀY. Ind	AUFRECHT in HALA10J. Ind	contained	HALĀY.	1.118
+1	AUFRECHT zu lesen) MBH.	AUFRECHT zu lesen) MBH.	contained	MBH.	1.210
+1	AUFRECHT'S Ausg. des HALĀY.	AUFRECHT'S Ausg. des HALA10J.	contained	HALĀY.	1.118
+1	AUFRECHT) SKANDA-P. in Verz. d. Oxf. H.	AUFRECHT) SKANDA-P. in Verz. d. Oxf. H.	contained	SKANDA-P.	1.280
+1	AUFRECHT). KATHĀS.	AUFRECHT). KATHA10S.	contained	KATHĀS.	1.156
+1	AUFRECHT). ein Bock BHĀG. P.	AUFRECHT). ein Bock BHA10G. P.	contained	BHĀG. P.	1.036
+2	AUFRECHT, HALĀY. Ind	AUFRECHT, HALA10J. Ind	contained	HALĀY.	1.118
+1	AUFRECHT, HALĀY. Ind. u	AUFRECHT, HALA10J. Ind. u	contained	HALĀY.	1.118
+1	AUFRECHT, HALĀY. Index u	AUFRECHT, HALA10J. Index u	contained	HALĀY.	1.118
+1	AUFRECHT, UJJVAL. XV. Ind. St.	AUFRECHT, UG4G4VAL. XV. Ind. St.	contained	Ind. St.	1.135
+1	AUPAMANYAVA NIR.	AUPAMANJAVA NIR.	contained	NIR.	1.227
+97	AUṢ.	AUSH.	levenshtein-2	AK.	1.010
+97	AUṢ.	AUSH.	levenshtein-2	ARJ.	1.023
+1	AV.)	AV.)	levenshtein-1	AV.	1.026
+1	AV.)	AV.)	levenshtein-2	AK.	1.010
+5	AV.:	AV.:	levenshtein-1	AV.	1.026
+5	AV.:	AV.:	levenshtein-2	AK.	1.010
+5	AVADĀNAŚ.	AVADA10NAC2.	levenshtein-3	AVAD. ŚAT.	1.027
+1	Alg.	Alg.	levenshtein-2	AK.	1.010
+1	Alg.	Alg.	levenshtein-2	ARJ.	1.023
+1	Am. OR. S.	Am. OR. S.	levenshtein-3	As. Res.	1.025
+22	Am. Or. S.	Am. Or. S.	levenshtein-3	As. Res.	1.025
+1	Anm.	Anm.	levenshtein-1	Anh.	1.018
+1	Anm.	Anm.	levenshtein-1	an.	1.014
+5	Anz.	Anz.	levenshtein-1	Anh.	1.018
+5	Anz.	Anz.	levenshtein-1	an.	1.014
+1	Arme	Arme	levenshtein-2	ARJ.	1.023
+1	Arme	Arme	levenshtein-3	AK.	1.010
+1	Ast TS.	Ast TS.	levenshtein-3	As. Res.	1.025
+1	Auge SUŚR.	Auge SUC2R.	contained	SUŚR.	1.282
+1	Ausg.	Ausg.	levenshtein-3	AMAR.	1.011
+1	Ausg.	Ausg.	levenshtein-3	ANUKR.	1.020
+3	B.	B.	levenshtein-1	H.	1.116
+3	B.	B.	levenshtein-1	M.	1.190
+1	B. BHĀG. P.	B. BHA10G. P.	contained	BHĀG. P.	1.036
+1	B. ŚAT. BR.	B. C2AT. BR.	contained	ŚAT. BR.	1.074
+2	B. MBH.	B. MBH.	contained	MBH.	1.210
+2	B. MBH.	B. MBH.	levenshtein-3	BAUDH.	2.002
+2	B. MBH.	B. MBH.	levenshtein-3	GOBH.	2.015
+1	B. P.	B. P.	levenshtein-2	H. Ś.	1.123
+1	B. P.	B. P.	levenshtein-2	KAP.	2.020
+3	B. ṚV.	B. R2V.	levenshtein-3	BHAG.	1.035
+3	B. ṚV.	B. R2V.	levenshtein-3	BHAR.	1.038
+1	B. RAGH.	B. RAGH.	contained	RAGH.	1.251
+2	B. SUŚR.	B. SUC2R.	contained	SUŚR.	1.282
+1	B. TS.	B. TS.	levenshtein-3	BHAG.	1.035
+1	B. TS.	B. TS.	levenshtein-3	BHAR.	1.038
+1	BĀDAR	BA10DAR	levenshtein-3	BHAR.	1.038
+1	BĀDAR	BA10DAR	levenshtein-3	BĀLAB.	1.032
+12	BĀDAR.	BA10DAR.	levenshtein-2	BHAR.	1.038
+12	BĀDAR.	BA10DAR.	levenshtein-2	BĀLAB.	1.032
+1	BĀLA beim Schol. zu NAIṢ.	BA10LA beim Schol. zu NAISH.	contained	NAIṢ.	1.221
+1	BĀLAKĀSYA bei BHAR. zuAK. ŚKDR	BA10LAKA10SJA bei BHAR. zuAK. C2KDR	contained	BHAR.	1.038
+12	BĀLAR.	BA10LAR.	levenshtein-1	BĀLAB.	1.032
+12	BĀLAR.	BA10LAR.	levenshtein-2	BHAR.	1.038
+1	BĀṢĀP.	BA10SHA10P.	levenshtein-1	BHĀṢĀP.	1.040
+1	BĀṢĀP.	BA10SHA10P.	levenshtein-3	BHĀG. P.	1.036
+6	BALA	BALA	levenshtein-2	HALL	4.005
+6	BALA	BALA	levenshtein-3	AK.	1.010
+2	BALA a. a. O. NAIṢ.	BALA a. a. O. NAISH.	contained	NAIṢ.	1.221
+7	BALA beim Schol. zu NAIṢ.	BALA beim Schol. zu NAISH.	contained	NAIṢ.	1.221
+1	BALA im Comm zu NAIṢ.	BALA im Comm zu NAISH.	contained	NAIṢ.	1.221
+3	BALL	BALL	levenshtein-1	HALL	4.005
+3	BALL	BALL	levenshtein-3	AK.	1.010
+1	BALL.) YOGAS.	BALL.) JOGAS.	contained	YOGAS.	2.018
+2	BALL.) SĀH. D.	BALL.) SA10H. D.	contained	SĀH. D.	1.267
+1	BALL.). KIR.	BALL.). KIR.	contained	KIR.	1.171
+13	BALLANT	BALLANT	levenshtein-3	MALLIN.	1.203
+1	BALLANT). SĀH. D.	BALLANT). SA10H. D.	contained	SĀH. D.	1.267
+1	BALLANT.	BALLANT.	levenshtein-3	MALLIN.	1.203
+2	BALLANT.) SĀH. D.	BALLANT.) SA10H. D.	contained	SĀH. D.	1.267
+1	BAUDHĀYANA bei KULL. zu M.	BAUDHA10JANA bei KULL. zu M.	contained	KULL.	1.174
+1	BENF	BENF	levenshtein-3	DEV.	1.091
+1	BENF	BENF	levenshtein-3	MED.	1.211
+3	BENF. Gr. S.	BENF. Gr. S.	contained	BENF. Gr.	1.034
+5	BENF. Gr. §	BENF. Gr. §	contained	BENF. Gr.	1.034
+5	BENF. Gr. §	BENF. Gr. §	levenshtein-1	BENF. Gr.	1.034
+5	BENF. Gr. §	BENF. Gr. §	levenshtein-3	BENF. Chr.	1.033
+1	BENF. Gr. §.	BENF. Gr. §.	contained	BENF. Gr.	1.034
+1	BERGHAUS) COLEBR. Misc. Ess. II,	BERGHAUS) COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+30	BHĀG.	BHA10G.	prefix	BHĀG. P.	1.036
+30	BHĀG.	BHA10G.	levenshtein-1	BHAG.	1.035
+30	BHĀG.	BHA10G.	levenshtein-2	BHAR.	1.038
+1	BHĀG. P. I, Einl. XXXVII. fg	BHA10G. P. I, Einl. XXXVII. fg	contained	BHĀG. P.	1.036
+1	BHĀG. P. I, Einl. XXXVIII	BHA10G. P. I, Einl. XXXVIII	contained	BHĀG. P.	1.036
+1	BHĀG. P. I, Einl. p. XCVI	BHA10G. P. I, Einl. p. XCVI	contained	BHĀG. P.	1.036
+1	BHĀG. P. I, LX, N	BHA10G. P. I, LX, N	contained	BHĀG. P.	1.036
+1	BHĀG. P. I, LXIII. LXX. LXXVII. fg. Verz. d. Oxf. H.	BHA10G. P. I, LXIII. LXX. LXXVII. fg. Verz. d. Oxf. H.	contained	BHĀG. P.	1.036
+1	BHĀG. P. I, LXV. N.	BHA10G. P. I, LXV. N.	contained	BHĀG. P.	1.036
+1	BHĀG. P. I, S. XXXVII. VP.	BHA10G. P. I, S. XXXVII. VP.	contained	BHĀG. P.	1.036
+1	BHĀG. P. I, x	BHA10G. P. I, x	contained	BHĀG. P.	1.036
+1	BHĀG. P. P.	BHA10G. P. P.	contained	BHĀG. P.	1.036
+1	BHĀG. P. PAÑCAR	BHA10G. P. PAN4K4AR	contained	BHĀG. P.	1.036
+1	BHĀG. P. bei GOLD	BHA10G. P. bei GOLD	contained	BHĀG. P.	1.036
+1	BHĀG. P. ed. BURN. I, XCV	BHA10G. P. ed. BURN. I, XCV	contained	BHĀG. P.	1.036
+10	BHĀG. P. ed. Bomb.	BHA10G. P. ed. Bomb.	contained	BHĀG. P.	1.036
+5	BHĀG. P. im VP.	BHA10G. P. im VP.	contained	BHĀG. P.	1.036
+30	BHĀG. P. in VP.	BHA10G. P. in VP.	contained	BHĀG. P.	1.036
+1	BHĀG. P. in den Unterschrr	BHA10G. P. in den Unterschrr	contained	BHĀG. P.	1.036
+1	BHĀG. P. liest	BHA10G. P. liest	contained	BHĀG. P.	1.036
+1	BHĀG. P. nach ŚKDR	BHA10G. P. nach C2KDR	contained	BHĀG. P.	1.036
+1	BHĀG. P. steht	BHA10G. P. steht	contained	BHĀG. P.	1.036
+1	BHĀG. P. t.	BHA10G. P. t.	contained	BHĀG. P.	1.036
+1	BHĀG. P.) VP.	BHA10G. P.) VP.	contained	BHĀG. P.	1.036
+1	BHĀG. P.) WEBER, RĀMAT. UP.	BHA10G. P.) WEBER, RA10MAT. UP.	contained	BHĀG. P.	1.036
+2	BHĀG. P.:	BHA10G. P.:	contained	BHĀG. P.	1.036
+2	BHĀG. P.:	BHA10G. P.:	levenshtein-1	BHĀG. P.	1.036
+2	BHĀG. P.:	BHA10G. P.:	levenshtein-3	BHAV. P.	1.043
+1	BHĀG. P.; s. BURN. in der Einl. I, LXI	BHA10G. P.; s. BURN. in der Einl. I, LXI	contained	BHĀG. P.	1.036
+1	BHĀGAVṚTTI  in SIDDH. K. zu P.	BHA10GAVR2TTI  in SIDDH. K. zu P.	contained	SIDDH. K.	1.279
+1	BHĀGURI beim Sch. zu H.	BHA10GURI beim Sch. zu H.	contained	Sch.	1.275
+1	BHĀGURI) DAŚAK.	BHA10GURI) DAC2AK.	contained	DAŚAK.	1.088
+1	BHĀH. P.	BHA10H. P.	levenshtein-1	BHĀG. P.	1.036
+1	BHĀH. P.	BHA10H. P.	levenshtein-2	BHAV. P.	1.043
+5	BHĀHMAṆ.	BHA10HMAN2.	levenshtein-1	BRĀHMAṆ.	1.045
+2	BHĀM.	BHA10M.	levenshtein-2	BHAG.	1.035
+2	BHĀM.	BHA10M.	levenshtein-2	BHAR.	1.038
+4	BHĀR. NĀṬYAŚ.	BHA10R. NA10T2JAC2.	contained	HĀR.	1.120
+2	BHĀRAVI in SIDDH. K.	BHA10RAVI in SIDDH. K.	contained	SIDDH. K.	1.279
+1	BHĀṢĀPAR	BHA10SHA10PAR	levenshtein-2	BHĀṢĀP.	1.040
+4	BHĀṢĀPAR.	BHA10SHA10PAR.	levenshtein-3	BHĀVAPR.	1.042
+1	BHĀSK. im Verz. d. B. H. No.	BHA10SK. im Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	BHĀSKARA COLEBR. Misc. Ess. II,	BHA10SKARA COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+1	BHĀSKARA Verz. d. B. H. No.	BHA10SKARA Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	BHĀSKARA bei COLEBR. Misc. Ess. II,	BHA10SKARA bei COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+2	BHĀṬṬ.	BHA10T2T2.	levenshtein-1	BHAṬṬ.	1.041
+2	BHĀṬṬ.	BHA10T2T2.	levenshtein-3	BHAG.	1.035
+1	BHĀTUP.	BHA10TUP.	levenshtein-1	DHĀTUP.	1.093
+1	BHĀTUP.	BHA10TUP.	levenshtein-2	BHĀG. P.	1.036
+1	BHĀVAPR.; s. u	BHA10VAPR.; s. u	contained	BHĀVAPR.	1.042
+1	BHAGH.	BHAGH.	levenshtein-1	BHAG.	1.035
+1	BHAGH.	BHAGH.	levenshtein-2	BHAR.	1.038
+1	BHAR.zu AK.	BHAR.zu AK.	contained	BHAR.	1.038
+11	BHARATA	BHARATA	levenshtein-3	BHARTṚ.	1.039
+6	BHARATA beim Schol. zu ŚĀK.	BHARATA beim Schol. zu C2A10K.	contained	ŚĀK.	1.063
+1	BHARATA beim Schol. zu ŚĀK. a. a. O	BHARATA beim Schol. zu C2A10K. a. a. O	contained	ŚĀK.	1.063
+1	BHARATA beim Schol. zu GĪT.	BHARATA beim Schol. zu GI10T.	contained	GĪT.	1.110
+1	BHARATA beim Schol. zu VIKR.	BHARATA beim Schol. zu VIKR.	contained	VIKR.	1.320
+1	BHARATA im DVIRŪPAK. WILSON	BHARATA im DVIRU10PAK. WILSON	contained	DVIRŪPAK.	1.099
+6	BHARATA im DVIRŪPAK. nach ŚKDR	BHARATA im DVIRU10PAK. nach C2KDR	contained	DVIRŪPAK.	1.099
+1	BHARATA zu AK. nach ŚKDR. und WILSON	BHARATA zu AK. nach C2KDR. und WILSON	contained	ŚKDR.	1.078
+1	BHARATA zu AK. nach ŚKDR. und beim Schol. zu H.	BHARATA zu AK. nach C2KDR. und beim Schol. zu H.	contained	ŚKDR.	1.078
+1	BHARATA zu AK. nach ŚKDR.:	BHARATA zu AK. nach C2KDR.:	contained	ŚKDR.	1.078
+3	BHARATA zu ŚĀK.	BHARATA zu C2A10K.	contained	ŚĀK.	1.063
+1	BHARATA, DVIRŪPAK. nach ŚKDR	BHARATA, DVIRU10PAK. nach C2KDR	contained	DVIRŪPAK.	1.099
+1	BHARATAM. zu BHAṬṬ.	BHARATAM. zu BHAT2T2.	contained	BHAṬṬ.	1.041
+1	BHARATAZU ŚĀK.	BHARATAZU C2A10K.	contained	ŚĀK.	1.063
+1	BHARṬR.	BHART2R.	levenshtein-2	BHARTṚ.	1.039
+1	BHARṬR.	BHART2R.	levenshtein-2	BHAṬṬ.	1.041
+2	BHARTR.	BHARTR.	levenshtein-1	BHARTṚ.	1.039
+2	BHARTR.	BHARTR.	levenshtein-3	BHAV. P.	1.043
+1	BHARTṚ,	BHARTR2,	levenshtein-1	BHARTṚ.	1.039
+1	BHAṬṬ.:	BHAT2T2.:	contained	BHAṬṬ.	1.041
+1	BHAṬṬ.:	BHAT2T2.:	levenshtein-1	BHAṬṬ.	1.041
+1	BHAṬṬIK	BHAT2T2IK	levenshtein-2	BHAṬṬ.	1.041
+2	BHAṬṬOTP. zu VARĀH. BṚH.	BHAT2T2OTP. zu VARA10H. BR2H.	contained	VARĀH. BṚH.	1.306
+1	BHAṬṬOTP. zu VARĀH. BṚH. S	BHAT2T2OTP. zu VARA10H. BR2H. S	contained	VARĀH. BṚH.	1.306
+1	BHAṬṬOTP.) VARĀH. BṚH.	BHAT2T2OTP.) VARA10H. BR2H.	contained	VARĀH. BṚH.	1.306
+1	BHAṬṬOTPALA in Verz. d. B. H. S.	BHAT2T2OTPALA in Verz. d. B. H. S.	contained	Verz. d. B. H.	1.314
+2	BHAṬṬOTPALA zu VARĀH. BṚH.	BHAT2T2OTPALA zu VARA10H. BR2H.	contained	VARĀH. BṚH.	1.306
+1	BHATṚ.	BHATR2.	levenshtein-1	BHARTṚ.	1.039
+1	BHATṚ.	BHATR2.	levenshtein-2	BHAG.	1.035
+5	BHATT.	BHATT.	levenshtein-2	BHAG.	1.035
+5	BHATT.	BHATT.	levenshtein-2	BHAR.	1.038
+2	BHATṬ.	BHATT2.	levenshtein-1	BHAṬṬ.	1.041
+2	BHATṬ.	BHATT2.	levenshtein-2	BHAG.	1.035
+1	BHAVABHŪTI, Verz. d. B. H. No.	BHAVABHU10TI, Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	BHAVAPR.	BHAVAPR.	levenshtein-1	BHĀVAPR.	1.042
+1	BHAVAPR.	BHAVAPR.	levenshtein-2	BHAV. P.	1.043
+1	BHAVIṢYA- P. bei KULL. zu M.	BHAVISHJA- P. bei KULL. zu M.	contained	KULL.	1.174
+1	BHAVIṢYA-P. bei AUFRECHT, HALĀY. Ind	BHAVISHJA-P. bei AUFRECHT, HALA10J. Ind	contained	HALĀY.	1.118
+2	BHAVIṢYA-P. bei KULL. zu M.	BHAVISHJA-P. bei KULL. zu M.	contained	KULL.	1.174
+1	BHAVIṢYA-P. im UDVĀHAT. ŚKDR	BHAVISHJA-P. im UDVA10HAT. C2KDR	contained	UDVĀHAT.	2.046
+1	BHAVIṢYA-P. in As. Res. III,	BHAVISHJA-P. in As. Res. III,	contained	As. Res.	1.025
+1	BHAVIṢYA-P. in Verz. d. B. H.	BHAVISHJA-P. in Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+1	BHAVIṢYAP. bei AUFRECHT, HALĀY. Ind	BHAVISHJAP. bei AUFRECHT, HALA10J. Ind	contained	HALĀY.	1.118
+1	BHAVIṢYOTT. P. Verz. d. B. H. No.	BHAVISHJOTT. P. Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+4	BHAVIṢYOTT. P. in Verz. d. B. H.	BHAVISHJOTT. P. in Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+1	BHAVIṢYOTT.-P. Verz. d. B. H. No.	BHAVISHJOTT.-P. Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+3	BHAVIṢYOTTARA-P. in Verz. d. B. H.	BHAVISHJOTTARA-P. in Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+4	BHAVIṢYOTTARAP. Verz. d. B. H.	BHAVISHJOTTARAP. Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+1	BHAVIṢYOTTARAP. in Verz. d. B. H. No.	BHAVISHJOTTARAP. in Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	BHAVIṢYOTTARAPURĀṆA Verz. d. B. H.	BHAVISHJOTTARAPURA10N2A Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+1	BHAVIṢYOTTARAPURĀṆA Verz. d. B. H. N.	BHAVISHJOTTARAPURA10N2A Verz. d. B. H. N.	contained	Verz. d. B. H.	1.314
+2	BHAVIṢYOTTARAPURĀṆA Verz. d. B. H. No.	BHAVISHJOTTARAPURA10N2A Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	BHAVIṢYOTTARAPURĀṆA, Verz. d. B. H. No.	BHAVISHJOTTARAPURA10N2A, Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	BHAVIṢYOTTARAPURĀṆA. Verz. d. B. H.	BHAVISHJOTTARAPURA10N2A. Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+1	BHAVIṢYOTTARAPURĀṆA. Verz. d. B. H. No.	BHAVISHJOTTARAPURA10N2A. Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	BHOJA in SĀH. D.	BHOG4A in SA10H. D.	contained	SĀH. D.	1.267
+1	BHOJAPRAB.	BHOG4APRAB.	contained	PRAB.	1.239
+1	BHOJAPRAB. in Verz. d. Oxf. H.	BHOG4APRAB. in Verz. d. Oxf. H.	contained	PRAB.	1.239
+1	BHOJARĀJA in TITHYĀDIT. ŚKDR	BHOG4ARA10G4A in TITHJA10DIT. C2KDR	contained	TITHYĀDIT.	2.044
+1	BHŪRIPR.im ŚKDR	BHU10RIPR.im C2KDR	contained	BHŪRIPR.	1.044
+1	BHŪRTAS.	BHU10RTAS.	levenshtein-1	DHŪRTAS.	1.095
+1	BHŪRTAS.	BHU10RTAS.	levenshtein-3	BHARTṚ.	1.039
+1	BHUVANEŚVARĪSTOTRA bei AUFRECHT, HALĀY.	BHUVANEC2VARI10STOTRA bei AUFRECHT, HALA10J.	contained	HALĀY.	1.118
+2	BOLL	BOLL	levenshtein-2	HALL	4.005
+2	BOLL	BOLL	levenshtein-3	KOS.	1.172
+8	BOPP	BOPP	levenshtein-2	VOP.	1.326
+8	BOPP	BOPP	levenshtein-3	KAP.	2.020
+1	BOPP und BENFEY DRAUP.	BOPP und BENFEY DRAUP.	contained	DRAUP.	1.097
+1	BOPP und BENFEY fälschlich als ady. gefasst) MBH.	BOPP und BENFEY fälschlich als adj. gefasst) MBH.	contained	MBH.	1.210
+1	BOPP:	BOPP:	levenshtein-3	VOP.	1.326
+3	BR	BR	levenshtein-2	H.	1.116
+3	BR	BR	levenshtein-2	M.	1.190
+1	BṚH	BR2H	levenshtein-3	AK.	1.010
+1	BṚH	BR2H	levenshtein-3	AV.	1.026
+58	BṚH.	BR2H.	levenshtein-2	Anh.	1.018
+58	BṚH.	BR2H.	levenshtein-2	MBH.	1.210
+1	BṚH. ĀR.	BR2H. A10R.	levenshtein-3	AIT. ĀR.	2.001
+1	BṚH. ĀR.	BR2H. A10R.	levenshtein-3	BṚH. DEV.	1.054
+4	BṚH. ĀR. UP. S.	BR2H. A10R. UP. S.	contained	BṚH. ĀR. UP.	1.051
+2	BṚH. AR. UP.	BR2H. AR. UP.	levenshtein-1	BṚH. ĀR. UP.	1.051
+22	BṚH. S.	BR2H. S.	levenshtein-2	BṚHASP.	1.053
+22	BṚH. S.	BR2H. S.	levenshtein-3	BHAG.	1.035
+3	BṚHADD	BR2HADD	prefix	BṚHADDHARMA-P.	2.004
+3	BṚHADD	BR2HADD	levenshtein-3	BHAG.	1.035
+3	BṚHADD	BR2HADD	levenshtein-3	BHAR.	1.038
+6	BṚHADD.	BR2HADD.	levenshtein-2	BṚHASP.	1.053
+6	BṚHADD.	BR2HADD.	levenshtein-3	BHAṬṬ.	1.041
+1	BṚHADD. . HARIV.	BR2HADD. . HARIV.	contained	HARIV.	1.122
+1	BṚHADD. bei SĀY. ebend.	BR2HADD. bei SA10J. ebend.	contained	SĀY.	1.268
+4	BṚHADD. bei SĀY. zu ṚV.	BR2HADD. bei SA10J. zu R2V.	contained	SĀY.	1.268
+10	BṚHADD. in Ind. St.	BR2HADD. in Ind. St.	contained	Ind. St.	1.135
+1	BṚHADDHARMA- P.	BR2HADDHARMA- P.	levenshtein-1	BṚHADDHARMA-P.	2.004
+1	BṚHADDHARMAPURĀṆA) COLEBR. Misc. Ess. II,	BR2HADDHARMAPURA10N2A) COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+2	BṚHASPATI bei KULL. zu M.	BR2HASPATI bei KULL. zu M.	contained	KULL.	1.174
+1	BṚHASPATI in VIVĀDAC.	BR2HASPATI in VIVA10DAK4.	contained	VIVĀDAC.	1.322
+1	BṚHASPATI in VYAVAHĀRAT.	BR2HASPATI in VJAVAHA10RAT.	contained	VYAVAHĀRAT.	1.323
+3	BRĀG. P.	BRA10G. P.	levenshtein-1	BHĀG. P.	1.036
+3	BRĀG. P.	BRA10G. P.	levenshtein-3	BHAV. P.	1.043
+1	BRĀHM	BRA10HM	prefix	BRĀHMAṆ.	1.045
+1	BRĀHM	BRA10HM	levenshtein-3	DRĀHY.	2.010
+1	BRĀHM	BRA10HM	levenshtein-3	PRĀT.	1.242
+1	BRĀHMAN.	BRA10HMAN.	levenshtein-1	BRĀHMAṆ.	1.045
+1	BRĀHMAN.	BRA10HMAN.	levenshtein-3	BRAHMA-P.	1.047
+47	BRĀHMAṆA	BRA10HMAN2A	levenshtein-1	BRĀHMAṆ.	1.045
+1	BRĀHMAṆA NIR.	BRA10HMAN2A NIR.	contained	NIR.	1.227
+1	BRĀHMAṆA des YAJURVEDA, Ind. St.	BRA10HMAN2A des JAG4URVEDA, Ind. St.	contained	Ind. St.	1.135
+2	BRĀHMAṆA)	BRA10HMAN2A)	levenshtein-2	BRĀHMAṆ.	1.045
+1	BRĀHMAṆA) ŚAT. BR.	BRA10HMAN2A) C2AT. BR.	contained	ŚAT. BR.	1.074
+1	BRĀHMAṆA, MĀDHUS. in Ind. St. I,	BRA10HMAN2A, MA10DHUS. in Ind. St. I,	contained	Ind. St.	1.135
+3	BRĀHMAṆA:	BRA10HMAN2A:	levenshtein-2	BRĀHMAṆ.	1.045
+1	BRĀHMM	BRA10HMM	levenshtein-3	DRĀHY.	2.010
+1	BRĀMAṆ.	BRA10MAN2.	levenshtein-1	BRĀHMAṆ.	1.045
+1	BRĀMAṆ.	BRA10MAN2.	levenshtein-3	BĀLAB.	1.032
+1	BRAHMA-P., UTTAR.	BRAHMA-P., UTTAR.	contained	BRAHMA-P.	1.047
+1	BRAHMĀṆḌAPURĀṆA, Verz. d. B. H. No.	BRAHMA10N2D2APURA10N2A, Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	BRAHMAG	BRAHMAG	levenshtein-3	BRAHMOP.	1.050
+1	BRAHMAG	BRAHMAG	levenshtein-3	BRĀHMAṆ.	1.045
+2	BRAHMAS.	BRAHMAS.	levenshtein-1	BRAHMA-S.	1.049
+2	BRAHMAS.	BRAHMAS.	levenshtein-2	BRAHMA-P.	1.047
+1	BRAHMAV. P. in Verz. d. Oxf. H.	BRAHMAV. P. in Verz. d. Oxf. H.	contained	BRAHMAV. P.	1.048
+1	BRAHMAV.-P.	BRAHMAV.-P.	levenshtein-1	BRAHMAV. P.	1.048
+1	BRAHMAVAIV. P. bei BOHLEN zu BHARTṚ.	BRAHMAVAIV. P. bei BOHLEN zu BHARTR2.	contained	BHARTṚ.	1.039
+2	BRAHMAVAIV. P. bei BURNOUF, BHĀG. P. I, XLVI	BRAHMAVAIV. P. bei BURNOUF, BHA10G. P. I, XLVI	contained	BHĀG. P.	1.036
+1	BRAHMAVAIV. P. bei BURNOUF, BHĀG. P. I, XXIII	BRAHMAVAIV. P. bei BURNOUF, BHA10G. P. I, XXIII	contained	BHĀG. P.	1.036
+1	BRAHMAVAIV. P. und SKANDA-P. Verz. d. Oxf. H.	BRAHMAVAIV. P. und SKANDA-P. Verz. d. Oxf. H.	contained	SKANDA-P.	1.280
+1	BRAHMOPANIṢAD in Ind. St.	BRAHMOPANISHAD in Ind. St.	contained	Ind. St.	1.135
+1	BRHASPATI bei KULL. zu M.	BRHASPATI bei KULL. zu M.	contained	KULL.	1.174
+1	BROCKH.) ŚRUT.	BROCKH.) C2RUT.	contained	ŚRUT.	1.084
+1	BROCKH.) KATHĀS.	BROCKH.) KATHA10S.	contained	KATHĀS.	1.156
+2	BROCKHAUS) KATHĀS.	BROCKHAUS) KATHA10S.	contained	KATHĀS.	1.156
+1	BRUCE	BRUCE	levenshtein-3	ŚRUT.	1.084
+1	BURGESS) SŪRYAS.	BURGESS) SU10RJAS.	contained	SŪRYAS.	1.284
+30	BURN	BURN	levenshtein-2	PUR.	1.244
+30	BURN	BURN	levenshtein-3	BHAR.	1.038
+1	BURN.	BURN.	levenshtein-2	PUR.	1.244
+1	BURN.	BURN.	levenshtein-3	ARJ.	1.023
+1	BURN. BHĀG. P. I, LXXVIII	BURN. BHA10G. P. I, LXXVIII	contained	BHĀG. P.	1.036
+1	BURN. Lot de la b. l.	BURN. Lot de la b. l.	levenshtein-1	BURN. Lot. de la b. l.	1.057
+1	BURN. Lot. de l. b. l.	BURN. Lot. de l. b. l.	levenshtein-2	BURN. Lot. de la b. l.	1.057
+3	BURN. Lot. de la b. I.	BURN. Lot. de la b. I.	levenshtein-1	BURN. Lot. de la b. l.	1.057
+1	BURN. Lot. de la ba. l.	BURN. Lot. de la ba. l.	levenshtein-1	BURN. Lot. de la b. l.	1.057
+1	BURN. Lot. de la. b. l.	BURN. Lot. de la. b. l.	levenshtein-1	BURN. Lot. de la b. l.	1.057
+1	BURN. in BHĀG. P. I, LXVII, N.	BURN. in BHA10G. P. I, LXVII, N.	contained	BHĀG. P.	1.036
+1	BURN. in BHĀG. P. I, p. XXVI. fg	BURN. in BHA10G. P. I, p. XXVI. fg	contained	BHĀG. P.	1.036
+1	BURN. in der Einl. zu BHĀG. P. I, LXIII	BURN. in der Einl. zu BHA10G. P. I, LXIII	contained	BHĀG. P.	1.036
+5	BURN.) BHĀG. P.	BURN.) BHA10G. P.	contained	BHĀG. P.	1.036
+1	BURN.) BHĀG. P. ed. Bomb.	BURN.) BHA10G. P. ed. Bomb.	contained	BHĀG. P.	1.036
+1	BURN.). PAÑCAT.	BURN.). PAN4K4AT.	contained	PAÑCAT.	1.232
+1	BURNOUF das Wort BHĀG. P.	BURNOUF das Wort BHA10G. P.	contained	BHĀG. P.	1.036
+1	BURNOUF in BHĀG. P. I, LXVII	BURNOUF in BHA10G. P. I, LXVII	contained	BHĀG. P.	1.036
+1	BURNOUF in BHĀG. P. I, LXXIX	BURNOUF in BHA10G. P. I, LXXIX	contained	BHĀG. P.	1.036
+1	BURNOUF in BHĀG. P. I, LXXVIII	BURNOUF in BHA10G. P. I, LXXVIII	contained	BHĀG. P.	1.036
+1	BURNOUF in BHĀG. P. I, XLVIII	BURNOUF in BHA10G. P. I, XLVIII	contained	BHĀG. P.	1.036
+1	BURNOUF in der Einl. zu BHĀG. P. I, XXXVIII	BURNOUF in der Einl. zu BHA10G. P. I, XXXVIII	contained	BHĀG. P.	1.036
+6	BURNOUF) BHĀG. P.	BURNOUF) BHA10G. P.	contained	BHĀG. P.	1.036
+1	BURNOUF) BHĀG. P. ed. Bomb.	BURNOUF) BHA10G. P. ed. Bomb.	contained	BHĀG. P.	1.036
+1	BURNOUF) VYUTP.	BURNOUF) VJUTP.	contained	VYUTP.	1.324
+1	BURNOUF, BHĀG. P. I, LIX. fgg	BURNOUF, BHA10G. P. I, LIX. fgg	contained	BHĀG. P.	1.036
+1	BURNOUF, BHĀG. P. I, XXXVIII	BURNOUF, BHA10G. P. I, XXXVIII	contained	BHĀG. P.	1.036
+1	Baum CHĀND. UP.	Baum K4HA10ND. UP.	contained	CHĀND. UP.	1.170
+1	Bed.	Bed.	levenshtein-1	MED.	1.211
+1	Bed.	Bed.	levenshtein-1	ved.	1.311
+1	Bed. P.	Bed. P.	levenshtein-3	BHAV. P.	1.043
+1	Bed. P.	Bed. P.	levenshtein-3	BHĀG. P.	1.036
+1	Bed. R.	Bed. R.	levenshtein-3	BHAR.	1.038
+1	Bed. R.	Bed. R.	levenshtein-3	INDR.	1.134
+1	Bed. RĀJA-TAR.	Bed. RA10G4A-TAR.	contained	RĀJA-TAR.	1.249
+1	Beiw.	Beiw.	levenshtein-3	BHAG.	1.035
+1	Beiw.	Beiw.	levenshtein-3	BHAR.	1.038
+1	Bez.	Bez.	levenshtein-2	DEV.	1.091
+1	Bez.	Bez.	levenshtein-2	MED.	1.211
+1	Bh. BHĀG. P.	Bh. BHA10G. P.	contained	BHĀG. P.	1.036
+1	Bh. R.	Bh. R.	levenshtein-1	BHAR.	1.038
+1	Bh. R.	Bh. R.	levenshtein-2	BHAG.	1.035
+3	Bomb.	Bomb.	levenshtein-3	BHAG.	1.035
+3	Bomb.	Bomb.	levenshtein-3	BHAR.	1.038
+1	Bomb. des MBH. liest	Bomb. des MBH. liest	contained	MBH.	1.210
+1	Bomb.). MĀRK. P.	Bomb.). MA10RK. P.	contained	MĀRK. P.	2.028
+1	Bomb.). R. GORR.	Bomb.). R. GORR.	contained	GORR.	1.112
+1	Bṛ. ŚĀŃKH. ŚR.	Br2. C2A10N5KH. C2R.	contained	ŚĀŃKH. ŚR.	1.068
+1	Buch	Buch	levenshtein-3	PUR.	1.244
+1	Buch	Buch	levenshtein-3	SUBH.	2.040
+1	Burn. Intr. I,184, N.	Burn. Intr. I,184, N.	contained	BURN. Intr.	1.056
+1	BÖHTL.	BÖHTL.	levenshtein-3	BHAG.	1.035
+1	BÖHTL.	BÖHTL.	levenshtein-3	BHAR.	1.038
+1	BÖHTL. zu ŚĀK.	BÖHTL. zu C2A10K.	contained	ŚĀK.	1.063
+1	BÖHTLINGK in der Einl. zu ŚĀK. XI. fgg. DAŚAR	BÖHTLINGK in der Einl. zu C2A10K. XI. fgg. DAC2AR	contained	ŚĀK.	1.063
+2	BÖHTLINGK zu ŚĀK.	BÖHTLINGK zu C2A10K.	contained	ŚĀK.	1.063
+1	BÜHLER in PAÑCAT. ed. Bomb. IV & V, Notes S.	BÜHLER in PAN4K4AT. ed. Bomb. IV & V, Notes S.	contained	PAÑCAT.	1.232
+1	BÜHLER zu PAÑCAT. ed. Bomb. II & III,	BÜHLER zu PAN4K4AT. ed. Bomb. II & III,	contained	PAÑCAT.	1.232
+1	BÜHLER) PAÑCAT.	BÜHLER) PAN4K4AT.	contained	PAÑCAT.	1.232
+1	Ś	C2	levenshtein-1	ś.	1.058
+1	Ś	C2	levenshtein-2	H.	1.116
+1	ŚĀŚV. a. a. O. MEGH.	C2A10C2V. a. a. O. MEGH.	contained	MEGH.	1.212
+1	ŚĀKALA in Ind. St.	C2A10KALA in Ind. St.	contained	Ind. St.	1.135
+1	ŚĀKAṬĀYANA bei RĀYAM. zu AK.	C2A10KAT2A10JANA bei RA10JAM. zu AK.	contained	RĀYAM.	1.253
+1	ŚĀKUNTALA, TRIK.	C2A10KUNTALA, TRIK.	contained	TRIK.	1.293
+2	ŚĀM̃K	C2A10M5K	levenshtein-2	ŚAM̃K.	1.065
+2	ŚĀM̃K	C2A10M5K	levenshtein-3	ŚĀK.	1.063
+3	ŚĀM̃K. zu BṚH. ĀR. UP. S.	C2A10M5K. zu BR2H. A10R. UP. S.	contained	BṚH. ĀR. UP.	1.051
+2	ŚĀM̃KH. ŚR.	C2A10M5KH. C2R.	levenshtein-2	ŚĀŃKH. ŚR.	1.068
+2	ŚĀM̃KH. ŚR.	C2A10M5KH. C2R.	levenshtein-3	ŚĀŃKH. BR.	1.066
+1	ŚĀṆD.	C2A10N2D.	levenshtein-2	CĀṆ.	1.151
+1	ŚĀṆD.	C2A10N2D.	levenshtein-2	ŚĀK.	1.063
+16	ŚĀṆḌ.	C2A10N2D2.	levenshtein-2	CĀṆ.	1.151
+16	ŚĀṆḌ.	C2A10N2D2.	levenshtein-2	ŚĀK.	1.063
+1	ŚĀŃG. SAM̃H.	C2A10N5G. SAM5H.	levenshtein-1	ŚĀRŃG. SAM̃H.	4.002
+2	ŚĀŃKH	C2A10N5KH	levenshtein-2	ŚĀK.	1.063
+2	ŚĀŃKH	C2A10N5KH	levenshtein-3	ŚUK.	1.085
+1	ŚĀŃKH. BH.	C2A10N5KH. BH.	levenshtein-1	ŚĀŃKH. BR.	1.066
+1	ŚĀŃKH. BH.	C2A10N5KH. BH.	levenshtein-2	ŚĀŃKH. ŚR.	1.068
+1	ŚĀŃKH. GṚH.	C2A10N5KH. GR2H.	levenshtein-1	ŚĀŃKH. GṚHY.	1.067
+1	ŚĀŃKH. GṚH.	C2A10N5KH. GR2H.	levenshtein-3	ŚĀŃKH. BR.	1.066
+1	ŚĀŃKH. GṚHY. bei WEBER,	C2A10N5KH. GR2HJ. bei WEBER,	contained	ŚĀŃKH. GṚHY.	1.067
+2	ŚĀŃKH. GRHY.	C2A10N5KH. GRHJ.	levenshtein-1	ŚĀŃKH. GṚHY.	1.067
+2	ŚĀŃKH. in Ind. St.	C2A10N5KH. in Ind. St.	contained	Ind. St.	1.135
+2	ŚĀNKH. BR.	C2A10NKH. BR.	levenshtein-1	ŚĀŃKH. BR.	1.066
+2	ŚĀNKH. BR.	C2A10NKH. BR.	levenshtein-2	ŚĀŃKH. ŚR.	1.068
+1	ŚĀNKH. ŚR.	C2A10NKH. C2R.	levenshtein-1	ŚĀŃKH. ŚR.	1.068
+1	ŚĀNKH. ŚR.	C2A10NKH. C2R.	levenshtein-2	ŚĀŃKH. BR.	1.066
+4	ŚĀNTIK.	C2A10NTIK.	levenshtein-1	ŚĀNTIŚ.	1.070
+1	ŚĀRADĀTIL. bei AUFRECHT, HALĀY. Ind	C2A10RADA10TIL. bei AUFRECHT, HALA10J. Ind	contained	HALĀY.	1.118
+1	ŚĀRM̃G. SAM̃H.	C2A10RM5G. SAM5H.	levenshtein-2	ŚĀRŃG. SAM̃H.	4.002
+3	ŚĀRNG. PADDH	C2A10RNG. PADDH	levenshtein-2	ŚĀRŃG. PADDH.	1.072
+2	ŚĀT. BR.	C2A10T. BR.	levenshtein-1	ŚAT. BR.	1.074
+2	ŚĀT. BR.	C2A10T. BR.	levenshtein-2	AIT. BR.	1.008
+1	ŚABDĀRṆAVA bei RĀYAM. zu AK.	C2ABDA10RN2AVA bei RA10JAM. zu AK.	contained	RĀYAM.	1.253
+1	ŚABDĀRTHAK. . MĀRK. P.	C2ABDA10RTHAK. . MA10RK. P.	contained	MĀRK. P.	2.028
+1	ŚABDĀRTHAK. bei WILS. ŚKDR	C2ABDA10RTHAK. bei WILS. C2KDR	contained	WILS.	1.331
+1	ŚABDĀRTHAK. bei WILS. NIGH. PR	C2ABDA10RTHAK. bei WILS. NIGH. PR	contained	WILS.	1.331
+1	ŚABDĀRTHAK. bei WILS. PAÑCAR.	C2ABDA10RTHAK. bei WILS. PAN4K4AR.	contained	WILS.	1.331
+2	ŚABDĀRTHAK. bei WILS. Verz. d. Oxf. H.	C2ABDA10RTHAK. bei WILS. Verz. d. Oxf. H.	contained	WILS.	1.331
+1	ŚABDĀRTHAK. bei WILSON. Spr.	C2ABDA10RTHAK. bei WILSON. Spr.	contained	Spr.	4.016
+1	ŚABDĀRTHAKALPAT. bei WILS	C2ABDA10RTHAKALPAT. bei WILS	contained	PAT.	1.236
+1	ŚABDAC.im ŚKDR	C2ABDAK4.im C2KDR	contained	ŚABDAC.	1.059
+1	ŚABDAKAUSTUBHA COLEBR. Misc. Ess. II,	C2ABDAKAUSTUBHA COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+1	ŚABDAR.) UJJVAL	C2ABDAR.) UG4G4VAL	contained	ŚABDAR.	1.061
+1	ŚABDAR.) und WILSON	C2ABDAR.) und WILSON	contained	ŚABDAR.	1.061
+3	ŚABDAR.im ŚKDR	C2ABDAR.im C2KDR	contained	ŚABDAR.	1.061
+1	ŚAK	C2AK	levenshtein-2	AK.	1.010
+1	ŚAK	C2AK	levenshtein-2	LA.	1.179
+8	ŚAK.	C2AK.	levenshtein-1	AK.	1.010
+8	ŚAK.	C2AK.	levenshtein-1	ŚUK.	1.085
+1	ŚAK. CH.	C2AK. CH.	levenshtein-1	ŚĀK. CH.	1.064
+1	ŚAK. CH.	C2AK. CH.	levenshtein-3	ŚAT. BR.	1.074
+2	ŚAM̃K.) TAITT. UP.	C2AM5K.) TAITT. UP.	contained	ŚAM̃K.	1.065
+1	ŚAM̃K.). TS.	C2AM5K.). TS.	contained	ŚAM̃K.	1.065
+3	ŚAM̃K.):	C2AM5K.):	contained	ŚAM̃K.	1.065
+5	ŚAM̃K.:	C2AM5K.:	contained	ŚAM̃K.	1.065
+5	ŚAM̃K.:	C2AM5K.:	levenshtein-1	ŚAM̃K.	1.065
+2	ŚAM̃KAR	C2AM5KAR	levenshtein-2	ŚAM̃K.	1.065
+1	ŚAM̃KAR. in Ind. St. I,	C2AM5KAR. in Ind. St. I,	contained	Ind. St.	1.135
+1	ŚAM̃KAR. in Verz. d. B. H.	C2AM5KAR. in Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+3	ŚAM̃KAR. in WIND. Sancara	C2AM5KAR. in WIND. Sancara	contained	WIND. Sancara	1.332
+1	ŚAM̃KAR. zu AIT. UP.	C2AM5KAR. zu AIT. UP.	contained	AIT. UP.	1.009
+6	ŚAM̃KAR. zu BṚH. ĀR. UP.	C2AM5KAR. zu BR2H. A10R. UP.	contained	BṚH. ĀR. UP.	1.051
+2	ŚAM̃KAR. zu ŚVETĀŚV. UP.	C2AM5KAR. zu C2VETA10C2V. UP.	contained	ŚVETĀŚV. UP.	1.086
+1	ŚAM̃KAR. zu ĪŚOP.	C2AM5KAR. zu I10C2OP.	contained	ĪŚOP.	1.132
+1	ŚAM̃KAR. zu CHĀND. UP.	C2AM5KAR. zu K4HA10ND. UP.	contained	CHĀND. UP.	1.170
+2	ŚAM̃KH. zu BṚH. ĀR. UP. S.	C2AM5KH. zu BR2H. A10R. UP. S.	contained	BṚH. ĀR. UP.	1.051
+1	ŚAMK. zu BṚH. ĀR. UP. S.	C2AMK. zu BR2H. A10R. UP. S.	contained	BṚH. ĀR. UP.	1.051
+2	ŚAŃKH. BR.	C2AN5KH. BR.	levenshtein-1	ŚĀŃKH. BR.	1.066
+2	ŚAŃKH. BR.	C2AN5KH. BR.	levenshtein-2	ŚĀŃKH. ŚR.	1.068
+5	ŚAŃKH. ŚR.	C2AN5KH. C2R.	levenshtein-1	ŚĀŃKH. ŚR.	1.068
+5	ŚAŃKH. ŚR.	C2AN5KH. C2R.	levenshtein-2	ŚĀŃKH. BR.	1.066
+3	ŚAŃKH. GṚHY.	C2AN5KH. GR2HJ.	levenshtein-1	ŚĀŃKH. GṚHY.	1.067
+4	ŚAŃKHA bei KULL. zu M.	C2AN5KHA bei KULL. zu M.	contained	KULL.	1.174
+1	ŚAŃKHA und HĀRĪTA bei KULL. zu M.	C2AN5KHA und HA10RI10TA bei KULL. zu M.	contained	KULL.	1.174
+1	ŚAŃKHA und LIKHITA bei KULL. zu M.	C2AN5KHA und LIKHITA bei KULL. zu M.	contained	KULL.	1.174
+2	ŚAŃKHA und LIKHITA in DĀY.	C2AN5KHA und LIKHITA in DA10J.	contained	DĀY.	1.089
+2	ŚAR. BR.	C2AR. BR.	levenshtein-1	ŚAT. BR.	1.074
+2	ŚAR. BR.	C2AR. BR.	levenshtein-3	AIT. BR.	1.008
+3	ŚAT.	C2AT.	prefix	ŚAT. BR.	1.074
+3	ŚAT.	C2AT.	levenshtein-1	PAT.	1.236
+3	ŚAT.	C2AT.	levenshtein-1	ŚATR.	2.006
+1	ŚAT. BR. WEBER, Lit.	C2AT. BR. WEBER, Lit.	contained	ŚAT. BR.	1.074
+1	ŚAT. BR. bei WEBER, Lit.	C2AT. BR. bei WEBER, Lit.	contained	ŚAT. BR.	1.074
+1	ŚAT. BR. erst vom	C2AT. BR. erst vom	contained	ŚAT. BR.	1.074
+1	ŚAT. BR. hat	C2AT. BR. hat	contained	ŚAT. BR.	1.074
+1	ŚAT. BR.).	C2AT. BR.).	contained	ŚAT. BR.	1.074
+1	ŚAT. BR.). MAITRYUP.	C2AT. BR.). MAITRJUP.	contained	ŚAT. BR.	1.074
+1	ŚAT. BR., aber SĀY	C2AT. BR., aber SA10J	contained	ŚAT. BR.	1.074
+1	ŚAT. BR.; s. u	C2AT. BR.; s. u	contained	ŚAT. BR.	1.074
+3	ŚAT. BṚ.	C2AT. BR2.	levenshtein-1	ŚAT. BR.	1.074
+3	ŚAT. BṚ.	C2AT. BR2.	levenshtein-3	AIT. BR.	1.008
+1	ŚAT. ŚR.	C2AT. C2R.	levenshtein-1	ŚAT. BR.	1.074
+1	ŚAT. ŚR.	C2AT. C2R.	levenshtein-3	AIT. BR.	1.008
+1	ŚAṬ. BR.	C2AT2. BR.	levenshtein-1	ŚAT. BR.	1.074
+1	ŚAṬ. BR.	C2AT2. BR.	levenshtein-3	AIT. BR.	1.008
+1	ŚATAP. BR	C2ATAP. BR	levenshtein-3	ŚAT. BR.	1.074
+2	ŚATAR. in Ind. St.	C2ATAR. in Ind. St.	contained	Ind. St.	1.135
+1	ŚĪC.	C2I10C.	levenshtein-2	GĪT.	1.110
+1	ŚĪC.	C2I10C.	levenshtein-2	NĪL.	1.226
+1	ŚIC.	C2IC.	levenshtein-1	ŚIV.	1.077
+1	ŚIC.	C2IC.	levenshtein-1	ŚIŚ.	1.076
+1	ŚIŚ,	C2IC2,	levenshtein-1	ŚIŚ.	1.076
+1	ŚIŚ,	C2IC2,	levenshtein-2	ŚIV.	1.077
+14	ŚIŚUP.	C2IC2UP.	levenshtein-3	AIT. UP.	1.009
+14	ŚIŚUP.	C2IC2UP.	levenshtein-3	DRAUP.	1.097
+96	ŚIKṢĀ	C2IKSHA10	levenshtein-3	VIKR.	1.320
+96	ŚIKṢĀ	C2IKSHA10	levenshtein-3	ŚIV.	1.077
+1	ŚIKṢĀ beim Schol. zu JAIM.	C2IKSHA10 beim Schol. zu G4AIM.	contained	JAIM.	2.012
+22	ŚIKṢĀ in Ind. St.	C2IKSHA10 in Ind. St.	contained	Ind. St.	1.135
+1	ŚIKṢĀ in NIR. Einl. XIX	C2IKSHA10 in NIR. Einl. XIX	contained	NIR.	1.227
+1	ŚIT. beim Schol. zu ŚĀK.	C2IT. beim Schol. zu C2A10K.	contained	ŚĀK.	1.063
+1	ŚIV.) ŚABDĀRTHAK. bei WILSON	C2IV.) C2ABDA10RTHAK. bei WILSON	contained	ŚIV.	1.077
+1	ŚIVA	C2IVA	levenshtein-1	ŚIV.	1.077
+1	ŚIVA	C2IVA	levenshtein-2	ŚIŚ.	1.076
+1	ŚKDR)	C2KDR)	levenshtein-1	ŚKDR.	1.078
+1	ŚKDR)	C2KDR)	levenshtein-3	INDR.	1.134
+4	ŚKDR.)	C2KDR.)	contained	ŚKDR.	1.078
+4	ŚKDR.)	C2KDR.)	levenshtein-1	ŚKDR.	1.078
+4	ŚKDR.)	C2KDR.)	levenshtein-3	INDR.	1.134
+2	ŚKDR.) AK.	C2KDR.) AK.	contained	ŚKDR.	1.078
+6	ŚKDR.) MED	C2KDR.) MED	contained	ŚKDR.	1.078
+1	ŚKDR.) UJJVAL	C2KDR.) UG4G4VAL	contained	ŚKDR.	1.078
+1	ŚKDR.) Verz. d. Oxf. H.	C2KDR.) Verz. d. Oxf. H.	contained	ŚKDR.	1.078
+1	ŚKDR.) aus dem KAURMA-P	C2KDR.) aus dem KAURMA-P	contained	ŚKDR.	1.078
+1	ŚKDR.) dass. AK.	C2KDR.) dass. AK.	contained	ŚKDR.	1.078
+3	ŚKDR.). H.	C2KDR.). H.	contained	ŚKDR.	1.078
+6	ŚKDR.):	C2KDR.):	contained	ŚKDR.	1.078
+1	ŚKDR., angeblich nach MED	C2KDR., angeblich nach MED	contained	ŚKDR.	1.078
+9	ŚKDR.:	C2KDR.:	contained	ŚKDR.	1.078
+9	ŚKDR.:	C2KDR.:	levenshtein-1	ŚKDR.	1.078
+9	ŚKDR.:	C2KDR.:	levenshtein-3	INDR.	1.134
+1	ŚKDR.; COLEBR. und LOIS	C2KDR.; COLEBR. und LOIS	contained	ŚKDR.	1.078
+1	ŚKDR.; WILS	C2KDR.; WILS	contained	ŚKDR.	1.078
+1	ŚKDR.; vgl. STENZLER in ZdmG	C2KDR.; vgl. STENZLER in ZdmG	contained	ŚKDR.	1.078
+18	ŚR.	C2R.	levenshtein-1	R.	1.247
+18	ŚR.	C2R.	levenshtein-1	Śl.	1.079
+1	ŚRĪPATI in SIDDHĀNTAŚIR. ed. BĀPŪD. S.	C2RI10PATI in SIDDHA10NTAC2IR. ed. BA10PU10D. S.	contained	SIDDHĀNTAŚIR.	1.277
+6	ŚRĪPATI in Z. f. d. K. d. M.	C2RI10PATI in Z. f. d. K. d. M.	contained	Z. f. d. K. d. M.	1.335
+1	ŚRĪPATI in Z. f. d. K. d. M. III,	C2RI10PATI in Z. f. d. K. d. M. III,	contained	Z. f. d. K. d. M.	1.335
+1	ŚRIPATI in Z. f. d. K. d. M.	C2RIPATI in Z. f. d. K. d. M.	contained	Z. f. d. K. d. M.	1.335
+2	ŚRUTI	C2RUTI	levenshtein-1	ŚRUT.	1.084
+2	ŚRUTI	C2RUTI	levenshtein-3	PRĀT.	1.242
+1	ŚUBHĀŃKA bei BHAR. zu AK. nach ŚKDR	C2UBHA10N5KA bei BHAR. zu AK. nach C2KDR	contained	BHAR.	1.038
+2	ŚUKAS.	C2UKAS.	levenshtein-2	ŚĀKAṬ.	2.005
+2	ŚUKAS.	C2UKAS.	levenshtein-3	KĀLAS.	1.148
+1	ŚVETĀŚV.	C2VETA10C2V.	prefix	ŚVETĀŚV. UP.	1.086
+1	Śik.	C2ik.	levenshtein-1	ŚIV.	1.077
+1	Śik.	C2ik.	levenshtein-1	ŚIŚ.	1.076
+5	Śiv	C2iv	levenshtein-1	ŚIV.	1.077
+5	Śiv	C2iv	levenshtein-2	ŚIŚ.	1.076
+1	Śy. ŚĀŃKH. ŚR.	C2j. C2A10N5KH. C2R.	contained	ŚĀŃKH. ŚR.	1.068
+1	CĀŃKH. ŚR.	CA10N5KH. C2R.	levenshtein-1	ŚĀŃKH. ŚR.	1.068
+1	CĀŃKH. ŚR.	CA10N5KH. C2R.	levenshtein-2	ŚĀŃKH. BR.	1.066
+1	CARET bei HAUGHTON	CARET bei HAUGHTON	contained	HAUGHTON	1.005
+1	CAREY	CAREY	levenshtein-3	ARJ.	1.023
+1	CAREY	CAREY	levenshtein-3	Var.	1.305
+6	CAREY bei HAUGHTON	CAREY bei HAUGHTON	contained	HAUGHTON	1.005
+1	CAREY bei HAUGHTON, A	CAREY bei HAUGHTON, A	contained	HAUGHTON	1.005
+1	CARR	CARR	levenshtein-2	Var.	1.305
+1	CARR	CARR	levenshtein-3	AK.	1.010
+3	CAT. BR.	CAT. BR.	levenshtein-1	ŚAT. BR.	1.074
+3	CAT. BR.	CAT. BR.	levenshtein-2	AIT. BR.	1.008
+1	CH.	CH.	levenshtein-1	H.	1.116
+1	CH.	CH.	levenshtein-1	Sch.	1.275
+1	CIŚ.	CIC2.	levenshtein-1	ŚIŚ.	1.076
+1	CIŚ.	CIC2.	levenshtein-2	CĀT.	1.154
+1	COLEBR, LOIS. und WILS	COLEBR, LOIS. und WILS	contained	LOIS.	1.189
+1	COLEBR.	COLEBR.	levenshtein-3	MOLESW.	2.030
+1	COLEBR. Dig.	COLEBR. Dig.	levenshtein-2	COLEBR. Alg.	1.080
+1	COLEBR. Gr.	COLEBR. Gr.	levenshtein-3	COLEBR. Alg.	1.080
+3	COLEBR. MISC. Ess. II,	COLEBR. MISC. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc	COLEBR. Misc	prefix	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. ESS. I,	COLEBR. Misc. ESS. I,	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,108. Verz. d. Oxf. H.	COLEBR. Misc. Ess. I,108. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,17.	COLEBR. Misc. Ess. I,17.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,186. WILSON, Sel. Works	COLEBR. Misc. Ess. I,186. WILSON, Sel. Works	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,193, N. Verz. d. Oxf. H	COLEBR. Misc. Ess. I,193, N. Verz. d. Oxf. H	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,21. Verz. d. Oxf. H.	COLEBR. Misc. Ess. I,21. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,230.	COLEBR. Misc. Ess. I,230.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,235. II,463. Verz. d. Oxf. H.	COLEBR. Misc. Ess. I,235. II,463. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,235. ZdmG	COLEBR. Misc. Ess. I,235. ZdmG	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,236. II,298.	COLEBR. Misc. Ess. I,236. II,298.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,262. II,57.	COLEBR. Misc. Ess. I,262. II,57.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,297. Ind. St	COLEBR. Misc. Ess. I,297. Ind. St	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,299. Verz. d. Oxf. H.	COLEBR. Misc. Ess. I,299. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,301. Verz. d. Oxf. H.	COLEBR. Misc. Ess. I,301. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,309. Ind. St	COLEBR. Misc. Ess. I,309. Ind. St	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,314. MBH	COLEBR. Misc. Ess. I,314. MBH	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,334.	COLEBR. Misc. Ess. I,334.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,334. Verz. d. Oxf. H.	COLEBR. Misc. Ess. I,334. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,335.	COLEBR. Misc. Ess. I,335.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,337. II,46.	COLEBR. Misc. Ess. I,337. II,46.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,337. Verz. d. Oxf. H.	COLEBR. Misc. Ess. I,337. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. I,53.	COLEBR. Misc. Ess. I,53.	contained	COLEBR. Misc. Ess.	1.081
+2	COLEBR. Misc. Ess. I.	COLEBR. Misc. Ess. I.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,153.	COLEBR. Misc. Ess. II,153.	contained	COLEBR. Misc. Ess.	1.081
+3	COLEBR. Misc. Ess. II,154,a	COLEBR. Misc. Ess. II,154,a	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,154,a. Ind. St	COLEBR. Misc. Ess. II,154,a. Ind. St	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,154,b	COLEBR. Misc. Ess. II,154,b	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,154,b,10	COLEBR. Misc. Ess. II,154,b,10	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,154,b,14	COLEBR. Misc. Ess. II,154,b,14	contained	COLEBR. Misc. Ess.	1.081
+2	COLEBR. Misc. Ess. II,157	COLEBR. Misc. Ess. II,157	contained	COLEBR. Misc. Ess.	1.081
+2	COLEBR. Misc. Ess. II,157,a,41	COLEBR. Misc. Ess. II,157,a,41	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,158 . a. c. d	COLEBR. Misc. Ess. II,158 . a. c. d	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,16.	COLEBR. Misc. Ess. II,16.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,179. Verz. d. Oxf. H.	COLEBR. Misc. Ess. II,179. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,18.	COLEBR. Misc. Ess. II,18.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,20.	COLEBR. Misc. Ess. II,20.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,20. Verz. d. Oxf. H.	COLEBR. Misc. Ess. II,20. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,21.	COLEBR. Misc. Ess. II,21.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,249. WILSON, Sel. Works I,253. II,78. KATHĀS	COLEBR. Misc. Ess. II,249. WILSON, Sel. Works I,253. II,78. KATHA10S	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,280. Verz. d. Oxf. H.	COLEBR. Misc. Ess. II,280. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,392. Ind. St	COLEBR. Misc. Ess. II,392. Ind. St	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,40. N. Verz. d. Oxf. H.	COLEBR. Misc. Ess. II,40. N. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,40. Verz. d. Oxf. H.	COLEBR. Misc. Ess. II,40. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,42. Verz. d. Oxf. H.	COLEBR. Misc. Ess. II,42. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,422.	COLEBR. Misc. Ess. II,422.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,45.	COLEBR. Misc. Ess. II,45.	contained	COLEBR. Misc. Ess.	1.081
+2	COLEBR. Misc. Ess. II,45. Verz. d. Oxf. H.	COLEBR. Misc. Ess. II,45. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+2	COLEBR. Misc. Ess. II,46.	COLEBR. Misc. Ess. II,46.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,47.	COLEBR. Misc. Ess. II,47.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,48. Verz. d. Oxf. H.	COLEBR. Misc. Ess. II,48. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,49. Journ. of the Am. Or. S	COLEBR. Misc. Ess. II,49. Journ. of the Am. Or. S	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,49. Verz. d. Oxf. H.	COLEBR. Misc. Ess. II,49. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,53.	COLEBR. Misc. Ess. II,53.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,55, N. Verz. d. Oxf. H.	COLEBR. Misc. Ess. II,55, N. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,56. Verz. d. Oxf. H.	COLEBR. Misc. Ess. II,56. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,56. fg. WILSON in der Einl. zur	COLEBR. Misc. Ess. II,56. fg. WILSON in der Einl. zur	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,59. Verz. d. Oxf. H.	COLEBR. Misc. Ess. II,59. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,63. fgg.	COLEBR. Misc. Ess. II,63. fgg.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,72. Verz. d. Oxf. H.	COLEBR. Misc. Ess. II,72. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,87. Verz. d. Oxf. H.	COLEBR. Misc. Ess. II,87. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,9.	COLEBR. Misc. Ess. II,9.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,96. Verz. d. Oxf. H.	COLEBR. Misc. Ess. II,96. Verz. d. Oxf. H.	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc. Ess. II,98. Ind. St	COLEBR. Misc. Ess. II,98. Ind. St	contained	COLEBR. Misc. Ess.	1.081
+2	COLEBR. Misc. Ess. II.	COLEBR. Misc. Ess. II.	contained	COLEBR. Misc. Ess.	1.081
+3	COLEBR. Misc. Ess. l,	COLEBR. Misc. Ess. l,	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misc.Ess. I,91	COLEBR. Misc.Ess. I,91	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR. Misch.  Ess. I,	COLEBR. Misch.  Ess. I,	contained	Sch.	1.275
+1	COLEBR. Msc. Ess.	COLEBR. Msc. Ess.	levenshtein-1	COLEBR. Misc. Ess.	1.081
+1	COLEBR. a. a. O	COLEBR. a. a. O	levenshtein-3	COLEBR. Alg.	1.080
+1	COLEBR. in Trans. R. A. S. II,	COLEBR. in Trans. R. A. S. II,	contained	Trans. R. A. S.	2.045
+2	COLEBR. u. LOIS. zu AK.	COLEBR. u. LOIS. zu AK.	contained	LOIS.	1.189
+5	COLEBR. und LOIS. zu AK	COLEBR. und LOIS. zu AK	contained	LOIS.	1.189
+72	COLEBR. und LOIS. zu AK.	COLEBR. und LOIS. zu AK.	contained	LOIS.	1.189
+1	COLEBR. und LOIS.).	COLEBR. und LOIS.).	contained	LOIS.	1.189
+1	COLEBR. und LOIS.). H.	COLEBR. und LOIS.). H.	contained	LOIS.	1.189
+4	COLEBR. und Lois. zu AK.	COLEBR. und Lois. zu AK.	contained	LOIS.	1.189
+1	COLEBR. und WILS.:	COLEBR. und WILS.:	contained	WILS.	1.331
+1	COLEBR.) COLEBR. Misc. Ess. I,	COLEBR.) COLEBR. Misc. Ess. I,	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBR., LOIS. und WILSON	COLEBR., LOIS. und WILSON	contained	LOIS.	1.189
+1	COLEBR.Misc. Ess. I,	COLEBR.Misc. Ess. I,	contained	COLEBR. Misc. Ess.	1.081
+1	COLEBROOKE und LOIS. zu AK.	COLEBROOKE und LOIS. zu AK.	contained	LOIS.	1.189
+3	Calc.	Calc.	levenshtein-3	ARJ.	1.023
+3	Calc.	Calc.	levenshtein-3	Anh.	1.018
+1	Calc. Ausg.). MBH.	Calc. Ausg.). MBH.	contained	MBH.	1.210
+1	Calc.). HARIV.	Calc.). HARIV.	contained	HARIV.	1.122
+1	Chr	Chr	levenshtein-2	H.	1.116
+1	Chr	Chr	levenshtein-2	Sch.	1.275
+1	Chr. COLEBR. Misc. Ess. II,	Chr. COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+2	Cit. P.	Cit. P.	levenshtein-2	AIT. UP.	1.009
+2	Cit. P.	Cit. P.	levenshtein-2	HIT. Pr.	1.128
+1	Cit. aus BHAVABH. bei BHAR. zu AK. ŚKDR	Cit. aus BHAVABH. bei BHAR. zu AK. C2KDR	contained	BHAR.	1.038
+1	Cit. aus dem SUMANTUSŪTRA im ŚUDDHIT. ŚKDR	Cit. aus dem SUMANTUSU10TRA im C2UDDHIT. C2KDR	contained	HIT.	1.127
+1	Cit. aus der ŚRUTI bei KULL. zu M.	Cit. aus der C2RUTI bei KULL. zu M.	contained	KULL.	1.174
+1	Cit. bei BURNOUF in der Einl. zu BHĀG. P. I, XLIV. VP.	Cit. bei BURNOUF in der Einl. zu BHA10G. P. I, XLIV. VP.	contained	BHĀG. P.	1.036
+1	Cit. bei ŚAM̃K. zu KAṆ.	Cit. bei C2AM5K. zu KAN2.	contained	ŚAM̃K.	1.065
+1	Cit. bei DURGA zu NIR.	Cit. bei DURGA zu NIR.	contained	NIR.	1.227
+4	Cit. bei KULL. zu M.	Cit. bei KULL. zu M.	contained	KULL.	1.174
+1	Cit. bei MAHĪDH. zu VS.	Cit. bei MAHI10DH. zu VS.	contained	MAHĪDH.	1.197
+1	Cit. bei MALLIN. zu KUMĀRAS	Cit. bei MALLIN. zu KUMA10RAS	contained	MALLIN.	1.203
+1	Cit. bei MALLIN. zu RAGH	Cit. bei MALLIN. zu RAGH	contained	MALLIN.	1.203
+1	Cit. bei NĪLAK.	Cit. bei NI10LAK.	contained	NĪLAK.	4.008
+1	Cit. bei PAT. a. a. O	Cit. bei PAT. a. a. O	contained	PAT.	1.236
+1	Cit. bei PAT. zu P	Cit. bei PAT. zu P	contained	PAT.	1.236
+1	Cit. bei VOP. zu	Cit. bei VOP. zu	contained	VOP.	1.326
+1	Cit. beim Sch. zu P.	Cit. beim Sch. zu P.	contained	Sch.	1.275
+2	Cit. beim Schol. zu BHĀG. P.	Cit. beim Schol. zu BHA10G. P.	contained	BHĀG. P.	1.036
+11	Cit. beim Schol. zu ŚĀK.	Cit. beim Schol. zu C2A10K.	contained	ŚĀK.	1.063
+1	Cit. beim Schol. zu DAŚAR.	Cit. beim Schol. zu DAC2AR.	contained	DAŚAR.	4.003
+2	Cit. beim Schol. zu KAP.	Cit. beim Schol. zu KAP.	contained	KAP.	2.020
+1	Cit. beim Schol. zu KUMĀRAS.	Cit. beim Schol. zu KUMA10RAS.	contained	KUMĀRAS.	1.175
+1	Cit. beim Schol. zu MBH.	Cit. beim Schol. zu MBH.	contained	MBH.	1.210
+1	Cit. beim Schol. zu RAGH.	Cit. beim Schol. zu RAGH.	contained	RAGH.	1.251
+2	Cit. beim. Schol. zu ŚĀK.	Cit. beim. Schol. zu C2A10K.	contained	ŚĀK.	1.063
+4	Cit. in NIR.	Cit. in NIR.	contained	NIR.	1.227
+1	Cit. in SIDDH. K. zu P.	Cit. in SIDDH. K. zu P.	contained	SIDDH. K.	1.279
+1	Cit. in TBR. Comm.	Cit. in TBR. Comm.	contained	TBR.	2.043
+1	Cit. in VEDĀNTAS.  No.	Cit. in VEDA10NTAS.  No.	contained	VEDĀNTAS.	1.312
+1	Comm) BHĀG. P.	Comm) BHA10G. P.	contained	BHĀG. P.	1.036
+4	Comm.	Comm.	levenshtein-3	CĀT.	1.154
+4	Comm.	Comm.	levenshtein-3	CĀṆ.	1.151
+1	Comm. KULL. zu M.	Comm. KULL. zu M.	contained	KULL.	1.174
+1	Comm. TAITT. ĀR.	Comm. TAITT. A10R.	contained	TAITT. ĀR.	1.287
+1	Comm. VOP.	Comm. VOP.	contained	VOP.	1.326
+22	Comm. zu ĀŚV. ŚR.	Comm. zu A10C2V. C2R.	contained	ĀŚV. ŚR.	1.001
+1	Comm. zu ĀŚV. ŚR. S.	Comm. zu A10C2V. C2R. S.	contained	ĀŚV. ŚR.	1.001
+17	Comm. zu BHĀG. P.	Comm. zu BHA10G. P.	contained	BHĀG. P.	1.036
+1	Comm. zu BHĀṢĀP. S.	Comm. zu BHA10SHA10P. S.	contained	BHĀṢĀP.	1.040
+3	Comm. zu BHAṬṬ.	Comm. zu BHAT2T2.	contained	BHAṬṬ.	1.041
+1	Comm. zu ŚĀK.	Comm. zu C2A10K.	contained	ŚĀK.	1.063
+1	Comm. zu ŚĀŃKH. GṚHY.	Comm. zu C2A10N5KH. GR2HJ.	contained	ŚĀŃKH. GṚHY.	1.067
+2	Comm. zu ŚĀNT.	Comm. zu C2A10NT.	contained	ŚĀNT.	1.069
+1	Comm. zu DAŚAK.) DAŚAK.	Comm. zu DAC2AK.) DAC2AK.	contained	DAŚAK.	1.088
+4	Comm. zu DAŚAR.	Comm. zu DAC2AR.	contained	DAŚAR.	4.003
+12	Comm. zu JAIM.	Comm. zu G4AIM.	contained	JAIM.	2.012
+1	Comm. zu GĪT.	Comm. zu GI10T.	contained	GĪT.	1.110
+3	Comm. zu YOGAS.	Comm. zu JOGAS.	contained	YOGAS.	2.018
+1	Comm. zu CHĀND. UP. S.	Comm. zu K4HA10ND. UP. S.	contained	CHĀND. UP.	1.170
+1	Comm. zu KĀŚĪKH.	Comm. zu KA10C2I10KH.	contained	KĀŚĪKH.	4.006
+14	Comm. zu KAP.	Comm. zu KAP.	contained	KAP.	2.020
+1	Comm. zu KAUṢ. UP.	Comm. zu KAUSH. UP.	contained	KAUṢ. UP.	1.164
+1	Comm. zu LĀṬY.	Comm. zu LA10T2J.	contained	LĀṬY.	1.183
+1	Comm. zu MEGH.	Comm. zu MEGH.	contained	MEGH.	1.212
+1	Comm. zu MṚCCH.	Comm. zu MR2K4K4H.	contained	MṚCCH.	1.216
+3	Comm. zu NAIṢ.	Comm. zu NAISH.	contained	NAIṢ.	1.221
+1	Comm. zu PĀR. GṚHY.	Comm. zu PA10R. GR2HJ.	contained	PĀR. GṚHY.	1.235
+3	Comm. zu PAÑCAV. BR.	Comm. zu PAN4K4AV. BR.	contained	PAÑCAV. BR.	1.233
+1	Comm. zu RAGH.	Comm. zu RAGH.	contained	RAGH.	1.251
+6	Comm. zu SŪRYAS.	Comm. zu SU10RJAS.	contained	SŪRYAS.	1.284
+2	Comm. zu SUŚR.	Comm. zu SUC2R.	contained	SUŚR.	1.282
+2	Comm. zu TAITT. ĀR.	Comm. zu TAITT. A10R.	contained	TAITT. ĀR.	1.287
+1	Comm. zu TAITT. BR.):	Comm. zu TAITT. BR.):	contained	TAITT. BR.	1.288
+12	Comm. zu TBR.	Comm. zu TBR.	contained	TBR.	2.043
+1	Comm. zu TBR. II, S.	Comm. zu TBR. II, S.	contained	TBR.	2.043
+1	Comm. zu TBR.) AV.	Comm. zu TBR.) AV.	contained	TBR.	2.043
+63	Comm. zu TS. PRĀT.	Comm. zu TS. PRA10T.	contained	PRĀT.	1.242
+1	Comm. zu VOP.	Comm. zu VOP.	contained	VOP.	1.326
+2	Comm.) ĀŚV. ŚR.	Comm.) A10C2V. C2R.	contained	ĀŚV. ŚR.	1.001
+1	Comm.) AIT. ĀŚV. ŚR.	Comm.) AIT. A10C2V. C2R.	contained	ĀŚV. ŚR.	1.001
+1	Comm.) AIT. BR.	Comm.) AIT. BR.	contained	AIT. BR.	1.008
+19	Comm.) BHĀG. P.	Comm.) BHA10G. P.	contained	BHĀG. P.	1.036
+1	Comm.) BHĀG.P.	Comm.) BHA10G.P.	contained	BHĀG. P.	1.036
+3	Comm.) BHAṬṬ.	Comm.) BHAT2T2.	contained	BHAṬṬ.	1.041
+3	Comm.) ŚĀŃKH. ŚR.	Comm.) C2A10N5KH. C2R.	contained	ŚĀŃKH. ŚR.	1.068
+1	Comm.) DAŚAK.	Comm.) DAC2AK.	contained	DAŚAK.	1.088
+1	Comm.) JAIM.	Comm.) G4AIM.	contained	JAIM.	2.012
+1	Comm.) CHĀND. UP.	Comm.) K4HA10ND. UP.	contained	CHĀND. UP.	1.170
+1	Comm.) KĀŚĪKH.	Comm.) KA10C2I10KH.	contained	KĀŚĪKH.	4.006
+1	Comm.) KIR.	Comm.) KIR.	contained	KIR.	1.171
+2	Comm.) KUVALAY.	Comm.) KUVALAJ.	contained	KUVALAY.	1.178
+1	Comm.) NIR.	Comm.) NIR.	contained	NIR.	1.227
+1	Comm.) PAÑCAV. BR.	Comm.) PAN4K4AV. BR.	contained	PAÑCAV. BR.	1.233
+2	Comm.) PRAB.	Comm.) PRAB.	contained	PRAB.	1.239
+5	Comm.) TBR.	Comm.) TBR.	contained	TBR.	2.043
+1	Comm.) VARĀH. BṚH.	Comm.) VARA10H. BR2H.	contained	VARĀH. BṚH.	1.306
+1	Comm.). ĀŚV. ŚR.	Comm.). A10C2V. C2R.	contained	ĀŚV. ŚR.	1.001
+2	Comm.). BHĀG. P.	Comm.). BHA10G. P.	contained	BHĀG. P.	1.036
+1	Comm.). DAŚAK.	Comm.). DAC2AK.	contained	DAŚAK.	1.088
+1	Comm.). H. an. MED	Comm.). H. an. MED	contained	H. an.	1.119
+1	Comm.). KĀṬH.	Comm.). KA10T2H.	contained	KĀṬH.	1.155
+1	Comm.). KUMĀRAS.	Comm.). KUMA10RAS.	contained	KUMĀRAS.	1.175
+1	Comm.). MĀRK. P.	Comm.). MA10RK. P.	contained	MĀRK. P.	2.028
+1	Comm.). MBH.	Comm.). MBH.	contained	MBH.	1.210
+1	Comm.). MED. y.	Comm.). MED. j.	contained	MED.	1.211
+1	Comm.). RĀJA-TAR.	Comm.). RA10G4A-TAR.	contained	RĀJA-TAR.	1.249
+1	Comm.). Rede Spr.	Comm.). Rede Spr.	contained	Spr.	4.016
+2	Comm.). VOP.	Comm.). VOP.	contained	VOP.	1.326
+1	Cow.	Cow.	levenshtein-2	CĀT.	1.154
+1	Cow.	Cow.	levenshtein-2	CĀṆ.	1.151
+8	D	D	levenshtein-2	H.	1.116
+8	D	D	levenshtein-2	M.	1.190
+2	D.	D.	levenshtein-1	H.	1.116
+2	D.	D.	levenshtein-1	M.	1.190
+2	D. HARIV.	D. HARIV.	contained	HARIV.	1.122
+2	D. HARIV.	D. HARIV.	levenshtein-3	HARISV.	1.121
+1	D. LALIT.	D. LALIT.	contained	LALIT.	1.181
+1	D. und SĀY. so v. a	D. und SA10J. so v. a	contained	SĀY.	1.268
+1	D. zu NIR.	D. zu NIR.	contained	NIR.	1.227
+1	D.) NIR.	D.) NIR.	contained	NIR.	1.227
+1	DĀŚAK.	DA10C2AK.	levenshtein-1	DAŚAK.	1.088
+1	DĀŚAK.	DA10C2AK.	levenshtein-2	DAŚAR.	4.003
+1	DĀYAB.	DA10JAB.	levenshtein-2	BĀLAB.	1.032
+1	DĀYAB.	DA10JAB.	levenshtein-2	RĀYAM.	1.253
+18	DĀYABH.	DA10JABH.	levenshtein-2	DAŚABH.	3.002
+18	DĀYABH.	DA10JABH.	levenshtein-3	BĀLAB.	1.032
+1	DĀYAT.	DA10JAT.	levenshtein-2	MĀLAT.	1.201
+1	DĀYAT.	DA10JAT.	levenshtein-2	MĀYĀT.	2.027
+1	DĀMODARA in Ind. St.	DA10MODARA in Ind. St.	contained	Ind. St.	1.135
+1	DAKṢA	DAKSHA	levenshtein-3	DAŚ.	1.087
+1	DAKṢA	DAKSHA	levenshtein-3	NAIṢ.	1.221
+1	DATTAC.	DATTAK4.	levenshtein-3	DAŚAK.	1.088
+1	DATTAC.	DATTAK4.	levenshtein-3	DAŚAR.	4.003
+1	DC	DC	levenshtein-2	H.	1.116
+1	DC	DC	levenshtein-2	M.	1.190
+1	DC. AK.	DC. AK.	levenshtein-2	DAŚAK.	1.088
+1	DC. AK.	DC. AK.	levenshtein-3	DAŚAR.	4.003
+1	DC. RĀJAN.	DC. RA10G4AN.	contained	RĀJAN.	1.248
+1	DE- VARĀJA bei ROTH, NIR. LI	DE- VARA10G4A bei ROTH, NIR. LI	contained	NIR.	1.227
+1	DELIUS in Z. f. d. K. d. M.	DELIUS in Z. f. d. K. d. M.	contained	Z. f. d. K. d. M.	1.335
+7	DEVALA bei KULL. zu M.	DEVALA bei KULL. zu M.	contained	KULL.	1.174
+1	DEVALA in DĀY.	DEVALA in DA10J.	contained	DĀY.	1.089
+3	DEVAR	DEVAR	levenshtein-2	DEV.	1.091
+3	DEVAR	DEVAR	levenshtein-3	DAŚAR.	4.003
+1	DEVAR. v. l	DEVAR. v. l	contained	Var.	1.305
+1	DEVARĀJA zu NAIGH.	DEVARA10G4A zu NAIGH.	contained	NAIGH.	1.220
+2	DEVI-P.	DEVI-P.	levenshtein-1	DEVĪ-P.	2.009
+2	DEVI-P.	DEVI-P.	levenshtein-3	VEDA-P.	1.313
+1	DEVĪ- P.	DEVI10- P.	levenshtein-1	DEVĪ-P.	2.009
+1	DEVĪ-P., KUNḌAPR. nach ŚKDR	DEVI10-P., KUND2APR. nach C2KDR	contained	DEVĪ-P.	2.009
+3	DEVĪBHĀG. P. in Verz. d. Oxf. H.	DEVI10BHA10G. P. in Verz. d. Oxf. H.	contained	BHĀG. P.	1.036
+2	DEVĪM.	DEVI10M.	levenshtein-2	DEVĪ-P.	2.009
+2	DEVĪM.	DEVI10M.	levenshtein-3	VEṆĪS.	2.050
+1	DHĀPUP.	DHA10PUP.	levenshtein-1	DHĀTUP.	1.093
+1	DHĀPUP.	DHA10PUP.	levenshtein-3	BHĀG. P.	1.036
+2	DHĀT.	DHA10T.	levenshtein-2	CĀT.	1.154
+2	DHĀT.	DHA10T.	levenshtein-2	DHAR.	1.092
+3	DHĀṬUP.	DHA10T2UP.	levenshtein-1	DHĀTUP.	1.093
+3	DHĀṬUP.	DHA10T2UP.	levenshtein-3	BHĀG. P.	1.036
+11	DHĀTUP.):	DHA10TUP.):	contained	DHĀTUP.	1.093
+1	DHĀTUP.:	DHA10TUP.:	contained	DHĀTUP.	1.093
+1	DHĀTUP.:	DHA10TUP.:	levenshtein-1	DHĀTUP.	1.093
+1	DHĀTUPĀṬHA COLEBR. Misc. Ess. II,	DHA10TUPA10T2HA COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+1	DHANAM̃JAYA ebend. - MBH.	DHANAM5G4AJA ebend. - MBH.	contained	MBH.	1.210
+1	DHANURV. beim Sch. zu H.	DHANURV. beim Sch. zu H.	contained	Sch.	1.275
+1	DHANURVEDA beim Sch. zu H.	DHANURVEDA beim Sch. zu H.	contained	Sch.	1.275
+2	DHANV	DHANV	levenshtein-2	DHAR.	1.092
+2	DHANV	DHANV	levenshtein-3	BHAG.	1.035
+36	DHANV.	DHANV.	levenshtein-2	DHAR.	1.092
+36	DHANV.	DHANV.	levenshtein-3	BHAG.	1.035
+1	DHANV. in NIGH. PR. - PAÑCAR.	DHANV. in NIGH. PR. - PAN4K4AR.	contained	NIGH. PR.	3.010
+1	DHANV. in NIGH. PR. CARAKA	DHANV. in NIGH. PR. K4ARAKA	contained	NIGH. PR.	3.010
+1	DHANVANTARI'S NIGHAṆṬU in BHĀVAPR.:	DHANVANTARI'S NIGHAN2T2U in BHA10VAPR.:	contained	BHĀVAPR.	1.042
+1	DHANVIN zu DRĀHY.	DHANVIN zu DRA10HJ.	contained	DRĀHY.	2.010
+1	DHARMA-P. bei COLEBR. Misc. Ess. II,	DHARMA-P. bei COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+1	DHATUP.	DHATUP.	levenshtein-1	DHĀTUP.	1.093
+1	DHATUP.	DHATUP.	levenshtein-2	DRAUP.	1.097
+1	DHAUP.	DHAUP.	levenshtein-1	DRAUP.	1.097
+1	DHAUP.	DHAUP.	levenshtein-2	DHAR.	1.092
+5	DHYĀNABINDŪP. in Ind. St.	DHJA10NABINDU10P. in Ind. St.	contained	Ind. St.	1.135
+2	DHYĀNAVINDŪP. in Ind. St.	DHJA10NAVINDU10P. in Ind. St.	contained	Ind. St.	1.135
+1	DIEZ	DIEZ	levenshtein-3	DAŚ.	1.087
+1	DIEZ	DIEZ	levenshtein-3	DEV.	1.091
+1	DIVYA - AV. bei BURN. Intr.	DIVJA - AV. bei BURN. Intr.	contained	BURN. Intr.	1.056
+7	DIVYĀVAD.	DIVJA10VAD.	levenshtein-3	DIVYA-AV.	1.096
+1	DRAVY	DRAVJ	levenshtein-3	DAŚ.	1.087
+1	DRAVY	DRAVJ	levenshtein-3	DEV.	1.091
+2	DRAVY. in NIGH. PR	DRAVJ. in NIGH. PR	contained	avy.	1.029
+18	DURGA	DURGA	prefix	DURGAD.	1.098
+18	DURGA	DURGA	levenshtein-3	PUR.	1.244
+31	DURGA zu NIR.	DURGA zu NIR.	contained	NIR.	1.227
+1	DURGA zu NIR. Einl	DURGA zu NIR. Einl	contained	NIR.	1.227
+2	DURGA zu NIR. bei MUIR, ST.	DURGA zu NIR. bei MUIR, ST.	contained	NIR.	1.227
+1	DURGA zu NIR.:	DURGA zu NIR.:	contained	NIR.	1.227
+14	DURGA)	DURGA)	levenshtein-2	DURGAD.	1.098
+8	DURGA) NIR.	DURGA) NIR.	contained	NIR.	1.227
+1	DURGA, SĀY.:	DURGA, SA10J.:	contained	SĀY.	1.268
+3	DURGĀD	DURGA10D	levenshtein-2	DURGAD.	1.098
+1	DURGĀD.	DURGA10D.	levenshtein-1	DURGAD.	1.098
+1	DURGĀD. zu KAVIKALPADR. ŚKDR	DURGA10D. zu KAVIKALPADR. C2KDR	contained	KAVIKALPADR.	1.165
+1	DURGĀD. zu NIR.	DURGA10D. zu NIR.	contained	NIR.	1.227
+5	DURGĀD. zu VOP. ŚKDR	DURGA10D. zu VOP. C2KDR	contained	VOP.	1.326
+2	DURGĀD. zu VOP. nach ŚKDR	DURGA10D. zu VOP. nach C2KDR	contained	VOP.	1.326
+1	DURGĀCĀRYA zu NAIGH.	DURGA10K4A10RJA zu NAIGH.	contained	NAIGH.	1.220
+1	DURGA:	DURGA:	levenshtein-2	DURGAD.	1.098
+1	DURGA]	DURGA]	levenshtein-2	DURGAD.	1.098
+1	DVIRŪP. bei BHAR. zu AK.	DVIRU10P. bei BHAR. zu AK.	contained	BHAR.	1.038
+1	Decl.	Decl.	levenshtein-2	DEV.	1.091
+1	Decl.	Decl.	levenshtein-3	DAŚ.	1.087
+1	Declin. VOP.	Declin. VOP.	contained	VOP.	1.326
+1	Dr.) P.	Dr.) P.	levenshtein-3	DRAUP.	1.097
+1	Dv.	Dv.	levenshtein-1	AV.	1.026
+1	Dv.	Dv.	levenshtein-1	DEV.	1.091
+1	E. KATHĀS.	E. KATHA10S.	contained	KATHĀS.	1.156
+1	EKĀKṢARAK. MED. ṭh.	EKA10KSHARAK. MED. t2h.	contained	MED.	1.211
+1	Einl.	Einl.	levenshtein-3	Anh.	1.018
+1	Einl.	Einl.	levenshtein-3	GILD.	2.013
+1	Einl. S.	Einl. S.	levenshtein-3	Ind. St.	1.135
+3	FOUC	FOUC	levenshtein-3	KOS.	1.172
+3	FOUC	FOUC	levenshtein-3	VOP.	1.326
+3	FOUC.	FOUC.	levenshtein-3	GOBH.	2.015
+3	FOUC.	FOUC.	levenshtein-3	GORR.	1.112
+1	FRITZE) Spr.	FRITZE) Spr.	contained	Spr.	4.016
+4	G	G	levenshtein-2	H.	1.116
+4	G	G	levenshtein-2	M.	1.190
+1	G'YOT.	G'JOT.	levenshtein-2	JYOT.	1.111
+1	G'YOT.	G'JOT.	levenshtein-3	MĀYĀT.	2.027
+2	G.	G.	levenshtein-1	H.	1.116
+2	G.	G.	levenshtein-1	M.	1.190
+1	G. BHAG.	G. BHAG.	contained	BHAG.	1.035
+1	G. IX, LXVI. ĀŚV. ŚR.	G. IX, LXVI. A10C2V. C2R.	contained	ĀŚV. ŚR.	1.001
+1	G. R.	G. R.	levenshtein-2	GORR.	1.112
+1	G. R.	G. R.	levenshtein-2	GĪT.	1.110
+1	G.) ARJ.	G.) ARG4.	contained	ARJ.	1.023
+4	J	G4	levenshtein-2	H.	1.116
+4	J	G4	levenshtein-2	M.	1.190
+1	J. P.	G4. P.	levenshtein-2	H. Ś.	1.123
+1	J. P.	G4. P.	levenshtein-2	KAP.	2.020
+1	J. ṢAḌV. BR.	G4. SHAD2V. BR.	contained	ṢAḌV. BR.	1.276
+1	JĀBĀLA bei KULL. zu M.	G4A10BA10LA bei KULL. zu M.	contained	KULL.	1.174
+1	JĀMBAVATIVIJAYAKĀVYA bei BHAR. zu AK. ŚKDR	G4A10MBAVATIVIG4AJAKA10VJA bei BHAR. zu AK. C2KDR	contained	BHAR.	1.038
+1	JAIMINI'S BHĀR., ĀŚVAM.	G4AIMINI'S BHA10R., A10C2VAM.	contained	HĀR.	1.120
+2	JAIMINIBH. in Verz. d. B. H.	G4AIMINIBH. in Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+1	JAṬĀDH., VṚDDHĀDITYASAM̃HITĀ und KALKI-P.	G4AT2A10DH., VR2DDHA10DITJASAM5HITA10 und KALKI-P.	contained	JAṬĀDH.	1.105
+2	JAṬĀDH.im ŚKDR	G4AT2A10DH.im C2KDR	contained	JAṬĀDH.	1.105
+1	JYOTIS	G4JOTIS	levenshtein-2	JYOT.	1.111
+3	JYOTIṢA	G4JOTISHA	prefix	JYOTIṢAT.	2.014
+1	JYOTIST:	G4JOTIST:	levenshtein-3	JYOTIṢAT.	2.014
+1	JÑĀNAKĀṆḌAŚEṢARAHASYA bei GOLD. MĀN.	G4N4A10NAKA10N2D2AC2ESHARAHASJA bei GOLD. MA10N.	contained	GOLD. MĀN.	3.003
+1	Jy	G4j	levenshtein-2	H.	1.116
+1	Jy	G4j	levenshtein-2	M.	1.190
+1	GĀLAVA in NIR.	GA10LAVA in NIR.	contained	NIR.	1.227
+1	GĀR. P.	GA10R. P.	levenshtein-1	VĀR. P.	2.048
+1	GĀR. P.	GA10R. P.	levenshtein-2	MĀRK. P.	2.028
+1	GĀRGYA in Ind. St.	GA10RGJA in Ind. St.	contained	Ind. St.	1.135
+1	GĀRUḌAP.	GA10RUD2AP.	levenshtein-2	GAUḌAP.	1.106
+1	GAYĀM.	GAJA10M.	levenshtein-3	GAṆAR.	1.103
+1	GAYĀM.	GAJA10M.	levenshtein-3	HALĀY.	1.118
+6	GAṆARATNAM. zu P.	GAN2ARATNAM. zu P.	contained	RATNAM.	1.259
+1	GAṆEŚOPAP. in Journ. of the Am. Or. S.	GAN2EC2OPAP. in Journ. of the Am. Or. S.	contained	Journ. of the Am. Or. S.	3.004
+2	GAṆIT. PRATYABDAŚ.	GAN2IT. PRATJABDAC2.	contained	DAŚ.	1.087
+1	GAṆITĀDHY. PRATYABDAŚ.	GAN2ITA10DHJ. PRATJABDAC2.	contained	DAŚ.	1.087
+1	GANIT. MADHYAM.	GANIT. MADHJAM.	contained	MADHYAM.	4.007
+1	GARBHOPAN. in Ind. St.	GARBHOPAN. in Ind. St.	contained	Ind. St.	1.135
+1	GAUḌA zu	GAUD2A zu	levenshtein-3	GAUḌAP.	1.106
+1	GAUḌA:	GAUD2A:	levenshtein-2	GAUḌAP.	1.106
+2	GAUḌAP zu SĀM̃KHYAK.	GAUD2AP zu SA10M5KHJAK.	contained	SĀM̃KHYAK.	1.270
+1	GAUḌAPĀDA zu SĀM̃KHYAK.	GAUD2APA10DA zu SA10M5KHJAK.	contained	SĀM̃KHYAK.	1.270
+3	GAURĪ bei HALL in der Einl. zu VĀSAVAD.	GAURI10 bei HALL in der Einl. zu VA10SAVAD.	contained	HALL	4.005
+1	GAURĪ bei HALL, VĀSAVAD. Einl. S.	GAURI10 bei HALL, VA10SAVAD. Einl. S.	contained	HALL	4.005
+2	GAUTAMA	GAUTAMA	levenshtein-3	GAUḌAP.	1.106
+2	GAUTAMA in MIT.	GAUTAMA in MIT.	contained	MIT.	1.215
+1	GAUTAMA in MIT. III,58,b,11	GAUTAMA in MIT. III,58,b,11	contained	MIT.	1.215
+3	GHAT.	GHAT.	levenshtein-1	GHAṬ.	1.108
+3	GHAT.	GHAT.	levenshtein-2	BHAG.	1.035
+2	GĪTAG.	GI10TAG.	levenshtein-3	BHAG.	1.035
+2	GĪTAG.	GI10TAG.	levenshtein-3	GAṆAR.	1.103
+1	GIT.	GIT.	levenshtein-1	GĪT.	1.110
+1	GIT.	GIT.	levenshtein-1	HIT.	1.127
+3	GOLĀDHY. GOLASVAR.	GOLA10DHJ. GOLASVAR.	contained	Var.	1.305
+1	GOLĀDHY. MADHYAM.	GOLA10DHJ. MADHJAM.	contained	MADHYAM.	4.007
+20	GOLD	GOLD	prefix	GOLD. MĀN.	3.003
+20	GOLD	GOLD	levenshtein-2	GILD.	2.013
+20	GOLD	GOLD	levenshtein-3	GOBH.	2.015
+2	GOLDST	GOLDST	levenshtein-3	GILD.	2.013
+2	GOLDST	GOLDST	levenshtein-3	GOT. S.	1.113
+1	GOLDSTÜCKER bei BURN. Intr.	GOLDSTÜCKER bei BURN. Intr.	contained	BURN. Intr.	1.056
+1	GOP. BR	GOP. BR	levenshtein-3	GOT. S.	1.113
+46	GOP. BR.	GOP. BR.	levenshtein-3	AIT. BR.	1.008
+46	GOP. BR.	GOP. BR.	levenshtein-3	GOT. S.	1.113
+1	GOPĀLOPANIṢAD, COLEBR. Misc. Ess. I,	GOPA10LOPANISHAD, COLEBR. Misc. Ess. I,	contained	COLEBR. Misc. Ess.	1.081
+1	GORH.	GORH.	levenshtein-1	GOBH.	2.015
+1	GORH.	GORH.	levenshtein-1	GORR.	1.112
+3	GORR.) R.	GORR.) R.	contained	GORR.	1.112
+1	GORR.):	GORR.):	contained	GORR.	1.112
+1	GOVARDHANA, BHAR. zu AK. ŚKDR	GOVARDHANA, BHAR. zu AK. C2KDR	contained	BHAR.	1.038
+3	GOVINDAR. bei KULL. zu M.	GOVINDAR. bei KULL. zu M.	contained	KULL.	1.174
+17	GṚHY.	GR2HJ.	levenshtein-3	Anh.	1.018
+17	GṚHY.	GR2HJ.	levenshtein-3	DRĀHY.	2.010
+1	GṚHYAPADDH. in Ind. St.	GR2HJAPADDH. in Ind. St.	contained	Ind. St.	1.135
+2	GṚHYAS	GR2HJAS	prefix	GṚHYASAM̃GR.	1.115
+29	GṚHYAS.	GR2HJAS.	levenshtein-3	BṚHASP.	1.053
+29	GṚHYAS.	GR2HJAS.	levenshtein-3	SŪRYAS.	1.284
+1	GRHYASAM̃GR.	GRHJASAM5GR.	levenshtein-1	GṚHYASAM̃GR.	1.115
+2	GRIMM	GRIMM	levenshtein-3	JAIM.	2.012
+2	GRIMM	GRIMM	levenshtein-3	TRIK.	1.293
+1	GROHMANN Ind. St.	GROHMANN Ind. St.	contained	Ind. St.	1.135
+2	H.) HALĀY.	H.) HALA10J.	contained	HALĀY.	1.118
+1	H.an. MED	H.an. MED	contained	H. an.	1.119
+3	HA- RIV.	HA- RIV.	levenshtein-3	HARISV.	1.121
+24	HĀLA	HA10LA	levenshtein-2	HALL	4.005
+24	HĀLA	HA10LA	levenshtein-2	HĀR.	1.120
+1	HĀLA Anh.	HA10LA Anh.	contained	Anh.	1.018
+1	HĀLĀY.	HA10LA10J.	levenshtein-1	HALĀY.	1.118
+1	HĀLĀY.	HA10LA10J.	levenshtein-3	BHĀṢĀP.	1.040
+3	HĀLAY.	HA10LAJ.	levenshtein-2	BĀLAB.	1.032
+3	HĀLAY.	HA10LAJ.	levenshtein-2	HALĀY.	1.118
+1	HĀRĀVALĪ HĀR.	HA10RA10VALI10 HA10R.	contained	HĀR.	1.120
+8	HĀRĪTA bei KULL. zu M.	HA10RI10TA bei KULL. zu M.	contained	KULL.	1.174
+2	HĀRĪTA in UDVĀHAT. ŚKDR	HA10RI10TA in UDVA10HAT. C2KDR	contained	UDVĀHAT.	2.046
+1	HĀRĪTA in VIVĀDAC.	HA10RI10TA in VIVA10DAK4.	contained	VIVĀDAC.	1.322
+1	HĀRĪTA in VIVĀDAC. (ed. Calc.	HA10RI10TA in VIVA10DAK4. (ed. Calc.	contained	VIVĀDAC.	1.322
+1	HĀRĪTA in VYAVAHĀRAT.	HA10RI10TA in VJAVAHA10RAT.	contained	VYAVAHĀRAT.	1.323
+1	HĀRITA bei KULL. zu M.	HA10RITA bei KULL. zu M.	contained	KULL.	1.174
+3	HĀRIV.	HA10RIV.	levenshtein-1	HARIV.	1.122
+3	HĀRIV.	HA10RIV.	levenshtein-2	HARISV.	1.121
+1	HAAS	HAAS	levenshtein-2	HALL	4.005
+1	HAAS	HAAS	levenshtein-3	AK.	1.010
+1	HAḌḌA bei BHAR. zu AK.	HAD2D2A bei BHAR. zu AK.	contained	BHAR.	1.038
+1	HAḌḌA bei BHAR. zu AK. nach ŚKDR	HAD2D2A bei BHAR. zu AK. nach C2KDR	contained	BHAR.	1.038
+1	HAḌḌACANDRA bei BHAR. zu AK. ŚKDR	HAD2D2AK4ANDRA bei BHAR. zu AK. C2KDR	contained	BHAR.	1.038
+4	HAEB	HAEB	prefix	HAEB. Chrest.	1.117
+4	HAEB	HAEB	levenshtein-2	HALL	4.005
+4	HAEB	HAEB	levenshtein-3	AK.	1.010
+1	HALĀY., MONIER WILLIAMS	HALA10J., MONIER WILLIAMS	contained	HALĀY.	1.118
+3	HALL)	HALL)	contained	HALL	4.005
+3	HALL)	HALL)	levenshtein-1	HALL	4.005
+3	HALL)	HALL)	levenshtein-3	HALĀY.	1.118
+1	HALL).	HALL).	contained	HALL	4.005
+1	HALL).	HALL).	levenshtein-2	HALĀY.	1.118
+1	HALL).	HALL).	levenshtein-3	HARIV.	1.122
+1	HALL, VĀSAVAD	HALL, VA10SAVAD	contained	HALL	4.005
+40	HALL.	HALL.	contained	HALL	4.005
+40	HALL.	HALL.	levenshtein-1	HALL	4.005
+40	HALL.	HALL.	levenshtein-2	HALĀY.	1.118
+1	HAR.	HAR.	levenshtein-1	BHAR.	1.038
+1	HAR.	HAR.	levenshtein-1	DHAR.	1.092
+1	HAṚIV.	HAR2IV.	levenshtein-1	HARIV.	1.122
+1	HAṚIV.	HAR2IV.	levenshtein-2	HARISV.	1.121
+1	HARIR.	HARIR.	levenshtein-1	HARIV.	1.122
+1	HARIR.	HARIR.	levenshtein-2	HARISV.	1.121
+1	HARISVĀMIN zu ŚAT. BR.	HARISVA10MIN zu C2AT. BR.	contained	ŚAT. BR.	1.074
+1	HARIV.).	HARIV.).	contained	HARIV.	1.122
+1	HARIV.).	HARIV.).	levenshtein-3	HARISV.	1.121
+1	HARIV., im VP. und in TRIK	HARIV., im VP. und in TRIK	contained	HARIV.	1.122
+1	HARIV.LANGL. I,	HARIV.LANGL. I,	contained	HARIV.	1.122
+1	HARṢACAR. in Journ. of the Am. Or. S.	HARSHAK4AR. in Journ. of the Am. Or. S.	contained	Journ. of the Am. Or. S.	3.004
+1	HARṢACARITA bei HALL, VĀSAVAD. Einl. S.	HARSHAK4ARITA bei HALL, VA10SAVAD. Einl. S.	contained	HALL	4.005
+2	HAUG zu AIT. BR.	HAUG zu AIT. BR.	contained	AIT. BR.	1.008
+1	HAUG zu AIT. BR. II,	HAUG zu AIT. BR. II,	contained	AIT. BR.	1.008
+1	HAUG, AIT. BR. S.	HAUG, AIT. BR. S.	contained	AIT. BR.	1.008
+40	HAUGHT	HAUGHT	prefix	HAUGHTON	1.005
+40	HAUGHT	HAUGHT	levenshtein-3	BAUDH.	2.002
+40	HAUGHT	HAUGHT	levenshtein-3	NAIGH.	1.220
+1	HAUGHT. HARIV. LANGL. I,	HAUGHT. HARIV. LANGL. I,	contained	HARIV.	1.122
+1	HAUGHT. KATHĀS.	HAUGHT. KATHA10S.	contained	KATHĀS.	1.156
+1	HAUGHT. nach COLEBR. Alg.	HAUGHT. nach COLEBR. Alg.	contained	COLEBR. Alg.	1.080
+1	HAUGHT:	HAUGHT:	levenshtein-2	HAUGHTON	1.005
+2	HAUGTON	HAUGTON	levenshtein-1	HAUGHTON	1.005
+1	HEM. Ś.	HEM. C2.	levenshtein-3	HORĀŚ.	1.129
+303	HEM. YOGAŚ.	HEM. JOGAC2.	levenshtein-3	PAT. YOGAŚ.	1.237
+2	HEM. YOGAS.	HEM. JOGAS.	contained	YOGAS.	2.018
+1	HEROD.	HEROD.	levenshtein-3	HARIV.	1.122
+1	HEROD.	HEROD.	levenshtein-3	HORĀŚ.	1.129
+1	HIT Pr.	HIT Pr.	levenshtein-1	HIT. Pr.	1.128
+1	HIT Pr.	HIT Pr.	levenshtein-3	AIT. BR.	1.008
+1	HIUEN - THSANG	HIUEN - THSANG	levenshtein-3	HIOUEN-THSANG	1.126
+1	HOM.:	HOM.:	levenshtein-3	H. Ś.	1.123
+1	HOM.:	HOM.:	levenshtein-3	HIT.	1.127
+1	HṚD	HR2D	levenshtein-2	H.	1.116
+1	HṚD	HR2D	levenshtein-3	AK.	1.010
+1	HVRIV.	HVRIV.	levenshtein-1	HARIV.	1.122
+1	HVRIV.	HVRIV.	levenshtein-2	HARISV.	1.121
+1	Haar ŚĀŃKH. GṚHY.	Haar C2A10N5KH. GR2HJ.	contained	ŚĀŃKH. GṚHY.	1.067
+1	Haare	Haare	levenshtein-3	AMAR.	1.011
+1	Haare	Haare	levenshtein-3	BHAR.	1.038
+1	Handschr. des RĀJAV. ŚKDR	Handschr. des RA10G4AV. C2KDR	contained	RĀJAV.	1.250
+1	Hdschr.) KĀṬH.	Hdschr.) KA10T2H.	contained	KĀṬH.	1.155
+1	Hdschr.) KAUŚ.	Hdschr.) KAUC2.	contained	KAUŚ.	1.161
+1	Hdschr.). SUŚR.	Hdschr.). SUC2R.	contained	SUŚR.	1.282
+1	Hdschrr. von VARĀH. BṚH. S	Hdschrr. von VARA10H. BR2H. S	contained	VARĀH. BṚH.	1.306
+1	Hdschrr.) ŚAT. BR.	Hdschrr.) C2AT. BR.	contained	ŚAT. BR.	1.074
+1	Hdschrr.) MEGH.	Hdschrr.) MEGH.	contained	MEGH.	1.212
+1	Horn KAUŚ.	Horn KAUC2.	contained	KAUŚ.	1.161
+5	I	I	levenshtein-2	H.	1.116
+5	I	I	levenshtein-2	M.	1.190
+71	I,	I,	levenshtein-2	H.	1.116
+71	I,	I,	levenshtein-2	M.	1.190
+1	I, S.	I, S.	levenshtein-3	INDR.	1.134
+1	I, S.	I, S.	levenshtein-3	ITIH.	1.137
+6	I.	I.	levenshtein-1	H.	1.116
+6	I.	I.	levenshtein-1	M.	1.190
+1	I. MBH.	I. MBH.	contained	MBH.	1.210
+1	I. MBH.	I. MBH.	levenshtein-3	GOBH.	2.015
+1	I. MBH.	I. MBH.	levenshtein-3	ITIH.	1.137
+1	I. act. DHĀTUP.	I. act. DHA10TUP.	contained	DHĀTUP.	1.093
+2	INDRAL.	INDRAL.	levenshtein-3	Ind. St.	1.135
+1	Im ŚKDR. u	Im C2KDR. u	contained	ŚKDR.	1.078
+21	Ind	Ind	levenshtein-2	N.	1.219
+21	Ind	Ind	levenshtein-2	an.	1.014
+1	Ind St.	Ind St.	levenshtein-1	Ind. St.	1.135
+2	Ind.	Ind.	levenshtein-1	INDR.	1.134
+2	Ind.	Ind.	levenshtein-2	Anh.	1.018
+2	Ind. Bibl.	Ind. Bibl.	levenshtein-2	GILD. Bibl.	1.109
+1	Ind. ŚKDR. und WILS	Ind. C2KDR. und WILS	contained	ŚKDR.	1.078
+1	Ind. Lit.	Ind. Lit.	levenshtein-2	Ind. St.	1.135
+1	Ind. S.	Ind. S.	levenshtein-1	Ind. St.	1.135
+1	Ind. S.	Ind. S.	levenshtein-2	INDR.	1.134
+1	Ind. St. ebend	Ind. St. ebend	contained	Ind. St.	1.135
+1	Ind. St. im Index	Ind. St. im Index	contained	Ind. St.	1.135
+1	Ind. St. und WEBER, Lit	Ind. St. und WEBER, Lit	contained	Ind. St.	1.135
+1	Ind. St. und bei MUIR, ST	Ind. St. und bei MUIR, ST	contained	Ind. St.	1.135
+1	Ind. des KANDYUR No.	Ind. des KANDJUR No.	contained	Ind. des KANDYUR	1.133
+1	Ind. st	Ind. st	prefix	Ind. St.	1.135
+1	Ind. st	Ind. st	levenshtein-1	Ind. St.	1.135
+1	Ind. st	Ind. st	levenshtein-3	INDR.	1.134
+1	Ind.)	Ind.)	levenshtein-2	INDR.	1.134
+1	Ind.)	Ind.)	levenshtein-3	Anh.	1.018
+1	Ind.) HALL	Ind.) HALL	contained	HALL	4.005
+1	Ind.) TRIK.	Ind.) TRIK.	contained	TRIK.	1.293
+1	Ind.St	Ind.St	prefix	Ind. St.	1.135
+1	Ind.St	Ind.St	levenshtein-1	Ind. St.	1.135
+1	Ind.St	Ind.St	levenshtein-3	INDR.	1.134
+2	Inschr. COLEBR. Misc. Ess. II,	Inschr. COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+2	Inschr. bei COLEBR. Misc. Ess.	Inschr. bei COLEBR. Misc. Ess.	contained	COLEBR. Misc. Ess.	1.081
+2	Inschr. bei COLEBR. Misc. Ess. II,	Inschr. bei COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+3	Inschr. im Journ. of the Am. Or. S.	Inschr. im Journ. of the Am. Or. S.	contained	Journ. of the Am. Or. S.	3.004
+3	Inschr. in Journ. of the Am. OR. S.	Inschr. in Journ. of the Am. OR. S.	contained	Journ. of the Am. Or. S.	3.004
+4	Inschr. in Z. f. d. K. d. M.	Inschr. in Z. f. d. K. d. M.	contained	Z. f. d. K. d. M.	1.335
+1	Inschr. inJourn. of the Am. Or. S.	Inschr. inJourn. of the Am. Or. S.	contained	Journ. of the Am. Or. S.	3.004
+4	Intr.	Intr.	levenshtein-1	INDR.	1.134
+4	Intr.	Intr.	levenshtein-2	NIR.	1.227
+3	Y	J	levenshtein-2	H.	1.116
+3	Y	J	levenshtein-2	M.	1.190
+1	Y.	J.	levenshtein-1	H.	1.116
+1	Y.	J.	levenshtein-1	M.	1.190
+1	Y. ŚAT. BR.	J. C2AT. BR.	contained	ŚAT. BR.	1.074
+1	Y. SIDDH. K.	J. SIDDH. K.	contained	SIDDH. K.	1.279
+1	Y. Verz. d. B. H. No.	J. Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	YĀJAN.	JA10G4AN.	levenshtein-1	RĀJAN.	1.248
+1	YĀJAN.	JA10G4AN.	levenshtein-2	RĀJAV.	1.250
+2	YĀJN.	JA10G4N.	levenshtein-1	YĀJÑ.	1.138
+2	YĀJN.	JA10G4N.	levenshtein-2	RĀJAN.	1.248
+1	YĀSKA NIR.	JA10SKA NIR.	contained	NIR.	1.227
+2	YAŚNA	JAC2NA	levenshtein-3	DAŚ.	1.087
+2	YAŚNA	JAC2NA	levenshtein-3	MAŚ.	1.191
+2	YAJÑ.	JAG4N4.	levenshtein-1	YĀJÑ.	1.138
+2	YAJÑ.	JAG4N4.	levenshtein-2	YAJ. V.	1.140
+1	YAJUS	JAG4US	levenshtein-3	YAJ. V.	1.140
+3	YAMA bei KULL. zu M.	JAMA bei KULL. zu M.	contained	KULL.	1.174
+1	YAMA)	JAMA)	levenshtein-3	AMAR.	1.011
+2	YAṢT	JASHT	levenshtein-3	AK.	1.010
+2	YAṢT	JASHT	levenshtein-3	AV.	1.026
+4	YAVANEŚVARA in Z. f. d. K. d. M.	JAVANEC2VARA in Z. f. d. K. d. M.	contained	Z. f. d. K. d. M.	1.335
+1	YAVANEŚVARA in Z. f. d. K. d. M. IV,	JAVANEC2VARA in Z. f. d. K. d. M. IV,	contained	Z. f. d. K. d. M.	1.335
+5	YOHNS	JOHNS	levenshtein-3	YOGAS.	2.018
+4	YOHNS.	JOHNS.	levenshtein-2	YOGAS.	2.018
+4	YOHNS.	JOHNS.	levenshtein-3	GOT. S.	1.113
+1	YOHNS.). DHŪRTAS. in LA.	JOHNS.). DHU10RTAS. in LA.	contained	DHŪRTAS.	1.095
+1	YONES in As. Res. II,	JONES in As. Res. II,	contained	As. Res.	1.025
+1	YONIGRANTHA COLEBR. Misc. Ess. I,	JONIGRANTHA COLEBR. Misc. Ess. I,	contained	COLEBR. Misc. Ess.	1.081
+1	YOSAG.	JOSAG.	levenshtein-2	YOGAS.	2.018
+1	YOSAG.	JOSAG.	levenshtein-2	YOGAT.	1.142
+1	Yahrh. COLEBR. Misc. Ess. II,	Jahrh. COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+1	Yahrh. n. Chr. COLEBR. Misc. Ess. I,	Jahrh. n. Chr. COLEBR. Misc. Ess. I,	contained	COLEBR. Misc. Ess.	1.081
+1	Yahrh. n. Chr. COLEBR. Misc. Ess. II,	Jahrh. n. Chr. COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+1	Journ. of the Am Or. S.	Journ. of the Am Or. S.	levenshtein-1	Journ. of the Am. Or. S.	3.004
+3	K	K	levenshtein-2	H.	1.116
+3	K	K	levenshtein-2	M.	1.190
+2	K.	K.	levenshtein-1	AK.	1.010
+2	K.	K.	levenshtein-1	H.	1.116
+1	K. MĀRK. P.	K. MA10RK. P.	contained	MĀRK. P.	2.028
+1	K. P.	K. P.	levenshtein-1	KAP.	2.020
+1	K. P.	K. P.	levenshtein-2	H. Ś.	1.123
+1	K. R.	K. R.	levenshtein-1	KIR.	1.171
+1	K. R.	K. R.	levenshtein-1	Kār.	1.152
+1	K. ṚV.	K. R2V.	levenshtein-3	DEV.	1.091
+1	K. ṚV.	K. R2V.	levenshtein-3	H. an.	1.119
+1	K. RĀJA-TAR.	K. RA10G4A-TAR.	contained	RĀJA-TAR.	1.249
+1	K. d. h	K. d. h	levenshtein-3	H. Ś.	1.123
+1	K. d. h	K. d. h	levenshtein-3	KAP.	2.020
+1	K.) ŚAT. BR.	K.) C2AT. BR.	contained	ŚAT. BR.	1.074
+2	C	K4	levenshtein-2	H.	1.116
+2	C	K4	levenshtein-2	M.	1.190
+1	C. KATHĀS.	K4. KATHA10S.	contained	KATHĀS.	1.156
+1	C. MBH.	K4. MBH.	contained	MBH.	1.210
+1	C. MBH.	K4. MBH.	levenshtein-3	GOBH.	2.015
+1	C. MBH.	K4. MBH.	levenshtein-3	SUBH.	2.040
+1	CAKR	K4AKR	levenshtein-2	AK.	1.010
+1	CAKR	K4AKR	levenshtein-3	AV.	1.026
+2	CAKRAD.	K4AKRAD.	levenshtein-2	CAURAP.	1.162
+2	CAKRAD.	K4AKRAD.	levenshtein-3	AMARAD.	1.012
+2	CAKRAD. zu SUŚR.	K4AKRAD. zu SUC2R.	contained	SUŚR.	1.282
+1	CAR.	K4AR.	levenshtein-1	Var.	1.305
+1	CAR.	K4AR.	levenshtein-2	AK.	1.010
+429	CARAKA	K4ARAKA	levenshtein-3	CAURAP.	1.162
+429	CARAKA	K4ARAKA	levenshtein-3	DAŚAK.	1.088
+1	CARAKA1,13. ŚĀRŃG. SAM̃H	K4ARAKA1,13. C2A10RN5G. SAM5H	contained	ŚĀRŃG.	1.071
+1	CARAṆAVY. in Ind. St	K4ARAN2AVJ. in Ind. St	contained	avy.	1.029
+1	CARAṆAVYŪHA  in Ind. St.	K4ARAN2AVJU10HA  in Ind. St.	contained	Ind. St.	1.135
+6	CARAṆAVYŪHA in Ind. St.	K4ARAN2AVJU10HA in Ind. St.	contained	Ind. St.	1.135
+1	CARARA	K4ARARA	levenshtein-3	AMAR.	1.011
+1	CARARA	K4ARARA	levenshtein-3	CAURAP.	1.162
+1	CAṬHOP.	K4AT2HOP.	levenshtein-1	KAṬHOP.	1.157
+1	CAṬHOP.	K4AT2HOP.	levenshtein-2	MAHOP.	1.198
+2	CATHĀS.	K4ATHA10S.	levenshtein-1	KATHĀS.	1.156
+2	CATHĀS.	K4ATHA10S.	levenshtein-3	MADHUS.	1.194
+1	CAUBAP.	K4AUBAP.	levenshtein-1	CAURAP.	1.162
+1	CAUBAP.	K4AUBAP.	levenshtein-2	GAUḌAP.	1.106
+1	CHĀHND. UP.	K4HA10HND. UP.	levenshtein-1	CHĀND. UP.	1.170
+2	CHĀṆD. UP.	K4HA10N2D. UP.	levenshtein-1	CHĀND. UP.	1.170
+2	CHĀṆD. UP.	K4HA10N2D. UP.	levenshtein-2	MĀṆD. UP.	1.204
+1	CHĀND UP.	K4HA10ND UP.	levenshtein-1	CHĀND. UP.	1.170
+1	CHĀND. BR. in Ind. St.	K4HA10ND. BR. in Ind. St.	contained	Ind. St.	1.135
+2	CHĀND. UP. S.	K4HA10ND. UP. S.	contained	CHĀND. UP.	1.170
+1	CHAND. UP.	K4HAND. UP.	levenshtein-1	CHĀND. UP.	1.170
+1	CHAND. UP.	K4HAND. UP.	levenshtein-3	CHANDOM.	1.169
+7	CHANDAS	K4HANDAS	levenshtein-3	CHANDOM.	1.169
+4	CHANDAS in Verz. d. B. H.	K4HANDAS in Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+2	CHANDOGAPAR. bei KULL. zu M.	K4HANDOGAPAR. bei KULL. zu M.	contained	KULL.	1.174
+2	CHANDOGAPARIŚIṢṬA bei KULL. zu M.	K4HANDOGAPARIC2ISHT2A bei KULL. zu M.	contained	KULL.	1.174
+1	CRAKA	K4RAKA	levenshtein-3	PRAB.	1.239
+1	CRAKA	K4RAKA	levenshtein-3	TRIK.	1.293
+10	CŪLIKOP. in Ind. St.	K4U10LIKOP. in Ind. St.	contained	Ind. St.	1.135
+1	KĀŚ). ŚĀNT.	KA10C2). C2A10NT.	contained	ŚĀNT.	1.069
+1	KĀŚ.) zu P.	KA10C2.) zu P.	contained	KĀŚ.	1.144
+1	KĀŚĪKH., HARIHARASTOTRA nach ŚKDR	KA10C2I10KH., HARIHARASTOTRA nach C2KDR	contained	KĀŚĪKH.	4.006
+1	KĀŚIKH	KA10C2IKH	levenshtein-2	KĀŚĪKH.	4.006
+1	KĀŚIKH	KA10C2IKH	levenshtein-3	KĀLID.	1.149
+3	KĀŚIKH.	KA10C2IKH.	levenshtein-1	KĀŚĪKH.	4.006
+3	KĀŚIKH.	KA10C2IKH.	levenshtein-3	KĀLID.	1.149
+3	KĀŚYAPA	KA10C2JAPA	levenshtein-3	KĀVYAC.	1.166
+1	KĀD.	KA10D.	levenshtein-1	KĀŚ.	1.144
+1	KĀD.	KA10D.	levenshtein-1	KĀṬ.	1.153
+1	KĀYVAPR.	KA10JVAPR.	levenshtein-3	BHĀVAPR.	1.042
+1	KĀYVAPR.	KA10JVAPR.	levenshtein-3	KĀVYA-PR.	1.167
+4	KĀLAC.	KA10LAK4.	levenshtein-1	KĀLAS.	1.148
+4	KĀLAC.	KA10LAK4.	levenshtein-2	BĀLAB.	1.032
+1	KĀLIKA-P., Kap.	KA10LIKA-P., Kap.	contained	KAP.	2.020
+1	KĀLIKĀ- P.	KA10LIKA10- P.	levenshtein-1	KĀLIKĀ-P.	1.150
+1	KĀLIKĀ-P., UTTARATANTRA	KA10LIKA10-P., UTTARATANTRA	contained	KĀLIKĀ-P.	1.150
+2	KĀLIKĀP.	KA10LIKA10P.	levenshtein-1	KĀLIKĀ-P.	1.150
+1	KĀM. NĪTIS. bei BHAR. zu AK. ŚKDR	KA10M. NI10TIS. bei BHAR. zu AK. C2KDR	contained	BHAR.	1.038
+1	KĀMAŚ. beim Schol. zu HĀLA	KA10MAC2. beim Schol. zu HA10LA	contained	MAŚ.	1.191
+6	KĀṆ.	KA10N2.	levenshtein-1	CĀṆ.	1.151
+6	KĀṆ.	KA10N2.	levenshtein-1	KĀŚ.	1.144
+1	KĀṆVA	KA10N2VA	levenshtein-3	CĀṆ.	1.151
+1	KĀṆVA	KA10N2VA	levenshtein-3	KĀTY.	1.158
+1	KĀPYAPR.	KA10PJAPR.	levenshtein-2	KĀVYA-PR.	1.167
+1	KĀPYAPR.	KA10PJAPR.	levenshtein-3	KĀTY. ŚR.	1.159
+1	KĀT.	KA10T.	levenshtein-1	CĀT.	1.154
+1	KĀT.	KA10T.	levenshtein-1	KĀTY.	1.158
+1	KĀṬAVEMA, ŚAM̃K.	KA10T2AVEMA, C2AM5K.	contained	ŚAM̃K.	1.065
+1	KĀṬH.). nach MAHĪDH	KA10T2H.). nach MAHI10DH	contained	KĀṬH.	1.155
+1	KĀṬHAKA in NIR.	KA10T2HAKA in NIR.	contained	NIR.	1.227
+8	KĀṬHOP.	KA10T2HOP.	levenshtein-1	KAṬHOP.	1.157
+8	KĀṬHOP.	KA10T2HOP.	levenshtein-3	KENOP.	1.168
+1	KĀṬY.	KA10T2J.	levenshtein-1	KĀTY.	1.158
+1	KĀṬY.	KA10T2J.	levenshtein-1	KĀṬ.	1.153
+12	KĀṬY. ŚR.	KA10T2J. C2R.	levenshtein-1	KĀTY. ŚR.	1.159
+12	KĀṬY. ŚR.	KA10T2J. C2R.	levenshtein-3	ĀŚV. ŚR.	1.001
+1	KĀṬY. ŚR.) LĀṬY.	KA10T2J. C2R.) LA10T2J.	contained	LĀṬY.	1.183
+1	KĀTANTRA- Grammatik COLEBR. Misc. Ess. II,	KA10TANTRA- Grammatik COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+1	KĀTH	KA10TH	levenshtein-2	CĀT.	1.154
+1	KĀTH	KA10TH	levenshtein-2	KĀTY.	1.158
+13	KĀTH.	KA10TH.	levenshtein-1	KĀTY.	1.158
+13	KĀTH.	KA10TH.	levenshtein-1	KĀṬH.	1.155
+3	KĀTHĀS.	KA10THA10S.	levenshtein-1	KATHĀS.	1.156
+3	KĀTHĀS.	KA10THA10S.	levenshtein-3	KĀLAS.	1.148
+1	KĀTHAS.	KA10THAS.	levenshtein-2	KATHĀS.	1.156
+1	KĀTHAS.	KA10THAS.	levenshtein-2	KĀLAS.	1.148
+1	KĀTHOP.	KA10THOP.	levenshtein-2	KAṬHOP.	1.157
+1	KĀTHOP.	KA10THOP.	levenshtein-3	KATHĀS.	1.156
+1	KĀTY ŚR.	KA10TJ C2R.	levenshtein-1	KĀTY. ŚR.	1.159
+1	KĀUŚ.	KA10UC2.	levenshtein-1	KAUŚ.	1.161
+1	KĀUŚ.	KA10UC2.	levenshtein-1	KĀŚ.	1.144
+15	KĀVYĀD	KA10VJA10D	levenshtein-3	KĀTY.	1.158
+15	KĀVYĀD	KA10VJA10D	levenshtein-3	KĀVYAC.	1.166
+190	KĀVYĀD.	KA10VJA10D.	levenshtein-2	KĀVYAC.	1.166
+190	KĀVYĀD.	KA10VJA10D.	levenshtein-3	KĀLID.	1.149
+1	KĀVYĀS.	KA10VJA10S.	levenshtein-2	KĀVYAC.	1.166
+1	KĀVYĀS.	KA10VJA10S.	levenshtein-3	KATHĀS.	1.156
+37	KĀVYAPR.	KA10VJAPR.	levenshtein-1	KĀVYA-PR.	1.167
+37	KĀVYAPR.	KA10VJAPR.	levenshtein-2	KĀVYAC.	1.166
+1	KAŚ	KAC2	levenshtein-2	DAŚ.	1.087
+1	KAŚ	KAC2	levenshtein-2	KAP.	2.020
+2	KAŚĪKH.	KAC2I10KH.	levenshtein-1	KĀŚĪKH.	4.006
+2	KAŚĪKH.	KAC2I10KH.	levenshtein-3	DAŚABH.	3.002
+2	KAIYY	KAIJJ	levenshtein-1	KAIY.	1.146
+2	KAIYY	KAIJJ	levenshtein-3	JAIM.	2.012
+4	KAIYY. bei GOLD. MĀN.	KAIJJ. bei GOLD. MA10N.	contained	GOLD. MĀN.	3.003
+1	KAIYYAṬA bei GOLD. MĀN.	KAIJJAT2A bei GOLD. MA10N.	contained	GOLD. MĀN.	3.003
+3	KAIVALYOP. in Ind. St.	KAIVALJOP. in Ind. St.	contained	Ind. St.	1.135
+11	KALKI-P.	KALKI-P.	levenshtein-3	KĀLIKĀ-P.	1.150
+1	KAMĀRAS.	KAMA10RAS.	levenshtein-1	KUMĀRAS.	1.175
+1	KAMĀRAS.	KAMA10RAS.	levenshtein-3	AMARAD.	1.012
+1	KAṆ	KAN2	levenshtein-2	KAP.	2.020
+1	KAṆ	KAN2	levenshtein-2	LA.	1.179
+79	KAṆ.	KAN2.	levenshtein-1	KAP.	2.020
+79	KAṆ.	KAN2.	levenshtein-2	AK.	1.010
+1	KANOP.	KANOP.	levenshtein-1	KENOP.	1.168
+1	KANOP.	KANOP.	levenshtein-2	KAṬHOP.	1.157
+3	KAPILA	KAPILA	levenshtein-3	KAIY.	1.146
+1	KAPILA in Ind. St. I,	KAPILA in Ind. St. I,	contained	Ind. St.	1.135
+3	KARAKA	KARAKA	levenshtein-3	DAŚAK.	1.088
+1	KARKA	KARKA	levenshtein-3	ARJ.	1.023
+1	KARKA	KARKA	levenshtein-3	KAIY.	1.146
+1	KARMALOCANA und KĀLIKĀ-P.	KARMALOK4ANA und KA10LIKA10-P.	contained	KĀLIKĀ-P.	1.150
+1	KARMAPR.	KARMAPR.	levenshtein-3	KŪRMA-P.	1.177
+1	KAT.	KAT.	levenshtein-1	KAP.	2.020
+1	KAT.	KAT.	levenshtein-1	PAT.	1.236
+1	KAṬH.	KAT2H.	levenshtein-1	KĀṬH.	1.155
+1	KAṬH.	KAT2H.	levenshtein-2	Anh.	1.018
+4	KAṬHĀS.	KAT2HA10S.	levenshtein-1	KATHĀS.	1.156
+4	KAṬHĀS.	KAT2HA10S.	levenshtein-2	KAṬHOP.	1.157
+1	KATAKA	KATAKA	levenshtein-3	DAŚAK.	1.088
+1	KATAKA	KATAKA	levenshtein-3	RATNAK.	1.258
+1	KATHĀS.):	KATHA10S.):	contained	KATHĀS.	1.156
+2	KATHĀSARITSĀGARA KATHĀS.	KATHA10SARITSA10GARA KATHA10S.	contained	KATHĀS.	1.156
+1	KATHĀṢ.	KATHA10SH.	levenshtein-1	KATHĀS.	1.156
+1	KATHĀṢ.	KATHA10SH.	levenshtein-3	KAṬHOP.	1.157
+10	KATHOP.	KATHOP.	levenshtein-1	KAṬHOP.	1.157
+10	KATHOP.	KATHOP.	levenshtein-2	KATHĀS.	1.156
+1	KAUC.	KAUC.	levenshtein-1	KAUŚ.	1.161
+1	KAUC.	KAUC.	levenshtein-2	KAIY.	1.146
+1	KAUŚA.	KAUC2A.	levenshtein-1	KAUŚ.	1.161
+1	KAUŚA.	KAUC2A.	levenshtein-3	BAUDH.	2.002
+1	KAUŚR.	KAUC2R.	levenshtein-1	KAUŚ.	1.161
+1	KAUŚR.	KAUC2R.	levenshtein-2	SUŚR.	1.282
+5	KAURAP.	KAURAP.	levenshtein-1	CAURAP.	1.162
+5	KAURAP.	KAURAP.	levenshtein-2	GAUḌAP.	1.106
+1	KAURMA-P.	KAURMA-P.	levenshtein-2	KŪRMA-P.	1.177
+6	KAUṢ. ĀR.	KAUSH. A10R.	levenshtein-1	KAUṢ. BR.	1.163
+6	KAUṢ. ĀR.	KAUSH. A10R.	levenshtein-2	KAUṢ. UP.	1.164
+1	KAUṢ. BR. bei MÜLLER, SL.	KAUSH. BR. bei MÜLLER, SL.	contained	KAUṢ. BR.	1.163
+1	KAUṢ. UP. Einl	KAUSH. UP. Einl	contained	KAUṢ. UP.	1.164
+2	KAUṢ. UP. Einl.	KAUSH. UP. Einl.	contained	KAUṢ. UP.	1.164
+3	KAUṢ. UP. S.	KAUSH. UP. S.	contained	KAUṢ. UP.	1.164
+2	KAUṢ. UP. bei WIND	KAUSH. UP. bei WIND	contained	KAUṢ. UP.	1.164
+1	KAVACA	KAVAK4A	levenshtein-3	KĀVYAC.	1.166
+1	KAVACA	KAVAK4A	levenshtein-3	NAVAR.	1.224
+1	KAVIKALPADRUMA COLEBR. Misc. Ess. II,	KAVIKALPADRUMA COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+28	KERN	KERN	levenshtein-2	KIR.	1.171
+28	KERN	KERN	levenshtein-2	Kār.	1.152
+4	KERN in Ind. St.	KERN in Ind. St.	contained	Ind. St.	1.135
+1	KERN)	KERN)	levenshtein-3	KIR.	1.171
+1	KERN)	KERN)	levenshtein-3	Kār.	1.152
+1	KERN) VARĀH. LAGHUJ.	KERN) VARA10H. LAGHUG4.	contained	LAGHUJ.	1.180
+1	KERN. 'O-ki-ni HIOUEN-THSANG	KERN. 'O-ki-ni HIOUEN-THSANG	contained	HIOUEN-THSANG	1.126
+5	KHĀND. UP.	KHA10ND. UP.	levenshtein-1	CHĀND. UP.	1.170
+5	KHĀND. UP.	KHA10ND. UP.	levenshtein-3	MĀṆD. UP.	1.204
+1	KHANDOM.	KHANDOM.	levenshtein-1	CHANDOM.	1.169
+1	KIELHORN, ŚĀNT. S.	KIELHORN, C2A10NT. S.	contained	ŚĀNT.	1.069
+20	KIRĀT.	KIRA10T.	levenshtein-2	PRĀT.	1.242
+20	KIRĀT.	KIRA10T.	levenshtein-3	HORĀŚ.	1.129
+1	KLATT	KLATT	levenshtein-3	KAP.	2.020
+1	KLATT	KLATT	levenshtein-3	KUNT.	1.176
+1	KOCTH	KOCTH	levenshtein-3	KOS.	1.172
+1	KOCTH	KOCTH	levenshtein-3	KUNT.	1.176
+19	KṚṢIS.	KR2SHIS.	levenshtein-3	KAIY.	1.146
+19	KṚṢIS.	KR2SHIS.	levenshtein-3	KĀLAS.	1.148
+1	KṚṢṆA zum VĪJAGAṆITA COLEBR. Misc. Ess. II,	KR2SHN2A zum VI10G4AGAN2ITA COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+2	KRIYĀYOGAS.	KRIJA10JOGAS.	contained	YOGAS.	2.018
+1	KRIYĀYOGAS. bei WOLLH. Myth.	KRIJA10JOGAS. bei WOLLH. Myth.	contained	YOGAS.	2.018
+1	KṢĪRASV. bei AUFR. HALĀY. Ind. u	KSHI10RASV. bei AUFR. HALA10J. Ind. u	contained	HALĀY.	1.118
+6	KṢITĪŚĀV.	KSHITI10C2A10V.	levenshtein-3	KĀPĪŚĀV.	3.006
+1	KṢITIŚ.	KSHITIC2.	levenshtein-3	ŚĀNTIŚ.	1.070
+1	KŪRMA - P. Verz. d. B. H.	KU10RMA - P. Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+2	KŪRMA-P., UPARIBH.	KU10RMA-P., UPARIBH.	contained	KŪRMA-P.	1.177
+1	KU2VALAY.	KU2VALAJ.	levenshtein-1	KUVALAY.	1.178
+1	KUAVLAY.	KUAVLAJ.	levenshtein-2	KUVALAY.	1.178
+2	KUHN	KUHN	levenshtein-3	Anh.	1.018
+2	KUHN	KUHN	levenshtein-3	KAP.	2.020
+2	KUHN in Ind. St.	KUHN in Ind. St.	contained	Ind. St.	1.135
+1	KUHN in Ind. St. I,	KUHN in Ind. St. I,	contained	Ind. St.	1.135
+2	KULL.)	KULL.)	contained	KULL.	1.174
+2	KULL.)	KULL.)	levenshtein-1	KULL.	1.174
+2	KULL.)	KULL.)	levenshtein-3	KUNT.	1.176
+10	KULL.) M.	KULL.) M.	contained	KULL.	1.174
+1	KULL.), M.	KULL.), M.	contained	KULL.	1.174
+2	KULL.).	KULL.).	contained	KULL.	1.174
+1	KULL.). GṚHYAS.	KULL.). GR2HJAS.	contained	KULL.	1.174
+4	KULL.):	KULL.):	contained	KULL.	1.174
+9	KULL.:	KULL.:	contained	KULL.	1.174
+9	KULL.:	KULL.:	levenshtein-1	KULL.	1.174
+9	KULL.:	KULL.:	levenshtein-3	KUNT.	1.176
+1	KULL.zu M.	KULL.zu M.	contained	KULL.	1.174
+2	KUMĀRILA bei GOLD. MĀN.	KUMA10RILA bei GOLD. MA10N.	contained	GOLD. MĀN.	3.003
+4	KUMARĀS.	KUMARA10S.	levenshtein-2	KUMĀRAS.	1.175
+1	KUNTĀPA-Lieder im AV. AIT. BR.	KUNTA10PA-Lieder im AV. AIT. BR.	contained	AIT. BR.	1.008
+122	KUSUM.	KUSUM.	levenshtein-3	KAUŚ.	1.161
+122	KUSUM.	KUSUM.	levenshtein-3	KULL.	1.174
+1	KUVALĀY.	KUVALA10J.	levenshtein-1	KUVALAY.	1.178
+1	Kāś. zu P.	Ka10c2. zu P.	contained	KĀŚ.	1.144
+1	KeHĀND. UP.	KeHA10ND. UP.	levenshtein-2	CHĀND. UP.	1.170
+1	Krug Spr.	Krug Spr.	contained	Spr.	4.016
+1	KÖPPEN a. a. O. LALIT. ed. Calc.	KÖPPEN a. a. O. LALIT. ed. Calc.	contained	LALIT.	1.181
+1	L	L	levenshtein-2	H.	1.116
+1	L	L	levenshtein-2	M.	1.190
+1	L. ŚABDAR	L. C2ABDAR	levenshtein-3	ŚABDAR.	1.061
+1	L. H.	L. H.	levenshtein-2	Anh.	1.018
+1	L. H.	L. H.	levenshtein-2	H. Ś.	1.123
+1	L. R.	L. R.	levenshtein-2	H. Ś.	1.123
+1	L. R.	L. R.	levenshtein-2	HĀR.	1.120
+1	L. d. i	L. d. i	levenshtein-3	H. Ś.	1.123
+1	L. d. i	L. d. i	levenshtein-3	LIA.	1.186
+1	L.,AK.	L.,AK.	levenshtein-3	DAŚAK.	1.088
+1	L.,AK.	L.,AK.	levenshtein-3	H. an.	1.119
+1	L2ĀṬY.	L2A10T2J.	levenshtein-1	LĀṬY.	1.183
+1	L2ĀṬY.	L2A10T2J.	levenshtein-3	DRĀHY.	2.010
+1	LĀṬY.) VS.	LA10T2J.) VS.	contained	LĀṬY.	1.183
+18	LĀTY.	LA10TJ.	levenshtein-1	KĀTY.	1.158
+18	LĀTY.	LA10TJ.	levenshtein-1	LĀṬY.	1.183
+1	LAGHU-J.	LAGHU-G4.	levenshtein-1	LAGHUJ.	1.180
+1	LAGHU-J.	LAGHU-G4.	levenshtein-3	RAGHUN.	2.036
+1	LALITAV	LALITAV	levenshtein-2	LALIT.	1.181
+1	LALITAV	LALITAV	levenshtein-2	LALITAM.	2.024
+2	LALITAV.	LALITAV.	levenshtein-1	LALITAM.	2.024
+1	LALITT.	LALITT.	levenshtein-1	LALIT.	1.181
+1	LALITT.	LALITT.	levenshtein-2	LALITAM.	2.024
+1	LANGI	LANGI	levenshtein-3	Anh.	1.018
+24	LANGL	LANGL	levenshtein-3	Anh.	1.018
+24	LANGL	LANGL	levenshtein-3	HALL	4.005
+1	LASS	LASS	levenshtein-2	LA.	1.179
+1	LASS	LASS	levenshtein-3	AK.	1.010
+1	LASS.	LASS.	levenshtein-2	LOIS.	1.189
+1	LASS.	LASS.	levenshtein-3	ARJ.	1.023
+1	LASSEN (LIA. I,	LASSEN (LIA. I,	contained	LIA.	1.186
+1	LASSEN (LIA. II,	LASSEN (LIA. II,	contained	LIA.	1.186
+1	LASSEN in DHŪRTAS.	LASSEN in DHU10RTAS.	contained	DHŪRTAS.	1.095
+1	LASSEN in GĪT. VIII, N	LASSEN in GI10T. VIII, N	contained	GĪT.	1.110
+3	LASSEN in Z. f. d. K. d. M.	LASSEN in Z. f. d. K. d. M.	contained	Z. f. d. K. d. M.	1.335
+1	LASSEN in Z. f. d. K. d. M. I,	LASSEN in Z. f. d. K. d. M. I,	contained	Z. f. d. K. d. M.	1.335
+1	LASSEN u. RÜCKERT; Sch.	LASSEN u. RÜCKERT; Sch.	contained	Sch.	1.275
+2	LASSEN zu BHAG.	LASSEN zu BHAG.	contained	BHAG.	1.035
+1	LASSEN zu HIT.	LASSEN zu HIT.	contained	HIT.	1.127
+1	LASSEN). RAGH.	LASSEN). RAGH.	contained	RAGH.	1.251
+1	LAṬY.	LAT2J.	levenshtein-1	LĀṬY.	1.183
+1	LAṬY.	LAT2J.	levenshtein-2	KAIY.	1.146
+1	LAUGĀKṢI in SAM̃SK. K.	LAUGA10KSHI in SAM5SK. K.	contained	SAM̃SK. K.	4.014
+1	LĪLĀVATĪ Verz. d. B. H. No.	LI10LA10VATI10 Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	LĪLAV. in Verz. d. B. H. No.	LI10LAV. in Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	LOIS.) M.	LOIS.) M.	contained	LOIS.	1.189
+3	LOIS.). H.	LOIS.). H.	contained	LOIS.	1.189
+1	Lois. zu AK.	Lois. zu AK.	contained	LOIS.	1.189
+1	M2.	M2.	levenshtein-1	M.	1.190
+1	M2.	M2.	levenshtein-2	AK.	1.010
+1	M4.	M4.	levenshtein-1	M.	1.190
+1	M4.	M4.	levenshtein-2	AK.	1.010
+1	MĀDH. im DHĀTUP.	MA10DH. im DHA10TUP.	contained	DHĀTUP.	1.093
+1	MĀDH. zu PAÑCAV. BR.	MA10DH. zu PAN4K4AV. BR.	contained	PAÑCAV. BR.	1.233
+4	MĀDHAVA	MA10DHAVA	prefix	MĀDHAVAK.	1.192
+4	MĀDHAVA	MA10DHAVA	levenshtein-3	MĀLAV.	1.202
+2	MĀDHAVA in SIDDH. K. zu P.	MA10DHAVA in SIDDH. K. zu P.	contained	SIDDH. K.	1.279
+1	MĀDHAVA'S	MA10DHAVA'S	levenshtein-2	MĀDHAVAK.	1.192
+1	MĀN.	MA10N.	levenshtein-2	CĀT.	1.154
+1	MĀN.	MA10N.	levenshtein-2	CĀṆ.	1.151
+35	MĀṆḌ. UP.	MA10N2D2. UP.	prefix	MĀṆḌ. UP. Kār.	1.205
+35	MĀṆḌ. UP.	MA10N2D2. UP.	levenshtein-1	MUṆḌ. UP.	1.218
+35	MĀṆḌ. UP.	MA10N2D2. UP.	levenshtein-1	MĀṆD. UP.	1.204
+1	MĀṆḌ.UP.	MA10N2D2.UP.	prefix	MĀṆḌ. UP. Kār.	1.205
+1	MĀṆḌ.UP.	MA10N2D2.UP.	levenshtein-1	MUṆḌ. UP.	1.218
+1	MĀṆḌ.UP.	MA10N2D2.UP.	levenshtein-1	MĀṆD. UP.	1.204
+1	MĀṆḌUKYOPANIṢAD Ind. St.	MA10N2D2UKJOPANISHAD Ind. St.	contained	Ind. St.	1.135
+2	MĀRK.	MA10RK.	prefix	MĀRK. P.	2.028
+2	MĀRK.	MA10RK.	levenshtein-2	HĀR.	1.120
+2	MĀRK.	MA10RK.	levenshtein-2	Kār.	1.152
+3	MĀRK. P. Einl.	MA10RK. P. Einl.	contained	MĀRK. P.	2.028
+15	MĀRK. P. S.	MA10RK. P. S.	contained	MĀRK. P.	2.028
+1	MĀRK. P. a. a. O	MA10RK. P. a. a. O	contained	MĀRK. P.	2.028
+1	MĀRK. P. in VP. II,	MA10RK. P. in VP. II,	contained	MĀRK. P.	2.028
+1	MĀRK. P. und ŚATR	MA10RK. P. und C2ATR	contained	MĀRK. P.	2.028
+1	MĀRK. P.:	MA10RK. P.:	contained	MĀRK. P.	2.028
+1	MĀRK. P.:	MA10RK. P.:	levenshtein-1	MĀRK. P.	2.028
+1	MĀRK. P.; vgl. VP. II,	MA10RK. P.; vgl. VP. II,	contained	MĀRK. P.	2.028
+12	MĀTSYA-P.	MA10TSJA-P.	levenshtein-1	MATSYA-P.	1.208
+12	MĀTSYA-P.	MA10TSJA-P.	levenshtein-3	MATSYOP.	1.209
+4	MAŚAKA in Verz. d. B. H.	MAC2AKA in Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+12	MAD.	MAD.	levenshtein-1	MAŚ.	1.191
+12	MAD.	MAD.	levenshtein-1	MED.	1.211
+21	MADAN.	MADAN.	levenshtein-2	MAHĀN.	2.026
+21	MADAN.	MADAN.	levenshtein-2	Padap.	1.231
+1	MADANAV.	MADANAV.	levenshtein-3	MADHYAM.	4.007
+6	MADHY.	MADHJ.	levenshtein-2	MADHUS.	1.194
+6	MADHY.	MADHJ.	levenshtein-3	BAUDH.	2.002
+1	MADHU	MADHU	prefix	MADHUS.	1.194
+1	MADHU	MADHU	levenshtein-3	Anh.	1.018
+1	MADHU	MADHU	levenshtein-3	BAUDH.	2.002
+1	MADHUSŪDANA in Ind. St. I,	MADHUSU10DANA in Ind. St. I,	contained	Ind. St.	1.135
+1	MADYAM.	MADJAM.	levenshtein-1	MADHYAM.	4.007
+1	MADYAM.	MADJAM.	levenshtein-3	MADHUS.	1.194
+1	MADYHAM.	MADJHAM.	levenshtein-2	MADHYAM.	4.007
+1	MADYHAM.	MADJHAM.	levenshtein-3	MADHUS.	1.194
+1	MAGHUS. in Ind. St.	MAGHUS. in Ind. St.	contained	Ind. St.	1.135
+4	MAH	MAH	levenshtein-2	LA.	1.179
+4	MAH	MAH	levenshtein-2	M.	1.190
+1	MAH. ST.	MAH. ST.	levenshtein-3	Ind. St.	1.135
+1	MAH. ST.	MAH. ST.	levenshtein-3	MADHUS.	1.194
+1	MAH.)	MAH.)	levenshtein-2	MAŚ.	1.191
+1	MAH.)	MAH.)	levenshtein-2	MBH.	1.210
+4	MAHĀBH	MAHA10BH	levenshtein-2	MAHĀN.	2.026
+4	MAHĀBH	MAHA10BH	levenshtein-2	MAHĀV.	1.196
+1	MAHĀBHĀRATA s. LIA. I,	MAHA10BHA10RATA s. LIA. I,	contained	LIA.	1.186
+1	MAHĀBHĀRATA, LIA. I,	MAHA10BHA10RATA, LIA. I,	contained	LIA.	1.186
+1	MAHĀVĪRAC.), DAŚAR.	MAHA10VI10RAK4.), DAC2AR.	contained	DAŚAR.	4.003
+1	MAHĪDH)	MAHI10DH)	levenshtein-1	MAHĪDH.	1.197
+32	MAHĪDH.) VS.	MAHI10DH.) VS.	contained	MAHĪDH.	1.197
+1	MAHĪDH.). SV. NAIG.	MAHI10DH.). SV. NAIG.	contained	MAHĪDH.	1.197
+3	MAHĪDH.):	MAHI10DH.):	contained	MAHĪDH.	1.197
+1	MAHĪDH., sc	MAHI10DH., sc	contained	MAHĪDH.	1.197
+2	MAHĪDH.:	MAHI10DH.:	contained	MAHĪDH.	1.197
+2	MAHĪDH.:	MAHI10DH.:	levenshtein-1	MAHĪDH.	1.197
+2	MAHOPAN. in Ind. St.	MAHOPAN. in Ind. St.	contained	Ind. St.	1.135
+1	MAIRTYUP.	MAIRTJUP.	levenshtein-3	MAITR. UP.	1.199
+1	MAITR	MAITR	prefix	MAITR. UP.	1.199
+1	MAITR	MAITR	levenshtein-2	MIT.	1.215
+1	MAITR	MAITR	levenshtein-3	HIT.	1.127
+1	MAITR. UP. bei WEBER, Lit.	MAITR. UP. bei WEBER, Lit.	contained	MAITR. UP.	1.199
+1	MAITR.) DHĀTUP.	MAITR.) DHA10TUP.	contained	DHĀTUP.	1.093
+1	MAITRĀYAṆĪYAKA. PĀR. GṚHY.	MAITRA10JAN2I10JAKA. PA10R. GR2HJ.	contained	PĀR. GṚHY.	1.235
+1	MAITRĀYAṆOP. in Ind. St.	MAITRA10JAN2OP. in Ind. St.	contained	Ind. St.	1.135
+3	MALĀV.	MALA10V.	levenshtein-1	MAHĀV.	1.196
+3	MALĀV.	MALA10V.	levenshtein-2	HALĀY.	1.118
+1	MALL. zu ŚIŚ.	MALL. zu C2IC2.	contained	ŚIŚ.	1.076
+2	MALL. zu KIR.	MALL. zu KIR.	contained	KIR.	1.171
+1	MALL. zu KUMĀRAS.	MALL. zu KUMA10RAS.	contained	KUMĀRAS.	1.175
+1	MALLIN). KUMĀRAS.	MALLIN). KUMA10RAS.	contained	KUMĀRAS.	1.175
+1	MALLIN.). Verz. d. Oxf. H.	MALLIN.). Verz. d. Oxf. H.	contained	MALLIN.	1.203
+1	MAṆD. UP.	MAN2D. UP.	levenshtein-1	MĀṆD. UP.	1.204
+1	MAṆD. UP.	MAN2D. UP.	levenshtein-2	MUṆḌ. UP.	1.218
+1	MANĀN.	MANA10N.	levenshtein-1	MAHĀN.	2.026
+1	MANĀN.	MANA10N.	levenshtein-2	MAHĀV.	1.196
+6	MANU	MANU	levenshtein-2	MAŚ.	1.191
+6	MANU	MANU	levenshtein-2	an.	1.014
+1	MAR	MAR	levenshtein-2	LA.	1.179
+1	MAR	MAR	levenshtein-2	M.	1.190
+1	MARĪDH	MARI10DH	levenshtein-2	MAHĪDH.	1.197
+1	MARĪDH	MARI10DH	levenshtein-3	AMARAD.	1.012
+1	MARK. P.	MARK. P.	levenshtein-1	MĀRK. P.	2.028
+1	MARK. P.	MARK. P.	levenshtein-3	MAHOP.	1.198
+1	MATHUREŚA zu AK. ŚKDR. YOGAS	MATHUREC2A zu AK. C2KDR. JOGAS	contained	ŚKDR.	1.078
+1	MATSYAP. in VIVĀDAC.	MATSJAP. in VIVA10DAK4.	contained	VIVĀDAC.	1.322
+3	MB.	MB.	levenshtein-1	M.	1.190
+3	MB.	MB.	levenshtein-1	MBH.	1.210
+2	MBH)	MBH)	levenshtein-1	MBH.	1.210
+2	MBH)	MBH)	levenshtein-3	Anh.	1.018
+1	MBH,	MBH,	levenshtein-1	MBH.	1.210
+1	MBH,	MBH,	levenshtein-3	Anh.	1.018
+1	MBH.) AK.	MBH.) AK.	contained	MBH.	1.210
+1	MBH.) ŚABDĀRTHAK. bei WILSON	MBH.) C2ABDA10RTHAK. bei WILSON	contained	MBH.	1.210
+2	MBH.) MBH.	MBH.) MBH.	contained	MBH.	1.210
+1	MBR.	MBR.	levenshtein-1	MBH.	1.210
+1	MBR.	MBR.	levenshtein-1	TBR.	2.043
+1	MED.) AK. H. an	MED.) AK. H. an	contained	MED.	1.211
+1	MED.) ṚV.	MED.) R2V.	contained	MED.	1.211
+1	MED.) und WILS	MED.) und WILS	contained	MED.	1.211
+1	MED.) und WILSON	MED.) und WILSON	contained	MED.	1.211
+1	MED.):	MED.):	contained	MED.	1.211
+2	MED.:	MED.:	contained	MED.	1.211
+2	MED.:	MED.:	levenshtein-1	MED.	1.211
+2	MED.:	MED.:	levenshtein-2	ved.	1.311
+1	MED.; auch ŚKDR	MED.; auch C2KDR	contained	MED.	1.211
+1	MED.; vgl.	MED.; vgl.	contained	MED.	1.211
+1	MED.AJAYAK. und ŚABDAR	MED.AG4AJAK. und C2ABDAR	contained	MED.	1.211
+1	MED.jh.	MED.g4h.	contained	MED.	1.211
+1	MED.k.	MED.k.	contained	MED.	1.211
+1	MED.k.	MED.k.	levenshtein-3	MEGH.	1.212
+1	MEḌ. r.	MED2. r.	levenshtein-3	MEGH.	1.212
+1	MEDHĀT	MEDHA10T	levenshtein-3	MEGH.	1.212
+1	MEDHĀT. bei KULL. zu	MEDHA10T. bei KULL. zu	contained	KULL.	1.174
+1	MEDHĀT. bei KULL. zu M.	MEDHA10T. bei KULL. zu M.	contained	KULL.	1.174
+1	MEDHĀT. und GOVINDAR. bei KULL. zu M.	MEDHA10T. und GOVINDAR. bei KULL. zu M.	contained	KULL.	1.174
+1	MEG.	MEG.	levenshtein-1	MED.	1.211
+1	MEG.	MEG.	levenshtein-1	MEGH.	1.212
+1	MĪM. in TBR. Comm. I,	MI10M. in TBR. Comm. I,	contained	TBR.	2.043
+1	MIT.im ŚKDR	MIT.im C2KDR	contained	MIT.	1.215
+1	MOHAM.	MOHAM.	levenshtein-3	BHAG.	1.035
+1	MOHAM.	MOHAM.	levenshtein-3	BHAR.	1.038
+1	MON. WILL.) ŚĀK.	MON. WILL.) C2A10K.	contained	ŚĀK.	1.063
+1	MṚCC.	MR2K4K4.	levenshtein-1	MṚCCH.	1.216
+1	MṚCC.	MR2K4K4.	levenshtein-3	MAŚ.	1.191
+1	MṚCCKH.	MR2K4K4KH.	levenshtein-1	MṚCCH.	1.216
+1	MṚKCH.	MR2KK4H.	levenshtein-1	MṚCCH.	1.216
+1	MṚKCH.	MR2KK4H.	levenshtein-3	MEGH.	1.212
+1	MṚTYUL. UP. in Ind. St.	MR2TJUL. UP. in Ind. St.	contained	Ind. St.	1.135
+1	MR4CCH.	MR4K4K4H.	levenshtein-2	MṚCCH.	1.216
+7	MRCCH.	MRK4K4H.	levenshtein-1	MṚCCH.	1.216
+7	MRCCH.	MRK4K4H.	levenshtein-3	MEGH.	1.212
+2	MUDR.	MUDR.	levenshtein-2	INDR.	1.134
+2	MUDR.	MUDR.	levenshtein-2	MED.	1.211
+1	MUGDHABODHA COLEBR. Misc. Ess. II,	MUGDHABODHA COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+1	MUIR	MUIR	prefix	MUIR, Sanskr. Texts	3.009
+1	MUIR	MUIR	levenshtein-3	KIR.	1.171
+1	MUIR	MUIR	levenshtein-3	MAŚ.	1.191
+2	MUIR)	MUIR)	levenshtein-3	KIR.	1.171
+2	MUIR)	MUIR)	levenshtein-3	MIT.	1.215
+1	MUIR) VĀYU-P. bei MUIR, Sanscrit Texts, I,	MUIR) VA10JU-P. bei MUIR, Sanscrit Texts, I,	contained	VĀYU-P.	1.302
+2	Mal	Mal	levenshtein-2	HALL	4.005
+2	Mal	Mal	levenshtein-2	LA.	1.179
+1	Mannes AIT. BR.	Mannes AIT. BR.	contained	AIT. BR.	1.008
+6	Mél. as.	Me4l. as.	levenshtein-3	KĀLAS.	1.148
+6	Mél. as.	Me4l. as.	levenshtein-3	MĀLAT.	1.201
+1	Med. k.	Med. k.	contained	MED.	1.211
+1	Med. k.	Med. k.	levenshtein-3	MEGH.	1.212
+1	Mrs. MANNING, Anc. and Med. India I,	Mrs. MANNING, Anc. and Med. India I,	contained	MED.	1.211
+1	Mss	Mss	levenshtein-2	M.	1.190
+1	Mss	Mss	levenshtein-2	TS.	1.294
+121	Mss.	Mss.	levenshtein-2	KOS.	1.172
+121	Mss.	Mss.	levenshtein-2	MAŚ.	1.191
+1	MÜLL	MÜLL	levenshtein-2	HALL	4.005
+1	MÜLL	MÜLL	levenshtein-3	KULL.	1.174
+1	NĀJĀN.	NA10G4A10N.	levenshtein-2	RĀJAN.	1.248
+1	NĀJĀN.	NA10G4A10N.	levenshtein-3	MAHĀN.	2.026
+10	NĀGĀN.	NA10GA10N.	levenshtein-3	MAHĀN.	2.026
+10	NĀGĀN.	NA10GA10N.	levenshtein-3	MĀYĀT.	2.027
+1	NĀN. RATNAM. bei WILS	NA10N. RATNAM. bei WILS	contained	RATNAM.	1.259
+1	NĀRADA	NA10RADA	levenshtein-3	SĀRAS.	1.271
+3	NĀRADA bei KULL. zu M.	NA10RADA bei KULL. zu M.	contained	KULL.	1.174
+3	NĀRADA im VYAVAHĀRAT.	NA10RADA im VJAVAHA10RAT.	contained	VYAVAHĀRAT.	1.323
+1	NĀRADA im VYAVAHĀRAT. ŚKDR	NA10RADA im VJAVAHA10RAT. C2KDR	contained	VYAVAHĀRAT.	1.323
+4	NĀRADA in DĀY.	NA10RADA in DA10J.	contained	DĀY.	1.089
+19	NĀRADA in MIT.	NA10RADA in MIT.	contained	MIT.	1.215
+2	NĀRADA in MIT. ŚKDR	NA10RADA in MIT. C2KDR	contained	MIT.	1.215
+2	NĀRADA in MIT. II,62,b,12	NA10RADA in MIT. II,62,b,12	contained	MIT.	1.215
+1	NĀRADA in VĪRAM.	NA10RADA in VI10RAM.	contained	VĪRAM.	1.321
+2	NĀRADA in VIVĀDAC.	NA10RADA in VIVA10DAK4.	contained	VIVĀDAC.	1.322
+1	NĀRADA in VYAVAHĀRAT.	NA10RADA in VJAVAHA10RAT.	contained	VYAVAHĀRAT.	1.323
+3	NĀRAS. P.	NA10RAS. P.	levenshtein-3	MĀRK. P.	2.028
+3	NĀRAS. P.	NA10RAS. P.	levenshtein-3	VĀCASP.	1.303
+1	NAIG.	NAIG.	levenshtein-1	NAIGH.	1.220
+1	NAIG.	NAIG.	levenshtein-1	NAIṢ.	1.221
+1	NAIHG.	NAIHG.	levenshtein-2	NAIGH.	1.220
+1	NAIHG.	NAIHG.	levenshtein-2	NAIṢ.	1.221
+1	NAL	NAL	levenshtein-2	HALL	4.005
+1	NAL	NAL	levenshtein-2	LA.	1.179
+2	NALA	NALA	levenshtein-2	HALL	4.005
+2	NALA	NALA	levenshtein-2	NĪL.	1.226
+84	NALOD.	NALOD.	levenshtein-3	GILD.	2.013
+84	NALOD.	NALOD.	levenshtein-3	HALĀY.	1.118
+1	NALOR.	NALOR.	levenshtein-2	NAVAR.	1.224
+1	NALOR.	NALOR.	levenshtein-3	AMAR.	1.011
+1	NĪKAK	NI10KAK	levenshtein-2	NĪLAK.	4.008
+1	NĪKAK	NI10KAK	levenshtein-3	NĪL.	1.226
+1	NĪLAK)	NI10LAK)	levenshtein-1	NĪLAK.	4.008
+1	NĪLAK):	NI10LAK):	levenshtein-2	NĪLAK.	4.008
+12	NĪLAK.)	NI10LAK.)	contained	NĪLAK.	4.008
+12	NĪLAK.)	NI10LAK.)	levenshtein-1	NĪLAK.	4.008
+2	NĪLAK.) ed. Bomb	NI10LAK.) ed. Bomb	contained	NĪLAK.	4.008
+2	NĪLAK.) so v. a	NI10LAK.) so v. a	contained	NĪLAK.	4.008
+13	NĪLAK.).	NI10LAK.).	contained	NĪLAK.	4.008
+3	NĪLAK.). R.	NI10LAK.). R.	contained	NĪLAK.	4.008
+9	NĪLAK.):	NI10LAK.):	contained	NĪLAK.	4.008
+71	NĪLAK.:	NI10LAK.:	contained	NĪLAK.	4.008
+71	NĪLAK.:	NI10LAK.:	levenshtein-1	NĪLAK.	4.008
+1	NĪLAK.; vgl	NI10LAK.; vgl	contained	NĪLAK.	4.008
+1	NĪLAK.; vgl. P.	NI10LAK.; vgl. P.	contained	NĪLAK.	4.008
+1	NĪLAK:	NI10LAK:	levenshtein-1	NĪLAK.	4.008
+1	NĪTIS.	NI10TIS.	levenshtein-2	NĪTIPR.	1.228
+1	NĪTIS.	NI10TIS.	levenshtein-3	GOT. S.	1.113
+9	NID.	NID.	levenshtein-1	NIR.	1.227
+9	NID.	NID.	levenshtein-1	VID.	1.319
+9	NIGH.	NIGH.	prefix	NIGH. PR.	3.010
+9	NIGH.	NIGH.	levenshtein-1	NAIGH.	1.220
+9	NIGH.	NIGH.	levenshtein-2	MEGH.	1.212
+1	NIGH. P	NIGH. P	prefix	NIGH. PR.	3.010
+1	NIGH. P	NIGH. P	levenshtein-2	NAIGH.	1.220
+1	NIGH. P	NIGH. P	levenshtein-3	MEGH.	1.212
+1	NIGH. Pr	NIGH. Pr	prefix	NIGH. PR.	3.010
+1	NIGH. Pr	NIGH. Pr	levenshtein-1	NIGH. PR.	3.010
+1	NIGH. Pr	NIGH. Pr	levenshtein-3	NAIGH.	1.220
+2	NILAK	NILAK	levenshtein-2	NĪLAK.	4.008
+2	NILAK	NILAK	levenshtein-3	GILD.	2.013
+1	NIR,	NIR,	levenshtein-1	NIR.	1.227
+1	NIR,	NIR,	levenshtein-2	KIR.	1.171
+1	NYĀYA	NJA10JA	levenshtein-3	DĀY.	1.089
+1	NYĀYA	NJA10JA	levenshtein-3	NĀR.	1.223
+1	NYĀYAD.	NJA10JAD.	levenshtein-2	NYĀYA-S.	1.229
+1	NYĀYAD.	NJA10JAD.	levenshtein-3	RĀYAM.	1.253
+1	NYĀYAMĀLAV. bei MUIR, Sanskrit Texts II,	NJA10JAMA10LAV. bei MUIR, Sanskrit Texts II,	contained	MĀLAV.	1.202
+1	NYĀYAS,	NJA10JAS,	levenshtein-2	NYĀYA-S.	1.229
+37	NYĀYAS.	NJA10JAS.	levenshtein-1	NYĀYA-S.	1.229
+37	NYĀYAS.	NJA10JAS.	levenshtein-3	KĀLAS.	1.148
+2	NYĀSA in SIDDH. K. zu P.	NJA10SA in SIDDH. K. zu P.	contained	SIDDH. K.	1.279
+1	NO	NO	levenshtein-1	N.	1.219
+1	NO	NO	levenshtein-2	H.	1.116
+82	NṚS. TĀP. UP. in Ind. St.	NR2S. TA10P. UP. in Ind. St.	contained	Ind. St.	1.135
+1	NṚS. TĀP.UP. in Ind. St.	NR2S. TA10P.UP. in Ind. St.	contained	Ind. St.	1.135
+1	NṚSIM̃HATĀPANĪYOPANIṢAD COLEBR. Misc. Ess. I,	NR2SIM5HATA10PANI10JOPANISHAD COLEBR. Misc. Ess. I,	contained	COLEBR. Misc. Ess.	1.081
+1	NW	NW	levenshtein-1	N.	1.219
+1	NW	NW	levenshtein-2	H.	1.116
+1	Nach	Nach	levenshtein-3	AK.	1.010
+1	Nach	Nach	levenshtein-3	AV.	1.026
+1	Nach H. an.	Nach H. an.	contained	H. an.	1.119
+1	Nach HARIV.	Nach HARIV.	contained	HARIV.	1.122
+2	Nach P.	Nach P.	levenshtein-3	KAṬHOP.	1.157
+2	Nach P.	Nach P.	levenshtein-3	MAHOP.	1.198
+1	Nach TRIK.	Nach TRIK.	contained	TRIK.	1.293
+1	Nn. prr. Ind. St.	Nn. prr. Ind. St.	contained	Ind. St.	1.135
+370	No.	No.	levenshtein-1	N.	1.219
+370	No.	No.	levenshtein-2	AK.	1.010
+1	OD.	OD.	levenshtein-2	AK.	1.010
+1	OD.	OD.	levenshtein-2	AV.	1.026
+1	OR. S.	OR. S.	levenshtein-2	GOT. S.	1.113
+1	OR. S.	OR. S.	levenshtein-3	ARJ.	1.023
+1	Or. S	Or. S	levenshtein-3	AK.	1.010
+1	Or. S	Or. S	levenshtein-3	ARJ.	1.023
+2	Or. S.	Or. S.	levenshtein-2	GOT. S.	1.113
+2	Or. S.	Or. S.	levenshtein-3	ARJ.	1.023
+1	P,	P,	levenshtein-1	P.	1.230
+1	P,	P,	levenshtein-2	H.	1.116
+4	P., Sch. AK.	P., Sch. AK.	contained	Sch.	1.275
+1	P., Sch. Nach ŚKDR	P., Sch. Nach C2KDR	contained	Sch.	1.275
+3	P., Sch. VOP	P., Sch. VOP	contained	Sch.	1.275
+1	P., Sch. Vgl. u	P., Sch. Vgl. u	contained	Sch.	1.275
+1	P., Sch.) ṚV.	P., Sch.) R2V.	contained	Sch.	1.275
+1	P., Schol. VOP.	P., Schol. VOP.	contained	VOP.	1.326
+1	P.; vgl. MĀRK. P.	P.; vgl. MA10RK. P.	contained	MĀRK. P.	2.028
+1	PĀB. GṚHY.	PA10B. GR2HJ.	levenshtein-1	PĀR. GṚHY.	1.235
+1	PĀB. GṚHY.	PA10B. GR2HJ.	levenshtein-3	ĀŚV. GṚHY.	1.002
+1	PĀDMA-P.	PA10DMA-P.	levenshtein-3	KŪRMA-P.	1.177
+1	PĀDMA-P.	PA10DMA-P.	levenshtein-3	VEDA-P.	1.313
+1	PĀÑCAT.	PA10N4K4AT.	levenshtein-1	PAÑCAT.	1.232
+1	PĀR. GR.	PA10R. GR.	levenshtein-3	VĀR. P.	2.048
+1	PĀR. GR.	PA10R. GR.	levenshtein-3	ŚĀRŃG.	1.071
+1	PĀR. GṚH.	PA10R. GR2H.	levenshtein-1	PĀR. GṚHY.	1.235
+1	PĀR. GṚHY. bei MÜLLER, SL.	PA10R. GR2HJ. bei MÜLLER, SL.	contained	PĀR. GṚHY.	1.235
+1	PĀR. GṚHY. in ZdmG	PA10R. GR2HJ. in ZdmG	contained	PĀR. GṚHY.	1.235
+5	PĀR. GRHY.	PA10R. GRHJ.	levenshtein-1	PĀR. GṚHY.	1.235
+1	PĀR. bei KULL. zu M.	PA10R. bei KULL. zu M.	contained	KULL.	1.174
+1	PĀRŚVANĀTHAK. bei AUFRECHT, HALĀY. Ind. VEṆĪSAM̃H	PA10RC2VANA10THAK. bei AUFRECHT, HALA10J. Ind. VEN2I10SAM5H	contained	HALĀY.	1.118
+2	PĀRŚVANĀTHAK. bei AUFRECHT, HALĀY. Ind. u	PA10RC2VANA10THAK. bei AUFRECHT, HALA10J. Ind. u	contained	HALĀY.	1.118
+10	PADMA-P.	PADMA-P.	levenshtein-3	BRAHMA-P.	1.047
+10	PADMA-P.	PADMA-P.	levenshtein-3	KŪRMA-P.	1.177
+1	PADMA-P. Verz. d. B. H. No.	PADMA-P. Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	PADMA-P. in MALAMĀSAT. ŚKDR	PADMA-P. in MALAMA10SAT. C2KDR	contained	MALAMĀSAT.	1.200
+2	PADMA-P. in Verz. d. B. H. No.	PADMA-P. in Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	PADMAN	PADMAN	levenshtein-3	Padap.	1.231
+1	PAIṬHĪNASI. bei KULL. zu M.	PAIT2HI10NASI. bei KULL. zu M.	contained	KULL.	1.174
+1	PAÑ CAT.	PAN4 K4AT.	levenshtein-1	PAÑCAT.	1.232
+1	PAÑCÁT.	PAN4K4A4T.	levenshtein-1	PAÑCAT.	1.232
+15	PAÑCAR	PAN4K4AR	levenshtein-2	PAÑCAT.	1.232
+1093	PAÑCAR.	PAN4K4AR.	levenshtein-1	PAÑCAT.	1.232
+1	PAÑCAT.:	PAN4K4AT.:	contained	PAÑCAT.	1.232
+1	PAÑCAT.:	PAN4K4AT.:	levenshtein-1	PAÑCAT.	1.232
+2	PAÑCATANTRA PAÑCAT.	PAN4K4ATANTRA PAN4K4AT.	contained	PAÑCAT.	1.232
+1	PAÑCAV.	PAN4K4AV.	prefix	PAÑCAV. BR.	1.233
+1	PAÑCAV.	PAN4K4AV.	levenshtein-1	PAÑCAT.	1.232
+1	PAÑCAV. I,	PAN4K4AV. I,	levenshtein-3	PAÑCAV. BR.	1.233
+1	PAÑCKAR.	PAN4K4KAR.	levenshtein-2	PAÑCAT.	1.232
+1	PAÑKAR.	PAN4KAR.	levenshtein-2	PAÑCAT.	1.232
+1	PAÑKAT.	PAN4KAT.	levenshtein-1	PAÑCAT.	1.232
+1	PAÑKAT.	PAN4KAT.	levenshtein-3	ĀHNIKAT.	1.007
+1	PAÑKAV. BR.	PAN4KAV. BR.	levenshtein-1	PAÑCAV. BR.	1.233
+1	PAÑṚAT.	PAN4R2AT.	levenshtein-1	PAÑCAT.	1.232
+1	PANDIT.	PANDIT.	levenshtein-3	LALIT.	1.181
+1	PANDIT.	PANDIT.	levenshtein-3	PAÑCAT.	1.232
+2	PANCAR.	PANK4AR.	levenshtein-2	PAÑCAT.	1.232
+2	PANCAR.	PANK4AR.	levenshtein-3	ANUKR.	1.020
+4	PANCAT.	PANK4AT.	levenshtein-1	PAÑCAT.	1.232
+4	PANCAT.	PANK4AT.	levenshtein-3	Padap.	1.231
+2	PAR. GṚHY.	PAR. GR2HJ.	levenshtein-1	PĀR. GṚHY.	1.235
+2	PAR. GṚHY.	PAR. GR2HJ.	levenshtein-3	ĀŚV. GṚHY.	1.002
+1	PARĀŚARA	PARA10C2ARA	prefix	PARĀŚARAPADDH.	2.033
+1	PARĀŚARA bei KULL. zu M.	PARA10C2ARA bei KULL. zu M.	contained	KULL.	1.174
+1	PARĀŚARA bei STENZLER, YĀJÑ. S. VII	PARA10C2ARA bei STENZLER, JA10G4N4. S. VII	contained	YĀJÑ.	1.138
+1	PARĀŚARA's DHARMAŚ.	PARA10C2ARA's DHARMAC2.	contained	MAŚ.	1.191
+1	PARIŚ. in Verz. d. B. H.	PARIC2. in Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+1	PARIŚ. zu ĀŚV. ŚR. - ṚV.	PARIC2. zu A10C2V. C2R. - R2V.	contained	ĀŚV. ŚR.	1.001
+1	PARIŚIṢṬA Verz. d. B. H. No.	PARIC2ISHT2A Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	PARIŚIṢṬA zu ĀŚV. ŚR.	PARIC2ISHT2A zu A10C2V. C2R.	contained	ĀŚV. ŚR.	1.001
+1	PARIŚIṢṬA zum AV. Verz. d. B. H.	PARIC2ISHT2A zum AV. Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+2	PAT.; s. u	PAT.; s. u	contained	PAT.	1.236
+2	PAT.a. a. O	PAT.a. a. O	contained	PAT.	1.236
+1	PATAÑJALI'S MAHĀBHĀṢYA Z. f. d. K. d. M.	PATAN4G4ALI'S MAHA10BHA10SHJA Z. f. d. K. d. M.	contained	Z. f. d. K. d. M.	1.335
+1	PHEṬK.	PHET2K.	levenshtein-3	BHAṬṬ.	1.041
+1	PHEṬK.	PHET2K.	levenshtein-3	GHAṬ.	1.108
+1	PIŃGALA in Ind. St.	PIN5GALA in Ind. St.	contained	Ind. St.	1.135
+2	PITĀMAHA in MIT.	PITA10MAHA in MIT.	contained	MIT.	1.215
+1	POLEY hat; ŚAM̃K.:	POLEY hat; C2AM5K.:	contained	ŚAM̃K.	1.065
+2	PRĀYAŚCITTAT	PRA10JAC2K4ITTAT	levenshtein-2	PRĀYAŚCITTAV.	1.241
+12	PRĀYAŚCITTEND	PRA10JAC2K4ITTEND	levenshtein-3	PRĀYAŚCITTAV.	1.241
+27	PRĀYAŚCITTEND.	PRA10JAC2K4ITTEND.	levenshtein-3	PRĀYAŚCITTAV.	1.241
+1	PRĀYAŚKITTAT.	PRA10JAC2KITTAT.	levenshtein-2	PRĀYAŚCITTAV.	1.241
+1	PRĀTAPAR.	PRA10TAPAR.	levenshtein-2	PRATĀPAR.	4.011
+1	PRABODHACANDRODAYA PRAB.	PRABODHAK4ANDRODAJA PRAB.	contained	PRAB.	1.239
+1	PRAD.	PRAD.	levenshtein-1	PRAB.	1.239
+1	PRAD.	PRAD.	levenshtein-2	PAT.	1.236
+6	PRAYOGAR.	PRAJOGAR.	levenshtein-3	PRATĀPAR.	4.011
+1	PRAYOGASĀRA im SAM̃SKĀRAT. ŚKDR	PRAJOGASA10RA im SAM5SKA10RAT. C2KDR	contained	SAM̃SKĀRAT.	2.038
+1	PRACETAS bei COLEBR. Misc. Ess. I,	PRAK4ETAS bei COLEBR. Misc. Ess. I,	contained	COLEBR. Misc. Ess.	1.081
+1	PRACETAS in MIT. ŚKDR	PRAK4ETAS in MIT. C2KDR	contained	MIT.	1.215
+1	PRATĀ PAR.	PRATA10 PAR.	levenshtein-1	PRATĀPAR.	4.011
+1	PRATĀPAB.	PRATA10PAB.	levenshtein-1	PRATĀPAR.	4.011
+1	PRATAPAR.	PRATAPAR.	levenshtein-1	PRATĀPAR.	4.011
+1	PRAUḌHAMANORAMĀ Ind. St.	PRAUD2HAMANORAMA10 Ind. St.	contained	Ind. St.	1.135
+1	PTOL. LIA. I,	PTOL. LIA. I,	contained	LIA.	1.186
+1	PTOLEM.; s. LIA. II,	PTOLEM.; s. LIA. II,	contained	LIA.	1.186
+1	PŪNĀ	PU10NA10	levenshtein-3	PAT.	1.236
+1	PŪNĀ	PU10NA10	levenshtein-3	PK.	4.010
+7	PULASTYA bei KULL. zu M.	PULASTJA bei KULL. zu M.	contained	KULL.	1.174
+16	PURĀṆA	PURA10N2A	levenshtein-3	PARĀŚ.	1.234
+16	PURĀṆA	PURA10N2A	levenshtein-3	PRĀT.	1.242
+1	PURĀṆA nach ŚKDR.):	PURA10N2A nach C2KDR.):	contained	ŚKDR.	1.078
+1	PURR.:	PURR.:	levenshtein-3	GORR.	1.112
+1	PURR.:	PURR.:	levenshtein-3	PURUṢ.	1.245
+1	PURUṢASŪKTA in Ind. St.	PURUSHASU10KTA in Ind. St.	contained	Ind. St.	1.135
+1	PURUṢOTTOMA bei DU GĀD. zu VOP. kennt nach ŚKDR	PURUSHOTTOMA bei DU GA10D. zu VOP. kennt nach C2KDR	contained	VOP.	1.326
+2	Pat. a. a. O	Pat. a. a. O	contained	PAT.	1.236
+3	Pr	Pr	levenshtein-1	P.	1.230
+3	Pr	Pr	levenshtein-2	H.	1.116
+2	Pr.	Pr.	levenshtein-1	P.	1.230
+2	Pr.	Pr.	levenshtein-1	PK.	4.010
+1	R.) MBH.	R.) MBH.	contained	MBH.	1.210
+1	R.; vgl. Spr.	R.; vgl. Spr.	contained	Spr.	4.016
+1	R.; vgl. Spr.	R.; vgl. Spr.	levenshtein-3	Z. f. vgl. Spr.	1.337
+5	R.GORR.	R.GORR.	contained	GORR.	1.112
+3	ṚK	R2K	levenshtein-2	AK.	1.010
+3	ṚK	R2K	levenshtein-2	H.	1.116
+1	ṚC	R2K4	levenshtein-2	H.	1.116
+1	ṚC	R2K4	levenshtein-2	M.	1.190
+1	ṚK:	R2K:	levenshtein-2	AK.	1.010
+1	ṚK:	R2K:	levenshtein-2	PK.	4.010
+1	ṚTUS	R2TUS	levenshtein-2	ṚT.	1.262
+1	ṚTUS	R2TUS	levenshtein-3	ST.	1.281
+3	ṚV.)	R2V.)	levenshtein-1	ṚV.	1.263
+3	ṚV.)	R2V.)	levenshtein-2	AV.	1.026
+1	ṚV.).	R2V.).	levenshtein-2	v. l.	1.325
+1	ṚV.).	R2V.).	levenshtein-3	H. Ś.	1.123
+1	ṚV.). ŚĀŃKH. ŚR.	R2V.). C2A10N5KH. C2R.	contained	ŚĀŃKH. ŚR.	1.068
+1	ṚV.). ŚAT. BR.	R2V.). C2AT. BR.	contained	ŚAT. BR.	1.074
+1	ṚV.-	R2V.-	levenshtein-1	ṚV.	1.263
+1	ṚV.-	R2V.-	levenshtein-2	AV.	1.026
+2	ṚV.:	R2V.:	levenshtein-1	ṚV.	1.263
+2	ṚV.:	R2V.:	levenshtein-2	AV.	1.026
+1	ṚV:	R2V:	levenshtein-1	ṚV.	1.263
+1	ṚV:	R2V:	levenshtein-2	AV.	1.026
+1	R4.	R4.	levenshtein-1	R.	1.247
+1	R4.	R4.	levenshtein-2	AK.	1.010
+1	RĀJA-TARAŃGIṆĪ LIA. I,	RA10G4A-TARAN5GIN2I10 LIA. I,	contained	LIA.	1.186
+1	RĀJA.	RA10G4A.	levenshtein-1	RĀJAN.	1.248
+1	RĀJA.	RA10G4A.	levenshtein-1	RĀJAV.	1.250
+3	RĀJĀ-TAR.	RA10G4A10-TAR.	levenshtein-1	RĀJA-TAR.	1.249
+1	RĀJA2,	RA10G4A2,	levenshtein-2	RĀJAN.	1.248
+1	RĀJA2,	RA10G4A2,	levenshtein-2	RĀJAV.	1.250
+1	RĀJAŚEKHARA bei AUFRECHT. HALĀY. Ind.	RA10G4AC2EKHARA bei AUFRECHT. HALA10J. Ind.	contained	HALĀY.	1.118
+1	RĀJAMĀRTAṆDA im UDVĀHAT. ŚKDR	RA10G4AMA10RTAN2DA im UDVA10HAT. C2KDR	contained	UDVĀHAT.	2.046
+1	RĀJAN-TAR.	RA10G4AN-TAR.	levenshtein-1	RĀJA-TAR.	1.249
+6	RĀJAN.im ŚKDR	RA10G4AN.im C2KDR	contained	RĀJAN.	1.248
+1	RĀJAṆ.	RA10G4AN2.	levenshtein-1	RĀJAN.	1.248
+1	RĀJAṆ.	RA10G4AN2.	levenshtein-1	RĀJAV.	1.250
+7	RĀGA-TAR.	RA10GA-TAR.	levenshtein-1	RĀJA-TAR.	1.249
+1	RĀGAN	RA10GAN	levenshtein-2	RĀJAN.	1.248
+1	RĀGAN	RA10GAN	levenshtein-3	RAGH.	1.251
+1	RĀGAN.	RA10GAN.	levenshtein-1	RĀJAN.	1.248
+1	RĀGAN.	RA10GAN.	levenshtein-2	RĀJAV.	1.250
+7	RĀGHAVAP.	RA10GHAVAP.	levenshtein-3	MĀDHAVAK.	1.192
+2	RĀYAM.:	RA10JAM.:	contained	RĀYAM.	1.253
+2	RĀYAM.:	RA10JAM.:	levenshtein-1	RĀYAM.	1.253
+2	RĀYAM.:	RA10JAM.:	levenshtein-3	RASAM.	1.256
+1	RĀMĀŚR. zu AK. bei WILS. H.	RA10MA10C2R. zu AK. bei WILS. H.	contained	WILS.	1.331
+2	RĀMĀŚRAYA zu AK. nach ŚKDR. H.	RA10MA10C2RAJA zu AK. nach C2KDR. H.	contained	ŚKDR.	1.078
+1	RĀMĀYAṆA Verz. d. B. H. No.	RA10MA10JAN2A Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	RĀMATARKAVĀGĪŚA zu VOP. ŚKDR	RA10MATARKAVA10GI10C2A zu VOP. C2KDR	contained	VOP.	1.326
+2	RABHASA bei BHAR. zu AK. nach ŚKDR	RABHASA bei BHAR. zu AK. nach C2KDR	contained	BHAR.	1.038
+1	RABHASA und AJAYA bei BHAR. zu AK. nach ŚKDR	RABHASA und AG4AJA bei BHAR. zu AK. nach C2KDR	contained	BHAR.	1.038
+2	RAJA-TAR.	RAG4A-TAR.	levenshtein-1	RĀJA-TAR.	1.249
+1	RAGG.	RAGG.	levenshtein-1	RAGH.	1.251
+1	RAGG.	RAGG.	levenshtein-3	ARJ.	1.023
+1	RAGHUV.	RAGHUV.	levenshtein-1	RAGHUN.	2.036
+1	RAGHUV.	RAGHUV.	levenshtein-2	LAGHUJ.	1.180
+1	RAHH.	RAHH.	levenshtein-1	RAGH.	1.251
+1	RAHH.	RAHH.	levenshtein-2	Anh.	1.018
+1	RASABHA, n. H. an. MED	RASABHA, n. H. an. MED	contained	H. an.	1.119
+1	RASARATNĀKARA Verz. d. B. H. No.	RASARATNA10KARA Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+3	RASATAR.	RASATAR.	levenshtein-3	RĀJA-TAR.	1.249
+1	RATMAM.	RATMAM.	levenshtein-1	RATNAM.	1.259
+1	RATMAM.	RATMAM.	levenshtein-2	RASAM.	1.256
+1	RATNĀK. in NIGH. PR. Nach ROXB.	RATNA10K. in NIGH. PR. Nach ROXB.	contained	NIGH. PR.	3.010
+1	RATNAKOṢA bei BHAR. zu AK.	RATNAKOSHA bei BHAR. zu AK.	contained	BHAR.	1.038
+1	RATNAPRAKĀŚA bei MALLIN. zu ŚIC.	RATNAPRAKA10C2A bei MALLIN. zu C2IC.	contained	MALLIN.	1.203
+1	RAXITA	RAXITA	levenshtein-3	LALIT.	1.181
+1	RAXITA	RAXITA	levenshtein-3	RATIM.	1.257
+1	REGNIER). ŚĀŃKH. ŚR.	REGNIER). C2A10N5KH. C2R.	contained	ŚĀŃKH. ŚR.	1.068
+1	RM. bei AUFRECHT, HALĀY. Ind	RM. bei AUFRECHT, HALA10J. Ind	contained	HALĀY.	1.118
+1	ROEDIGER und POTT in Z. f. d. K. d. M. VII,	ROEDIGER und POTT in Z. f. d. K. d. M. VII,	contained	Z. f. d. K. d. M.	1.335
+1	ROER	ROER	levenshtein-3	GORR.	1.112
+1	ROER	ROER	levenshtein-3	KOS.	1.172
+1	ROSEN	ROSEN	levenshtein-3	KOS.	1.172
+1	ROSEN	ROSEN	levenshtein-3	WISE	1.333
+6	ROTH	ROTH	levenshtein-3	CĀT.	1.154
+6	ROTH	ROTH	levenshtein-3	GOBH.	2.015
+1	ROTH in Ind. St.	ROTH in Ind. St.	contained	Ind. St.	1.135
+1	ROTH in Ind. St. I,	ROTH in Ind. St. I,	contained	Ind. St.	1.135
+1	ROTH in Journ. As.	ROTH in Journ. As.	contained	Journ. as.	1.143
+1	ROTH in der Einl. zu NIR. XII	ROTH in der Einl. zu NIR. XII	contained	NIR.	1.227
+1	ROTH, Einl. zu NIR. LVII. fgg	ROTH, Einl. zu NIR. LVII. fgg	contained	NIR.	1.227
+1	ROTH, Erl. zum NIR.	ROTH, Erl. zum NIR.	contained	NIR.	1.227
+1	ROTH, Erll. zu NIR.	ROTH, Erll. zu NIR.	contained	NIR.	1.227
+1	ROTH, YĀSKA'S NIR. L	ROTH, JA10SKA'S NIR. L	contained	NIR.	1.227
+1	ROTH, NIR. Einl. XII	ROTH, NIR. Einl. XII	contained	NIR.	1.227
+1	ROTH, NIR. XLVI, N.	ROTH, NIR. XLVI, N.	contained	NIR.	1.227
+1	ROTH, NIR. XLVII. WEBER, Lit.	ROTH, NIR. XLVII. WEBER, Lit.	contained	NIR.	1.227
+1	ROTH, NIR. XXIII	ROTH, NIR. XXIII	contained	NIR.	1.227
+1	ROTH, NIR. p. LXVII	ROTH, NIR. p. LXVII	contained	NIR.	1.227
+1	ROTH. Erll. zu NIR.	ROTH. Erll. zu NIR.	contained	NIR.	1.227
+3	ROXB.	ROXB.	prefix	ROXB. Fl. ind.	1.261
+3	ROXB.	ROXB.	levenshtein-3	GOBH.	2.015
+3	ROXB.	ROXB.	levenshtein-3	GORR.	1.112
+1	RUDRAYĀMALAT. COLEBR. Misc. Ess. II,	RUDRAJA10MALAT. COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+6	RV.	RV.	levenshtein-1	AV.	1.026
+6	RV.	RV.	levenshtein-1	R.	1.247
+1	RV. PRĀT.	RV. PRA10T.	contained	PRĀT.	1.242
+1	RV. PRĀT.	RV. PRA10T.	levenshtein-1	AV. PRĀT.	1.031
+1	RV. PRĀT.	RV. PRA10T.	levenshtein-1	ṚV. PRĀT.	1.264
+1	Ross TBR.	Ross TBR.	contained	TBR.	2.043
+1	Ross TBR. Comm.	Ross TBR. Comm.	contained	TBR.	2.043
+8	S	S	levenshtein-2	H.	1.116
+8	S	S	levenshtein-2	M.	1.190
+1	S st.	S st.	levenshtein-2	WEST.	1.330
+1	S st.	S st.	levenshtein-3	CĀT.	1.154
+171	S.	S.	levenshtein-1	H.	1.116
+171	S.	S.	levenshtein-1	M.	1.190
+1	S. ĀŚV. ŚR.	S. A10C2V. C2R.	contained	ĀŚV. ŚR.	1.001
+1	S. AV.	S. AV.	levenshtein-2	H. an.	1.119
+1	S. AV.	S. AV.	levenshtein-2	SĀV.	1.274
+1	S. MBH.	S. MBH.	contained	MBH.	1.210
+1	S. MBH.	S. MBH.	levenshtein-2	SUBH.	2.040
+1	S. MBH.	S. MBH.	levenshtein-3	GOBH.	2.015
+2	S. P.	S. P.	levenshtein-2	H. Ś.	1.123
+2	S. P.	S. P.	levenshtein-2	KAP.	2.020
+1	S. RAGH.	S. RAGH.	contained	RAGH.	1.251
+1	S. RAGH.	S. RAGH.	levenshtein-3	SĀRAS.	1.271
+1	S. u.	S. u.	levenshtein-2	H. Ś.	1.123
+1	S. u.	S. u.	levenshtein-2	SAUN.	1.273
+1	S.-P.	S.-P.	levenshtein-3	H. an.	1.119
+1	S.-P.	S.-P.	levenshtein-3	H. Ś.	1.123
+4	SĀDHANAM.	SA10DHANAM.	levenshtein-3	MĀDHAVAK.	1.192
+1	SĀH	SA10H	levenshtein-2	ST.	1.281
+1	SĀH	SA10H	levenshtein-2	SV.	1.286
+5	SĀH.	SA10H.	prefix	SĀH. D.	1.267
+5	SĀH.	SA10H.	levenshtein-1	Sch.	1.275
+5	SĀH.	SA10H.	levenshtein-1	SĀV.	1.274
+1	SĀH. D. (im Ind	SA10H. D. (im Ind	contained	SĀH. D.	1.267
+1	SĀH. D. im Index S.	SA10H. D. im Index S.	contained	SĀH. D.	1.267
+1	SĀH. D. im. ŚKDR	SA10H. D. im. C2KDR	contained	SĀH. D.	1.267
+1	SĀH. D.) SĀH. D.	SA10H. D.) SA10H. D.	contained	SĀH. D.	1.267
+1	SĀHASĀŃKA bei BHAR. zu AK.	SA10HASA10N5KA bei BHAR. zu AK.	contained	BHAR.	1.038
+1	SĀHASĀŃKAbei BHAR. zu AK.	SA10HASA10N5KAbei BHAR. zu AK.	contained	BHAR.	1.038
+11	SĀY.)	SA10J.)	contained	SĀY.	1.268
+11	SĀY.)	SA10J.)	levenshtein-1	SĀY.	1.268
+11	SĀY.)	SA10J.)	levenshtein-2	DĀY.	1.089
+1	SĀY.) M.	SA10J.) M.	contained	SĀY.	1.268
+22	SĀY.) ṚV.	SA10J.) R2V.	contained	SĀY.	1.268
+1	SĀY.).	SA10J.).	contained	SĀY.	1.268
+1	SĀY.).	SA10J.).	levenshtein-2	SĀH. D.	1.267
+1	SĀY.).	SA10J.).	levenshtein-3	MĀYĀT.	2.027
+1	SĀY.). - VS.	SA10J.). - VS.	contained	SĀY.	1.268
+1	SĀY.). ṚV.	SA10J.). R2V.	contained	SĀY.	1.268
+33	SĀY.):	SA10J.):	contained	SĀY.	1.268
+33	SĀY.):	SA10J.):	levenshtein-3	SĀH. D.	1.267
+1	SĀY., nach DURGA	SA10J., nach DURGA	contained	SĀY.	1.268
+27	SĀY.:	SA10J.:	contained	SĀY.	1.268
+27	SĀY.:	SA10J.:	levenshtein-1	SĀY.	1.268
+27	SĀY.:	SA10J.:	levenshtein-2	DĀY.	1.089
+1	SĀY.; vgl. auch zu TS.	SA10J.; vgl. auch zu TS.	contained	SĀY.	1.268
+1	SĀY.zu ṚV.	SA10J.zu R2V.	contained	SĀY.	1.268
+4	SĀYAṆA	SA10JAN2A	levenshtein-3	RĀYAM.	1.253
+4	SĀYAṆA	SA10JAN2A	levenshtein-3	SĀRAS.	1.271
+1	SĀM̃KHYA - Lehre gilt, TRIK.	SA10M5KHJA - Lehre gilt, TRIK.	contained	TRIK.	1.293
+1	SĀM̃KHYAKĀRIKĀ SĀM̃KHYAK.	SA10M5KHJAKA10RIKA10 SA10M5KHJAK.	contained	SĀM̃KHYAK.	1.270
+2	SĀM̃KHYAPR.	SA10M5KHJAPR.	levenshtein-2	SĀM̃KHYAK.	1.270
+1	SĀM̃KHYASĀRA bei NĪLAK.	SA10M5KHJASA10RA bei NI10LAK.	contained	NĪLAK.	4.008
+1	SĀM̃KYAK.	SA10M5KJAK.	levenshtein-1	SĀM̃KHYAK.	1.270
+2	SĀM̃SK. K.	SA10M5SK. K.	levenshtein-1	SAM̃SK. K.	4.014
+1	SĀMAVEDA Ind. St.	SA10MAVEDA Ind. St.	contained	Ind. St.	1.135
+1	SĀMKHYAK.	SA10MKHJAK.	levenshtein-1	SĀM̃KHYAK.	1.270
+1	SĀMKHYAK. ed. WILS. S.	SA10MKHJAK. ed. WILS. S.	contained	WILS.	1.331
+2	SĀMSK. K.	SA10MSK. K.	levenshtein-2	SAM̃SK. K.	4.014
+1	SĀÑJA bei BHAR. zu AK. ŚKDR	SA10N4G4A bei BHAR. zu AK. C2KDR	contained	BHAR.	1.038
+2	SĀRAS.:	SA10RAS.:	contained	SĀRAS.	1.271
+2	SĀRAS.:	SA10RAS.:	levenshtein-1	SĀRAS.	1.271
+2	SĀRAS.:	SA10RAS.:	levenshtein-3	KĀLAS.	1.148
+1	SAM4GĪTADĀM	SAM4GI10TADA10M	levenshtein-3	SAM̃GĪTAD.	1.269
+1	SAM̃GĪTAD.:	SAM5GI10TAD.:	contained	SAM̃GĪTAD.	1.269
+1	SAM̃GĪTAD.:	SAM5GI10TAD.:	levenshtein-1	SAM̃GĪTAD.	1.269
+1	SAM̃GĪTADĀM	SAM5GI10TADA10M	levenshtein-2	SAM̃GĪTAD.	1.269
+1	SAM̃K. K.	SAM5K. K.	levenshtein-1	SAM̃SK. K.	4.014
+1	SAM̃KṢIPTASĀRA, COLEBR. Misc. Ess. II,	SAM5KSHIPTASA10RA, COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+1	SAM̃SK.	SAM5SK.	prefix	SAM̃SK. K.	4.014
+1	SAM̃SK.	SAM5SK.	levenshtein-2	ŚAM̃K.	1.065
+1	SAM̃SKH. K.	SAM5SKH. K.	levenshtein-1	SAM̃SK. K.	4.014
+1	SANANDA bei KULL. zu M.	SANANDA bei KULL. zu M.	contained	KULL.	1.174
+1	SARVAS. UP. in Ind. St.	SARVAS. UP. in Ind. St.	contained	Ind. St.	1.135
+1	SARVASVA bei BHAR. zu AK. ŚKDR	SARVASVA bei BHAR. zu AK. C2KDR	contained	BHAR.	1.038
+1	SCHIEFNER im Bull. hist.-phil. IV,	SCHIEFNER im Bull. hist.-phil. IV,	contained	Bull. hist.-phil.	1.055
+1	SCHIEFNER in Mél. asiat. I,	SCHIEFNER in Me4l. asiat. I,	contained	Mél. asiat.	1.213
+1	SCHIEFNER in Mél. asiat. II,	SCHIEFNER in Me4l. asiat. II,	contained	Mél. asiat.	1.213
+1	SCHIEFNER) BURN. Intr.	SCHIEFNER) BURN. Intr.	contained	BURN. Intr.	1.056
+55	SCHL	SCHL	levenshtein-1	Sch.	1.275
+55	SCHL	SCHL	levenshtein-3	Anh.	1.018
+14	SCHL.	SCHL.	levenshtein-1	Sch.	1.275
+14	SCHL.	SCHL.	levenshtein-3	Anh.	1.018
+3	SCHL.) BHAG.	SCHL.) BHAG.	contained	BHAG.	1.035
+4	SCHL.) R. GORR.	SCHL.) R. GORR.	contained	GORR.	1.112
+2	SCHL.).	SCHL.).	levenshtein-3	SĀH. D.	1.267
+2	SCHL.). BRAHMA-P. in LA.	SCHL.). BRAHMA-P. in LA.	contained	BRAHMA-P.	1.047
+2	SCHL.). R. GORR.	SCHL.). R. GORR.	contained	GORR.	1.112
+1	SCHL.). SĀM̃KHYAK.	SCHL.). SA10M5KHJAK.	contained	SĀM̃KHYAK.	1.270
+2	SCHÜTZ zu MEGH.	SCHÜTZ zu MEGH.	contained	MEGH.	1.212
+1	SCHÜTZ) MEGH.	SCHÜTZ) MEGH.	contained	MEGH.	1.212
+1	ṢĀḌV. BR.	SHA10D2V. BR.	levenshtein-1	ṢAḌV. BR.	1.276
+1	ṢĀḌV. BR.	SHA10D2V. BR.	levenshtein-3	ĀŚV. ŚR.	1.001
+1	ṢAḌGURUŚ. in Ind. St.	SHAD2GURUC2. in Ind. St.	contained	Ind. St.	1.135
+1	ṢAḌV. BR. in Ind.	SHAD2V. BR. in Ind.	contained	ṢAḌV. BR.	1.276
+1	ṢAḌV. BṚH.	SHAD2V. BR2H.	levenshtein-2	ṢAḌV. BR.	1.276
+1	ṢAKESP.) BHĀVAPR.	SHAKESP.) BHA10VAPR.	contained	BHĀVAPR.	1.042
+1	SIDDH	SIDDH	levenshtein-3	GILD.	2.013
+1	SIDDH	SIDDH	levenshtein-3	SUND.	1.283
+1	SIDDH.	SIDDH.	prefix	SIDDH. K.	1.279
+1	SIDDH.	SIDDH.	levenshtein-3	BAUDH.	2.002
+1	SIDDH.	SIDDH.	levenshtein-3	GILD.	2.013
+1	SIDDH. K. zu P.	SIDDH. K. zu P.	contained	SIDDH. K.	1.279
+2	SIDDH. P	SIDDH. P	levenshtein-2	SIDDH. K.	1.279
+2	SIDDH. P	SIDDH. P	levenshtein-3	SADDH. L.	1.265
+1	SIDDHĀNTAŚIR,3,64. SĀM̃KHYAK.	SIDDHA10NTAC2IR,3,64. SA10M5KHJAK.	contained	SĀM̃KHYAK.	1.270
+2	SIDDHĀNTAŚIR., GOLĀDHY.	SIDDHA10NTAC2IR., GOLA10DHJ.	contained	SIDDHĀNTAŚIR.	1.277
+1	SKANDA-P.) MACK. Coll. I,	SKANDA-P.) MACK. Coll. I,	contained	SKANDA-P.	1.280
+1	SKANDA-P.).	SKANDA-P.).	contained	SKANDA-P.	1.280
+1	SKANDAP. in Verz. d. B. H.	SKANDAP. in Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+2	SKANDAPURĀṆA Verz. d. B. H. No.	SKANDAPURA10N2A Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+2	SMṚTI	SMR2TI	levenshtein-3	MIT.	1.215
+1	SMṚTI bei ŚAM̃K. zu TAITT. UP.	SMR2TI bei C2AM5K. zu TAITT. UP.	contained	ŚAM̃K.	1.065
+1	SO	SO	levenshtein-2	H.	1.116
+1	SO	SO	levenshtein-2	M.	1.190
+2	SOM	SOM	levenshtein-2	ST.	1.281
+2	SOM	SOM	levenshtein-2	SV.	1.286
+16	SOM. NALA	SOM. NALA	levenshtein-1	SOM. NAL.	3.014
+1	SRŚR.	SRC2R.	levenshtein-1	SUŚR.	1.282
+1	SRŚR.	SRC2R.	levenshtein-2	Spr.	4.016
+1	ST.)	ST.)	levenshtein-1	ST.	1.281
+1	ST.)	ST.)	levenshtein-2	SV.	1.286
+4	ST.) YĀJÑ.	ST.) JA10G4N4.	contained	YĀJÑ.	1.138
+2	ST.) KUMĀRAS.	ST.) KUMA10RAS.	contained	KUMĀRAS.	1.175
+1	ST.) || KUMĀRAS.	ST.) || KUMA10RAS.	contained	KUMĀRAS.	1.175
+1	ST.). KUMĀRAS.	ST.). KUMA10RAS.	contained	KUMĀRAS.	1.175
+1	ST.). SUŚR.	ST.). SUC2R.	contained	SUŚR.	1.282
+1	ST.). Spr.	ST.). Spr.	contained	Spr.	4.016
+2	ST.:	ST.:	levenshtein-1	ST.	1.281
+2	ST.:	ST.:	levenshtein-2	SV.	1.286
+1	STANISLAS YULIEN in HIOUEN-THSANG	STANISLAS JULIEN in HIOUEN-THSANG	contained	HIOUEN-THSANG	1.126
+1	STENZ.	STENZ.	levenshtein-3	SAUN.	1.273
+1	STENZ.	STENZ.	levenshtein-3	SUND.	1.283
+1	STENZ.) ĀŚV. GṚHY.	STENZ.) A10C2V. GR2HJ.	contained	ĀŚV. GṚHY.	1.002
+1	STENZLER a. a. O. YĀJÑ.	STENZLER a. a. O. JA10G4N4.	contained	YĀJÑ.	1.138
+1	STENZLER in ĀŚV. GṚHY. S.	STENZLER in A10C2V. GR2HJ. S.	contained	ĀŚV. GṚHY.	1.002
+1	STENZLER in Ind. St.	STENZLER in Ind. St.	contained	Ind. St.	1.135
+2	STENZLER in Z. f. d. K. d. M.	STENZLER in Z. f. d. K. d. M.	contained	Z. f. d. K. d. M.	1.335
+1	STENZLER in Z. f. d. K. d. M. IV,	STENZLER in Z. f. d. K. d. M. IV,	contained	Z. f. d. K. d. M.	1.335
+1	STENZLER in der Einl. zu YĀJÑ. S. VI	STENZLER in der Einl. zu JA10G4N4. S. VI	contained	YĀJÑ.	1.138
+2	STENZLER zu ĀŚV. GṚHY.	STENZLER zu A10C2V. GR2HJ.	contained	ĀŚV. GṚHY.	1.002
+1	STENZLER zu ĀŚV. GṚHY. S.	STENZLER zu A10C2V. GR2HJ. S.	contained	ĀŚV. GṚHY.	1.002
+1	STENZLER zu KUMĀRAS.	STENZLER zu KUMA10RAS.	contained	KUMĀRAS.	1.175
+1	STENZLER zu MEGH.	STENZLER zu MEGH.	contained	MEGH.	1.212
+1	STENZLER zu RAGH.	STENZLER zu RAGH.	contained	RAGH.	1.251
+1	STENZLER'S) YĀJÑ.	STENZLER'S) JA10G4N4.	contained	YĀJÑ.	1.138
+4	STENZLER) YĀJÑ.	STENZLER) JA10G4N4.	contained	YĀJÑ.	1.138
+1	STENZLER) || RAGH. ed. Calc.	STENZLER) || RAGH. ed. Calc.	contained	RAGH.	1.251
+1	STENZLER). ŚĀŃKH. GṚHY.	STENZLER). C2A10N5KH. GR2HJ.	contained	ŚĀŃKH. GṚHY.	1.067
+1	STENZLER). HARIV.	STENZLER). HARIV.	contained	HARIV.	1.122
+7	STENZLER). MBH.	STENZLER). MBH.	contained	MBH.	1.210
+1	SŪŚR.	SU10C2R.	levenshtein-1	SUŚR.	1.282
+1	SŪŚR.	SU10C2R.	levenshtein-2	Spr.	4.016
+1	SŪRYA Verz. d. B. H. No.	SU10RJA Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	SŪRYA-SIDDHĀNTA LIA. II,	SU10RJA-SIDDHA10NTA LIA. II,	contained	LIA.	1.186
+3	SŪTRA	SU10TRA	levenshtein-3	SUŚR.	1.282
+3	SŪTRA	SU10TRA	levenshtein-3	Spr.	4.016
+7	SUBHĀṢ.	SUBHA10SH.	levenshtein-3	SUKHAB.	2.041
+1	SUŚRUTA SUŚR.	SUC2RUTA SUC2R.	contained	SUŚR.	1.282
+2	SUCR.	SUCR.	levenshtein-1	SUŚR.	1.282
+2	SUCR.	SUCR.	levenshtein-2	PUR.	1.244
+1	SUMANTU bei KULL. zu M.	SUMANTU bei KULL. zu M.	contained	KULL.	1.174
+2	SUNDOP.	SUNDOP.	levenshtein-3	KENOP.	1.168
+1	SUPADMA COLEBR. Misc. Ess. II,	SUPADMA COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+1	SV.)	SV.)	levenshtein-1	SV.	1.286
+1	SV.)	SV.)	levenshtein-2	AV.	1.026
+1	SV.).	SV.).	levenshtein-2	v. l.	1.325
+1	SV.).	SV.).	levenshtein-3	H. Ś.	1.123
+2	SV.:	SV.:	levenshtein-1	SV.	1.286
+2	SV.:	SV.:	levenshtein-2	AV.	1.026
+1	SVĀMIN bei BHAR. zu AK.	SVA10MIN bei BHAR. zu AK.	contained	BHAR.	1.038
+2	SVĀMIN bei BHAR. zu AK. ŚKDR	SVA10MIN bei BHAR. zu AK. C2KDR	contained	BHAR.	1.038
+1	SVĀMIN zu BHĀG. P. ŚKDR	SVA10MIN zu BHA10G. P. C2KDR	contained	BHĀG. P.	1.036
+1	SVĀMIN; vgl. BHĀṢĀP.	SVA10MIN; vgl. BHA10SHA10P.	contained	BHĀṢĀP.	1.040
+1	SW	SW	levenshtein-2	H.	1.116
+1	SW	SW	levenshtein-2	M.	1.190
+2	Sch.)	Sch.)	contained	Sch.	1.275
+2	Sch.)	Sch.)	levenshtein-1	Sch.	1.275
+2	Sch.)	Sch.)	levenshtein-3	Anh.	1.018
+3	Sch.) P.	Sch.) P.	contained	Sch.	1.275
+1	Sch.), nach	Sch.), nach	contained	Sch.	1.275
+1	Sch.).	Sch.).	contained	Sch.	1.275
+1	Sch.).	Sch.).	levenshtein-2	SĀH. D.	1.267
+1	Sch.). AK.	Sch.). AK.	contained	Sch.	1.275
+2	Sch.). an.	Sch.). an.	contained	Sch.	1.275
+7	Sch.:	Sch.:	contained	Sch.	1.275
+7	Sch.:	Sch.:	levenshtein-1	Sch.	1.275
+7	Sch.:	Sch.:	levenshtein-3	Anh.	1.018
+275	Schol	Schol	levenshtein-2	Sch.	1.275
+1	Schol zu ŚĀK.	Schol zu C2A10K.	contained	ŚĀK.	1.063
+23	Schol.	Schol.	levenshtein-3	MAHOP.	1.198
+23	Schol.	Schol.	levenshtein-3	SĀH. D.	1.267
+1	Schol. ĀŚV. GṚHY.	Schol. A10C2V. GR2HJ.	contained	ĀŚV. GṚHY.	1.002
+1	Schol. COLEBR. Misc. Ess. II,	Schol. COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+1	Schol. E. zu GĪT.	Schol. E. zu GI10T.	contained	GĪT.	1.110
+1	Schol. II zu PRAB.	Schol. II zu PRAB.	contained	PRAB.	1.239
+2	Schol. MBH.	Schol. MBH.	contained	MBH.	1.210
+1	Schol. PAÑCAT.	Schol. PAN4K4AT.	contained	PAÑCAT.	1.232
+1	Schol. PAÑCAV. BR.	Schol. PAN4K4AV. BR.	contained	PAÑCAV. BR.	1.233
+1	Schol. PRAB.	Schol. PRAB.	contained	PRAB.	1.239
+1	Schol. RĀJA-TAR.	Schol. RA10G4A-TAR.	contained	RĀJA-TAR.	1.249
+1	Schol. SĀH. D.	Schol. SA10H. D.	contained	SĀH. D.	1.267
+1	Schol. TRIK.	Schol. TRIK.	contained	TRIK.	1.293
+11	Schol. VOP.	Schol. VOP.	contained	VOP.	1.326
+1	Schol. Vgl. LASSEN in Z. f. d. K. d. M.	Schol. Vgl. LASSEN in Z. f. d. K. d. M.	contained	Z. f. d. K. d. M.	1.335
+1	Schol. auch MBH.	Schol. auch MBH.	contained	MBH.	1.210
+1	Schol. bei GOLD. MĀN.	Schol. bei GOLD. MA10N.	contained	GOLD. MĀN.	3.003
+17	Schol. bei WILSON, SĀM̃KHYAK. S.	Schol. bei WILSON, SA10M5KHJAK. S.	contained	SĀM̃KHYAK.	1.270
+1	Schol. bei WILSON, SĀM̃KHYAK. p.	Schol. bei WILSON, SA10M5KHJAK. p.	contained	SĀM̃KHYAK.	1.270
+1	Schol. bei WILSON. SĀM̃KHYAK. S.	Schol. bei WILSON. SA10M5KHJAK. S.	contained	SĀM̃KHYAK.	1.270
+1	Schol. in Ind. St.	Schol. in Ind. St.	contained	Ind. St.	1.135
+1	Schol. in der Calc. Ausg.) RAGH.	Schol. in der Calc. Ausg.) RAGH.	contained	RAGH.	1.251
+1	Schol. in der Einl. zu CAURAP. Verz. d. Oxf. H.	Schol. in der Einl. zu K4AURAP. Verz. d. Oxf. H.	contained	CAURAP.	1.162
+1	Schol. in der ed. Calc. des RAGH.	Schol. in der ed. Calc. des RAGH.	contained	RAGH.	1.251
+1	Schol. in der ed. Calc.) RAGH.	Schol. in der ed. Calc.) RAGH.	contained	RAGH.	1.251
+1	Schol. in der ed. Calc.). BHĀG. P.	Schol. in der ed. Calc.). BHA10G. P.	contained	BHĀG. P.	1.036
+1	Schol. und COLEBR. Misc. Ess. II,	Schol. und COLEBR. Misc. Ess. II,	contained	COLEBR. Misc. Ess.	1.081
+2	Schol. und KĀŚ. zu P.	Schol. und KA10C2. zu P.	contained	KĀŚ.	1.144
+9	Schol. zu ĀŚV. ŚR.	Schol. zu A10C2V. C2R.	contained	ĀŚV. ŚR.	1.001
+5	Schol. zu AMAR.	Schol. zu AMAR.	contained	AMAR.	1.011
+45	Schol. zu BHĀG. P.	Schol. zu BHA10G. P.	contained	BHĀG. P.	1.036
+1	Schol. zu BHĀG. P. ŚKDR	Schol. zu BHA10G. P. C2KDR	contained	BHĀG. P.	1.036
+1	Schol. zu BHĀG. P.:	Schol. zu BHA10G. P.:	contained	BHĀG. P.	1.036
+1	Schol. zu BHĀṢĀP.	Schol. zu BHA10SHA10P.	contained	BHĀṢĀP.	1.040
+5	Schol. zu BHAG.	Schol. zu BHAG.	contained	BHAG.	1.035
+1	Schol. zu BHARTṚ.	Schol. zu BHARTR2.	contained	BHARTṚ.	1.039
+12	Schol. zu BHAṬṬ.	Schol. zu BHAT2T2.	contained	BHAṬṬ.	1.041
+1	Schol. zu BHAṬṬ. bei GOLDST. u	Schol. zu BHAT2T2. bei GOLDST. u	contained	BHAṬṬ.	1.041
+56	Schol. zu ŚĀK.	Schol. zu C2A10K.	contained	ŚĀK.	1.063
+6	Schol. zu ŚĀŃKH. BR.	Schol. zu C2A10N5KH. BR.	contained	ŚĀŃKH. BR.	1.066
+5	Schol. zu ŚĀŃKH. ŚR.	Schol. zu C2A10N5KH. C2R.	contained	ŚĀŃKH. ŚR.	1.068
+2	Schol. zu ŚĀŃKH. GṚHY.	Schol. zu C2A10N5KH. GR2HJ.	contained	ŚĀŃKH. GṚHY.	1.067
+4	Schol. zu ŚĀNT.	Schol. zu C2A10NT.	contained	ŚĀNT.	1.069
+10	Schol. zu ŚAT. BR.	Schol. zu C2AT. BR.	contained	ŚAT. BR.	1.074
+7	Schol. zu ŚIŚ.	Schol. zu C2IC2.	contained	ŚIŚ.	1.076
+1	Schol. zu ŚIŚ. ŚKDR	Schol. zu C2IC2. C2KDR	contained	ŚIŚ.	1.076
+5	Schol. zu DAŚAR.	Schol. zu DAC2AR.	contained	DAŚAR.	4.003
+27	Schol. zu JAIM.	Schol. zu G4AIM.	contained	JAIM.	2.012
+1	Schol. zu JYOT.	Schol. zu G4JOT.	contained	JYOT.	1.111
+7	Schol. zu GĪT.	Schol. zu GI10T.	contained	GĪT.	1.110
+4	Schol. zu HARIV.	Schol. zu HARIV.	contained	HARIV.	1.122
+2	Schol. zu YOGAS.	Schol. zu JOGAS.	contained	YOGAS.	2.018
+1	Schol. zu YOGAS. in Verz. d. Oxf. H.	Schol. zu JOGAS. in Verz. d. Oxf. H.	contained	YOGAS.	2.018
+5	Schol. zu CAURAP.	Schol. zu K4AURAP.	contained	CAURAP.	1.162
+1	Schol. zu CAURAP. in d. Einl	Schol. zu K4AURAP. in d. Einl	contained	CAURAP.	1.162
+1	Schol. zu KĀTY. ŚR	Schol. zu KA10TJ. C2R	contained	KĀTY.	1.158
+1	Schol. zu KĀTY. ŚR):	Schol. zu KA10TJ. C2R):	contained	KĀTY.	1.158
+109	Schol. zu KAP.	Schol. zu KAP.	contained	KAP.	2.020
+2	Schol. zu KIR.	Schol. zu KIR.	contained	KIR.	1.171
+3	Schol. zu KUMĀRAS.	Schol. zu KUMA10RAS.	contained	KUMĀRAS.	1.175
+1	Schol. zu KUVALAY.	Schol. zu KUVALAJ.	contained	KUVALAY.	1.178
+2	Schol. zu Kap.	Schol. zu Kap.	contained	KAP.	2.020
+12	Schol. zu LĀṬY.	Schol. zu LA10T2J.	contained	LĀṬY.	1.183
+1	Schol. zu LĀṬY.):	Schol. zu LA10T2J.):	contained	LĀṬY.	1.183
+10	Schol. zu MBH.	Schol. zu MBH.	contained	MBH.	1.210
+2	Schol. zu MEGH.	Schol. zu MEGH.	contained	MEGH.	1.212
+1	Schol. zu MṚCCH. bei STENZLER p. V	Schol. zu MR2K4K4H. bei STENZLER p. V	contained	MṚCCH.	1.216
+1	Schol. zu MUṆḌ. UP. S.	Schol. zu MUN2D2. UP. S.	contained	MUṆḌ. UP.	1.218
+1	Schol. zu MUṆḌ. UP. bei WIND.	Schol. zu MUN2D2. UP. bei WIND.	contained	MUṆḌ. UP.	1.218
+42	Schol. zu NAIṢ.	Schol. zu NAISH.	contained	NAIṢ.	1.221
+1	Schol. zu NYĀYA-S.	Schol. zu NJA10JA-S.	contained	NYĀYA-S.	1.229
+6	Schol. zu PĀR. GṚHY.	Schol. zu PA10R. GR2HJ.	contained	PĀR. GṚHY.	1.235
+29	Schol. zu PAÑCAV. BR.	Schol. zu PAN4K4AV. BR.	contained	PAÑCAV. BR.	1.233
+1	Schol. zu PARAMĀRTHAS. bei AUFRECHT, HALĀY. Ind. S.	Schol. zu PARAMA10RTHAS. bei AUFRECHT, HALA10J. Ind. S.	contained	HALĀY.	1.118
+26	Schol. zu PRAB.	Schol. zu PRAB.	contained	PRAB.	1.239
+1	Schol. zu PRAB. S.	Schol. zu PRAB. S.	contained	PRAB.	1.239
+1	Schol. zu PRAB. a. O	Schol. zu PRAB. a. O	contained	PRAB.	1.239
+1	Schol. zu PUṢPAS.	Schol. zu PUSHPAS.	contained	PUṢPAS.	1.246
+1	Schol. zu R. bei GORR. Bd. VII, S.	Schol. zu R. bei GORR. Bd. VII, S.	contained	GORR.	1.112
+2	Schol. zu R. bei GORR. VII,	Schol. zu R. bei GORR. VII,	contained	GORR.	1.112
+2	Schol. zu R. bei GORR. VII, S.	Schol. zu R. bei GORR. VII, S.	contained	GORR.	1.112
+5	Schol. zu RAGH.	Schol. zu RAGH.	contained	RAGH.	1.251
+2	Schol. zu RAGH. ed. Calc.	Schol. zu RAGH. ed. Calc.	contained	RAGH.	1.251
+1	Schol. zu SĀH. D.	Schol. zu SA10H. D.	contained	SĀH. D.	1.267
+1	Schol. zu SĀM̃KHYAK. S.	Schol. zu SA10M5KHJAK. S.	contained	SĀM̃KHYAK.	1.270
+13	Schol. zu SŪRYAS.	Schol. zu SU10RJAS.	contained	SŪRYAS.	1.284
+1	Schol. zu SŪRYAS. S.	Schol. zu SU10RJAS. S.	contained	SŪRYAS.	1.284
+1	Schol. zu SUND.	Schol. zu SUND.	contained	SUND.	1.283
+1	Schol. zu TAITT. ĀR.	Schol. zu TAITT. A10R.	contained	TAITT. ĀR.	1.287
+4	Schol. zu TBR.	Schol. zu TBR.	contained	TBR.	2.043
+1	Schol. zu TBR. I, p.	Schol. zu TBR. I, p.	contained	TBR.	2.043
+2	Schol. zu TS. PRĀT.	Schol. zu TS. PRA10T.	contained	PRĀT.	1.242
+1	Schol. zu UPAL. bei PERTSCH	Schol. zu UPAL. bei PERTSCH	contained	UPAL.	1.298
+3	Schol. zu VEDĀNTAS.	Schol. zu VEDA10NTAS.	contained	VEDĀNTAS.	1.312
+1	Schol. zu VIKR.	Schol. zu VIKR.	contained	VIKR.	1.320
+1	Schol. zu VOP.	Schol. zu VOP.	contained	VOP.	1.326
+1	Schol. zu WILSON, SĀM̃KHYAK. S.	Schol. zu WILSON, SA10M5KHJAK. S.	contained	SĀM̃KHYAK.	1.270
+1	Schol. zuBHAṬṬ.	Schol. zuBHAT2T2.	contained	BHAṬṬ.	1.041
+1	Schol.!) HARIV.	Schol.!) HARIV.	contained	HARIV.	1.122
+1	Schol.) ĀŚV. GṚHY.	Schol.) A10C2V. GR2HJ.	contained	ĀŚV. GṚHY.	1.002
+55	Schol.) BHĀG. P.	Schol.) BHA10G. P.	contained	BHĀG. P.	1.036
+1	Schol.) BHĀṢĀP.	Schol.) BHA10SHA10P.	contained	BHĀṢĀP.	1.040
+5	Schol.) BHAṬṬ.	Schol.) BHAT2T2.	contained	BHAṬṬ.	1.041
+1	Schol.) ŚĀK.	Schol.) C2A10K.	contained	ŚĀK.	1.063
+2	Schol.) ŚĀŃKH. BR.	Schol.) C2A10N5KH. BR.	contained	ŚĀŃKH. BR.	1.066
+2	Schol.) ŚIŚ.	Schol.) C2IC2.	contained	ŚIŚ.	1.076
+1	Schol.) JAIM.	Schol.) G4AIM.	contained	JAIM.	2.012
+4	Schol.) GĪT.	Schol.) GI10T.	contained	GĪT.	1.110
+9	Schol.) HARIV.	Schol.) HARIV.	contained	HARIV.	1.122
+1	Schol.) YOGAS.	Schol.) JOGAS.	contained	YOGAS.	2.018
+1	Schol.) CHANDOM.	Schol.) K4HANDOM.	contained	CHANDOM.	1.169
+1	Schol.) KAUṢ. UP.	Schol.) KAUSH. UP.	contained	KAUṢ. UP.	1.164
+2	Schol.) KIR.	Schol.) KIR.	contained	KIR.	1.171
+29	Schol.) MBH.	Schol.) MBH.	contained	MBH.	1.210
+1	Schol.) MEGH.	Schol.) MEGH.	contained	MEGH.	1.212
+1	Schol.) NAIṢ.	Schol.) NAISH.	contained	NAIṢ.	1.221
+1	Schol.) NIR.	Schol.) NIR.	contained	NIR.	1.227
+1	Schol.) PĀR. GṚHY.	Schol.) PA10R. GR2HJ.	contained	PĀR. GṚHY.	1.235
+2	Schol.) PAÑCAV. BR.	Schol.) PAN4K4AV. BR.	contained	PAÑCAV. BR.	1.233
+2	Schol.) PRAB.	Schol.) PRAB.	contained	PRAB.	1.239
+1	Schol.) SĀH. D.	Schol.) SA10H. D.	contained	SĀH. D.	1.267
+2	Schol.) SŪRYAS.	Schol.) SU10RJAS.	contained	SŪRYAS.	1.284
+3	Schol.) Spr.	Schol.) Spr.	contained	Spr.	4.016
+1	Schol.) TBR.	Schol.) TBR.	contained	TBR.	2.043
+1	Schol.) VARĀH. BṚH.	Schol.) VARA10H. BR2H.	contained	VARĀH. BṚH.	1.306
+1	Schol.) auch MBH.	Schol.) auch MBH.	contained	MBH.	1.210
+1	Schol.). ĀŚV. GṚHY.	Schol.). A10C2V. GR2HJ.	contained	ĀŚV. GṚHY.	1.002
+1	Schol.). HARIV.	Schol.). HARIV.	contained	HARIV.	1.122
+2	Schol.). MBH.	Schol.). MBH.	contained	MBH.	1.210
+1	Schol.). PAÑCAV. BR.	Schol.). PAN4K4AV. BR.	contained	PAÑCAV. BR.	1.233
+2	Schol.). RAGH.	Schol.). RAGH.	contained	RAGH.	1.251
+1	Schol.). Spr.	Schol.). Spr.	contained	Spr.	4.016
+2	Schol.). VOP.	Schol.). VOP.	contained	VOP.	1.326
+1	Schol.VOP.	Schol.VOP.	contained	VOP.	1.326
+185	Sp.	Sp.	levenshtein-1	P.	1.230
+185	Sp.	Sp.	levenshtein-1	ST.	1.281
+1	Sr. P.	Sr. P.	levenshtein-2	VĀR. P.	2.048
+1	Sr. P.	Sr. P.	levenshtein-3	ARJ.	1.023
+1	St. ĀŚV. ŚR.	St. A10C2V. C2R.	contained	ĀŚV. ŚR.	1.001
+1	St. P.	St. P.	levenshtein-3	GOT. S.	1.113
+1	St. P.	St. P.	levenshtein-3	H. Ś.	1.123
+1	Stelle HIT.	Stelle HIT.	contained	HIT.	1.127
+1	Suppl.	Suppl.	levenshtein-2	UPAL.	1.298
+1	Suppl.	Suppl.	levenshtein-3	KULL.	1.174
+4	T	T	levenshtein-2	H.	1.116
+4	T	T	levenshtein-2	M.	1.190
+1	T. KATHĀS.	T. KATHA10S.	contained	KATHĀS.	1.156
+1	ṬS.	T2S.	levenshtein-1	TS.	1.294
+1	ṬS.	T2S.	levenshtein-1	VS.	1.328
+1	TĀRAN	TA10RAN	levenshtein-3	HĀR.	1.120
+1	TĀRAN	TA10RAN	levenshtein-3	Kār.	1.152
+169	TĀRAN.	TA10RAN.	levenshtein-2	RĀJAN.	1.248
+169	TĀRAN.	TA10RAN.	levenshtein-2	SĀRAS.	1.271
+1	TAHKAS.	TAHKAS.	levenshtein-3	TANTRAS.	1.290
+1	TAHKAS.	TAHKAS.	levenshtein-3	TATTVAS.	2.042
+1	TAIṬṬ. ĀR.	TAIT2T2. A10R.	levenshtein-2	TAITT. ĀR.	1.287
+1	TAIṬṬ. ĀR.	TAIT2T2. A10R.	levenshtein-3	TAITT. BR.	1.288
+1	TAITT UP.	TAITT UP.	levenshtein-3	MAITR. UP.	1.199
+1	TAITT UP.	TAITT UP.	levenshtein-3	TAITT. BR.	1.288
+1	TAITT. ĀR. in Ind. St	TAITT. A10R. in Ind. St	contained	TAITT. ĀR.	1.287
+1	TAITT. ĀR.) AV.	TAITT. A10R.) AV.	contained	TAITT. ĀR.	1.287
+1	TAITT. AR.	TAITT. AR.	levenshtein-1	TAITT. BR.	1.288
+1	TAITT. AR.	TAITT. AR.	levenshtein-1	TAITT. ĀR.	1.287
+1	TAITT. PR. in Ind. St.	TAITT. PR. in Ind. St.	contained	Ind. St.	1.135
+1	TAITT. SAM̃H. Ind. St. II,	TAITT. SAM5H. Ind. St. II,	contained	Ind. St.	1.135
+2	TAITT. UP	TAITT. UP	levenshtein-3	AIT. UP.	1.009
+2	TAITT. UP	TAITT. UP	levenshtein-3	MAITR. UP.	1.199
+203	TAITT. UP.	TAITT. UP.	levenshtein-2	MAITR. UP.	1.199
+203	TAITT. UP.	TAITT. UP.	levenshtein-2	TAITT. BR.	1.288
+2	TAITT. UP. Ind. St.	TAITT. UP. Ind. St.	contained	Ind. St.	1.135
+1	TAITT. Up.	TAITT. Up.	levenshtein-2	MAITR. UP.	1.199
+1	TAITT. Up.	TAITT. Up.	levenshtein-2	TAITT. BR.	1.288
+1	TAITT. bei SĀY. in ZdmG	TAITT. bei SA10J. in ZdmG	contained	SĀY.	1.268
+3	TANTRA	TANTRA	prefix	TANTRAS.	1.290
+3	TANTRA	TANTRA	levenshtein-3	ŚATR.	2.006
+2	TANTRAS.:	TANTRAS.:	contained	TANTRAS.	1.290
+2	TANTRAS.:	TANTRAS.:	levenshtein-1	TANTRAS.	1.290
+2	TANTRAS.:	TANTRAS.:	levenshtein-3	TATTVAS.	2.042
+1	TANTRASĀRA  und KRIYĀYOGAS.	TANTRASA10RA  und KRIJA10JOGAS.	contained	YOGAS.	2.018
+1	TAR.	TAR.	levenshtein-1	TBR.	2.043
+1	TAR.	TAR.	levenshtein-1	Var.	1.305
+1	TARĀN.	TARA10N.	levenshtein-2	MAHĀN.	2.026
+1	TARĀN.	TARA10N.	levenshtein-2	PARĀŚ.	1.234
+1	TARKĀS.	TARKA10S.	levenshtein-3	KATHĀS.	1.156
+1	TARKĀS.	TARKA10S.	levenshtein-3	PARĀŚ.	1.234
+114	TARKAS.	TARKAS.	levenshtein-3	SĀRAS.	1.271
+114	TARKAS.	TARKAS.	levenshtein-3	SŪRYAS.	1.284
+1	TBR.). P.	TBR.). P.	contained	TBR.	2.043
+2	TBR.):	TBR.):	contained	TBR.	2.043
+1	TBR.:	TBR.:	contained	TBR.	2.043
+1	TBR.:	TBR.:	levenshtein-1	TBR.	2.043
+1	TBR.:	TBR.:	levenshtein-3	HĀR.	1.120
+1	TBR.Comm. I,	TBR.Comm. I,	contained	TBR.	2.043
+1	TEJOBINDŪP. in Ind. St.	TEG4OBINDU10P. in Ind. St.	contained	Ind. St.	1.135
+2	TEJOVINDŪP. in Ind. St.	TEG4OVINDU10P. in Ind. St.	contained	Ind. St.	1.135
+1	THIK.	THIK.	levenshtein-1	TRIK.	1.293
+1	THIK.	THIK.	levenshtein-2	HIT.	1.127
+1	TITHYĀDIT.im ŚKDR	TITHJA10DIT.im C2KDR	contained	TITHYĀDIT.	2.044
+15	TR	TR	levenshtein-2	H.	1.116
+15	TR	TR	levenshtein-2	M.	1.190
+1	TR.	TR.	levenshtein-1	R.	1.247
+1	TR.	TR.	levenshtein-1	TBR.	2.043
+1	TR. H. an.	TR. H. an.	contained	H. an.	1.119
+1	TR.)	TR.)	levenshtein-2	TBR.	2.043
+1	TR.)	TR.)	levenshtein-2	TS.	1.294
+1	TR.) RĀJA-TAR.	TR.) RA10G4A-TAR.	contained	RĀJA-TAR.	1.249
+1	TR.) RĀJA-TAR. ed. Calc.	TR.) RA10G4A-TAR. ed. Calc.	contained	RĀJA-TAR.	1.249
+2	TR.).	TR.).	levenshtein-2	TRIK.	1.293
+2	TR.).	TR.).	levenshtein-3	ARJ.	1.023
+1	TR.). BHĀG. P.	TR.). BHA10G. P.	contained	BHĀG. P.	1.036
+1	TR.). ŚATR.	TR.). C2ATR.	contained	ŚATR.	2.006
+2	TRIK,	TRIK,	levenshtein-1	TRIK.	1.293
+1	TRIK.:	TRIK.:	contained	TRIK.	1.293
+1	TRIK.:	TRIK.:	levenshtein-1	TRIK.	1.293
+1	TRIK.; die Calc. Ausg. und ŚKDR	TRIK.; die Calc. Ausg. und C2KDR	contained	TRIK.	1.293
+2	TRIR.	TRIR.	levenshtein-1	TRIK.	1.293
+2	TRIR.	TRIR.	levenshtein-2	KIR.	1.171
+1	TROY.) RĀJA-TAR.	TROY.) RA10G4A-TAR.	contained	RĀJA-TAR.	1.249
+3	TROYER in RĀJA-TAR. I,	TROYER in RA10G4A-TAR. I,	contained	RĀJA-TAR.	1.249
+1	TROYER in RĀJA-TAR. I, p.	TROYER in RA10G4A-TAR. I, p.	contained	RĀJA-TAR.	1.249
+2	TROYER in RĀJA-TAR. II,	TROYER in RA10G4A-TAR. II,	contained	RĀJA-TAR.	1.249
+1	TROYER in RĀJA-TAR. t. I, p.	TROYER in RA10G4A-TAR. t. I, p.	contained	RĀJA-TAR.	1.249
+1	TROYER in RĀJA-TAR. t. II, p.	TROYER in RA10G4A-TAR. t. II, p.	contained	RĀJA-TAR.	1.249
+2	TS.)	TS.)	levenshtein-1	TS.	1.294
+2	TS.)	TS.)	levenshtein-2	VS.	1.328
+1	TS.:	TS.:	levenshtein-1	TS.	1.294
+1	TS.:	TS.:	levenshtein-2	VS.	1.328
+2	TULLB	TULLB	levenshtein-2	KULL.	1.174
+2	TULLB	TULLB	levenshtein-3	HALL	4.005
+2	TULLB.	TULLB.	levenshtein-2	KULL.	1.174
+2	TULLB.	TULLB.	levenshtein-3	BĀLAB.	1.032
+1	TV	TV	levenshtein-2	AV.	1.026
+1	TV	TV	levenshtein-2	H.	1.116
+1	TV. Ind. St.	TV. Ind. St.	contained	Ind. St.	1.135
+1	Text	Text	levenshtein-3	DEV.	1.091
+1	Text	Text	levenshtein-3	MED.	1.211
+5	Th.	Th.	levenshtein-1	H.	1.116
+5	Th.	Th.	levenshtein-1	TS.	1.294
+1	Th. GĪT.	Th. GI10T.	contained	GĪT.	1.110
+1	Th. I,	Th. I,	levenshtein-3	H. Ś.	1.123
+1	Tr	Tr	levenshtein-2	H.	1.116
+1	Tr	Tr	levenshtein-2	M.	1.190
+1	Tr. MBH.	Tr. MBH.	contained	MBH.	1.210
+1	Tr. RĀJA-TAR.	Tr. RA10G4A-TAR.	contained	RĀJA-TAR.	1.249
+1	U. AIT. BR.	U. AIT. BR.	contained	AIT. BR.	1.008
+1	U. AIT. BR.	U. AIT. BR.	levenshtein-3	TAITT. BR.	1.288
+1	U. KUMĀRAS.	U. KUMA10RAS.	contained	KUMĀRAS.	1.175
+1	U. PĀR. GṚHY.	U. PA10R. GR2HJ.	contained	PĀR. GṚHY.	1.235
+3	UŚANAS bei KULL. zu M.	UC2ANAS bei KULL. zu M.	contained	KULL.	1.174
+1	UŚANAS bei KULL. zu d. St	UC2ANAS bei KULL. zu d. St	contained	KULL.	1.174
+1	UŚANAS ebend. MIT.  II,27,a,10. fg	UC2ANAS ebend. MIT.  II,27,a,10. fg	contained	MIT.	1.215
+1	UŚANAS in DĀY.	UC2ANAS in DA10J.	contained	DĀY.	1.089
+2	UJJVAL. H. an.	UG4G4VAL. H. an.	contained	H. an.	1.119
+3	UJJVAL. H. ś.	UG4G4VAL. H. c2.	contained	H. Ś.	1.123
+1	UJJVAL. HALĀY.	UG4G4VAL. HALA10J.	contained	HALĀY.	1.118
+1	UJJVAL. KĀṬH.	UG4G4VAL. KA10T2H.	contained	KĀṬH.	1.155
+1	UJJVAL. MĀRK. P.	UG4G4VAL. MA10RK. P.	contained	MĀRK. P.	2.028
+1	UJJVAL. MBH.	UG4G4VAL. MBH.	contained	MBH.	1.210
+1	UJJVAL. MED. y.	UG4G4VAL. MED. j.	contained	MED.	1.211
+1	UJJVAL. MED. ṇ.	UG4G4VAL. MED. n2.	contained	MED.	1.211
+1	UJJVAL. SUŚR.	UG4G4VAL. SUC2R.	contained	SUŚR.	1.282
+2	UJJVAL. TRIK.	UG4G4VAL. TRIK.	contained	TRIK.	1.293
+1	UJJVAL. a. a. O. ŚĀŃKH. ŚR.	UG4G4VAL. a. a. O. C2A10N5KH. C2R.	contained	ŚĀŃKH. ŚR.	1.068
+1	UJJVAL. a. a. O. MBH.	UG4G4VAL. a. a. O. MBH.	contained	MBH.	1.210
+1	UJJVAL. a. a. O.) TRIK.	UG4G4VAL. a. a. O.) TRIK.	contained	TRIK.	1.293
+1	UJJVAL. n. MED. n.	UG4G4VAL. n. MED. n.	contained	MED.	1.211
+1	UJJVAL. und BHAR. zu AK. ŚKDR	UG4G4VAL. und BHAR. zu AK. C2KDR	contained	BHAR.	1.038
+1	UJJVAL.) MED. m.	UG4G4VAL.) MED. m.	contained	MED.	1.211
+1	UJJVAL.). VOP.	UG4G4VAL.). VOP.	contained	VOP.	1.326
+1	UJJVAL.; vgl. COLEBR. und LOIS. zu AK.	UG4G4VAL.; vgl. COLEBR. und LOIS. zu AK.	contained	LOIS.	1.189
+1	UJJVAL.; vgl. H. ś.	UG4G4VAL.; vgl. H. c2.	contained	H. Ś.	1.123
+41	UṆĀDIS	UN2A10DIS	levenshtein-2	UṆĀDIK.	1.297
+944	UṆĀDIS.	UN2A10DIS.	levenshtein-1	UṆĀDIK.	1.297
+1	UṆĀDIS. bei GOLD. MĀN.	UN2A10DIS. bei GOLD. MA10N.	contained	GOLD. MĀN.	3.003
+1	UṆĀDIVṚ. im SAM̃KṢIPTAS. ŚKDR. ṚV.	UN2A10DIVR2. im SAM5KSHIPTAS. C2KDR. R2V.	contained	ŚKDR.	1.078
+1	UṆĀDIVṚ. im SAM̃KṢIPTAS. ŚKDR. Schol. zu Uṇ.	UN2A10DIVR2. im SAM5KSHIPTAS. C2KDR. Schol. zu Un2.	contained	ŚKDR.	1.078
+1	UṆĀDIVṚ. im SAM̃KṢIPTAS. ŚKDR. Vgl. u.	UN2A10DIVR2. im SAM5KSHIPTAS. C2KDR. Vgl. u.	contained	ŚKDR.	1.078
+1	UṆĀDIVṚ. im SAM̃KṢIPTAS. ŚKDR.H. an	UN2A10DIVR2. im SAM5KSHIPTAS. C2KDR.H. an	contained	ŚKDR.	1.078
+1	UṆADIS.	UN2ADIS.	levenshtein-2	UṆĀDIK.	1.297
+4	UNĀDIS.	UNA10DIS.	levenshtein-2	UṆĀDIK.	1.297
+2	UPAG.	UPAG.	prefix	UPAG. AV.	3.015
+2	UPAG.	UPAG.	levenshtein-1	UPAL.	1.298
+2	UPAG.	UPAG.	levenshtein-2	BHAG.	1.035
+1	UPANIṢAD COLEBR. Misc. Ess. I,	UPANISHAD COLEBR. Misc. Ess. I,	contained	COLEBR. Misc. Ess.	1.081
+1	UPANIṢAD Ind. St.	UPANISHAD Ind. St.	contained	Ind. St.	1.135
+1	UPANIṢAD, von VIDYĀRAṆYAMUNI, Ind. St. I,	UPANISHAD, von VIDJA10RAN2JAMUNI, Ind. St. I,	contained	Ind. St.	1.135
+3	UPAPURĀṆA Ind. St.	UPAPURA10N2A Ind. St.	contained	Ind. St.	1.135
+2	UTPALA	UTPALA	levenshtein-2	UPAL.	1.298
+1	UTPALA beim Schol. zu ŚIŚ.	UTPALA beim Schol. zu C2IC2.	contained	ŚIŚ.	1.076
+12	UTPALA zu VARĀH. BṚH.	UTPALA zu VARA10H. BR2H.	contained	VARĀH. BṚH.	1.306
+1	UTPALA zu VARĀH. BṚH. S	UTPALA zu VARA10H. BR2H. S	contained	VARĀH. BṚH.	1.306
+1	UTT.	UTT.	prefix	UTT. RĀMAC.	1.299
+1	UTT.	UTT.	levenshtein-2	CĀT.	1.154
+1	UTT.	UTT.	levenshtein-2	GĪT.	1.110
+1	UTTAR.	UTTAR.	levenshtein-3	AMAR.	1.011
+1	UTTAR.	UTTAR.	levenshtein-3	BHAR.	1.038
+1	UVAṬA	UVAT2A	levenshtein-3	GHAṬ.	1.108
+1	UVAṬA	UVAT2A	levenshtein-3	UPAL.	1.298
+1	Un.	Un.	levenshtein-1	N.	1.219
+1	Un.	Un.	levenshtein-1	Uṇ.	1.296
+4	Uṇ., Sch. AK.	Un2., Sch. AK.	contained	Sch.	1.275
+1	Uṇ., Sch. H.	Un2., Sch. H.	contained	Sch.	1.275
+1	Up.	Up.	levenshtein-1	P.	1.230
+1	Up.	Up.	levenshtein-1	Uṇ.	1.296
+8	V	V	levenshtein-2	H.	1.116
+8	V	V	levenshtein-2	M.	1.190
+7	V,	V,	levenshtein-2	AV.	1.026
+7	V,	V,	levenshtein-2	H.	1.116
+1	V.	V.	levenshtein-1	AV.	1.026
+1	V.	V.	levenshtein-1	H.	1.116
+1	V. BHĀG. P.	V. BHA10G. P.	contained	BHĀG. P.	1.036
+2	V. HARIV.	V. HARIV.	contained	HARIV.	1.122
+2	V. HARIV.	V. HARIV.	levenshtein-3	AV. PARIŚ.	1.030
+2	V. HARIV.	V. HARIV.	levenshtein-3	HARISV.	1.121
+1	V. YĀJÑ.	V. JA10G4N4.	contained	YĀJÑ.	1.138
+2	V. MBH.	V. MBH.	contained	MBH.	1.210
+2	V. MBH.	V. MBH.	levenshtein-3	GOBH.	2.015
+2	V. MBH.	V. MBH.	levenshtein-3	SUBH.	2.040
+1	V. RAGH.	V. RAGH.	contained	RAGH.	1.251
+1	V. RAGH.	V. RAGH.	levenshtein-3	VĀLAKH.	1.304
+1	V. RAGH.	V. RAGH.	levenshtein-3	VĪRAM.	1.321
+1	V. TS.	V. TS.	levenshtein-2	VET.	1.317
+1	V. TS.	V. TS.	levenshtein-2	v. l.	1.325
+1	V.) MĀRK. P.	V.) MA10RK. P.	contained	MĀRK. P.	2.028
+1	VĀGBG.	VA10GBG.	levenshtein-3	VĀR. P.	2.048
+1	VĀGBG.	VA10GBG.	levenshtein-3	VĀSAV.	1.310
+95	VĀGBH.	VA10GBH.	levenshtein-3	GOBH.	2.015
+95	VĀGBH.	VA10GBH.	levenshtein-3	KĀṬH.	1.155
+1	VĀGBHAṬA) Ind. St.	VA10GBHAT2A) Ind. St.	contained	Ind. St.	1.135
+1	VĀGHB.	VA10GHB.	levenshtein-3	BĀLAB.	1.032
+1	VĀGHB.	VA10GHB.	levenshtein-3	KĀṬH.	1.155
+1	VĀYU-	VA10JU-	prefix	VĀYU-P.	1.302
+1	VĀYU-	VA10JU-	levenshtein-3	DĀY.	1.089
+1	VĀYU-	VA10JU-	levenshtein-3	SĀY.	1.268
+1	VĀCASPATI bei BHAR. zu AK	VA10K4ASPATI bei BHAR. zu AK	contained	BHAR.	1.038
+3	VĀCASPATI bei BHAR. zu AK.	VA10K4ASPATI bei BHAR. zu AK.	contained	BHAR.	1.038
+1	VĀCASPATI bei BHAR. zu AK. nach ŚKDR	VA10K4ASPATI bei BHAR. zu AK. nach C2KDR	contained	BHAR.	1.038
+118	VĀMANA	VA10MANA	levenshtein-3	RĀJAN.	1.248
+118	VĀMANA	VA10MANA	levenshtein-3	VĀSAV.	1.310
+1	VĀMANA2,2,17. PAT. a. a. O	VA10MANA2,2,17. PAT. a. a. O	contained	PAT.	1.236
+1	VĀMANAP.	VA10MANAP.	levenshtein-3	VĀCASP.	1.303
+1	VĀRĀHĪTANTRA in TITHYĀDIT. ŚKDR	VA10RA10HI10TANTRA in TITHJA10DIT. C2KDR	contained	TITHYĀDIT.	2.044
+1	VĀRAH. BṚH. S.	VA10RAH. BR2H. S.	levenshtein-2	VARĀH. BṚH. S.	1.307
+1	VĀRAHA-P. in Verz. d. B. H. No.	VA10RAHA-P. in Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	VĀTSYĀYANA bei MALLIN. zu KIR	VA10TSJA10JANA bei MALLIN. zu KIR	contained	MALLIN.	1.203
+9	VAJRAS.	VAG4RAS.	levenshtein-3	CAURAP.	1.162
+9	VAJRAS.	VAG4RAS.	levenshtein-3	SĀRAS.	1.271
+1	VAHĀH. BṚH. S.	VAHA10H. BR2H. S.	levenshtein-1	VARĀH. BṚH. S.	1.307
+1	VAIG	VAIG	levenshtein-2	VAIJ.	1.301
+1	VAIG	VAIG	levenshtein-2	Var.	1.305
+5	VAIT.	VAIT.	levenshtein-1	VAIJ.	1.301
+5	VAIT.	VAIT.	levenshtein-2	HIT.	1.127
+19	VAITĀN.	VAITA10N.	levenshtein-3	AIT. ĀR.	2.001
+19	VAITĀN.	VAITA10N.	levenshtein-3	MAHĀN.	2.026
+1	VALLABHA bei RĀYAM. zu AK.	VALLABHA bei RA10JAM. zu AK.	contained	RĀYAM.	1.253
+4	VAM̃ŚABR. des SV. in Ind. St.	VAM5C2ABR. des SV. in Ind. St.	contained	Ind. St.	1.135
+1	VAṚĀH. BṚH.	VAR2A10H. BR2H.	levenshtein-1	VARĀH. BṚH.	1.306
+1	VARĀH	VARA10H	levenshtein-2	Var.	1.305
+1	VARĀH	VARA10H	levenshtein-3	ARJ.	1.023
+1	VARĀH.	VARA10H.	levenshtein-2	PARĀŚ.	1.234
+1	VARĀH.	VARA10H.	levenshtein-3	BAUDH.	2.002
+1	VARĀH. BṚH. S,	VARA10H. BR2H. S,	contained	VARĀH. BṚH.	1.306
+1	VARĀH. BṚH. S,	VARA10H. BR2H. S,	levenshtein-1	VARĀH. BṚH. S.	1.307
+1	VARĀH. BṚH. SARVADARŚANAS.	VARA10H. BR2H. SARVADARC2ANAS.	contained	VARĀH. BṚH.	1.306
+1	VARĀH. BṚH. St	VARA10H. BR2H. St	contained	VARĀH. BṚH.	1.306
+1	VARĀH. BṚH. St	VARA10H. BR2H. St	levenshtein-1	VARĀH. BṚH. S.	1.307
+1	VARĀH. BṚH. u	VARA10H. BR2H. u	contained	VARĀH. BṚH.	1.306
+1	VARĀH. BṚH. u	VARA10H. BR2H. u	levenshtein-1	VARĀH. BṚH.	1.306
+1	VARĀH. BṚH. u	VARA10H. BR2H. u	levenshtein-2	VARĀH. BṚH. S.	1.307
+1	VARĀH. BRH. S,	VARA10H. BRH. S,	levenshtein-2	VARĀH. BṚH. S.	1.307
+5	VARĀH. BRH. S.	VARA10H. BRH. S.	levenshtein-1	VARĀH. BṚH. S.	1.307
+6	VARĀH. LAGH.	VARA10H. LAGH.	levenshtein-3	VARĀH. BṚH.	1.306
+57	VARĀH. LAGHUJ.	VARA10H. LAGHUG4.	contained	LAGHUJ.	1.180
+1	VARĀH. VṚH. in Verz. d. B. H.	VARA10H. VR2H. in Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+1	VARĀH. in Ind. St.	VARA10H. in Ind. St.	contained	Ind. St.	1.135
+1	VARĀH. in Z. f. d. K. d. M.	VARA10H. in Z. f. d. K. d. M.	contained	Z. f. d. K. d. M.	1.335
+1	VARĀH. u.s.w. in Verz. d. B. H. No.	VARA10H. u.s.w. in Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	VARĀH.) LIA. I,	VARA10H.) LIA. I,	contained	LIA.	1.186
+1	VARAH. BṚH. S.	VARAH. BR2H. S.	levenshtein-1	VARĀH. BṚH. S.	1.307
+1	VARAR.	VARAR.	levenshtein-2	AMAR.	1.011
+1	VARAR.	VARAR.	levenshtein-2	DAŚAR.	4.003
+1	VAS. bei KULL. zu M.	VAS. bei KULL. zu M.	contained	KULL.	1.174
+1	VASIṢṬHA bei KULL. zu M.	VASISHT2HA bei KULL. zu M.	contained	KULL.	1.174
+1	VASIṢṬHA im TITHYĀDIT. nach ŚKDR	VASISHT2HA im TITHJA10DIT. nach C2KDR	contained	TITHYĀDIT.	2.044
+1	VASIṢṬHA in DATT. MĪM.	VASISHT2HA in DATT. MI10M.	contained	DATT. MĪM.	1.090
+1	VASIṢṬHA in MIT.	VASISHT2HA in MIT.	contained	MIT.	1.215
+1	VEDĀNṬAS.	VEDA10NT2AS.	levenshtein-1	VEDĀNTAS.	1.312
+1	VEDĀNTAŚIKH. bei NĪLAK.	VEDA10NTAC2IKH. bei NI10LAK.	contained	NĪLAK.	4.008
+1	VEDĀNTAPARIBH. bei NĪLAK.	VEDA10NTAPARIBH. bei NI10LAK.	contained	NĪLAK.	4.008
+1	VEṆĪSAM̃H. im Comm. zu DAŚAR.	VEN2I10SAM5H. im Comm. zu DAC2AR.	contained	DAŚAR.	4.003
+3	VEṆĪSAM̃H. in SĀH. D.	VEN2I10SAM5H. in SA10H. D.	contained	SĀH. D.	1.267
+1	VENĪS.	VENI10S.	levenshtein-1	VEṆĪS.	2.050
+1	VENĪS.	VENI10S.	levenshtein-3	KENOP.	1.168
+3	VENĪS. in SĀH. D.	VENI10S. in SA10H. D.	contained	SĀH. D.	1.267
+5	VĪR.	VI10R.	levenshtein-1	Var.	1.305
+5	VĪR.	VI10R.	levenshtein-2	GĪT.	1.110
+1	VIŚ.) RĀJA-TAR.	VIC2.) RA10G4A-TAR.	contained	RĀJA-TAR.	1.249
+33	VIŚVA	VIC2VA	levenshtein-1	VIŚV.	1.318
+33	VIŚVA	VIC2VA	levenshtein-3	VID.	1.319
+1	VIŚVA a. a. O. - SUŚR.	VIC2VA a. a. O. - SUC2R.	contained	SUŚR.	1.282
+1	VIŚVA a. a. O. KIR.	VIC2VA a. a. O. KIR.	contained	KIR.	1.171
+1	VIŚVA bei MAHĪDH. zu VS.	VIC2VA bei MAHI10DH. zu VS.	contained	MAHĪDH.	1.197
+1	VIŚVA beim Schol. zu ŚIŚ.	VIC2VA beim Schol. zu C2IC2.	contained	ŚIŚ.	1.076
+1	VIŚVA beim Schol. zu KIR.	VIC2VA beim Schol. zu KIR.	contained	KIR.	1.171
+1	VIŚVA)	VIC2VA)	levenshtein-2	VIŚV.	1.318
+1	VIŚVA, m. H. an. m. n. MED	VIC2VA, m. H. an. m. n. MED	contained	H. an.	1.119
+1	VIŚVA:	VIC2VA:	levenshtein-2	VIŚV.	1.318
+20	VIKRAM.	VIKRAM.	levenshtein-2	VĪRAM.	1.321
+1	VIKRAMĀDITYA bei BHAR. zu AK. nach ŚKDR	VIKRAMA10DITJA bei BHAR. zu AK. nach C2KDR	contained	BHAR.	1.038
+1	VIKRAMĀDITYAK. bei UJJVAL. a. a. O. BHAR. zu AK.	VIKRAMA10DITJAK. bei UG4G4VAL. a. a. O. BHAR. zu AK.	contained	BHAR.	1.038
+1	VINĀYAKA in Ind. St.	VINA10JAKA in Ind. St.	contained	Ind. St.	1.135
+2	VINĀYAKA zu ŚĀŃKH. BR.	VINA10JAKA zu C2A10N5KH. BR.	contained	ŚĀŃKH. BR.	1.066
+1	VINAYA, VYUTP.	VINAJA, VJUTP.	contained	VYUTP.	1.324
+1	VIRR.	VIRR.	levenshtein-1	VIKR.	1.320
+1	VIRR.	VIRR.	levenshtein-2	GORR.	1.112
+1	VIṢṆU beiKULL. zu M.	VISHN2U beiKULL. zu M.	contained	KULL.	1.174
+2	VIṢṆU in DĀY.	VISHN2U in DA10J.	contained	DĀY.	1.089
+1	VIṢṆU in VIVĀDAC.	VISHN2U in VIVA10DAK4.	contained	VIVĀDAC.	1.322
+4	VIṢṆU'S DHARMAŚ.	VISHN2U'S DHARMAC2.	contained	MAŚ.	1.191
+1	VIṢNUDHARMOTT. im TITHYĀDIT. nach ŚKDR	VISHNUDHARMOTT. im TITHJA10DIT. nach C2KDR	contained	TITHYĀDIT.	2.044
+1	VIVĀHAPADDH. in Ind. St.	VIVA10HAPADDH. in Ind. St.	contained	Ind. St.	1.135
+1	VYĀḌI bei BHAR. zu AK.	VJA10D2I bei BHAR. zu AK.	contained	BHAR.	1.038
+1	VYĀḌI bei BHAR. zu AK. ŚKDR	VJA10D2I bei BHAR. zu AK. C2KDR	contained	BHAR.	1.038
+1	VYĀḌI bei BHAR. zu AK. nach ŚKDR	VJA10D2I bei BHAR. zu AK. nach C2KDR	contained	BHAR.	1.038
+1	VYĀSA bei KULL. zu M.	VJA10SA bei KULL. zu M.	contained	KULL.	1.174
+1	VYĀSA im ĀHNIKAT. nach ŚKDR	VJA10SA im A10HNIKAT. nach C2KDR	contained	ĀHNIKAT.	1.007
+1	VYĀSA im VYAVAHĀRAT. ŚKDR	VJA10SA im VJAVAHA10RAT. C2KDR	contained	VYAVAHĀRAT.	1.323
+1	VYĀSA in VYAVAHĀRAT. ŚKDR	VJA10SA in VJAVAHA10RAT. C2KDR	contained	VYAVAHĀRAT.	1.323
+1	VYAVARĀRAT.	VJAVARA10RAT.	levenshtein-1	VYAVAHĀRAT.	1.323
+1	VYUT.	VJUT.	levenshtein-1	VYUTP.	1.324
+1	VYUT.	VJUT.	levenshtein-2	JYOT.	1.111
+4	VOIGT	VOIGT	levenshtein-3	LOIS.	1.189
+4	VOIGT	VOIGT	levenshtein-3	VAIJ.	1.301
+3	VOP.)	VOP.)	contained	VOP.	1.326
+3	VOP.)	VOP.)	levenshtein-1	VOP.	1.326
+3	VOP.)	VOP.)	levenshtein-3	KAP.	2.020
+1	VOP.) DHŪTUP.	VOP.) DHU10TUP.	contained	VOP.	1.326
+1	VOP.).	VOP.).	contained	VOP.	1.326
+1	VOP.).	VOP.).	levenshtein-3	GOT. S.	1.113
+1	VOP.).	VOP.).	levenshtein-3	VĀR. P.	2.048
+1	VOP.). P.	VOP.). P.	contained	VOP.	1.326
+1	VOP.). v. l	VOP.). v. l	contained	VOP.	1.326
+1	VOP.):	VOP.):	contained	VOP.	1.326
+3	VOP.:	VOP.:	contained	VOP.	1.326
+3	VOP.:	VOP.:	levenshtein-1	VOP.	1.326
+3	VOP.:	VOP.:	levenshtein-3	KAP.	2.020
+2	VOPĀLITA bei BHAR. zu AK.	VOPA10LITA bei BHAR. zu AK.	contained	BHAR.	1.038
+1	VOPĀLITA bei BHAR. zu AK. nach ŚKDR	VOPA10LITA bei BHAR. zu AK. nach C2KDR	contained	BHAR.	1.038
+2	VOPAD.	VOPAD.	levenshtein-3	UPAL.	1.298
+2	VOPAD.	VOPAD.	levenshtein-3	VĀSAV.	1.310
+1	VP.) BHĀG. P.	VP.) BHA10G. P.	contained	BHĀG. P.	1.036
+1	VP.) MĀRK. P.	VP.) MA10RK. P.	contained	MĀRK. P.	2.028
+1	VP.) MATSYA-P. in Verz. d. Oxf. H.	VP.) MATSJA-P. in Verz. d. Oxf. H.	contained	MATSYA-P.	1.208
+1	VP.) MBH.	VP.) MBH.	contained	MBH.	1.210
+1	VP.). SAM̃SK. K.	VP.). SAM5SK. K.	contained	SAM̃SK. K.	4.014
+48	VṚDDHA-CĀṆ.	VR2DDHA-K4A10N2.	contained	CĀṆ.	1.151
+1	VṚDDHA-M. in VIVĀDAC.	VR2DDHA-M. in VIVA10DAK4.	contained	VIVĀDAC.	1.322
+1	VṚDDHA-MANU in VIVĀDAC.	VR2DDHA-MANU in VIVA10DAK4.	contained	VIVĀDAC.	1.322
+3	VṚDDHACĀṆ.	VR2DDHAK4A10N2.	contained	CĀṆ.	1.151
+1	VṚDDHAMANU und BṚHASPATI bei AUFRECHT, HALĀY. S.	VR2DDHAMANU und BR2HASPATI bei AUFRECHT, HALA10J. S.	contained	HALĀY.	1.118
+1	VṚTTARATNĀV. im Journ. asiat.	VR2TTARATNA10V. im Journ. asiat.	contained	RATNĀV.	1.260
+1	VṚTTARATNĀV. in Journ	VR2TTARATNA10V. in Journ	contained	RATNĀV.	1.260
+1	VS.)	VS.)	levenshtein-1	VS.	1.328
+1	VS.)	VS.)	levenshtein-2	TS.	1.294
+1	VS.) ŚAT. BR.	VS.) C2AT. BR.	contained	ŚAT. BR.	1.074
+1	VS.) LĀṬY.	VS.) LA10T2J.	contained	LĀṬY.	1.183
+1	Verb	Verb	levenshtein-2	VET.	1.317
+1	Verb	Verb	levenshtein-2	Var.	1.305
+1	Verb.	Verb.	levenshtein-2	VET.	1.317
+1	Verb.	Verb.	levenshtein-2	Var.	1.305
+1	Verz. Oxf. H.	Verz. Oxf. H.	levenshtein-3	Verz. d. B. H.	1.314
+1	Verz. d.  B. H. No.	Verz. d.  B. H. No.	contained	Verz. d. B. H.	1.314
+2	Verz. d. B. No.	Verz. d. B. No.	levenshtein-2	Verz. d. B. H.	1.314
+1	Verz. d. H. B.	Verz. d. H. B.	levenshtein-2	Verz. d. B. H.	1.314
+1	Verz. d. H. No.	Verz. d. H. No.	levenshtein-3	Verz. d. B. H.	1.314
+15	Verz. d. Kop. H.	Verz. d. Kop. H.	levenshtein-3	Verz. d. Pet. H.	1.316
+1	Verz. d. OXf. H.	Verz. d. OXf. H.	levenshtein-3	Verz. d. Pet. H.	1.316
+10	Verz. d. Oxf.	Verz. d. Oxf.	levenshtein-3	Verz. d. B. H.	1.314
+7923	Verz. d. Oxf. H.	Verz. d. Oxf. H.	levenshtein-3	Verz. d. Pet. H.	1.316
+1	Verz. d. Oxf. H. t,a. Verz. d. B. H. No.	Verz. d. Oxf. H. t,a. Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+9	Verz. d. Oxf.H.	Verz. d. Oxf.H.	levenshtein-3	Verz. d. Pet. H.	1.316
+1	Verz. d. PET. H. No.	Verz. d. PET. H. No.	contained	Verz. d. Pet. H.	1.316
+28	Verz. d. Pet. H. No.	Verz. d. Pet. H. No.	contained	Verz. d. Pet. H.	1.316
+1	Verz. d. T. H.	Verz. d. T. H.	levenshtein-1	Verz. d. B. H.	1.314
+45	Verz. d. Tüb. H.	Verz. d. Tüb. H.	levenshtein-3	Verz. d. Pet. H.	1.316
+9	Verz. d.Oxf. H.	Verz. d.Oxf. H.	levenshtein-3	Verz. d. Pet. H.	1.316
+1	Verz.d. B. H. No.	Verz.d. B. H. No.	contained	Verz. d. B. H.	1.314
+7	Verz.d. Oxf. H.	Verz.d. Oxf. H.	levenshtein-3	Verz. d. Pet. H.	1.316
+1	Vgl.	Vgl.	levenshtein-1	v. l.	1.325
+1	Vgl.	Vgl.	levenshtein-2	NĪL.	1.226
+1	Vie de HIOUEN-THSANG	Vie de HIOUEN-THSANG	contained	HIOUEN-THSANG	1.126
+3	W	W	levenshtein-2	H.	1.116
+3	W	W	levenshtein-2	M.	1.190
+1	W. ṚV.	W. R2V.	levenshtein-3	DEV.	1.091
+1	W. ṚV.	W. R2V.	levenshtein-3	H. an.	1.119
+1	W. d. Spr.	W. d. Spr.	contained	Spr.	4.016
+1	W.) SIDDH. K. zu P.	W.) SIDDH. K. zu P.	contained	SIDDH. K.	1.279
+1	WAB	WAB	levenshtein-2	LA.	1.179
+1	WAB	WAB	levenshtein-3	AK.	1.010
+1	WATSON) RĀJAN.	WATSON) RA10G4AN.	contained	RĀJAN.	1.248
+42	WEBER	WEBER	levenshtein-3	WEST.	1.330
+42	WEBER	WEBER	levenshtein-3	WISE	1.333
+1	WEBER JYOT.	WEBER G4JOT.	contained	JYOT.	1.111
+1	WEBER JYOT.	WEBER G4JOT.	levenshtein-1	WEBER, JYOT.	4.017
+1	WEBER Ind. St.	WEBER Ind. St.	contained	Ind. St.	1.135
+1	WEBER aber in Ind. St.	WEBER aber in Ind. St.	contained	Ind. St.	1.135
+10	WEBER in Ind. St.	WEBER in Ind. St.	contained	Ind. St.	1.135
+2	WEBER in Ind. St. I,	WEBER in Ind. St. I,	contained	Ind. St.	1.135
+2	WEBER) Ind. St.	WEBER) Ind. St.	contained	Ind. St.	1.135
+2	WEBER, BHAG.	WEBER, BHAG.	contained	BHAG.	1.035
+2	WEBER, BHAG.	WEBER, BHAG.	levenshtein-3	WEBER, Nax.	4.018
+2	WEBER, GYOT.	WEBER, GJOT.	levenshtein-1	WEBER, JYOT.	4.017
+1	WEBER, Ind. St.	WEBER, Ind. St.	contained	Ind. St.	1.135
+1	WEBER, LIT.	WEBER, LIT.	levenshtein-3	WEBER, JYOT.	4.017
+1	WEBER, LIT.	WEBER, LIT.	levenshtein-3	WEBER, Nax.	4.018
+54	WEBER, Lit.	WEBER, Lit.	levenshtein-3	WEBER, JYOT.	4.017
+54	WEBER, Lit.	WEBER, Lit.	levenshtein-3	WEBER, Nax.	4.018
+1	WEBER, Nax. ist ady	WEBER, Nax. ist adj	contained	WEBER, Nax.	4.018
+1	WEBER, TS.	WEBER, TS.	levenshtein-3	WEBER, Nax.	4.018
+1	WEST). HARIV.	WEST). HARIV.	contained	HARIV.	1.122
+3	WEST.:	WEST.:	contained	WEST.	1.330
+3	WEST.:	WEST.:	levenshtein-1	WEST.	1.330
+1	WESTERG. in DHĀTUP.	WESTERG. in DHA10TUP.	contained	DHĀTUP.	1.093
+1	WESTERGAARD MBH.	WESTERGAARD MBH.	contained	MBH.	1.210
+2	WHITE	WHITE	levenshtein-2	HIT.	1.127
+2	WHITE	WHITE	levenshtein-2	WISE	1.333
+1	WHITNEY, SŪRYAS. S.	WHITNEY, SU10RJAS. S.	contained	SŪRYAS.	1.284
+1	WILKINS bei HAUGHTON)	WILKINS bei HAUGHTON)	contained	HAUGHTON	1.005
+1	WILKINS' MS. bei HAUGHTON:	WILKINS' MS. bei HAUGHTON:	contained	HAUGHTON	1.005
+1	WILS)	WILS)	levenshtein-1	WILS.	1.331
+1	WILS)	WILS)	levenshtein-2	WISE	1.333
+2	WILS.) AK.	WILS.) AK.	contained	WILS.	1.331
+1	WILS.) BHAR	WILS.) BHAR	contained	WILS.	1.331
+1	WILS.) ŚKDR	WILS.) C2KDR	contained	WILS.	1.331
+1	WILS.) MED	WILS.) MED	contained	WILS.	1.331
+1	WILS.) Sch	WILS.) Sch	contained	WILS.	1.331
+1	WILS.) UṆĀDIVṚTTI im SAM̃KṢIPTAS. ŚKDR	WILS.) UN2A10DIVR2TTI im SAM5KSHIPTAS. C2KDR	contained	WILS.	1.331
+1	WILS.). AK.	WILS.). AK.	contained	WILS.	1.331
+1	WILS.):	WILS.):	contained	WILS.	1.331
+1	WILS., nach ŚKDR	WILS., nach C2KDR	contained	WILS.	1.331
+22	WILS.:	WILS.:	contained	WILS.	1.331
+22	WILS.:	WILS.:	levenshtein-1	WILS.	1.331
+22	WILS.:	WILS.:	levenshtein-3	GILD.	2.013
+1	WILS.; der Schol. zu P.	WILS.; der Schol. zu P.	contained	WILS.	1.331
+1	WILS.; vgl. AK.	WILS.; vgl. AK.	contained	WILS.	1.331
+1	WILS.; vgl. u.	WILS.; vgl. u.	contained	WILS.	1.331
+1	WILS.] in MED	WILS.] in MED	contained	WILS.	1.331
+486	WILSON	WILSON	levenshtein-2	WILS.	1.331
+1	WILSON  und ŚKDR.	WILSON  und C2KDR.	contained	ŚKDR.	1.078
+1	WILSON in DAŚAK.	WILSON in DAC2AK.	contained	DAŚAK.	1.088
+1	WILSON in VP. Pref. XXXI. fg. Verz. d. B. H. No.	WILSON in VP. Pref. XXXI. fg. Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	WILSON in VP. XVIII. Verz. d. B. H. No.	WILSON in VP. XVIII. Verz. d. B. H. No.	contained	Verz. d. B. H.	1.314
+1	WILSON nach ŚABDAR. f	WILSON nach C2ABDAR. f	contained	ŚABDAR.	1.061
+2	WILSON nach ŚABDAR., ŚKDR	WILSON nach C2ABDAR., C2KDR	contained	ŚABDAR.	1.061
+1	WILSON nach TRIK.	WILSON nach TRIK.	contained	TRIK.	1.293
+1	WILSON und BENFEY MĀLAT.	WILSON und BENFEY MA10LAT.	contained	MĀLAT.	1.201
+1	WILSON und ŚKDR. angeblich nach HALĀY	WILSON und C2KDR. angeblich nach HALA10J	contained	ŚKDR.	1.078
+2	WILSON und ŚKDR. nach MED	WILSON und C2KDR. nach MED	contained	ŚKDR.	1.078
+1	WILSON'S Ausg.) SĀM̃KHYAK.	WILSON'S Ausg.) SA10M5KHJAK.	contained	SĀM̃KHYAK.	1.270
+2	WILSON'S SĀM̃KHYAK. S.	WILSON'S SA10M5KHJAK. S.	contained	SĀM̃KHYAK.	1.270
+1	WILSON) DAŚAK.	WILSON) DAC2AK.	contained	DAŚAK.	1.088
+1	WILSON) H. an. MED	WILSON) H. an. MED	contained	H. an.	1.119
+1	WILSON) SUŚR.	WILSON) SUC2R.	contained	SUŚR.	1.282
+2	WILSON). BHĀG. P.	WILSON). BHA10G. P.	contained	BHĀG. P.	1.036
+1	WILSON). DAŚAK.	WILSON). DAC2AK.	contained	DAŚAK.	1.088
+1	WILSON, HALL und MUIR	WILSON, HALL und MUIR	contained	HALL	4.005
+1	WILSON, SĀM̃KHYAK.	WILSON, SA10M5KHJAK.	contained	SĀM̃KHYAK.	1.270
+36	WILSON, SĀM̃KHYAK. S.	WILSON, SA10M5KHJAK. S.	contained	SĀM̃KHYAK.	1.270
+1	WILSON, SĀM̃KHYAK. p.	WILSON, SA10M5KHJAK. p.	contained	SĀM̃KHYAK.	1.270
+1	WILSON, Sel. Works II,194. Verz. d. B. H.	WILSON, Sel. Works II,194. Verz. d. B. H.	contained	Verz. d. B. H.	1.314
+1	WILSON. SUŚR.	WILSON. SUC2R.	contained	SUŚR.	1.282
+4	WILson	WILson	levenshtein-2	WILS.	1.331
+9	WIND	WIND	prefix	WIND. Sancara	1.332
+9	WIND	WIND	levenshtein-2	WISE	1.333
+9	WIND	WIND	levenshtein-3	GILD.	2.013
+3	WIND.	WIND.	prefix	WIND. Sancara	1.332
+3	WIND.	WIND.	levenshtein-2	GILD.	2.013
+3	WIND.	WIND.	levenshtein-2	INDR.	1.134
+1	WINDISCHMANN in Gel. Anzz. d. k. b. AK. d. Ww.	WINDISCHMANN in Gel. Anzz. d. k. b. AK. d. Ww.	contained	Gel. Anzz. d. k. b. Ak. d. Ww.	1.107
+1	WISE)	WISE)	contained	WISE	1.333
+1	WISE)	WISE)	levenshtein-1	WISE	1.333
+1	WISE)	WISE)	levenshtein-3	WEST.	1.330
+1	WISE, Comm.	WISE, Comm.	contained	WISE	1.333
+1	WISE.	WISE.	contained	WISE	1.333
+1	WISE.	WISE.	levenshtein-1	WISE	1.333
+1	WISE.	WISE.	levenshtein-2	WEST.	1.330
+2	WISE:	WISE:	contained	WISE	1.333
+2	WISE:	WISE:	levenshtein-1	WISE	1.333
+2	WISE:	WISE:	levenshtein-3	WEST.	1.330
+1	Wasser SUŚR.	Wasser SUC2R.	contained	SUŚR.	1.282
+1	Weg PAT. in MAHĀBH. lith. Ausg	Weg PAT. in MAHA10BH. lith. Ausg	contained	PAT.	1.236
+1	Ww	Ww	levenshtein-2	H.	1.116
+1	Ww	Ww	levenshtein-2	M.	1.190
+1	Zeit u.s.w.) LĀṬY.	Zeit u.s.w.) LA10T2J.	contained	LĀṬY.	1.183
