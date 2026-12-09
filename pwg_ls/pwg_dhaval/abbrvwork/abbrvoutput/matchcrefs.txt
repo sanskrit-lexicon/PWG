@@ -28,8 +28,8 @@
     2@No Match@ĀŚV. GRHY.@A10C2V. GRHJ.
     1@No Match@ĀŚV. GRHY. S.@A10C2V. GRHJ. S.
     1@No Match@ĀŚV. a. a. O. NĀR. zu ŚĀŃKH. GṚHY. in ZdmG@A10C2V. a. a. O. NA10R. zu C2A10N5KH. GR2HJ. in ZdmG
-    3@No Match@ĀŚV.ŚR.@A10C2V.C2R.
-    1@No Match@ĀŚV.GṚHY.@A10C2V.GR2HJ.
+    3@Match =N 1.001 ĀŚV. ŚR.@ĀŚV.ŚR.@A10C2V.C2R.
+    1@Match =N 1.002 ĀŚV. GṚHY.@ĀŚV.GṚHY.@A10C2V.GR2HJ.
     1@No Match@ĀDYAVAHNIPURĀṆA@A10DJAVAHNIPURA10N2A
     2@Match ~2 1.078 ŚKDR.@ĀGAMA im ŚKDR@A10GAMA im C2KDR
     1@No Match@ĀGNEYA-P. beim Schol. zu KĀVYĀD.@A10GNEJA-P. beim Schol. zu KA10VJA10D.
@@ -167,12 +167,12 @@
     1@No Match@AIT. BR. a. a. O. und ĀŚV. ŚR.@AIT. BR. a. a. O. und A10C2V. C2R.
     1@No Match@AIT. BR.) KĀTY. ŚR.@AIT. BR.) KA10TJ. C2R.
     1@No Match@AIT. BR.; vgl. P.@AIT. BR.; vgl. P.
-    2@No Match@AIT. Br.@AIT. Br.
+    2@Match =N 1.008 AIT. BR.@AIT. Br.@AIT. Br.
    74@Match = 1.009 AIT. UP.@AIT. UP.@AIT. UP.
     1@No Match@AIT. UP. Ind. St.@AIT. UP. Ind. St.
     1@No Match@AIT. UP. beim Schol. zu PAÑCAV. BR.@AIT. UP. beim Schol. zu PAN4K4AV. BR.
-    1@No Match@AIT. Up.@AIT. Up.
-    3@No Match@AIT.BR.@AIT.BR.
+    1@Match =N 1.009 AIT. UP.@AIT. Up.@AIT. Up.
+    3@Match =N 1.008 AIT. BR.@AIT.BR.@AIT.BR.
     1@No Match@AIṬ. BR.@AIT2. BR.
     1@No Match@AITAREYA ĀRAṆYAKA@AITAREJA A10RAN2JAKA
   290@Match ~ 1.010 AK.@AK@AK
@@ -352,7 +352,7 @@
     1@No Match@ARYABHAṬA. SIDDH.@ARJABHAT2A. SIDDH.
     1@No Match@ARR. Ind.@ARR. Ind.
     1@No Match@ARUṆADATTA bei UJJVAL@ARUN2ADATTA bei UG4G4VAL
-    1@No Match@AS. Res.@AS. Res.
+    1@Match =N 1.025 As. Res.@AS. Res.@AS. Res.
     1@No Match@AṢṬĀV@ASHT2A10V
    47@No Match@AṢṬĀV.@ASHT2A10V.
     1@No Match@AṢṬĀVAKHA@ASHT2A10VAKHA
@@ -641,7 +641,7 @@
     3@Match ~2 1.078 ŚKDR.@BHĀG. im ŚKDR@BHA10G. im C2KDR
     1@No Match@BHĀG. und im BHĀG. P@BHA10G. und im BHA10G. P
     1@Match ~2 1.078 ŚKDR.@BHĀG.-P. im ŚKDR@BHA10G.-P. im C2KDR
-   13@No Match@BHĀG.P.@BHA10G.P.
+   13@Match =N 1.036 BHĀG. P.@BHĀG.P.@BHA10G.P.
     1@Match ~2 1.078 ŚKDR.@BHĀGAVATĀMṚTA im ŚKDR@BHA10GAVATA10MR2TA im C2KDR
     1@No Match@BHĀGAVṚTTI  in SIDDH. K. zu P.@BHA10GAVR2TTI  in SIDDH. K. zu P.
     1@No Match@BHĀGAVṚTTI bei UJJVAL. zu UṆĀDIS.@BHA10GAVR2TTI bei UG4G4VAL. zu UN2A10DIS.
@@ -987,8 +987,8 @@
   194@Match = 1.051 BṚH. ĀR. UP.@BṚH. ĀR. UP.@BR2H. A10R. UP.
     4@No Match@BṚH. ĀR. UP. S.@BR2H. A10R. UP. S.
     1@Match ~! 1.052 BṚH. ĀR. UP. (POL.)@BṚH. ĀR. UP. ed. POLEY S.@BR2H. A10R. UP. ed. POLEY S.
-    5@No Match@BṚH. ĀR. Up.@BR2H. A10R. Up.
-    1@No Match@BṚH. ĀR.UP.@BR2H. A10R.UP.
+    5@Match =N 1.051 BṚH. ĀR. UP.@BṚH. ĀR. Up.@BR2H. A10R. Up.
+    1@Match =N 1.051 BṚH. ĀR. UP.@BṚH. ĀR.UP.@BR2H. A10R.UP.
     2@No Match@BṚH. AR. UP.@BR2H. AR. UP.
     1@No Match@BṚH. AR. UP. S.@BR2H. AR. UP. S.
     1@Match ~ 1.054 BṚH. DEV.@BṚH. DEV@BR2H. DEV
@@ -1182,7 +1182,7 @@
     1@No Match@BURN.). PAÑCAT.@BURN.). PAN4K4AT.
     1@No Match@BURN.). WILSON. Sel. Works@BURN.). WILSON. Sel. Works
     4@No Match@BURN.:@BURN.:
-    1@No Match@BURN.Intr.@BURN.Intr.
+    1@Match =N 1.056 BURN. Intr.@BURN.Intr.@BURN.Intr.
     1@No Match@BURNELL in TRÜBNER'S Record@BURNELL in TRÜBNER'S Record
     1@No Match@BURNELL., VAM̃ŚABR. S. X@BURNELL., VAM5C2ABR. S. X
    57@No Match@BURNOUF@BURNOUF
@@ -1216,7 +1216,7 @@
     1@No Match@BURNOUF.@BURNOUF.
     1@No Match@BURNOUF. in Lot. de la b. l.@BURNOUF. in Lot. de la b. l.
     7@No Match@BURNOUF:@BURNOUF:
-    1@No Match@BURn. Intr.@BURn. Intr.
+    1@Match =N 1.056 BURN. Intr.@BURn. Intr.@BURn. Intr.
     1@No Match@Baum CHĀND. UP.@Baum K4HA10ND. UP.
     1@No Match@Bed.@Bed.
     1@No Match@Bed. P.@Bed. P.
@@ -1259,18 +1259,18 @@
     1@No Match@BÜHLER:@BÜHLER:
     1@No Match@BÜLLER@BÜLLER
     1@No Match@Ś@C2
-    2@No Match@Ś.@C2.
+    2@Match =N 1.058 ś.@Ś.@C2.
     1@Match ~2 1.078 ŚKDR.@ŚĀBDAR. und JYOTIṢAT. im ŚKDR. VP.@C2A10BDAR. und G4JOTISHAT. im C2KDR. VP.
     1@No Match@ŚĀŚV. a. a. O. MEGH.@C2A10C2V. a. a. O. MEGH.
     8@Match ~ 1.063 ŚĀK.@ŚĀK@C2A10K
  2679@Match = 1.063 ŚĀK.@ŚĀK.@C2A10K.
-    1@Match =1 1.063 ŚĀK.@ŚĀK.  CH.@C2A10K.  CH.
+    1@Match =N 1.064 ŚĀK. CH.@ŚĀK.  CH.@C2A10K.  CH.
     1@Match =1 1.063 ŚĀK.@ŚĀK. BÖHT.@C2A10K. BÖHT.
     2@Match =1 1.063 ŚĀK.@ŚĀK. BÖHTL.@C2A10K. BÖHTL.
     3@Match =1 1.063 ŚĀK.@ŚĀK. ŚH.@C2A10K. C2H.
     1@Match ~ 1.064 ŚĀK. CH.@ŚĀK. CH@C2A10K. CH
   154@Match = 1.064 ŚĀK. CH.@ŚĀK. CH.@C2A10K. CH.
-    7@Match =1 1.063 ŚĀK.@ŚĀK. Ch.@C2A10K. Ch.
+    7@Match =N 1.064 ŚĀK. CH.@ŚĀK. Ch.@C2A10K. Ch.
     1@Match =1 1.063 ŚĀK.@ŚĀK. ed. PREM.@C2A10K. ed. PREM.
     1@Match =1 1.063 ŚĀK.@ŚĀK. p.@C2A10K. p.
     1@No Match@ŚĀKALA in Ind. St.@C2A10KALA in Ind. St.
@@ -1804,9 +1804,9 @@
     1@No Match@ŚAT. BR., aber SĀY@C2AT. BR., aber SA10J
     1@No Match@ŚAT. BR.; s. u@C2AT. BR.; s. u
     3@No Match@ŚAT. BṚ.@C2AT. BR2.
-    2@No Match@ŚAT. Br.@C2AT. Br.
+    2@Match =N 1.074 ŚAT. BR.@ŚAT. Br.@C2AT. Br.
     1@No Match@ŚAT. ŚR.@C2AT. C2R.
-    6@No Match@ŚAT.BR.@C2AT.BR.
+    6@Match =N 1.074 ŚAT. BR.@ŚAT.BR.@C2AT.BR.
     1@No Match@ŚAṬ. BR.@C2AT2. BR.
     1@No Match@ŚATAP. BR@C2ATAP. BR
     1@Match ~! 1.073 ŚATAR. UP.@ŚATAR. UP. in Ind. St.@C2ATAR. UP. in Ind. St.
@@ -2165,11 +2165,11 @@
     2@No Match@ŚUKAS.@C2UKAS.
     2@No Match@ŚULVAPARIŚ.@C2ULVAPARIC2.
     1@No Match@ŚVETĀŚV.@C2VETA10C2V.
-    2@No Match@ŚVETĀŚV.  UP.@C2VETA10C2V.  UP.
+    2@Match =N 1.086 ŚVETĀŚV. UP.@ŚVETĀŚV.  UP.@C2VETA10C2V.  UP.
     7@Match ~ 1.086 ŚVETĀŚV. UP.@ŚVETĀŚV. UP@C2VETA10C2V. UP
   342@Match = 1.086 ŚVETĀŚV. UP.@ŚVETĀŚV. UP.@C2VETA10C2V. UP.
     1@No Match@ŚVETĀŚV. UP. in Ind. St.@C2VETA10C2V. UP. in Ind. St.
-    1@No Match@ŚVETĀŚV. Up.@C2VETA10C2V. Up.
+    1@Match =N 1.086 ŚVETĀŚV. UP.@ŚVETĀŚV. Up.@C2VETA10C2V. Up.
     1@No Match@Śik.@C2ik.
     1@No Match@Śit. beim Schol. zu VS. PRĀT.@C2it. beim Schol. zu VS. PRA10T.
     5@No Match@Śiv@C2iv
@@ -2200,7 +2200,7 @@
     1@No Match@COLEBR, Misc. Ess. II,@COLEBR, Misc. Ess. II,
     1@No Match@COLEBR.@COLEBR.
     1@No Match@COLEBR. , LASSEN@COLEBR. , LASSEN
-    1@No Match@COLEBR. ALG.@COLEBR. ALG.
+    1@Match =N 1.080 COLEBR. Alg.@COLEBR. ALG.@COLEBR. ALG.
   271@Match = 1.080 COLEBR. Alg.@COLEBR. Alg.@COLEBR. Alg.
     1@No Match@COLEBR. Dig.@COLEBR. Dig.
     1@No Match@COLEBR. Gr.@COLEBR. Gr.
@@ -2316,7 +2316,7 @@
     1@No Match@COLEBR.) COLEBR. Misc. Ess. I,@COLEBR.) COLEBR. Misc. Ess. I,
     1@No Match@COLEBR., LOIS. und WILSON@COLEBR., LOIS. und WILSON
     1@No Match@COLEBR.:@COLEBR.:
-    1@No Match@COLEBR.Alg.@COLEBR.Alg.
+    1@Match =N 1.080 COLEBR. Alg.@COLEBR.Alg.@COLEBR.Alg.
     1@No Match@COLEBR.Misc. Ess. I,@COLEBR.Misc. Ess. I,
     1@No Match@COLEBROOKE@COLEBROOKE
     1@No Match@COLEBROOKE und LOIS. zu AK.@COLEBROOKE und LOIS. zu AK.
@@ -2846,7 +2846,7 @@
     1@Match ~2 1.078 ŚKDR.@DVYARTHODBHAṬAKĀVYA im ŚKDR@DVJARTHODBHAT2AKA10VJA im C2KDR
     1@No Match@Decl.@Decl.
     1@No Match@Declin. VOP.@Declin. VOP.
-    1@No Match@Dev.@Dev.
+    1@Match =N 1.091 DEV.@Dev.@Dev.
     1@Match ~2 1.078 ŚKDR.@Devī-P. im ŚKDR@Devi10-P. im C2KDR
     1@No Match@Dr. H. KERN@Dr. H. KERN
     1@No Match@Dr.) P.@Dr.) P.
@@ -3636,14 +3636,14 @@
     1@Match ~! 1.119 H. an.@H. an.MED. VAIJ. a. a. O@H. an.MED. VAIG4. a. a. O
     1@Match ~! 1.119 H. an.@H. an.MED. t.@H. an.MED. t.
     3@Match =1 1.116 H.@H. ś@H. c2
-  976@Match =1 1.116 H.@H. ś.@H. c2.
+  976@Match =N 1.123 H. Ś.@H. ś.@H. c2.
     1@Match =1 1.116 H.@H. im ŚKDR@H. im C2KDR
     1@Match =1 1.116 H.@H. in Verz. d. Oxf. H.@H. in Verz. d. Oxf. H.
     1@Match =1 1.116 H.@H. p.@H. p.
     2@No Match@H.) HALĀY.@H.) HALA10J.
     1@No Match@H.) nach ŚABDAR@H.) nach C2ABDAR
     5@No Match@H., Sch@H., Sch
-    2@No Match@H.an.@H.an.
+    2@Match =N 1.119 H. an.@H.an.@H.an.
     1@No Match@H.an. MED@H.an. MED
     3@No Match@HA- RIV.@HA- RIV.
    24@No Match@HĀLA@HA10LA
@@ -3868,7 +3868,7 @@
     1@Match =1 1.127 HIT.@HIT. III.@HIT. III.
    42@Match =RN 1.127 HIT.@HIT. IV,@HIT. IV,
     1@Match =1 1.127 HIT.@HIT. YOHNS.@HIT. JOHNS.
-    2@Match =1 1.127 HIT.@HIT. PR.@HIT. PR.
+    2@Match =N 1.128 HIT. Pr.@HIT. PR.@HIT. PR.
   120@Match = 1.128 HIT. Pr.@HIT. Pr.@HIT. Pr.
     1@Match =1 1.127 HIT.@HIT. SCHL.@HIT. SCHL.
    36@Match =1 1.127 HIT.@HIT. ed. YOHNS.@HIT. ed. JOHNS.
@@ -3958,7 +3958,7 @@
     1@No Match@Ind.) HALL@Ind.) HALL
     1@No Match@Ind.) TRIK.@Ind.) TRIK.
     1@No Match@Ind.St@Ind.St
-    1@No Match@Ind.St.@Ind.St.
+    1@Match =N 1.135 Ind. St.@Ind.St.@Ind.St.
     1@No Match@Index des KANDYUR S.@Index des KANDJUR S.
     2@No Match@Inschr. COLEBR. Misc. Ess. II,@Inschr. COLEBR. Misc. Ess. II,
     2@No Match@Inschr. bei COLEBR. Misc. Ess.@Inschr. bei COLEBR. Misc. Ess.
@@ -3973,7 +3973,7 @@
     1@No Match@Inschr. in Journ. of the Am. Or S.@Inschr. in Journ. of the Am. Or S.
     5@No Match@Inschr. in Journ. of the Am. Or. S@Inschr. in Journ. of the Am. Or. S
     1@No Match@Inschr. in Journ. of the Am. Or. S,@Inschr. in Journ. of the Am. Or. S,
-  237@No Match@Inschr. in Journ. of the Am. Or. S.@Inschr. in Journ. of the Am. Or. S.
+  237@Match =! 3.004 Journ. of the Am. Or. S.@Inschr. in Journ. of the Am. Or. S.@Inschr. in Journ. of the Am. Or. S.
     4@No Match@Inschr. in Z. f. d. K. d. M.@Inschr. in Z. f. d. K. d. M.
     1@No Match@Inschr. inJourn. of the Am. Or. S.@Inschr. inJourn. of the Am. Or. S.
     4@No Match@Intr.@Intr.
@@ -4056,7 +4056,7 @@
     1@No Match@Yahrh. COLEBR. Misc. Ess. II,@Jahrh. COLEBR. Misc. Ess. II,
     1@No Match@Yahrh. n. Chr. COLEBR. Misc. Ess. I,@Jahrh. n. Chr. COLEBR. Misc. Ess. I,
     1@No Match@Yahrh. n. Chr. COLEBR. Misc. Ess. II,@Jahrh. n. Chr. COLEBR. Misc. Ess. II,
-    1@No Match@Journ. of the AM. Or.S.@Journ. of the AM. Or.S.
+    1@Match =N 3.004 Journ. of the Am. Or. S.@Journ. of the AM. Or.S.@Journ. of the AM. Or.S.
     1@No Match@Journ. of the Am Or. S.@Journ. of the Am Or. S.
     2@Match ~ 3.004 Journ. of the Am. Or. S.@Journ. of the Am. Or. S@Journ. of the Am. Or. S
    58@Match = 3.004 Journ. of the Am. Or. S.@Journ. of the Am. Or. S.@Journ. of the Am. Or. S.
@@ -4136,8 +4136,8 @@
     5@Match ~ 1.170 CHĀND. UP.@CHĀND. UP@K4HA10ND. UP
   932@Match = 1.170 CHĀND. UP.@CHĀND. UP.@K4HA10ND. UP.
     2@No Match@CHĀND. UP. S.@K4HA10ND. UP. S.
-    6@No Match@CHĀND. Up.@K4HA10ND. Up.
-    3@No Match@CHĀND.UP.@K4HA10ND.UP.
+    6@Match =N 1.170 CHĀND. UP.@CHĀND. Up.@K4HA10ND. Up.
+    3@Match =N 1.170 CHĀND. UP.@CHĀND.UP.@K4HA10ND.UP.
     1@No Match@CHĀNDOGYABHĀṢYA@K4HA10NDOGJABHA10SHJA
     1@No Match@CHAND. UP.@K4HAND. UP.
     7@No Match@CHANDAS@K4HANDAS
@@ -4248,7 +4248,7 @@
     1@No Match@KĀṆVA-Rec@KA10N2VA-Rec
     1@Match ~! 3.006 KĀPĪŚĀV.@KĀPIŚĀV.@KA10PIC2A10V.
     1@No Match@KĀPYAPR.@KA10PJAPR.
-    1@No Match@KĀR.@KA10R.
+    1@Match =N 1.152 Kār.@KĀR.@KA10R.
     1@No Match@KĀT.@KA10T.
     1@No Match@KĀT. und MAITR@KA10T. und MAITR
     6@Match =1 1.153 KĀṬ.@KĀṬ. zu ŚĀK.@KA10T2. zu C2A10K.
@@ -4316,7 +4316,7 @@
     1@Match =1 1.158 KĀTY.@KĀTY. und BṚHASP. in DĀYABH. ŚKDR@KA10TJ. und BR2HASP. in DA10JABH. C2KDR
     1@Match =1 1.158 KĀTY.@KĀTY. und PITĀMAHA; s. ZdmG@KA10TJ. und PITA10MAHA; s. ZdmG
     1@Match =1 1.158 KĀTY.@KĀTY. zu VS.@KA10TJ. zu VS.
-    1@No Match@KĀTY.ŚR.@KA10TJ.C2R.
+    1@Match =N 1.159 KĀTY. ŚR.@KĀTY.ŚR.@KA10TJ.C2R.
     1@No Match@KĀTYA beim Schol. zu H.@KA10TJA beim Schol. zu H.
     1@No Match@KĀTYĀYANA Ind. St@KA10TJA10JANA Ind. St
     1@No Match@KĀTYĀYANA'S@KA10TJA10JANA'S
@@ -4446,7 +4446,7 @@
     1@Match ~2 1.078 ŚKDR.@KAULĀRCANADĪPIKĀ im ŚKDR@KAULA10RK4ANADI10PIKA10 im C2KDR
     5@No Match@KAURAP.@KAURAP.
     1@No Match@KAURMA-P.@KAURMA-P.
-    1@No Match@KAUṢ.  BR.@KAUSH.  BR.
+    1@Match =N 1.163 KAUṢ. BR.@KAUṢ.  BR.@KAUSH.  BR.
     6@No Match@KAUṢ. ĀR.@KAUSH. A10R.
    12@Match = 1.163 KAUṢ. BR.@KAUṢ. BR.@KAUSH. BR.
     1@No Match@KAUṢ. BR. bei MÜLLER, SL.@KAUSH. BR. bei MÜLLER, SL.
@@ -4633,7 +4633,7 @@
   116@Match = 1.178 KUVALAY.@KUVALAY.@KUVALAJ.
     1@No Match@Kāś. zu P.@Ka10c2. zu P.
     3@Match = 1.152 Kār.@Kār.@Ka10r.
-    2@No Match@Kap.@Kap.
+    2@Match =N 2.020 KAP.@Kap.@Kap.
     1@No Match@KeHĀND. UP.@KeHA10ND. UP.
     1@No Match@Krug Spr.@Krug Spr.
     3@No Match@Kuh AV.@Kuh AV.
@@ -4679,7 +4679,7 @@
     1@Match =1 1.181 LALIT.@LALIT. Fouc.@LALIT. Fouc.
     1@Match =1 1.181 LALIT.@LALIT. P. in BURN. Lot. de la b. l.@LALIT. P. in BURN. Lot. de la b. l.
     2@Match =1 1.181 LALIT.@LALIT. bei BURN. Intr.@LALIT. bei BURN. Intr.
-    4@Match =1 1.181 LALIT.@LALIT. calc.@LALIT. calc.
+    4@Match =N 1.182 LALIT. Calc.@LALIT. calc.@LALIT. calc.
     1@Match =1 1.181 LALIT.@LALIT. ed. Calc@LALIT. ed. Calc
   325@Match =1 1.181 LALIT.@LALIT. ed. Calc.@LALIT. ed. Calc.
     2@Match =1 1.181 LALIT.@LALIT. in BURN. Intr.@LALIT. in BURN. Intr.
@@ -4810,7 +4810,7 @@
     1@No Match@Lois. zu AK.@Lois. zu AK.
     2@No Match@Lot. de la b. I.@Lot. de la b. I.
     1@No Match@Lot. de la b. l@Lot. de la b. l
-  185@No Match@Lot. de la b. l.@Lot. de la b. l.
+  185@Match =! 1.057 BURN. Lot. de la b. l.@Lot. de la b. l.@Lot. de la b. l.
     2@No Match@Lot. de la. b. l.@Lot. de la. b. l.
    59@Match ~ 1.190 M.@M@M
  8639@Match = 1.190 M.@M.@M.
@@ -4888,7 +4888,7 @@
     1@No Match@MĀRK. P. und ŚATR@MA10RK. P. und C2ATR
     1@No Match@MĀRK. P.:@MA10RK. P.:
     1@No Match@MĀRK. P.; vgl. VP. II,@MA10RK. P.; vgl. VP. II,
-    3@No Match@MĀRK.P.@MA10RK.P.
+    3@Match =N 2.028 MĀRK. P.@MĀRK.P.@MA10RK.P.
    12@No Match@MĀTSYA-P.@MA10TSJA-P.
     1@No Match@MĀTSYA-P. ŚKDR@MA10TSJA-P. C2KDR
     1@No Match@MĀTSYA-P. bei MUIR, ST.@MA10TSJA-P. bei MUIR, ST.
@@ -5167,7 +5167,7 @@
     1@No Match@MBH.) Verz. d. Pet. H. No.@MBH.) Verz. d. Pet. H. No.
     1@No Match@MBH., Kap.@MBH., Kap.
     1@No Match@MBR.@MBR.
-    3@No Match@MBh.@MBh.
+    3@Match =N 1.210 MBH.@MBh.@MBh.
  1218@Match ~ 1.211 MED.@MED@MED
    30@Match = 1.211 MED.@MED.@MED.
     1@Match =1 1.211 MED.@MED.  Anh.@MED.  Anh.
@@ -5494,7 +5494,7 @@
     3@Match ~ 1.218 MUṆḌ. UP.@MUṆḌ. UP@MUN2D2. UP
   181@Match = 1.218 MUṆḌ. UP.@MUṆḌ. UP.@MUN2D2. UP.
     1@No Match@MUṆḌ. UP. bei MAHĪDH. zu VS.@MUN2D2. UP. bei MAHI10DH. zu VS.
-    1@No Match@MUṆḌ. Up.@MUN2D2. Up.
+    1@Match =N 1.218 MUṆḌ. UP.@MUṆḌ. Up.@MUN2D2. Up.
     1@Match = 2.031 MUṆḌAMĀLĀT.@MUṆḌAMĀLĀT.@MUN2D2AMA10LA10T.
     1@Match =1 2.031 MUṆḌAMĀLĀT.@MUṆḌAMĀLĀT. im ŚKDR@MUN2D2AMA10LA10T. im C2KDR
     1@No Match@MUṆḌAMĀLĀTANTRA@MUN2D2AMA10LA10TANTRA
@@ -5895,7 +5895,7 @@
     1@No Match@PĀR. GṚHY. in ZdmG@PA10R. GR2HJ. in ZdmG
     5@No Match@PĀR. GRHY.@PA10R. GRHJ.
     1@No Match@PĀR. bei KULL. zu M.@PA10R. bei KULL. zu M.
-    1@No Match@PĀR.GṚHY.@PA10R.GR2HJ.
+    1@Match =N 1.235 PĀR. GṚHY.@PĀR.GṚHY.@PA10R.GR2HJ.
     1@No Match@PĀRĀYAṆA ebend@PA10RA10JAN2A ebend
     1@No Match@PĀRĀYAṆĪYA bei UJJVAL. zu UṆĀDIS.@PA10RA10JAN2I10JA bei UG4G4VAL. zu UN2A10DIS.
     1@No Match@PĀRASK. bei MÜLLER, SL.@PA10RASK. bei MÜLLER, SL.
@@ -6365,10 +6365,10 @@
     1@No Match@ṚV.-@R2V.-
     2@No Match@ṚV.:@R2V.:
     1@No Match@ṚV.; vgl. auch TS.@R2V.; vgl. auch TS.
-    3@No Match@ṚV.PRĀT.@R2V.PRA10T.
+    3@Match =N 1.264 ṚV. PRĀT.@ṚV.PRĀT.@R2V.PRA10T.
     1@No Match@ṚV:@R2V:
     1@No Match@Ṛc SĀMAVIDH. BR.@R2k4 SA10MAVIDH. BR.
-    2@No Match@Ṛt.@R2t.
+    2@Match =N 1.262 ṚT.@Ṛt.@R2t.
     1@No Match@R4.@R4.
     1@Match ~2 1.078 ŚKDR.@RĀ- JAN. im ŚKDR@RA10- G4AN. im C2KDR
     1@No Match@RĀDHĀKĀNTA@RA10DHA10KA10NTA
@@ -6852,7 +6852,7 @@
     1@No Match@SĀH. D. im Index S.@SA10H. D. im Index S.
     1@No Match@SĀH. D. im. ŚKDR@SA10H. D. im. C2KDR
     1@No Match@SĀH. D.) SĀH. D.@SA10H. D.) SA10H. D.
-    1@No Match@SĀH.D.@SA10H.D.
+    1@Match =N 1.267 SĀH. D.@SĀH.D.@SA10H.D.
     1@No Match@SĀHASĀŃKA bei BHAR. zu AK.@SA10HASA10N5KA bei BHAR. zu AK.
     1@No Match@SĀHASĀŃKAbei BHAR. zu AK.@SA10HASA10N5KAbei BHAR. zu AK.
   502@Match ~ 1.268 SĀY.@SĀY@SA10J
@@ -7608,7 +7608,7 @@
     1@No Match@Schol. zu KĀTY ŚR.@Schol. zu KA10TJ C2R.
     1@No Match@Schol. zu KĀTY. ŚR@Schol. zu KA10TJ. C2R
     1@No Match@Schol. zu KĀTY. ŚR):@Schol. zu KA10TJ. C2R):
-  397@No Match@Schol. zu KĀTY. ŚR.@Schol. zu KA10TJ. C2R.
+  397@Match =! 1.159 KĀTY. ŚR.@Schol. zu KĀTY. ŚR.@Schol. zu KA10TJ. C2R.
     1@No Match@Schol. zu KĀTY. ŚR. S@Schol. zu KA10TJ. C2R. S
     4@No Match@Schol. zu KĀTY. ŚR. p.@Schol. zu KA10TJ. C2R. p.
     1@No Match@Schol. zu KĀTY. ŚR. und TS@Schol. zu KA10TJ. C2R. und TS
@@ -7638,7 +7638,7 @@
     1@No Match@Schol. zu NYĀYA-S.@Schol. zu NJA10JA-S.
     1@No Match@Schol. zu NYĀYAS.@Schol. zu NJA10JAS.
    13@No Match@Schol. zu P@Schol. zu P
-  377@No Match@Schol. zu P.@Schol. zu P.
+  377@Match =! 1.230 P.@Schol. zu P.@Schol. zu P.
     1@No Match@Schol. zu P. H.@Schol. zu P. H.
     1@No Match@Schol. zu P. und VOP@Schol. zu P. und VOP
     6@No Match@Schol. zu PĀR. GṚHY.@Schol. zu PA10R. GR2HJ.
@@ -7784,7 +7784,7 @@
     1@Match =RN 4.016 Spr.@Spr. VIII,@Spr. VIII,
     1@No Match@Spruch@Spruch
     1@No Match@Sr. P.@Sr. P.
-    1@No Match@St.@St.
+    1@Match =N 1.281 ST.@St.@St.
     1@No Match@St. - Pét.@St. - Pe4t.
     1@No Match@St. ĀŚV. ŚR.@St. A10C2V. C2R.
     1@No Match@St. P.@St. P.
@@ -7819,7 +7819,7 @@
     1@Match ~ 1.288 TAITT. BR.@TAITT. BR@TAITT. BR
    34@Match = 1.288 TAITT. BR.@TAITT. BR.@TAITT. BR.
     1@No Match@TAITT. BR. Ind. St. I,@TAITT. BR. Ind. St. I,
-    1@No Match@TAITT. Br.@TAITT. Br.
+    1@Match =N 1.288 TAITT. BR.@TAITT. Br.@TAITT. Br.
     1@No Match@TAITT. PR. ebend@TAITT. PR. ebend
     1@No Match@TAITT. PR. in Ind. St.@TAITT. PR. in Ind. St.
     1@Match ~ 1.289 TAITT. PRĀT.@TAITT. PRĀT@TAITT. PRA10T
@@ -8188,7 +8188,7 @@
     1@Match ~2 1.078 ŚKDR.@UJJVALANĪLAMAṆI im ŚKDR. ŚĀK.@UG4G4VALANI10LAMAN2I im C2KDR. C2A10K.
     1@Match ~2 1.078 ŚKDR.@UJJVALANĪLAMAṆI im ŚKDR. MĀLATIM.@UG4G4VALANI10LAMAN2I im C2KDR. MA10LATIM.
     1@No Match@UGJVAL. zu UṆĀDIS.@UGG4VAL. zu UN2A10DIS.
-   30@No Match@UṆ.@UN2.
+   30@Match =N 1.296 Uṇ.@UṆ.@UN2.
     8@Match ~ 1.297 UṆĀDIK.@UṆĀDIK@UN2A10DIK
     1@Match =1 1.297 UṆĀDIK.@UṆĀDIK. bei WILS@UN2A10DIK. bei WILS
     1@Match =1 1.297 UṆĀDIK.@UṆĀDIK. bei WILSON@UN2A10DIK. bei WILSON
@@ -8490,8 +8490,8 @@
     1@No Match@VAṚĀH. BṚH.@VAR2A10H. BR2H.
     1@No Match@VARĀH@VARA10H
     1@No Match@VARĀH.@VARA10H.
-    1@No Match@VARĀH.  BṚH.@VARA10H.  BR2H.
-    4@No Match@VARĀH.  BṚH. S.@VARA10H.  BR2H. S.
+    1@Match =N 1.306 VARĀH. BṚH.@VARĀH.  BṚH.@VARA10H.  BR2H.
+    4@Match =N 1.307 VARĀH. BṚH. S.@VARĀH.  BṚH. S.@VARA10H.  BR2H. S.
    11@Match ~ 1.306 VARĀH. BṚH.@VARĀH. BṚH@VARA10H. BR2H
   444@Match = 1.306 VARĀH. BṚH.@VARĀH. BṚH.@VARA10H. BR2H.
    79@Match ~ 1.307 VARĀH. BṚH. S.@VARĀH. BṚH. S@VARA10H. BR2H. S
@@ -8515,7 +8515,7 @@
     2@No Match@VARĀH. BṚH. in Verz. d. B. H.@VARA10H. BR2H. in Verz. d. B. H.
     1@No Match@VARĀH. BṚH. u@VARA10H. BR2H. u
     1@No Match@VARĀH. BṚH., Verz. d. B. H. No.@VARA10H. BR2H., Verz. d. B. H. No.
-    2@No Match@VARĀH. BṚH.S.@VARA10H. BR2H.S.
+    2@Match =N 1.307 VARĀH. BṚH. S.@VARĀH. BṚH.S.@VARA10H. BR2H.S.
     1@No Match@VARĀH. BRH. S,@VARA10H. BRH. S,
     5@No Match@VARĀH. BRH. S.@VARA10H. BRH. S.
     1@No Match@VARĀH. BRH. S. Cap.@VARA10H. BRH. S. Cap.
@@ -8533,7 +8533,7 @@
     1@No Match@VARĀH. in Z. f. d. K. d. M.@VARA10H. in Z. f. d. K. d. M.
     1@No Match@VARĀH. u.s.w. in Verz. d. B. H. No.@VARA10H. u.s.w. in Verz. d. B. H. No.
     1@No Match@VARĀH.) LIA. I,@VARA10H.) LIA. I,
-    5@No Match@VARĀH.BṚH. S.@VARA10H.BR2H. S.
+    5@Match =N 1.307 VARĀH. BṚH. S.@VARĀH.BṚH. S.@VARA10H.BR2H. S.
     2@No Match@VARĀHA-P@VARA10HA-P
     4@Match ~2 1.078 ŚKDR.@VARĀHA-P. im ŚKDR@VARA10HA-P. im C2KDR
     1@Match ~2 1.078 ŚKDR.@VARĀHA-P. im ŚKDR. HALL in Journ. of the Am. Or. S. VII,@VARA10HA-P. im C2KDR. HALL in Journ. of the Am. Or. S. VII,
@@ -8907,7 +8907,7 @@
     1@Match ~! 1.314 Verz. d. B. H.@Verz. d. B. H. No. No.@Verz. d. B. H. No. No.
     2@Match ~! 1.314 Verz. d. B. H.@Verz. d. B. H. S.@Verz. d. B. H. S.
     2@No Match@Verz. d. B. No.@Verz. d. B. No.
-    1@No Match@Verz. d. B.H.@Verz. d. B.H.
+    1@Match =N 1.314 Verz. d. B. H.@Verz. d. B.H.@Verz. d. B.H.
    54@No Match@Verz. d. Cambr. H.@Verz. d. Cambr. H.
     1@No Match@Verz. d. Cambr. K.@Verz. d. Cambr. K.
     1@No Match@Verz. d. H. B.@Verz. d. H. B.
@@ -8940,7 +8940,7 @@
     2@No Match@Verz. der Oxf. H.@Verz. der Oxf. H.
     1@No Match@Verz. der Oxf. H. No.@Verz. der Oxf. H. No.
     2@No Match@Verz. der Pet. H. No.@Verz. der Pet. H. No.
-    1@No Match@Verz.d. B. H.@Verz.d. B. H.
+    1@Match =N 1.314 Verz. d. B. H.@Verz.d. B. H.@Verz.d. B. H.
     1@No Match@Verz.d. B. H. No.@Verz.d. B. H. No.
     7@No Match@Verz.d. Oxf. H.@Verz.d. Oxf. H.
     1@No Match@Vgl.@Vgl.
@@ -8982,7 +8982,7 @@
     1@No Match@WEBER) VS. PRĀT.@WEBER) VS. PRA10T.
     1@No Match@WEBER) WEBER, JYOT.@WEBER) WEBER, G4JOT.
   128@No Match@WEBER,@WEBER,
-    1@No Match@WEBER,  JYOT.@WEBER,  G4JOT.
+    1@Match =N 4.017 WEBER, JYOT.@WEBER,  JYOT.@WEBER,  G4JOT.
     1@No Match@WEBER,  KṚṢṆAJ.@WEBER,  KR2SHN2AG4.
     2@No Match@WEBER, BHAG.@WEBER, BHAG.
     1@No Match@WEBER, BHAGAVATĪ@WEBER, BHAGAVATI10
@@ -9131,7 +9131,7 @@
     1@No Match@WILS.; vgl. AK.@WILS.; vgl. AK.
     1@No Match@WILS.; vgl. u.@WILS.; vgl. u.
     1@No Match@WILS.] in MED@WILS.] in MED
-  486@No Match@WILSON@WILSON
+  486@Match =! 1.331 WILS.@WILSON@WILSON
     1@No Match@WILSON  und ŚKDR.@WILSON  und C2KDR.
     1@No Match@WILSON Sel. Works@WILSON Sel. Works
     1@No Match@WILSON a. a. O@WILSON a. a. O
@@ -9278,7 +9278,7 @@
     1@No Match@Wurm AV.@Wurm AV.
     1@No Match@Ww@Ww
     1@No Match@YATES, GT.@YATES, GT.
- 1077@No Match@Z.@Z.
+ 1077@Match =! 1.334 Z. d. d. m. G.@Z.@Z.
     1@No Match@Z. B. ṚV.@Z. B. R2V.
     1@Match ~! 1.334 Z. d. d. m. G.@Z. d. m. G.@Z. d. m. G.
     2@Match ~ 1.335 Z. f. d. K. d. M.@Z. f. d. K. d. M@Z. f. d. K. d. M

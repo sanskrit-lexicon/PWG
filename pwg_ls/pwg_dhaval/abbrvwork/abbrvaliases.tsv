@@ -1,0 +1,85 @@
+# kind	source	target	note
+# Literary-source abbreviation aliases for abbrv4.py. kind: exact | prefix (first prefix match wins, file order).
+exact	BURNOUF, Intr.	BURN. Intr.	migrated from match_special_exact
+prefix	MĀLATĪM	MĀLAT.	migrated from match_special_startswith
+prefix	MAITRYUP	MAITR. UP.	migrated from match_special_startswith
+prefix	SIDDH.K	SIDDH. K.	migrated from match_special_startswith
+prefix	SIDDH K.	SIDDH. K.	migrated from match_special_startswith
+prefix	NIGH. PR	NIGH. PR.	migrated from match_special_startswith
+prefix	YAJ. V.	YAJ. V.	migrated from match_special_startswith
+prefix	YAJURVEDA	YAJ. V.	migrated from match_special_startswith
+prefix	CATURBH.	CATURBH.	migrated from match_special_startswith
+prefix	KAIV. UP.	KAIV. UP.	migrated from match_special_startswith
+prefix	KAIV. Up.	KAIV. UP.	migrated from match_special_startswith
+prefix	KAIVAIYOP.	KAIV. UP.	migrated from match_special_startswith
+prefix	HAUGHTON	HAUGHTON	migrated from match_special_startswith
+prefix	AMṚTAV	AMṚTAV. UP.	migrated from match_special_startswith
+prefix	AMṚTAB	AMṚTAV. UP.	migrated from match_special_startswith
+prefix	H. an.	H. an.	migrated from match_special_startswith
+prefix	UTTARAR	UTT. RĀMAC.	migrated from match_special_startswith
+prefix	HIOUEN-THSANG I	HIOUEN-THSANG I	migrated from match_special_startswith
+prefix	HIOUEN- THSANG I	HIOUEN-THSANG I	migrated from match_special_startswith
+prefix	HIOUEN-THSANG	HIOUEN-THSANG	migrated from match_special_startswith
+prefix	HIOUEN- THSANG	HIOUEN-THSANG	migrated from match_special_startswith
+prefix	HIOUEN - THSANG	HIOUEN-THSANG	migrated from match_special_startswith
+prefix	HIOUEN	HIOUEN-THSANG	migrated from match_special_startswith
+prefix	ANUP	ANUP. S.	migrated from match_special_startswith
+prefix	ĀRUṆ. UP.	ĀRUṆ. UP.	migrated from match_special_startswith
+prefix	BHAV. P.	BHAV. P.	migrated from match_special_startswith
+prefix	BṚH. ĀR. UP. ed. POLEY	BṚH. ĀR. UP. (POL.)	migrated from match_special_startswith
+prefix	ŚATAR. UP.	ŚATAR. UP.	migrated from match_special_startswith
+prefix	ŚAUNAKA	ŚAUN. CAT.	migrated from match_special_startswith
+prefix	DATTAKAM	DATT. MĪM.	migrated from match_special_startswith
+prefix	JĀB. UP.	JĀB. UP.	migrated from match_special_startswith
+prefix	JĀB. Up.	JĀB. UP.	migrated from match_special_startswith
+prefix	JĀBĀLOP	JĀB. UP.	migrated from match_special_startswith
+prefix	GOT	GOT. S.	migrated from match_special_startswith
+prefix	WILSON, Hindu Th.	Hindu Th. (WILSON)	migrated from match_special_startswith
+prefix	LASSEN, Institt.	Institutt. (LASSEN)	migrated from match_special_startswith
+prefix	LASSEN. Institt.	Institutt. (LASSEN)	migrated from match_special_startswith
+prefix	LASSEN, Pentap.	Pent. (LASSEN)	migrated from match_special_startswith
+prefix	MBH. bei LASSEN	Pent. (LASSEN)	migrated from match_special_startswith
+prefix	YAJÑAD	YAJÑAD. (LOIS.)	migrated from match_special_startswith
+prefix	KOSEG.	KOS.	migrated from match_special_startswith
+prefix	SCHIEFNER, Lebensb.	Lebensb. (SCHIEFNER)	migrated from match_special_startswith
+prefix	SCHIEFNER. Lebensb.	Lebensb. (SCHIEFNER)	migrated from match_special_startswith
+prefix	MĀDHY	MĀDHY. Rec.	migrated from match_special_startswith
+prefix	MĀṆD. UP.	MĀṆD. UP.	migrated from match_special_startswith
+prefix	AINSLIE	Mat. ind. (AINSLIE)	migrated from match_special_startswith
+prefix	REINAUD, Mém.	Mém. sur l'Inde (REINAUD)	migrated from match_special_startswith
+prefix	REINAUD. Mém.	Mém. sur l'Inde (REINAUD)	migrated from match_special_startswith
+prefix	NIDĀNA	NIDĀNA-S.	migrated from match_special_startswith
+prefix	PADAP	Padap.	migrated from match_special_startswith
+prefix	RAGH. ed. Calc.	RAGH. (ed. Calc.)	migrated from match_special_startswith
+prefix	SADDH. L	SADDH. L.	migrated from match_special_startswith
+prefix	SADDH. P	SADDH. P. 4.	migrated from match_special_startswith
+prefix	SARVOP. S.	SARVOP. S.	migrated from match_special_startswith
+prefix	SIDDHĀNTAM	SIDDHĀNTAM.	migrated from match_special_startswith
+prefix	TS. ANUKR.	TS. ANUKR.	migrated from match_special_startswith
+prefix	Z. d. m. G.	Z. d. d. m. G.	migrated from match_special_startswith
+prefix	ZdmG	Z. d. d. m. G.	migrated from match_special_startswith
+prefix	ROTH Zur L	Zur L. u. G. d. w. (ROTH)	migrated from match_special_startswith
+prefix	DURGĀRCĀT	DURGĀRCĀT	migrated from match_special_startswith
+prefix	GILD. Bibl.	GILD. Bibl.	migrated from match_special_startswith
+prefix	GILD	GILD.	migrated from match_special_startswith
+prefix	GOBH	GOBH.	migrated from match_special_startswith
+prefix	KṢURIKOPAN	KṢUR. UP.	migrated from match_special_startswith
+prefix	NĀRĀYAṆACAKR	NĀRĀYAṆACAKR.	migrated from match_special_startswith
+prefix	PARAM	PARAM. UP.	migrated from match_special_startswith
+prefix	UP.	UP. und UPAK.	migrated from match_special_startswith
+prefix	UPAK.	UP. und UPAK.	migrated from match_special_startswith
+prefix	VĀR. P.	VĀR. P.	migrated from match_special_startswith
+prefix	VĀRĀHA-P	VĀR. P.	migrated from match_special_startswith
+prefix	VĀRĀHA P	VĀR. P.	migrated from match_special_startswith
+prefix	VIVĀDĀRṆ	VIVĀDĀRṆ.	migrated from match_special_startswith
+prefix	KĀPIŚĀV.	KĀPĪŚĀV.	migrated from match_special_startswith
+prefix	PĀŚAKAKEV	PĀŚAKAK.	migrated from match_special_startswith
+prefix	BANERYEA	BANERYEA und BANERYEA, Dial.	migrated from match_special_startswith
+prefix	Verz. d. B. H.	Verz. d. B. H.	migrated from match_special_startswith
+prefix	AK.	AK.	migrated from match_special_startswith
+exact	Z.	Z. d. d. m. G.	curated 09-12-2026: Zeitschrift der Deutschen Morgenländischen Gesellschaft
+exact	Lot. de la b. l.	BURN. Lot. de la b. l.	curated 09-12-2026: Burnouf, Le Lotus de la bonne loi
+exact	Inschr. in Journ. of the Am. Or. S.	Journ. of the Am. Or. S.	curated 09-12-2026: inscription cited within the journal
+exact	Schol. zu KĀTY. ŚR.	KĀTY. ŚR.	curated 09-12-2026: commentary folds to base text (house Sch. convention)
+exact	Schol. zu P.	P.	curated 09-12-2026: commentary folds to base text (house Sch. convention)
+exact	WILSON	WILS.	curated 09-12-2026: bare WILSON = Wilson's dictionary (WILS.)
