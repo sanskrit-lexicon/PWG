@@ -75,6 +75,9 @@ def anchor_pages(cols_present, per):
     pages = sorted({(c + 1) // 2 for c in cols_present})
     if len(pages) <= per:
         return pages
+    if per < 2:
+        # a single anchor can only be the first page; also guards the division below
+        return pages[:1]
     step = (len(pages) - 1) / (per - 1)
     idx = sorted({round(i * step) for i in range(per)})
     return [pages[i] for i in idx]

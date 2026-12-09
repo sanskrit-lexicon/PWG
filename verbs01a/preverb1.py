@@ -247,6 +247,7 @@ def write(fileout,recs,tranout):
     except:
      print('WARNING:',k1,len(upasargas),len(preverbs))
      preverb = '?'
+     mwpreverb = '?'
      mwfound = False
     if mwfound:
      nyes = nyes + 1
