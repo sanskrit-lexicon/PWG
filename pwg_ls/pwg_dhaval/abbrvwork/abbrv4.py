@@ -68,6 +68,42 @@ def build_norm_index():
         del idx[key]
     NORM_INDEX = idx
     return collisions
+
+
+class Authrec(object):
+    """One authority-registry record (csl-pywork pwgbib_input.txt)."""
+
+    def __init__(self, lineid, code, text):
+        self.lineid = lineid
+        self.code = code
+        self.text = text
+        self.used = False
+
+
+AUTH_INDEX = {}  # normalized authority code -> Authrec, filled by load_authority
+
+
+def load_authority(path):
+    """Index the authority registry by normalize_abbrv; ambiguous keys dropped."""
+    global AUTH_INDEX
+    idx = {}
+    collisions = set()
+    with codecs.open(path, 'r', 'utf-8') as f:
+        for line in f:
+            fields = line.rstrip('\r\n').split('\t')
+            if len(fields) < 4:
+                continue
+            code = fields[1].strip()
+            key = normalize_abbrv(code)
+            if key in idx and idx[key].code != code:
+                collisions.add(key)
+            idx.setdefault(key, Authrec(fields[0], code, fields[3].strip()))
+    for key in collisions:
+        del idx[key]
+    AUTH_INDEX = idx
+    return len(collisions)
+
+
 def printtimestamp():
  return datetime.datetime.now()
 
@@ -128,6 +164,7 @@ class Match(object):
   (self.a,self.b,self.c) = cref
   self.type=None
   self.bibrec = None
+  self.authrec = None
 
  def match_special_exact(self,bibrecs):
   exact, _ = aliases()
@@ -214,6 +251,13 @@ class Match(object):
    self.type='~2'
    self.bibrec = Bibrec.d[abbrv1]
    return
+  # Authority registry: opt-in secondary source; print matches always win
+  if AUTH_INDEX:
+   abbrv1 = normalize_abbrv(self.a)
+   if abbrv1 in AUTH_INDEX:
+    self.type='=A'
+    self.authrec = AUTH_INDEX[abbrv1]
+    return
 def match(crefs,bibrecs):
  recs=[] # returned list of Match objects
  collisions = build_norm_index()
@@ -226,8 +270,10 @@ def match(crefs,bibrecs):
   #   count
   mrec = Match(cref)
   mrec.match_one(bibrecs)
-  if mrec.type != None:
+  if mrec.bibrec != None:
    mrec.bibrec.used = True
+  if mrec.authrec != None:
+   mrec.authrec.used = True
   recs.append(mrec)
  return recs
 
@@ -236,19 +282,26 @@ def stats(matchrecs):
  nmatch=0
  nnomatch=0
  cnomatch=0
+ nauth=0
+ cauth=0
  for mrec in matchrecs:
-  #(bibrec,a,b,c)
+  #(bibrec,authrec,a,b,c)
   bibrec = mrec.bibrec
+  authrec = mrec.authrec
   c = mrec.c
   ic = int(c)
-  if bibrec == None:
+  if bibrec == None and authrec == None:
    nnomatch = nnomatch+1
    cnomatch = cnomatch +  ic
   else:
    nmatch = nmatch+1
    cmatch = cmatch +  ic
+   if authrec != None:
+    nauth = nauth+1
+    cauth = cauth + ic
  print("stats")
  print("matches: %4d records, %6d instances" %(nmatch,cmatch))
+ print("  of which authority: %4d records, %6d instances" %(nauth,cauth))
  print(" misses: %4d records, %6d instances" %(nnomatch,cnomatch))
 
 def stats_bibrec(bibrecs):
@@ -267,9 +320,15 @@ def stats_bibrec(bibrecs):
  print(nused,"of these records used in matching")
 
 if __name__ == "__main__":
- filein = sys.argv[1]  # abbrvoutput/sortedcrefs.txt
- filein1 = sys.argv[2] # pwgbib14_roman.txt
- filematch = sys.argv[3] # abbrvoutpu/matchcrefs.txt
+ argv = sys.argv[1:]
+ authority = None
+ if '--authority' in argv:
+  i = argv.index('--authority')
+  authority = argv[i+1]
+  del argv[i:i+2]
+ filein = argv[0]  # abbrvoutput/sortedcrefs.txt
+ filein1 = argv[1] # pwgbib14_roman.txt
+ filematch = argv[2] # abbrvoutpu/matchcrefs.txt
  # read and parse filein
  with codecs.open(filein,"r","utf-8") as f:
   # fields: 
@@ -281,6 +340,9 @@ if __name__ == "__main__":
  # read pwgbib14
  bibrecs = init_bibrecs(filein1)
  print(len(bibrecs),"records from",filein1)
+ if authority:
+  ncoll = load_authority(authority)
+  print(len(AUTH_INDEX),"authority codes from",authority,"(collisions dropped: %d)"%ncoll)
  # match crefs to bibrecs
  matchrecs = match(crefs,bibrecs)
  stats(matchrecs)
@@ -290,8 +352,8 @@ if __name__ == "__main__":
    if mrec.type == None:
     x = "No Match"
    else:
-    bibrec = mrec.bibrec
-    x = "Match %s %s %s" %(mrec.type,bibrec.lineid, bibrec.code)
+    rec = mrec.bibrec if mrec.bibrec != None else mrec.authrec
+    x = "Match %s %s %s" %(mrec.type,rec.lineid, rec.code)
    ic = int(mrec.c)
    cs = "%5d"%ic
    y = (cs,x,mrec.a,mrec.b)
