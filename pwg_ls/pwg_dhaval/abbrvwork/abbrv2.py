@@ -17,11 +17,11 @@ def printtimestamp():
 def removenumbers(properrefs):
  # Replaces 'ur1' by a dictionary
  cleanrefs = []
- print "computing cleanrefs begins at",printtimestamp()
+ print("computing cleanrefs begins at",printtimestamp())
  for (a,b,d) in properrefs:
   clean=clean_one_properref(a,b,d)
   cleanrefs.append((clean,a,b,d))  # keep 'a' as well as 'clean'
- print "computing cleanrefs ends at",printtimestamp()
+ print("computing cleanrefs ends at",printtimestamp())
 
  cl1 = []
  ur1 = {}
@@ -34,7 +34,7 @@ def removenumbers(properrefs):
    cl1.append(x)
    #ur1.append(p)
    ur1[p] = True
- print "cl1 compute ends at",printtimestamp()
+ print("cl1 compute ends at",printtimestamp())
  uniquerefs = ur1 # Return only the unique references.
 
  return cl1  # 
@@ -44,15 +44,15 @@ if __name__ == "__main__":
  # read and parse filein
  with codecs.open(filein,"r","utf-8") as f:
   properrefs = [x.rstrip('\r\n').split('@') for x in f]
- print len(properrefs)
+ print(len(properrefs))
 
- print "Removing numbers from properrefs and storing only names of works to",fileclean," at ", printtimestamp()
- print
+ print("Removing numbers from properrefs and storing only names of works to",fileclean," at ", printtimestamp())
+ print()
  #(uniquerefs, cleanrefs) = removenumbers(properrefs)
  cl1 = removenumbers(properrefs)
- print "Completed storing clean references at ", printtimestamp()
+ print("Completed storing clean references at ", printtimestamp())
  with codecs.open(fileclean,"w","utf-8") as f:
-  print len(cl1),"records written to",fileclean
+  print(len(cl1),"records written to",fileclean)
   for x in cl1:
    out = '@'.join(x)
    f.write(out+'\n')

@@ -2,17 +2,20 @@
 
 _Run: `python3 -m pytest tests/ -v` (CI: `.github/workflows/ci.yml` →
 **Smoke tests (parse + export critical path)** job). Scope: the active
-pipeline only (`pwg_ls2/`, `pagecolumn/`, `prefaces/`) — legacy dirs
-(`misc/`, `pwg_ls/`, `pwg_ls1/`, `pwgissues/`, `verbs01*`) stay excluded
-per `ruff.toml`. Fixtures use real entry data (provenance in
+pipeline (`pwg_ls2/`, `pagecolumn/`, `prefaces/`) plus the ported
+`pwg_ls/pwg_dhaval/abbrvwork/` abbreviation chain; the remaining legacy dirs
+(`misc/`, `pwg_ls1/`, `pwgissues/`, `verbs01*`) stay excluded per `ruff.toml`
+(the lint exclusion is unchanged). Fixtures use real entry data (provenance in
 `conftest.py`): metalines from `pwg_ls2/mbh/change_01.txt`, the
 csl-orig header form from `pagecolumn/pwg_page_index.py`, correction
-lines from `pwg_ls2/p/change_01.txt`._
+lines from `pwg_ls2/p/change_01.txt`, and the frozen `abbrvoutput/` files
+for the abbreviation chain._
 
-## Entry points exercised (30 tests)
+## Entry points exercised (36 tests)
 
 | Entry point (script) | Tests | What is exercised |
 | --- | --- | --- |
+| `pwg_ls/pwg_dhaval/abbrvwork/abbrv0–4.py`, `clean_proper.py` | 6 | `<ls>` scrape shape, proper/improper segregation, cleaning (numbers, parentheses), per-source counting with real AS→Roman transcoding, and the frozen matcher split (4,735 matched / 309,796 instances vs 4,586 misses / 34,433 instances) |
 | `pwg_ls2/*/parseheadline.py` | 5 | real metalines (`<L>16850<pc>292-3…`, `<L>8<pc>1-0004…`), empty-value keys, 8-copy byte-identity drift lock |
 | `pwg_ls2/ak/updateByLine.py` | 6 | `new` replace, `ins` insert-after, `del` remove, `;` comments, old-text mismatch refusal (exit 1), 6-copy byte-identity drift lock |
 | `pwg_ls2/p/diff_to_changes.py` | 3 | change-pair generation, **round-trip contract** `updateByLine(old, diff(old,new)) == new`, zero-change case |
@@ -29,4 +32,4 @@ lines from `pwg_ls2/p/change_01.txt`._
 - `parseheadline.py` / `updateByLine.py` exist as per-workdir copies; the
   active-copy groups are byte-identity locked.
 
-_2026-10-11 · H5799 · OxAlpha_
+_2026-10-11 · H5799 · OxAlpha; 09-12-2026 · abbreviation chain ported to Python 3 (W1, docs/ROADMAP_abbreviations_2026-12-09.md)_

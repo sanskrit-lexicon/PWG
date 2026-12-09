@@ -10,7 +10,7 @@ def levenshtein1(s1, s2,m):
  # returns -1 if distance is > m
  dbg=False
  if dbg:
-  print "s1=%s (%s), and s2=%s (%s)" % (s1,len(s1),s2,len(s2))
+  print("s1=%s (%s), and s2=%s (%s)" % (s1,len(s1),s2,len(s2)))
  if len(s1) < len(s2):
   return levenshtein1(s2, s1,m)
  
@@ -19,7 +19,7 @@ def levenshtein1(s1, s2,m):
   return len(s1)
  if (len(s1) - len(s2))> m: # first optimization. Corrected Jan 5, 2015
   return -1
- previous_row = xrange(len(s2) + 1)
+ previous_row = range(len(s2) + 1)
  for i, c1 in enumerate(s1):
   current_row = [i + 1]
   for j, c2 in enumerate(s2):
@@ -46,7 +46,7 @@ def levenshtein(s1, s2):
  if len(s2) == 0:
   return len(s1)
  
- previous_row = xrange(len(s2) + 1)
+ previous_row = range(len(s2) + 1)
  for i, c1 in enumerate(s1):
   current_row = [i + 1]
   for j, c2 in enumerate(s2):

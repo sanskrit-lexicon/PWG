@@ -52,9 +52,9 @@ def transcoder_fsm(sfrom,to) :
  
  filein = transcoder_dir + '/' + fromto + ".xml"
  if (not os.path.exists(filein)) :
-  print "file does not exist = " + filein
+  print("file does not exist = " + filein)
   return
-  print "file exists = " + filein
+  print("file exists = " + filein)
  tree = ET.parse(filein)
  xml = tree.getroot()
  attributes = xml.attrib
@@ -168,7 +168,7 @@ def transcoder_fsm(sfrom,to) :
   fdbg = codecs.open(filedbg,"w","utf-8")
   fdbg.write("fsmentries=...\n")
   keys = ['starts','in','regex','out','next','inraw','outraw']
-  for i in xrange(0,len(fsmentries)):
+  for i in range(0,len(fsmentries)):
    fsmentry = fsmentries[i]
    s = []
    #for key in fsmentry:
@@ -339,7 +339,7 @@ def transcoder_processString_match(line,n,m,fsmentry) :
    for vowel_sign1 in vowel_signs_unicode:
     vowel_sign1_len = len(vowel_sign1)
     found=True
-    for j in xrange(0,vowel_sign1_len):
+    for j in range(0,vowel_sign1_len):
      k = n1 + j
      if k >= m:
       found=False
