@@ -61,13 +61,14 @@ def parse_source(path):
     cur = None
     with io.open(path, encoding='utf-8') as f:
         for line in f:
-            m = HEADER_RE.match(line)
-            if m:
-                L, vol, col, k1, k2, h = m.groups()
-                cur = Entry(L, int(vol), int(col), k1, k2, h)
-                entries.append(cur)
-                continue
-            if cur is not None:
+            if line.startswith('<L>'):
+                m = HEADER_RE.match(line)
+                if m:
+                    L, vol, col, k1, k2, h = m.groups()
+                    cur = Entry(L, int(vol), int(col), k1, k2, h)
+                    entries.append(cur)
+                    continue
+            if cur is not None and '[Page' in line:
                 for pv, pc in PAGEBREAK_RE.findall(line):
                     cur.spans.add((int(pv), int(pc)))
     return entries

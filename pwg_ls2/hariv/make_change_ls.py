@@ -2,7 +2,7 @@
 """make_change_ls.py
 """
 from __future__ import print_function
-import sys, re,codecs
+import sys, re, io, codecs
 from parseheadline import parseheadline
 
 class Entry(object):
@@ -27,7 +27,7 @@ class Entry(object):
   
 def init_entries(filein):
  # slurp lines
- with codecs.open(filein,encoding='utf-8',mode='r') as f:
+ with io.open(filein,encoding='utf-8',mode='r') as f:
   lines = [line.rstrip('\r\n') for line in f]
  recs=[]  # list of Entry objects
  inentry = False  
@@ -85,7 +85,7 @@ class Change(object):
   self.new = new
 
 def init_strings(filein):
- with codecs.open(filein,encoding='utf-8',mode='r') as f:
+ with io.open(filein,encoding='utf-8',mode='r') as f:
   stringlist = [line.rstrip('\r\n') for line in f]
   stringset = set(stringlist) # handles duplicates, if any
  print(len(stringset),"strings read from",filein)
