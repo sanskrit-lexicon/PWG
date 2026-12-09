@@ -32,8 +32,8 @@ class Bibrec(object):
   self.code = m.group(1)
   self.text = m.group(2)
   if self.code == 'None':
-   print "Bibrec skipping None code:"
-   print self.line.encode('utf-8')
+   print("Bibrec skipping None code:")
+   print(self.line.encode('utf-8'))
    return
   self.code_orig=self.code # save original in case we need it elsewhere
   if self.code.startswith('*'):
@@ -47,8 +47,8 @@ class Bibrec(object):
    self.code = m.group(1)
   # update dictionary
   if self.code in Bibrec.d:
-   print "Bibrec skip duplicate code:",self.code.encode('utf-8'),self.lineid
-   print "Previous lineid with this code is",Bibrec.d[self.code].lineid
+   print("Bibrec skip duplicate code:",self.code.encode('utf-8'),self.lineid)
+   print("Previous lineid with this code is",Bibrec.d[self.code].lineid)
    return
   Bibrec.d[self.code] = self
   self.entryflag = True
@@ -79,7 +79,7 @@ class Match(object):
   abbrv1 = specials[abbrv]
   if abbrv1 not in Bibrec.d:
    out = "match_special_exact error 1:%s" %abbrv1
-   print out.encode('utf-8')
+   print(out.encode('utf-8'))
    exit(1)
   self.type = '=!'
   self.bibrec = Bibrec.d[abbrv1]
@@ -182,7 +182,7 @@ class Match(object):
    return
   if abbrv1 not in Bibrec.d:
    out = "match_special_startswith error 1:%s" %abbrv1
-   print out.encode('utf-8')
+   print(out.encode('utf-8'))
    exit(1)
   self.type = '~!'
   self.bibrec = Bibrec.d[abbrv1]
@@ -266,9 +266,9 @@ def stats(matchrecs):
   else:
    nmatch = nmatch+1
    cmatch = cmatch +  ic
- print "stats"
- print "matches: %4d records, %6d instances" %(nmatch,cmatch)
- print " misses: %4d records, %6d instances" %(nnomatch,cnomatch)
+ print("stats")
+ print("matches: %4d records, %6d instances" %(nmatch,cmatch))
+ print(" misses: %4d records, %6d instances" %(nnomatch,cnomatch))
 
 def stats_bibrec(bibrecs):
  fileout = "abbrvoutput/pwgbib14_usage.txt"
@@ -282,8 +282,8 @@ def stats_bibrec(bibrecs):
    status = 'UNUSED'
   out = status + ' ' + bibrec.line
   f.write(out+'\n')
- print len(bibrecs),"records written to",fileout
- print nused,"of these records used in matching"
+ print(len(bibrecs),"records written to",fileout)
+ print(nused,"of these records used in matching")
 
 if __name__ == "__main__":
  filein = sys.argv[1]  # abbrvoutput/sortedcrefs.txt
@@ -296,10 +296,10 @@ if __name__ == "__main__":
   #   cleaned abbreviation in AS
   #   count
   crefs = [x.rstrip('\r\n').split('@') for x in f]
- print len(crefs)
+ print(len(crefs))
  # read pwgbib14
  bibrecs = init_bibrecs(filein1)
- print len(bibrecs),"records from",filein1
+ print(len(bibrecs),"records from",filein1)
  # match crefs to bibrecs
  matchrecs = match(crefs,bibrecs)
  stats(matchrecs)

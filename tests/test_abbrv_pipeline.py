@@ -1,0 +1,84 @@
+"""Abbreviation chain acceptance tests (W1 of docs/ROADMAP_abbreviations_2026-12-09.md).
+
+The committed ``abbrvoutput/`` files are the frozen record of the 2016-17
+pipeline. Any change to the matching logic must reproduce them exactly or
+move the recorded split visibly.
+"""
+from conftest import REPO, load_module, run_py
+
+ABBRVWORK = REPO / "pwg_ls" / "pwg_dhaval" / "abbrvwork"
+OUTPUT = ABBRVWORK / "abbrvoutput"
+BIB = REPO / "pwg_ls" / "pwgbib" / "digitization" / "pwgbib14_roman.txt"
+
+
+def load(name):
+    return load_module(name, f"pwg_ls/pwg_dhaval/abbrvwork/{name}.py")
+
+
+def test_clean_properref_strips_numbers_and_parentheses():
+    cp = load("clean_proper")
+    assert cp.clean_one_properref("RV. 1, 2, 3", "k", "1") == "RV."
+    assert cp.clean_one_properref("P. 1,2", "k", "1") == "P."
+    assert cp.clean_one_properref("WILSON (ed. Calc.)", "k", "1") == "WILSON"
+
+
+def test_abbrv1_segregation():
+    a1 = load("abbrv1")
+    improper, proper = a1.segregatepurenumbers([
+        ("RV.", "k", "1"), ("an. x", "k", "2"), ("abc", "k", "3"),
+        ("II. x", "k", "4"), ("X y", "k", "5"),
+    ])
+    assert [x[0] for x in proper] == ["RV.", "an. x"]
+    assert [x[0] for x in improper] == ["abc", "II. x", "X y"]
+
+
+def test_abbrv2_dedupes_by_clean_form():
+    a2 = load("abbrv2")
+    recs = a2.removenumbers([("RV. 1", "a", "1"), ("RV. 2", "b", "2")])
+    assert len(recs) == 1
+    assert recs[0][0] == "RV."
+
+
+def test_abbrv3_counts_occurrences(tmp_path):
+    src = tmp_path / "properrefs.txt"
+    src.write_text("RV. 1@A10C2V@1\nRV. 2@A10C2V@2\nMBH.@M B@3\n", encoding="utf-8")
+    dst = tmp_path / "sortedcrefs.txt"
+    # cwd matters: abbrv3.py reads as_roman1.xml from the working directory.
+    r = run_py(ABBRVWORK / "abbrv3.py", [src, dst], cwd=ABBRVWORK)
+    assert r.returncode == 0, r.stderr
+    rows = [line.split("@") for line in dst.read_text(encoding="utf-8").splitlines()]
+    counts = {row[1]: row[2] for row in rows}
+    assert counts["RV."] == "2"
+    assert counts["MBH"] == "1"
+
+
+def test_abbrv0_scrapes_ls():
+    import pytest
+
+    pytest.importorskip("lxml")
+    a0 = load("abbrv0")
+    from lxml import etree
+
+    # Mirrors the xpath abbrv0 assumes: /pwg/H1/body/ls, with h/ and tail/
+    # hanging off H1 (the grandparent of <ls>).
+    root = etree.fromstring(
+        '<pwg><H1><h><key1>k1</key1><key2>k2</key2></h>'
+        '<body><ls>RV. 1</ls></body><tail><L>123</L></tail></H1></pwg>'
+    )
+    entries = etree.ElementTree(root)
+    assert a0.scrapeabbrv("ls", entries, "pwg") == [("RV. 1", "k1", "123")]
+
+
+def test_abbrv4_frozen_match_split():
+    a4 = load("abbrv4")
+    a4.Bibrec.d.clear()
+    crefs = [
+        line.split("@")
+        for line in (OUTPUT / "sortedcrefs.txt").read_text(encoding="utf-8").splitlines()
+    ]
+    bibrecs = a4.init_bibrecs(str(BIB))
+    recs = a4.match(crefs, bibrecs)
+    matched = [r for r in recs if r.bibrec is not None]
+    missed = [r for r in recs if r.bibrec is None]
+    assert (len(matched), sum(int(r.c) for r in matched)) == (4735, 309796)
+    assert (len(missed), sum(int(r.c) for r in missed)) == (4586, 34433)

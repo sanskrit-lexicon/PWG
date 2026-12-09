@@ -30,11 +30,11 @@ def abbrv_transcode(p):
 def occurrence(properrefs):
  # Replaces 'ur1' by a dictionary
  cleanrefs = []
- print "computing cleanrefs begins at",printtimestamp()
+ print("computing cleanrefs begins at",printtimestamp())
  for (a,b,d) in properrefs:
   clean=clean_one_properref(a,b,d)
   cleanrefs.append((clean,b,d)) 
- print "computing cleanrefs ends at",printtimestamp()
+ print("computing cleanrefs ends at",printtimestamp())
 
  cl1 = []
  ur1 = {}
@@ -47,7 +47,7 @@ def occurrence(properrefs):
    #ur1.append(p)
    ur1[p] = 0
   ur1[p] = ur1[p] + 1
- print "cl1 compute ends at",printtimestamp()
+ print("cl1 compute ends at",printtimestamp())
  occurlist = []
  for (p,q,s) in cl1:
   c = ur1[p]  # count
@@ -61,16 +61,16 @@ if __name__ == "__main__":
  # read and parse filein
  with codecs.open(filein,"r","utf-8") as f:
   properrefs = [x.rstrip('\r\n').split('@') for x in f]
- print len(properrefs)
+ print(len(properrefs))
 
- print "Removing numbers from properrefs , and counting ", printtimestamp()
- print
+ print("Removing numbers from properrefs , and counting ", printtimestamp())
+ print()
  occurlist = occurrence(properrefs)
  #occurlist.sort(key=lambda x: (x[3],x[0]))
  occurlist.sort(key=lambda x: (x[0],x[3]))
- print "Completed storing occur references at ", printtimestamp()
+ print("Completed storing occur references at ", printtimestamp())
  with codecs.open(fileoccur,"w","utf-8") as f:
-  print len(occurlist),"records written to",fileoccur
+  print(len(occurlist),"records written to",fileoccur)
   for (p,q,s,c) in occurlist:
    proman = abbrv_transcode(p)
    # construct array of fields for output

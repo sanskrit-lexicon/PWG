@@ -36,7 +36,7 @@ def clean_special(a,clean):
     cleanadj = start
     return cleanadj
   except:
-   print "ERROR", start
+   print("ERROR", start)
    exit(1)
 
  #return cleanadj

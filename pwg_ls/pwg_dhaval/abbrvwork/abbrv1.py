@@ -45,21 +45,21 @@ if __name__ == "__main__":
  # read and parse filein
  with codecs.open(filein,"r","utf-8") as f:
   abbrvlist = [x.rstrip('\r\n').split('@') for x in f]
- print len(abbrvlist)
- print "Segregating references with only numbers to abbrvoutput/purenumberabbrvlist.txt and "
- print "proper references to abbrvoutput/properrefs.txt at", printtimestamp()
- print
+ print(len(abbrvlist))
+ print("Segregating references with only numbers to abbrvoutput/purenumberabbrvlist.txt and ")
+ print("proper references to abbrvoutput/properrefs.txt at", printtimestamp())
+ print()
  (numrefs,properrefs) = segregatepurenumbers(abbrvlist)
  with codecs.open(filenum,"w","utf-8") as f:
-  print len(numrefs),"records written to",filenum
+  print(len(numrefs),"records written to",filenum)
   for x in numrefs:
    out = '@'.join(x)
    f.write(out+'\n')
  with codecs.open(fileprop,"w","utf-8") as f:
-  print len(properrefs),"records written to",fileprop
+  print(len(properrefs),"records written to",fileprop)
   for x in properrefs:
    out = '@'.join(x)
    f.write(out+'\n')
 
- print "Completed segregating references at ", printtimestamp()
- print
+ print("Completed segregating references at ", printtimestamp())
+ print()

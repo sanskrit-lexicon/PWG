@@ -89,13 +89,13 @@ def scrapeabbrv(abbrvtag,entries,dictcode):
  return wholeabbrvlist # Also return a list.
 
 def parse_scrape(xmlfilename,tag,dictcode):
- print "Using xmlfile",xmlfilename
- print "Parsing started at", printtimestamp()
+ print("Using xmlfile",xmlfilename)
+ print("Parsing started at", printtimestamp())
  entries = etree.parse(xmlfilename) # Parse xml
- print "Parsing ended at", printtimestamp()
- print
- print "Started scraping the abbreviations from %s.xml at "%dictcode, printtimestamp()
- print
+ print("Parsing ended at", printtimestamp())
+ print()
+ print("Started scraping the abbreviations from %s.xml at "%dictcode, printtimestamp())
+ print()
  # Change the abbrvtag with suitable tag if you want to extend the code for other dictionaries.
  wholeabbrvlist = scrapeabbrv(tag,entries,dictcode)
  return wholeabbrvlist
@@ -104,8 +104,8 @@ if __name__ == "__main__":
  xmlfilename = sys.argv[1]  # e.g., ../pwg.xml
  fileout = sys.argv[2] # abbrvoutput/abbrvlist.txt
  wholeabbrvlist = parse_scrape(xmlfilename,"ls","pwg")
- print "Stored abbreviations in",fileout,"at", printtimestamp()
- print
+ print("Stored abbreviations in",fileout,"at", printtimestamp())
+ print()
  g = codecs.open(fileout, 'w','utf-8') # Opened file to store
  for w in wholeabbrvlist:
   # w = (a,b,d)
