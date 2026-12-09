@@ -317,7 +317,7 @@ def change_ls_matching_given_5(line,lnum):
    if m1:
     if p == None:
      # error:
-     fdbg.write('; _5 data error a',orig)
+     fdbg.write('; _5 data error a %s\n' % orig)
      fdbg.write(';--------------------------\n')
      fdbg.write('%s old %s\n' %(lnum,line))
      fdbg.write(';\n')

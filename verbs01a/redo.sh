@@ -2,7 +2,7 @@
 #python mwverb.py mw ../../mw/mw.txt mwverbs.txt
 #echo "remake mwverbs1"
 #python mwverbs1.py mwverbs.txt mwverbs1.txt
-orig="../../../cologne/csl-orig/v02"
+orig="../../csl-orig/v02"
 mwverbs1="../../MWS/mwverbs/mwverbs1.txt"
 echo "remake pwg_verb_filter.txt"
 python pwg_verb_filter.py ${orig}/pwg/pwg.txt pwg_verb_exclude.txt pwg_verb_include.txt pwg_verb_filter.txt
