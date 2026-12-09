@@ -13,6 +13,7 @@ ready for a dated entry.
 
 - **Abbreviation chain ported to Python 3** (W1 of [docs/ROADMAP_abbreviations_2026-12-09.md](https://github.com/sanskrit-lexicon/PWG/blob/main/docs/ROADMAP_abbreviations_2026-12-09.md)) — `abbrv0`–`abbrv4`, `clean_proper.py` and the shared `transcoder.py` now run on Python 3 with byte-identical outputs on the frozen 2016-17 inputs (4,735 matched / 309,796 instances; 4,586 misses / 34,433 instances), guarded by 6 new pytest cases; the roadmap documents the full multi-layer abbreviation program.
 - **Abbreviation matcher W2** — the ad-hoc alias tables moved from `abbrv4.py` into a reviewable `abbrvaliases.tsv` (77 migrated + 6 curated rows), a case/spacing-insensitive fallback was added, and `abbrv5_candidates.py` emits proposal TSVs; unmatched instances drop 34,433 → 31,547 (4,786 matched records / 312,682 instances, 0 regressions), with the top-20 triage in `abbrv_triage_2026-12-09.md`.
+- **Abbreviation W3 authority census** — `abbrv6_authority_crosswalk.py` reconciles the 422-code print bibliography with the 3,053-code csl-pywork authority: 356 join, 2,698 are authority-only, and the authority covers 19,082 of the 31,547 remaining unmatched instances (9,641 with a real expansion). Provenance kept separate (no registry rows copied into the print files); recommendation recorded in `abbrv_w3_authority_2026-12-09.md`.
 
 ## [1.0.3] - 2026-11-30
 

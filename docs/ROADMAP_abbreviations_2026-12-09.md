@@ -103,6 +103,12 @@ cp1252 originals; fix the originals, not the output.
 Acceptance: bibliography regenerated; unused count explained row by row;
 `abbrv4.py` re-run with no regression.
 
+**Status 09-12-2026:** authority census done (`abbrv6_authority_crosswalk.py`,
+`abbrv_w3_authority_2026-12-09.md`): the csl-pywork authority holds 3,053 codes
+vs the 422 print codes and covers 60.5% of the remaining unmatched instances;
+no bibliography rows were copied (provenance). Awaiting the matching-source
+ruling.
+
 ### W4 — Markup campaigns on v1e
 
 The `pwg_ls2` corpus is closed (frozen bases, gitignored temps; replay aborts
