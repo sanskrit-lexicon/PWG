@@ -138,6 +138,26 @@ numbers for rows below the insertion point are stale. This is expected staleness
 point-in-time emit, not a join defect — flagged here so a future `pref_legend_emit.py`
 re-run (owned by csl-guides, not in this handoff's scope) picks up current line numbers.
 
+### Spot-check census (09-12-2026)
+
+The 24-07 sample is extended to the full legend with the committed checker
+[`prefaces/spot_check_legend.py`](https://github.com/sanskrit-lexicon/PWG/blob/main/prefaces/spot_check_legend.py)
+(deterministic seed, stdlib only): all 395 rows of the 24-07-2026 `pwg_legend.json` were
+re-checked against the current `pwgprefNN.md`.
+
+| Status | Rows | Meaning |
+|---|---|---|
+| `AT_LINE` | 0 | key at the recorded `sources` line |
+| `DRIFT` | 374 | key is in the file, line stale by a per-file constant (+2 for `pwgpref07/08/10/11/16`, +4 for `pwgpref09/19`) |
+| `VARIANT` | 20 | key resolves after the documented normalization (`X oder Y` compound, leading `\`) |
+| `MISSING_KEY` | 1 | `Yaj. V.` (`sources: pwgpref09.md:11`) occurs in no pref file |
+
+No `MISSING_FILE` — every recorded source path exists. **Verdict:** keys and expansions
+remain trustworthy; every `sources` line anchor is stale since the 24-07-2026 emit (a
+csl-guides re-emit is owed), so consumers must look keys up by content, not by line
+number. Gate: `python3 prefaces/spot_check_legend.py --check` (red on the one known
+`Yaj. V.` row until it is resolved upstream).
+
 ## Regeneration
 
 Consolidated single-file editions are built from per-page files:
