@@ -72,6 +72,7 @@ def test_abbrv0_scrapes_ls():
 def test_abbrv4_frozen_match_split():
     a4 = load("abbrv4")
     a4.Bibrec.d.clear()
+    a4.AUTH_INDEX.clear()
     crefs = [
         line.split("@")
         for line in (OUTPUT / "sortedcrefs.txt").read_text(encoding="utf-8").splitlines()
@@ -91,3 +92,26 @@ def test_abbrv4_aliases_and_normalization():
     assert exact["WILSON"] == "WILS."
     assert ("HIOUEN", "HIOUEN-THSANG") in prefix
     assert a4.normalize_abbrv("ĀŚV.  ŚR") == "āśv.śr"
+
+
+def test_abbrv4_authority_fallback(tmp_path):
+    a4 = load("abbrv4")
+    a4.Bibrec.d.clear()
+    bib = tmp_path / "bib.txt"
+    bib.write_text('1.000 [Volume 1]\n1.001 <HI code="RV.">RV. = RGVEDA.\n', encoding="utf-8")
+    bibrecs = a4.init_bibrecs(str(bib))
+    auth = tmp_path / "auth.txt"
+    auth.write_text('c.001\tFOO.\tFoo.\tFOO. = Foo work.\n', encoding="utf-8")
+    a4.load_authority(str(auth))
+    try:
+        m = a4.Match(("FOO.", "x", "2"))
+        m.match_one(bibrecs)
+        assert m.type == "=A"
+        assert m.authrec.code == "FOO."
+        # a print-bibliography match always wins over the authority
+        m2 = a4.Match(("RV.", "x", "1"))
+        m2.match_one(bibrecs)
+        assert m2.type == "="
+        assert m2.authrec is None
+    finally:
+        a4.AUTH_INDEX.clear()

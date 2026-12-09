@@ -46,10 +46,12 @@ mix verified titles, question-mark placeholders and Russian-language editions.
 Copying authority rows into the print files would launder registry guesses as
 print evidence and would be lost or duplicated on the next regeneration.
 
-## Recommendation
+## Ruling and implementation
 
-Wire the authority as a **secondary matching source** in `abbrv4` (behind a
-flag, proposal-grade), and keep `pwgbib14_roman.txt` as the print record:
+MG ruled option **(a)** on 09-12-2026: wire the authority as a **secondary
+matching source** in `abbrv4` behind a flag, keeping `pwgbib14_roman.txt` as
+the print record. Implemented as `abbrv4.py --authority <path>` (`=A` match
+type; print-bibliography matches always win):
 
 - the authority covers 60.5% of what still fails, but a third of that has no
   expansion text, so it cannot replace the bibliography;
@@ -61,11 +63,25 @@ The alternative (copying verified rows into the cp1252 originals) is only
 right where the printed volume actually lists the work and the transcription
 missed it; that needs the scan as evidence per row, not the registry.
 
+## Authority run (09-12-2026)
+
+| | Default | With `--authority` |
+|---|---|---|
+| Matched records | 4,786 | 5,538 |
+| Matched instances | 312,682 | 331,800 |
+| Unmatched instances | 31,547 | 12,429 |
+
+19,118 instances (752 records) come from the authority; the result is
+committed as `abbrvoutput/matchcrefs_authority.txt`. The default output stays
+byte-identical to the pre-flag run, so nothing downstream changes until the
+flag is used.
+
 ## Next
 
-1. MG rules on the flag design (registry as secondary source vs print-first).
-2. For rows the printed volumes do list: verify against the scans in
+1. For rows the printed volumes do list: verify against the scans in
    `csldoc`, then add through the originals.
+2. Review the `= ?` placeholder share of `=A` rows before deciding whether the
+   flag should become the default.
 3. Re-run `abbrv.sh` + `abbrv6_authority_crosswalk.py` and compare.
 
 _Dr. Mārcis Gasūns_
