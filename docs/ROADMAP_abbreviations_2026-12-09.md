@@ -116,6 +116,20 @@ run also exposed a third extraction defect: abbrv1's `^[A-Z]` capital test
 sent 76,764 diacritic-capital refs (`ṚV.`, `ŚKDR.`, `ĀŚV.`, ...) to the
 improper pile - replaced with a Unicode `isupper()` test in the same PR.
 
+**Status 11-12-2026 (head triage):** the fresh run's top-20 unmatched list
+was then attacked mechanically. `abbrv4.py` gained the old-PWG nasal fold
+(`m̃`/`ṁ` -> `ṃ`, so `SĀṂKHYAK.`, `GṚHYASAṂGR.` and `SAṂSK. K.` resolve to
+their print codes), a normalized dropped-period fallback (`~N`, including
+`ŚAṂK` -> `ŚAM̃K.`), and authority-side period/prefix fallbacks (`~A`,
+`~AP`: `PAÑCAT. I,` -> `PAÑCAT.`, `Med` -> `MED.`). Print matches always
+win; the frozen split moved 5,058/313,337 -> 5,064/313,347 with 0 lost and
+seven reviewed rows, all correct. On the live text print matching is now
+1,480 records / 501,798 instances (393 codes used) and verified-authority
+matching 1,731 / 535,568 (misses 2,619 / 29,687). The remaining top-20 is
+no longer a matcher problem: every row has an authority entry, 18 are `?` placeholders and 2 are tentative (`TAITT. UP.` c.375, `HEM` c.376), with no
+print candidate - they belong to authority curation in csl-pywork, not to
+another alias batch.
+
 
 ### W3 — Bibliography reconciliation
 

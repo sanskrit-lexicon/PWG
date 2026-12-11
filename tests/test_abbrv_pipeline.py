@@ -84,8 +84,8 @@ def test_abbrv4_frozen_match_split():
     recs = a4.match(crefs, bibrecs)
     matched = [r for r in recs if r.bibrec is not None]
     missed = [r for r in recs if r.bibrec is None]
-    assert (len(matched), sum(int(r.c) for r in matched)) == (5058, 313337)
-    assert (len(missed), sum(int(r.c) for r in missed)) == (4263, 30892)
+    assert (len(matched), sum(int(r.c) for r in matched)) == (5064, 313347)
+    assert (len(missed), sum(int(r.c) for r in missed)) == (4257, 30882)
 
 
 
@@ -258,3 +258,34 @@ def test_abbrv1_unicode_capitals_are_proper():
     assert numrefs == [
         ("ebend. 72", "a", "6"), ("padap.", "a", "7"),
         ("21", "a", "8"), ("II. x", "a", "9")]
+
+
+def test_abbrv4_nasal_fold_and_period_variants():
+    """Old-PWG m̃ folds onto ṃ; a dropped final period still matches a code."""
+    a4 = load("abbrv4")
+    assert a4.normalize_abbrv('ŚAM̃K.') == a4.normalize_abbrv('ŚAṂK.')
+    a4.Bibrec.d.clear(); a4.AUTH_INDEX.clear()
+    bibrecs = a4.init_bibrecs(str(BIB))
+    a4.build_norm_index()
+    m = a4.Match(("ŚAṂK", "ŚAṂK", "1")); m.match_one(bibrecs)
+    assert m.type == "~N"
+    assert m.bibrec.lineid == "1.065"
+
+
+def test_abbrv4_authority_period_and_prefix(tmp_path):
+    """Verified authority: dropped-period and volume-qualified refs match."""
+    a4 = load("abbrv4")
+    a4.Bibrec.d.clear(); a4.AUTH_INDEX.clear()
+    a4.init_bibrecs(str(BIB))
+    a4.build_norm_index()
+    auth = tmp_path / "auth.txt"
+    auth.write_text(
+        'c.001\tZZZ.\tZzz.\tZZZ. = A real work.\n', encoding="utf-8")
+    a4.load_authority(str(auth), verified_only=True)
+    try:
+        m = a4.Match(("ZZZ", "ZZZ", "1")); m.match_one([])
+        assert m.type == "~A" and m.authrec.lineid == "c.001"
+        m = a4.Match(("ZZZ. V,", "ZZZ. V,", "1")); m.match_one([])
+        assert m.type == "~AP" and m.authrec.lineid == "c.001"
+    finally:
+        a4.AUTH_INDEX.clear()
