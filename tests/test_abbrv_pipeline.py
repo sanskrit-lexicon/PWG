@@ -142,3 +142,15 @@ def test_abbrv4_authority_verified_mode(tmp_path):
         assert m.authrec is None
     finally:
         a4.AUTH_INDEX.clear()
+
+
+def test_abbrv7_unused_classification():
+    """W3 triage classes: evidence measure only, no fuzzy acceptance."""
+    a7 = load("abbrv7_unused_triage")
+    refs = ["v. l.", "v. l., schol.", "x schol. y", "other"]
+    assert a7.classify("v. l.", refs)[0] == "eligible-unmatched"
+    assert a7.classify("Schol.", refs)[0] == "embedded"
+    assert a7.classify("VOP.", refs)[0] == "no-evidence"
+    # exact and prefix counts are reported, not just the class
+    cls, exact, prefix, contained = a7.classify("v. l.", refs)
+    assert (exact, prefix, contained) == (1, 2, 2)
