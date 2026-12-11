@@ -3,8 +3,12 @@
 """Triage the UNUSED rows of pwgbib14_usage.txt (W3).
 
 For every bibliography entry that no <ls> reference matched, measure the
-evidence in abbrvoutput/abbrvlist.txt (``roman_ref@as_ref@count``):
+evidence in abbrvoutput/abbrvlist.txt (``roman_ref@as_ref@line``):
 
+  meta-lowercase      the code starts lowercase, so abbrv1's documented
+                      capital-letter rule can never pass it (``an.`` is the
+                      hardcoded exception) - matching it is a policy change,
+                      not an alias
   eligible-unmatched  an exact or prefix ref exists, yet the entry is
                       unmatched - a real citation is on the table and the
                       matcher gap must be diagnosed before any alias is added
@@ -80,7 +84,12 @@ def classify(code, refs):
     exact = sum(1 for r in refs if r == key)
     prefix = sum(1 for r in refs if r.startswith(key))
     contained = sum(1 for r in refs if key in r)
-    if exact or prefix:
+    if code[:1].islower() and code != "an.":
+        # abbrv1 keeps only refs starting with a capital letter; 'an.' is
+        # its hardcoded exception, so any other lowercase code is excluded
+        # before matching ever runs.
+        cls = "meta-lowercase"
+    elif exact or prefix:
         cls = "eligible-unmatched"
     elif contained:
         cls = "embedded"
@@ -103,7 +112,7 @@ def build(rows, refs, candidates):
 
 
 def render(triaged, date):
-    order = {"eligible-unmatched": 0, "embedded": 1, "no-evidence": 2}
+    order = {"meta-lowercase": 0, "eligible-unmatched": 1, "embedded": 2, "no-evidence": 3}
     rows = sorted(triaged, key=lambda r: (order[r["cls"]], r["lineid"]))
     counts = {}
     for r in rows:
@@ -117,6 +126,9 @@ def render(triaged, date):
         "Every printed bibliography entry that no `<ls>` reference matched, with the "
         "evidence measure for why. Class is mechanical:",
         "",
+        "- **meta-lowercase** - the code starts lowercase; abbrv1's capital-letter "
+        "rule excludes it before matching (`an.` is the hardcoded exception), so "
+        "matching it is a policy change.",
         "- **eligible-unmatched** - an exact/prefix ref exists but the entry is unmatched; "
         "diagnose the matcher before adding an alias.",
         "- **embedded** - the code appears only inside a longer `<ls>` ref (composite tag); "
@@ -129,7 +141,7 @@ def render(triaged, date):
         "| class | rows |",
         "|---|---|",
     ]
-    for cls in ("eligible-unmatched", "embedded", "no-evidence"):
+    for cls in ("meta-lowercase", "eligible-unmatched", "embedded", "no-evidence"):
         lines.append(f"| {cls} | {counts.get(cls, 0)} |")
     lines += [
         "",
