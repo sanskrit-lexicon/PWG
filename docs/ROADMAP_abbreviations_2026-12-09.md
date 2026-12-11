@@ -137,6 +137,16 @@ against the v1e text installed in csl-orig (tag vocabulary grew 14→32).
 Acceptance: per-campaign before/after counts with named irreducibles, per the
 house standard recorded in the pipeline manual.
 
+**Status 11-12-2026:** the six "embedded" rows from the W3 triage were censused
+against the current v1e text (`abbrv8_v1e_census.py` →
+`abbrv_w4_v1e_2026-12-11.md`, 2,673 `<ls>` sites across all 23 UNUSED codes):
+**0 composite tags** - the old snapshot's "embedded" rows are ordinary
+single-source citations with volume/page text, so no "one tag, one source"
+split is owed for them. 34 sites are matcher misses (Vārtt. 26, Berichte d. k.
+s. Ges. d. Ww. 4, Journ. as. 3, Hort. beng. 1); everything else already matches
+today's `abbrv4.py`. The census also exposed a latent alias crash, fixed here:
+`prefix DURGĀRCĀT → DURGĀRCĀT` pointed at a bib code that does not exist.
+
 ### W5 — Display chain
 
 - Fix bibliography display text in csl-pywork

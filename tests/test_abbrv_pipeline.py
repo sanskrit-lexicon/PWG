@@ -157,3 +157,25 @@ def test_abbrv7_unused_classification():
     # exact and prefix counts are reported, not just the class
     cls, exact, prefix, contained = a7.classify("v. l.", refs)
     assert (exact, prefix, contained) == (1, 2, 2)
+
+
+def test_abbrv_alias_targets_exist_in_bibliography():
+    """Every alias target must be a real bib code (prefix targets sys.exit otherwise)."""
+    a4 = load("abbrv4")
+    assert a4.init_bibrecs(str(BIB))
+    exact, prefix = a4.aliases()
+    targets = list(exact.values()) + [target for _, target in prefix]
+    missing = sorted({t for t in targets if t not in a4.Bibrec.d})
+    assert not missing, f"alias targets missing from pwgbib14_roman.txt: {missing}"
+
+
+def test_abbrv8_census_scans_ls_sites(tmp_path):
+    """The W4 census finds only <ls> bodies naming a campaign source."""
+    a8 = load("abbrv8_v1e_census")
+    text = tmp_path / "pwg.txt"
+    text.write_text(
+        "x <ls>SAUN.</ls> y <ls>P. 1, 1</ls> z <ls>Journ. as. IV</ls>\n",
+        encoding="utf-8")
+    sites = a8.scan_sites(text, ["SAUN.", "Journ. as."])
+    assert [(lineno, body) for lineno, body, _ in sites] == [
+        (1, "SAUN."), (1, "Journ. as. IV")]
