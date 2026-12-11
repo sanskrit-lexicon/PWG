@@ -47,11 +47,17 @@ def aliases():
 
 
 def normalize_abbrv(s):
-    """Case- and spacing-insensitive form used only as a matching fallback."""
+    """Case- and spacing-insensitive form used only as a matching fallback.
+
+    Also folds the old-PWG nasal notation m̃ / ṁ onto ṃ: the print
+    bibliography writes e.g. ŚAM̃K., the live v1e text has ŚAṂK.
+    """
     s = s.strip()
     s = re.sub(r'\s+', ' ', s)
     s = re.sub(r'\.\s+', '.', s)
-    return s.lower()
+    s = s.lower()
+    s = s.replace('m̃', 'ṃ').replace('ṁ', 'ṃ')
+    return s
 
 
 def build_norm_index():
@@ -258,6 +264,12 @@ class Match(object):
     self.type='~'
     self.bibrec = Bibrec.d[abbrv1]
     return
+   # same, but case/nasal/spacing-insensitive (old PWG m̃ vs live ṃ)
+   norm1 = normalize_abbrv(abbrv1)
+   if norm1 in NORM_INDEX:
+    self.type='~N'
+    self.bibrec = NORM_INDEX[norm1]
+    return
   # remove roman-numerals to end
   abbrv1 = re.sub(r'[ IXVL,]+$','',abbrv)
   if abbrv1 in Bibrec.d:
@@ -303,6 +315,22 @@ class Match(object):
     self.type='=A'
     self.authrec = AUTH_INDEX[abbrv1]
     return
+   # Authority codes usually carry a final period that short refs drop.
+   if not abbrv1.endswith('.'):
+    abbrv2 = abbrv1 + '.'
+    if abbrv2 in AUTH_INDEX:
+     self.type='~A'
+     self.authrec = AUTH_INDEX[abbrv2]
+     return
+   # Ref opens with a complete authority code at a token boundary
+   # (e.g. 'PAÑCAT. I,' -> PAÑCAT.). Longest candidate first.
+   tokens = self.a.split(' ')
+   for end in range(len(tokens), 0, -1):
+    cand = normalize_abbrv(' '.join(tokens[:end]).rstrip(','))
+    if cand in AUTH_INDEX:
+     self.type='~AP'
+     self.authrec = AUTH_INDEX[cand]
+     return
 def match(crefs,bibrecs):
  recs=[] # returned list of Match objects
  collisions = build_norm_index()

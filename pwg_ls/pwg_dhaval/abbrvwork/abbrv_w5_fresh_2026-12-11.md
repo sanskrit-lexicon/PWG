@@ -10,13 +10,13 @@ Replay of abbrv0 (itertext scrape) -> abbrv1 -> abbrv3 (clean+count, AS transcod
 | entries | 123,366 | - |
 | proper / improper refs | 565,255 / 236,533 | 344,229 / 69,696 |
 | unique cleaned forms | 4,350 | 9,321 |
-| matched records / instances | 1,462 / 499,590 | 5,058 / 313,337 |
-| missed records / instances | 2,888 / 65,665 | 4,263 / 30,892 |
-| bibliography codes used | 386 | 398 |
+| matched records / instances | 1,480 / 501,798 | 5,064 / 313,347 |
+| missed records / instances | 2,870 / 63,457 | 4,257 / 30,882 |
+| bibliography codes used | 393 | 398 |
 
-Match types: `~P` x611, `~` x278, `=` x256, `=RN` x166, `~!` x124, `=N` x16, `~2` x7, `=!` x4.
+Match types: `~P` x611, `~` x278, `=` x256, `=RN` x166, `~!` x124, `=N` x19, `~N` x15, `~2` x7, `=!` x4.
 
-With `--authority` in verified mode (594 codes; 3 collisions dropped, 2458 skipped): matched 1,557 records / 531,180 instances (31,590 of them authority `=A`); missed 2,793 / 34,075.
+With `--authority` in verified mode (594 codes; 3 collisions dropped, 2458 skipped): matched 1,731 records / 535,568 instances (33,770 of them authority `=A`/`~A`/`~AP`); missed 2,619 / 29,687.
 
 ## The 23 UNUSED codes on current text
 
@@ -49,29 +49,29 @@ Occurrences are post-clean unique forms naming the code and their instance count
 | `PĀŚAKAK.` | 0 | 0 | 1 |
 | `SADDH. P. (mit nachfolgender einfacher Zahl)` | 0 | 0 | 0 |
 
-## Top 20 unmatched cleaned forms (by instances)
+## Top 20 unmatched after verified authority (by instances)
 
 | form | instances |
 |---|---|
-| `Verz. d. Oxf. H.` | 12,273 |
-| `PAÑCAT.` | 4,896 |
-| `YĀJÑ.` | 3,532 |
 | `SARVADARŚANAS.` | 2,269 |
-| `PAÑCAR.` | 2,105 |
-| `ŚĀṄKH. ŚR.` | 2,002 |
 | `UṆĀDIS.` | 1,963 |
 | `KĀM. NĪTIS.` | 1,894 |
-| `PAÑCAV. BR.` | 1,656 |
 | `UJJVAL` | 1,500 |
-| `ŚAṂK` | 1,140 |
-| `PAÑCAT. I,` | 839 |
 | `WEBER, RĀMAT. UP.` | 805 |
 | `WILSON, Sel. Works` | 788 |
-| `ŚĀṄKH. GṚHY.` | 728 |
 | `ŚABDĀRTHAK` | 705 |
-| `ŚĀṄKH. BR.` | 680 |
 | `VIŚVA` | 600 |
-| `SĀṂKHYAK.` | 579 |
-| `WASSILJEW` | 554 |
+| `CARAKA` | 540 |
+| `BṚH.` | 400 |
+| `KĀVYĀD.` | 369 |
+| `TAITT. UP.` | 347 |
+| `HEM` | 339 |
+| `YOGAŚ.` | 334 |
+| `WEBER, KṚṢṆAJ.` | 309 |
+| `TĀRAN.` | 292 |
+| `VĀSAVAD.` | 286 |
+| `AUFRECHT` | 278 |
+| `BURNOUF` | 248 |
+| `MÜLLER, SL.` | 248 |
 
 _Dr. Mārcis Gasūns_

@@ -47,8 +47,8 @@ USAGE_RE = re.compile(r'^(?P<state>UNUSED|USED)\s+(?P<lineid>\S+)\s+<HI code="(?
 # Committed abbrvoutput/ snapshot after #270 (frozen-split test numbers).
 FROZEN = {
     "ls_rows": 413925, "proper": 344229, "unique": 9321,
-    "matched_records": 5058, "matched_instances": 313337,
-    "missed_records": 4263, "missed_instances": 30892,
+    "matched_records": 5064, "matched_instances": 313347,
+    "missed_records": 4257, "missed_instances": 30882,
     "used_codes": 398,
 }
 
@@ -143,16 +143,20 @@ def run_fresh(text_path, authority_path=None):
         ncoll, nskip = abbrv4.load_authority(authority_path, verified_only=True)
         _, amatched, amissed = match_run(crefs, bibrecs, keep_auth=True)
         by_class = Counter()
+        auth_types = ("=A", "~A", "~AP")
         for r in amatched:
-            if r.type == "=A":
+            if r.type in auth_types:
                 by_class[abbrv4.authority_class(r.authrec.text)] += int(r.c)
+        out["auth_recs"] = [
+            r for r in amatched if r.bibrec is not None or r.authrec is not None
+        ] + amissed
         out["auth"] = {
             "codes": len(abbrv4.AUTH_INDEX),
             "matched_records": len(amatched),
             "matched_instances": sum(int(r.c) for r in amatched),
             "missed_records": len(amissed),
             "missed_instances": sum(int(r.c) for r in amissed),
-            "auth_instances": sum(int(r.c) for r in amatched if r.type == "=A"),
+            "auth_instances": sum(int(r.c) for r in amatched if r.type in auth_types),
             "by_class": by_class,
             "collisions": ncoll, "skipped": nskip,
         }
@@ -235,7 +239,7 @@ def render(result, text_path, date):
             f"With `--authority` in verified mode ({a['codes']} codes; "
             f"{a['collisions']} collisions dropped, {a['skipped']} skipped): "
             f"matched {a['matched_records']:,} records / {a['matched_instances']:,} instances "
-            f"({a['auth_instances']:,} of them authority `=A`); "
+            f"({a['auth_instances']:,} of them authority `=A`/`~A`/`~AP`); "
             f"missed {a['missed_records']:,} / {a['missed_instances']:,}.",
             "",
         ]
@@ -253,12 +257,16 @@ def render(result, text_path, date):
             f"| `{row['code']}` | {row['unique_naming']} | {row['instances_naming']:,} "
             f"| {row['matched_instances']:,} |"
         )
+    top_recs = result.get("auth_recs", result["recs"])
     top_missed = sorted(
-        (r for r in result["recs"] if r.bibrec is None and r.authrec is None),
+        (r for r in top_recs if r.bibrec is None and r.authrec is None),
         key=lambda r: -int(r.c))[:20]
+    heading = ("## Top 20 unmatched after verified authority (by instances)"
+               if "auth_recs" in result else
+               "## Top 20 unmatched cleaned forms (by instances)")
     lines += [
         "",
-        "## Top 20 unmatched cleaned forms (by instances)",
+        heading,
         "",
         "| form | instances |",
         "|---|---|",
