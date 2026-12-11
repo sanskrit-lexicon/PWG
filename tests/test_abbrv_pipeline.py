@@ -63,10 +63,13 @@ def test_abbrv0_scrapes_ls():
     # hanging off H1 (the grandparent of <ls>).
     root = etree.fromstring(
         '<pwg><H1><h><key1>k1</key1><key2>k2</key2></h>'
-        '<body><ls>RV. 1</ls></body><tail><L>123</L></tail></H1></pwg>'
+        '<body><ls>RV. 1</ls><ls><is n="Vārttika">Vārtt.</is> 10</ls></body>'
+        '<tail><L>123</L></tail></H1></pwg>'
     )
     entries = etree.ElementTree(root)
-    assert a0.scrapeabbrv("ls", entries, "pwg") == [("RV. 1", "k1", "123")]
+    # nested <is> text must survive: abbrv0 reads itertext(), not elt.text
+    assert a0.scrapeabbrv("ls", entries, "pwg") == [
+        ("RV. 1", "k1", "123"), ("Vārtt. 10", "k1", "123")]
 
 
 def test_abbrv4_frozen_match_split():
@@ -81,8 +84,24 @@ def test_abbrv4_frozen_match_split():
     recs = a4.match(crefs, bibrecs)
     matched = [r for r in recs if r.bibrec is not None]
     missed = [r for r in recs if r.bibrec is None]
-    assert (len(matched), sum(int(r.c) for r in matched)) == (4786, 312682)
-    assert (len(missed), sum(int(r.c) for r in missed)) == (4535, 31547)
+    assert (len(matched), sum(int(r.c) for r in matched)) == (5058, 313337)
+    assert (len(missed), sum(int(r.c) for r in missed)) == (4263, 30892)
+
+
+
+def test_abbrv4_longest_prefix_fallback():
+    """A ref that opens with a full bib code matches that code, longest first."""
+    a4 = load("abbrv4")
+    a4.Bibrec.d.clear()
+    bibrecs = a4.init_bibrecs(str(BIB))
+    m = a4.Match(("AIT. BR. a. a. O.", "AIT. BR. a. a. O.", "1"))
+    m.match_one(bibrecs)
+    assert m.type == "~P"
+    assert m.bibrec.code == "AIT. BR."
+    # longest prefix wins over a shorter code that is also a prefix
+    m = a4.Match(("AV. PARIŚ. in Ind. St.", "AV. PARIC2. in Ind. St.", "1"))
+    m.match_one(bibrecs)
+    assert m.bibrec.code == "AV. PARIŚ."
 
 
 def test_abbrv4_aliases_and_normalization():

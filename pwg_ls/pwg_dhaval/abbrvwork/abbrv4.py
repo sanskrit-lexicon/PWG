@@ -265,6 +265,17 @@ class Match(object):
    self.bibrec = Bibrec.d[abbrv1]
    return
 
+  # Longest bibliography code that prefixes the ref at a token boundary
+  # (e.g. 'AIT. BR. a. a. O.' -> 'AIT. BR.').  Longest first, so a more
+  # specific code always wins over a shorter prefix of it.
+  tokens = abbrv.split(' ')
+  for end in range(len(tokens), 0, -1):
+   cand = ' '.join(tokens[:end]).rstrip(',')
+   if cand in Bibrec.d:
+    self.type='~P'
+    self.bibrec = Bibrec.d[cand]
+    return
+
   # Match on first word only
   aparts = re.split(r' +',self.a)
   abbrv = aparts[0] # first word
