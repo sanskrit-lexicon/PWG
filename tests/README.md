@@ -11,11 +11,11 @@ csl-orig header form from `pagecolumn/pwg_page_index.py`, correction
 lines from `pwg_ls2/p/change_01.txt`, and the frozen `abbrvoutput/` files
 for the abbreviation chain._
 
-## Entry points exercised (46 tests)
+## Entry points exercised (49 tests)
 
 | Entry point (script) | Tests | What is exercised |
 | --- | --- | --- |
-| `pwg_ls/pwg_dhaval/abbrvwork/abbrv0–4.py`, `abbrv7_unused_triage.py`, `abbrv8_v1e_census.py`, `clean_proper.py` | 14 | `<ls>` scrape shape, proper/improper segregation, cleaning (numbers, parentheses), per-source counting with real AS→Roman transcoding, alias-table loading + normalization, authority-fallback precedence, authority expansion classification + verified-mode filtering, the frozen matcher split (5,058 matched / 313,337 instances vs 4,263 misses / 30,892 instances), the W3 unused-row evidence classes, alias targets existing in the bibliography, the longest-prefix fallback, nested `<is>` text in the `<ls>` extractor, and the W4 v1e site scan |
+| `pwg_ls/pwg_dhaval/abbrvwork/abbrv0–4.py`, `abbrv7_unused_triage.py`, `abbrv8_v1e_census.py`, `abbrv9_fresh_run.py`, `clean_proper.py` | 17 | `<ls>` scrape shape, proper/improper segregation, cleaning (numbers, parentheses), per-source counting with real AS→Roman transcoding, alias-table loading + normalization, authority-fallback precedence, authority expansion classification + verified-mode filtering, the frozen matcher split (5,058 matched / 313,337 instances vs 4,263 misses / 30,892 instances), the W3 unused-row evidence classes, alias targets existing in the bibliography, the longest-prefix fallback, nested `<is>` text in the `<ls>` extractor, the W4 v1e site scan, and the fresh v1e-run replay (extraction, unicode-capital segregation, match) |
 | `pwg_ls2/*/parseheadline.py` | 5 | real metalines (`<L>16850<pc>292-3…`, `<L>8<pc>1-0004…`), empty-value keys, 8-copy byte-identity drift lock |
 | `pwg_ls2/ak/updateByLine.py` | 6 | `new` replace, `ins` insert-after, `del` remove, `;` comments, old-text mismatch refusal (exit 1), 6-copy byte-identity drift lock |
 | `pwg_ls2/p/diff_to_changes.py` | 3 | change-pair generation, **round-trip contract** `updateByLine(old, diff(old,new)) == new`, zero-change case |

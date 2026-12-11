@@ -22,9 +22,11 @@ def segregatepurenumbers(wholeabbrvlist):
   if a.startswith('an.'):
    # this i
    flag=False  
-  elif not re.match(r'^[A-Z]',a): 
-   #  require first character of LS  be a capital letter
-   # This adds about 2000 cases to 
+  elif not a[:1].isupper():
+   # Require the first character of LS to be a capital letter. Unicode:
+   # ASCII-only /^[A-Z]/ sent real capital-initial refs with diacritics
+   # (ṚV., ŚKDR., ĀŚV., ...) to the improper pile (measured 11-12-2026:
+   # 76,762 instances on the current v1e text).
    flag=True
   elif a.startswith(roman_numeral_starts):
    # exclude roman-numerals

@@ -198,3 +198,63 @@ def test_abbrv8_census_scans_ls_sites(tmp_path):
     sites = a8.scan_sites(text, ["SAUN.", "Journ. as."])
     assert [(lineno, body) for lineno, body, _ in sites] == [
         (1, "SAUN."), (1, "Journ. as. IV")]
+
+
+FRESH_FIXTURE = (
+    "<L>1<pc>1-0001<k1>aMSa<k2>aMSa<h>1\n"
+    "<hom>1.</hom> x <ls>P. 7,4,60, <is n=\"Vārttika\">Vārtt.</is> 1</ls>. "
+    "y <ls n=\"MBH.\">4,39</ls> z <ls><is n=\"Vārttika\">Vārtt.</is> 10</ls>.\n"
+    "<LEND>\n"
+    "<L>2<pc>1-0001<k1>artha<k2>artha\n"
+    "<hom>2.</hom> z <ls>ṚV. 1,1</ls>.\n"
+    "<LEND>\n"
+)
+
+
+def test_abbrv9_extracts_ls_with_nested_tags(tmp_path):
+    """Fresh-run scrape: itertext semantics, <ls n=> attr dropped (abbrv0 parity)."""
+    a9 = load("abbrv9_fresh_run")
+    text = tmp_path / "pwg.txt"
+    text.write_text(FRESH_FIXTURE, encoding="utf-8")
+    refs, stats = a9.extract_refs(text)
+    assert refs == [
+        ("P. 7,4,60, Vārtt. 1", "aMSa", "1"),
+        ("4,39", "aMSa", "1"),
+        ("Vārtt. 10", "aMSa", "1"),
+        ("ṚV. 1,1", "artha", "2"),
+    ]
+    assert stats["entries"] == 2
+    assert stats["ls_with_n_attr"] == 1
+    assert stats["ls_with_nested_tag"] == 2
+    assert stats["ls_outside_entries"] == 0
+
+
+def test_abbrv9_fresh_run_matches_fixture(tmp_path):
+    """End-to-end on the fixture: nested-<is> Vārtt. and ṚV. match; '4,39' is improper."""
+    a9 = load("abbrv9_fresh_run")
+    text = tmp_path / "pwg.txt"
+    text.write_text(FRESH_FIXTURE, encoding="utf-8")
+    result = a9.run_fresh(text)
+    assert result["proper"] == 3
+    assert result["improper"] == 1
+    by_clean = {r.a: r for r in result["recs"]}
+    assert by_clean["Vārtt."].bibrec is not None
+    assert by_clean["Vārtt."].bibrec.lineid == "1.309"
+    assert by_clean["ṚV."].bibrec is not None
+
+
+def test_abbrv1_unicode_capitals_are_proper():
+    """Regression: /^[A-Z]/ sent 76,764 diacritic-capital refs to improper."""
+    a1 = load("abbrv1")
+    numrefs, properrefs = a1.segregatepurenumbers([
+        ("ṚV.", "a", "1"), ("ŚKDR.", "a", "2"), ("ĀŚV. ŚR. 2,1", "a", "3"),
+        ("ṢAḌV. BR.", "a", "4"), ("ĪŚOP. 17", "a", "5"),
+        ("ebend. 72", "a", "6"), ("padap.", "a", "7"),
+        ("21", "a", "8"), ("II. x", "a", "9"),
+    ])
+    assert properrefs == [
+        ("ṚV.", "a", "1"), ("ŚKDR.", "a", "2"), ("ĀŚV. ŚR. 2,1", "a", "3"),
+        ("ṢAḌV. BR.", "a", "4"), ("ĪŚOP. 17", "a", "5")]
+    assert numrefs == [
+        ("ebend. 72", "a", "6"), ("padap.", "a", "7"),
+        ("21", "a", "8"), ("II. x", "a", "9")]
