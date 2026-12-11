@@ -78,13 +78,11 @@ def scrapeabbrv(abbrvtag,entries,dictcode):
  root = entries.xpath(xpathfilter) 
  wholeabbrvlist = []
  for elt in root:
-  abbrvtext = elt.text
+  # itertext() keeps text nested in child tags (e.g. <is n="Vārttika">Vārtt.</is>)
+  abbrvtext = ''.join(elt.itertext())
   key1 = elt.getparent().getparent().find('h/key1').text.strip()
   key2 = elt.getparent().getparent().find('h/key2').text.strip()
   lnum = elt.getparent().getparent().find('tail/L').text.strip()
-  if abbrvtext == None:
-   # A patch to overcome errors in windows for Nonetype.
-   abbrvtext=""
   wholeabbrvlist.append((abbrvtext,key1,lnum))
  return wholeabbrvlist # Also return a list.
 
