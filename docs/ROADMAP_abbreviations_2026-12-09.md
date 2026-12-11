@@ -1,6 +1,6 @@
 # Abbreviations roadmap
 
-_Created: 09-12-2026 · Last updated: 09-12-2026_
+_Created: 09-12-2026 · Last updated: 11-12-2026_
 
 Program for PWG's literary-source abbreviation apparatus: extraction, markup,
 matching, bibliography, display and link targets. Grounded in the committed
@@ -153,6 +153,15 @@ house standard recorded in the pipeline manual.
 packs) but has no CI gate here. Add a test that checks abbreviation-key parity
 across `prefaces/`, `pwg_legend.json` and `pwgbib14_roman.txt`, so the three
 inventories cannot drift silently.
+
+**Status 11-12-2026:** in-repo half landed: `tests/test_pref_legend_parity.py`
+locks the 398 pref abbreviation keys and the 423 matching-bibliography codes
+against a committed baseline (`tests/fixtures/pref_abbr_parity_baseline.json`),
+so any transcription change fails CI until reviewed and regenerated. The
+legend join is checked only when a local `pwg_legend.json` exists (skip in CI)
+and currently asserts just that its rows point at existing pref files: the
+full re-emit is tracked as Uprava GTD `ZAD` (395 rows: 374 line drifts, 20
+normalization variants, 1 unresolved key `Yaj. V.` = `Jaǵ. V.`).
 
 ## Sequencing
 

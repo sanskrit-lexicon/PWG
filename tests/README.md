@@ -11,7 +11,7 @@ csl-orig header form from `pagecolumn/pwg_page_index.py`, correction
 lines from `pwg_ls2/p/change_01.txt`, and the frozen `abbrvoutput/` files
 for the abbreviation chain._
 
-## Entry points exercised (39 tests)
+## Entry points exercised (42 tests)
 
 | Entry point (script) | Tests | What is exercised |
 | --- | --- | --- |
@@ -22,6 +22,7 @@ for the abbreviation chain._
 | `pwg_ls2/p/make_change3_ls.py` | 8 | `init_entries` metaline→`<LEND>` parsing + line bounds, duplicate-L refusal, single-shot `Entry.Ldict` behavior, `make_number_change` forms 1/2/3/3a on real `<ls>` citation shapes |
 | `pagecolumn/pwg_page_index.py` | 5 | `page_of` 2-columns/page, `parse_source` headers+`[PageV-CCCC]` spans, optional `<h>`, float-L Nachtrag form, CLI writes 3 TSV views |
 | `prefaces/build_combined.py` | 3 | PAGES table vs 27×3 per-page files, combined `pwgpref_all.{de,en,ru}.md` carry all 27 sections + TOC + scan-source notes (read-only) |
+| `tests/test_pref_legend_parity.py` | 3 | pref abbreviation-key and `pwgbib14_roman.txt` code inventories locked against `tests/fixtures/pref_abbr_parity_baseline.json` (regenerate after review with `--update`), legend rows point at existing pref files (skipped without a local `pwg_legend.json`) |
 
 ## Known behaviors locked on purpose
 
@@ -32,4 +33,4 @@ for the abbreviation chain._
 - `parseheadline.py` / `updateByLine.py` exist as per-workdir copies; the
   active-copy groups are byte-identity locked.
 
-_2026-10-11 · H5799 · OxAlpha; 09-12-2026 · abbreviation chain ported to Python 3 (W1, docs/ROADMAP_abbreviations_2026-12-09.md)_
+_2026-10-11 · H5799 · OxAlpha; 09-12-2026 · abbreviation chain ported to Python 3 (W1, docs/ROADMAP_abbreviations_2026-12-09.md); 11-12-2026 · W7 front-matter parity locks_

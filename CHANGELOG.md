@@ -1,4 +1,4 @@
-_Created: 13-06-2026 · Last updated: 30-11-2026_
+_Created: 13-06-2026 · Last updated: 11-12-2026_
 
 # Changelog
 
@@ -16,6 +16,7 @@ ready for a dated entry.
 - **Abbreviation W3 authority census** — `abbrv6_authority_crosswalk.py` reconciles the 422-code print bibliography with the 3,053-code csl-pywork authority: 356 join, 2,698 are authority-only, and the authority covers 19,082 of the 31,547 remaining unmatched instances (9,641 with a real expansion). Provenance kept separate (no registry rows copied into the print files); recommendation recorded in `abbrv_w3_authority_2026-12-09.md`.
 - **Abbreviation W3 authority flag (MG ruled option a)** — `abbrv4.py --authority <pwgbib_input.txt>` consumes the registry as a labelled secondary source (`=A`; print matches always win): unmatched instances 31,547 → 12,429 (19,118 via the authority, 752 records), committed as `abbrvoutput/matchcrefs_authority.txt`; the default run stays byte-identical.
 - **Abbreviation W3 placeholder review + verified mode** — the `=A` expansions split real 8,740 / tentative 504 / placeholder 9,874 instances, so `--authority-mode verified` keeps only real titles: 8,755 authority instances, unmatched 22,792, committed as `abbrvoutput/matchcrefs_authority_verified.txt`; default and `all` outputs unchanged.
+- **Front-matter parity locks (W7)** — `tests/test_pref_legend_parity.py` pins the 398 abbreviation keys transcribed in `prefaces/pwgpref*.md` and the 423 codes of `pwgbib14_roman.txt` against a committed baseline (`tests/fixtures/pref_abbr_parity_baseline.json`), so any inventory change fails CI until it is reviewed and regenerated with `python3 tests/test_pref_legend_parity.py --update`; when a local `pwg_legend.json` is present, its rows are also checked to point at existing pref files (the full legend re-emit stays tracked as Uprava GTD `ZAD`). 3 new tests (42 total).
 
 ## [1.0.3] - 2026-11-30
 
