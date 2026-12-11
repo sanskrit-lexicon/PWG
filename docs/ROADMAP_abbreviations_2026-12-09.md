@@ -99,6 +99,23 @@ now reads `itertext()` so nested `<is>` markup (Vārtt. 26 of the W4 census)
 is no longer dropped; the committed `abbrvlist.txt` snapshot predates the
 fix and changes only on the next fresh pwg.xml run.
 
+**Status 11-12-2026 (fresh run):** the committed `abbrvoutput/` snapshot was
+finally replayed end-to-end on the current canonical text by
+`abbrv9_fresh_run.py` -> `abbrv_w5_fresh_2026-12-11.md` (read-only; the old
+snapshot is left untouched for regression tests). It scrapes the romanized
+txt surface directly (801,788 `<ls>` occurrences, 233,058 with the `n=` split
+attribute dropped as the old XML scrape dropped it, 2,288 with nested tag
+text preserved), so it is NOT comparable to the 2016-17 AS snapshot row for
+row. Measured on 123,366 entries: 4,350 unique cleaned forms, 1,462 matched
+records / 499,590 instances (misses 2,888 / 65,665), 386 of 422 print codes
+used; `--authority` verified lifts it to 1,557 records / 531,180 instances
+(31,590 authority `=A`; misses 2,793 / 34,075). All 34 W4 census misses are
+recovered (`Vārtt.` 26/26, `Berichte…` 4/4, `Journ. as.` 5/5, `Hort. beng.`
+3/2) and 8 of the 23 UNUSED codes have zero evidence in the live text. The
+run also exposed a third extraction defect: abbrv1's `^[A-Z]` capital test
+sent 76,764 diacritic-capital refs (`ṚV.`, `ŚKDR.`, `ĀŚV.`, ...) to the
+improper pile - replaced with a Unicode `isupper()` test in the same PR.
+
 
 ### W3 — Bibliography reconciliation
 
