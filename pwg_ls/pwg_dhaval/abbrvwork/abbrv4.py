@@ -83,25 +83,59 @@ class Authrec(object):
 AUTH_INDEX = {}  # normalized authority code -> Authrec, filled by load_authority
 
 
-def load_authority(path):
-    """Index the authority registry by normalize_abbrv; ambiguous keys dropped."""
+def authority_body(text):
+    """The expansion part of an authority line, without the code and marker."""
+    body = text.split('=', 1)[1].strip() if '=' in text else text.strip()
+    body = re.sub(r'\[Cologne Addition\]\s*$', '', body, flags=re.I).strip()
+    return body
+
+
+def authority_class(text):
+    """Bucket an authority expansion: `real`, `tentative` or `none`.
+
+    `none` covers bare `?` placeholders and parenthetical notes that are not
+    work titles at all (e.g. `No. = (A different Number of previous
+    reference)`); `tentative` is a proposed title ending in `?`.
+    """
+    body = authority_body(text)
+    core = body.rstrip('?').strip()
+    if core in ('', '?'):
+        return 'none'
+    if re.match(r'^\(.*\)$', core):
+        return 'none'
+    if body.endswith('?'):
+        return 'tentative'
+    return 'real'
+
+
+def load_authority(path, verified_only=False):
+    """Index the authority registry by normalize_abbrv; ambiguous keys dropped.
+
+    With verified_only, entries whose expansion is not a real title
+    (authority_class != 'real') are skipped. Returns (collisions, skipped).
+    """
     global AUTH_INDEX
     idx = {}
     collisions = set()
+    skipped = 0
     with codecs.open(path, 'r', 'utf-8') as f:
         for line in f:
             fields = line.rstrip('\r\n').split('\t')
             if len(fields) < 4:
                 continue
             code = fields[1].strip()
+            text = fields[3].strip()
+            if verified_only and authority_class(text) != 'real':
+                skipped += 1
+                continue
             key = normalize_abbrv(code)
             if key in idx and idx[key].code != code:
                 collisions.add(key)
-            idx.setdefault(key, Authrec(fields[0], code, fields[3].strip()))
+            idx.setdefault(key, Authrec(fields[0], code, text))
     for key in collisions:
         del idx[key]
     AUTH_INDEX = idx
-    return len(collisions)
+    return len(collisions), skipped
 
 
 def printtimestamp():
@@ -284,6 +318,7 @@ def stats(matchrecs):
  cnomatch=0
  nauth=0
  cauth=0
+ cauth_class={'real':0,'tentative':0,'none':0}
  for mrec in matchrecs:
   #(bibrec,authrec,a,b,c)
   bibrec = mrec.bibrec
@@ -299,9 +334,13 @@ def stats(matchrecs):
    if authrec != None:
     nauth = nauth+1
     cauth = cauth + ic
+    cauth_class[authority_class(authrec.text)] += ic
  print("stats")
  print("matches: %4d records, %6d instances" %(nmatch,cmatch))
  print("  of which authority: %4d records, %6d instances" %(nauth,cauth))
+ if nauth:
+  print("    authority expansions: real %6d, tentative %6d, none %6d (instances)"
+        %(cauth_class['real'],cauth_class['tentative'],cauth_class['none']))
  print(" misses: %4d records, %6d instances" %(nnomatch,cnomatch))
 
 def stats_bibrec(bibrecs):
@@ -322,6 +361,14 @@ def stats_bibrec(bibrecs):
 if __name__ == "__main__":
  argv = sys.argv[1:]
  authority = None
+ authority_mode = 'all'
+ if '--authority-mode' in argv:
+  i = argv.index('--authority-mode')
+  authority_mode = argv[i+1]
+  del argv[i:i+2]
+  if authority_mode not in ('all','verified'):
+   print("--authority-mode must be 'all' or 'verified'")
+   sys.exit(2)
  if '--authority' in argv:
   i = argv.index('--authority')
   authority = argv[i+1]
@@ -341,8 +388,9 @@ if __name__ == "__main__":
  bibrecs = init_bibrecs(filein1)
  print(len(bibrecs),"records from",filein1)
  if authority:
-  ncoll = load_authority(authority)
-  print(len(AUTH_INDEX),"authority codes from",authority,"(collisions dropped: %d)"%ncoll)
+  ncoll, nskip = load_authority(authority, verified_only=(authority_mode == 'verified'))
+  print(len(AUTH_INDEX),"authority codes from",authority,
+        "(mode %s; collisions dropped: %d; non-verified skipped: %d)"%(authority_mode,ncoll,nskip))
  # match crefs to bibrecs
  matchrecs = match(crefs,bibrecs)
  stats(matchrecs)

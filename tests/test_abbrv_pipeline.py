@@ -115,3 +115,30 @@ def test_abbrv4_authority_fallback(tmp_path):
         assert m2.authrec is None
     finally:
         a4.AUTH_INDEX.clear()
+
+
+def test_abbrv4_authority_verified_mode(tmp_path):
+    a4 = load("abbrv4")
+    a4.Bibrec.d.clear()
+    bib = tmp_path / "bib.txt"
+    bib.write_text('1.000 [Volume 1]\n1.001 <HI code="RV.">RV. = RGVEDA.\n', encoding="utf-8")
+    bibrecs = a4.init_bibrecs(str(bib))
+    auth = tmp_path / "auth.txt"
+    auth.write_text(
+        'c.001\tREAL.\tReal.\tREAL. = A real work.\n'
+        'c.002\tNONE.\tNone.\tNONE. = ? [Cologne Addition]\n'
+        'c.003\tNOTE.\tNote.\tNOTE. = (A different Number of previous reference) ? [Cologne Addition]\n'
+        'c.004\tTENT.\tTent.\tTENT. = Maybe this work ? [Cologne Addition]\n',
+        encoding="utf-8")
+    assert a4.authority_class('X = ?') == "none"
+    assert a4.authority_class('X = (a note) ?') == "none"
+    assert a4.authority_class('X = Maybe ?') == "tentative"
+    assert a4.authority_class('X = A work.') == "real"
+    a4.load_authority(str(auth), verified_only=True)
+    try:
+        assert sorted(r.code for r in a4.AUTH_INDEX.values()) == ["REAL."]
+        m = a4.Match(("NONE.", "x", "1"))
+        m.match_one(bibrecs)
+        assert m.authrec is None
+    finally:
+        a4.AUTH_INDEX.clear()

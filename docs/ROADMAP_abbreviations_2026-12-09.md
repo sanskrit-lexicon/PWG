@@ -109,7 +109,9 @@ vs the 422 print codes and covers 60.5% of the remaining unmatched instances.
 MG ruled option (a) the same day: `abbrv4.py --authority` now consumes the
 registry as a labelled secondary source (`=A`), taking unmatched instances
 31,547 → 12,429 with the flag while the default run stays byte-identical. No
-bibliography rows were copied (provenance).
+bibliography rows were copied (provenance). 11-12-2026: placeholder review
+(half the authority mass has no expansion) → `--authority-mode verified`,
+8,755 authority instances all with real titles (unmatched 22,792).
 
 ### W4 — Markup campaigns on v1e
 
