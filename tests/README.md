@@ -11,11 +11,11 @@ csl-orig header form from `pagecolumn/pwg_page_index.py`, correction
 lines from `pwg_ls2/p/change_01.txt`, and the frozen `abbrvoutput/` files
 for the abbreviation chain._
 
-## Entry points exercised (38 tests)
+## Entry points exercised (39 tests)
 
 | Entry point (script) | Tests | What is exercised |
 | --- | --- | --- |
-| `pwg_ls/pwg_dhaval/abbrvwork/abbrv0–4.py`, `clean_proper.py` | 8 | `<ls>` scrape shape, proper/improper segregation, cleaning (numbers, parentheses), per-source counting with real AS→Roman transcoding, alias-table loading + normalization, authority-fallback precedence, and the frozen matcher split (4,786 matched / 312,682 instances vs 4,535 misses / 31,547 instances) |
+| `pwg_ls/pwg_dhaval/abbrvwork/abbrv0–4.py`, `clean_proper.py` | 9 | `<ls>` scrape shape, proper/improper segregation, cleaning (numbers, parentheses), per-source counting with real AS→Roman transcoding, alias-table loading + normalization, authority-fallback precedence, authority expansion classification + verified-mode filtering, and the frozen matcher split (4,786 matched / 312,682 instances vs 4,535 misses / 31,547 instances) |
 | `pwg_ls2/*/parseheadline.py` | 5 | real metalines (`<L>16850<pc>292-3…`, `<L>8<pc>1-0004…`), empty-value keys, 8-copy byte-identity drift lock |
 | `pwg_ls2/ak/updateByLine.py` | 6 | `new` replace, `ins` insert-after, `del` remove, `;` comments, old-text mismatch refusal (exit 1), 6-copy byte-identity drift lock |
 | `pwg_ls2/p/diff_to_changes.py` | 3 | change-pair generation, **round-trip contract** `updateByLine(old, diff(old,new)) == new`, zero-change case |

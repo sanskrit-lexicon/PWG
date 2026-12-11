@@ -1,6 +1,6 @@
 # W3 authority reconciliation
 
-_Created: 09-12-2026 · Last updated: 09-12-2026_
+_Created: 09-12-2026 · Last updated: 11-12-2026_
 
 Census for W3 of
 [docs/ROADMAP_abbreviations_2026-12-09.md](https://github.com/sanskrit-lexicon/PWG/blob/main/docs/ROADMAP_abbreviations_2026-12-09.md):
@@ -76,12 +76,32 @@ committed as `abbrvoutput/matchcrefs_authority.txt`. The default output stays
 byte-identical to the pre-flag run, so nothing downstream changes until the
 flag is used.
 
+## Placeholder review and verified mode (11-12-2026)
+
+The `--authority` run's expansions split into: **real 8,740, tentative 504,
+none 9,874** instances (printed by `abbrv4.py` itself). Half the authority
+mass therefore carries no verified work identity, so the flag stays opt-in
+and `--authority-mode verified` keeps only entries whose expansion is a real
+title (bare `?`, `... ?` and parenthetical notes like
+`No. = (A different Number of previous reference)` are excluded).
+
+| | Default | `--authority` | `--authority --authority-mode verified` |
+|---|---|---|---|
+| Matched records | 4,786 | 5,538 | 4,832 |
+| Matched instances | 312,682 | 331,800 | 321,437 |
+| of which authority | 0 | 19,118 | 8,755 |
+| Unmatched instances | 31,547 | 12,429 | 22,792 |
+
+The verified run is committed as
+`abbrvoutput/matchcrefs_authority_verified.txt`; the default and `all` outputs
+are byte-identical to their pre-change records.
+
 ## Next
 
 1. For rows the printed volumes do list: verify against the scans in
    `csldoc`, then add through the originals.
-2. Review the `= ?` placeholder share of `=A` rows before deciding whether the
-   flag should become the default.
+2. Fill the `= ?` authority entries (9,874 instances) from the printed lists
+   before considering a default flip.
 3. Re-run `abbrv.sh` + `abbrv6_authority_crosswalk.py` and compare.
 
 _Dr. Mārcis Gasūns_
