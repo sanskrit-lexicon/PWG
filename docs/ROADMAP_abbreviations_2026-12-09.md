@@ -112,6 +112,13 @@ registry as a labelled secondary source (`=A`), taking unmatched instances
 bibliography rows were copied (provenance). 11-12-2026: placeholder review
 (half the authority mass has no expansion) → `--authority-mode verified`,
 8,755 authority instances all with real titles (unmatched 22,792).
+11-12-2026: the UNUSED bibliography rows are triaged by
+`abbrv7_unused_triage.py` → `abbrv_w3_unused_2026-12-11.md`: of the 23
+UNUSED lines in the committed usage file (the 09-12 baseline table said 24;
+W2 regenerated the file), 2 are eligible-unmatched (`v. l.` has 427 exact
+refs yet never matches; `ved.` 1 exact / 6 prefix), 6 are embedded
+(composite `<ls>`, W4 markup work), 15 have no evidence. No alias was added:
+no row has an unambiguous mapping, and fuzzy proposals stay review-only.
 
 ### W4 — Markup campaigns on v1e
 
