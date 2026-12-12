@@ -20,4 +20,4 @@ if __name__ == "__main__":
   fout.write("%s\n" % line)
  f.close()
  fout.close()
- print n,"lines converted, and written to",fileout
+ print(n,"lines converted, and written to",fileout)

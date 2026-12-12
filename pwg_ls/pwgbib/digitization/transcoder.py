@@ -214,7 +214,7 @@ def to_unicode(x):
     z1 = z[:4]
     z2 = z[4:]
    zint= int(z1,16)
-   zuni = unichr(zint)
+   zuni = chr(zint)
    ans += zuni
    ans += z2
   return ans

@@ -1,0 +1,30 @@
+{
+ "pwgbib14_roman.txt": {
+  "n": 28,
+  "sha256": "6ab1cfa5fae93ae7b3261d64c7f6a8787ad751c0f0e7bbf940c0dece8a429b8a"
+ },
+ "pwgbib1_roman.txt": {
+  "n": 2,
+  "sha256": "ad0ccff70605cef4c39dbafefc5ee094c303be0063482512848e9619809cc513"
+ },
+ "pwgbib1_utf8.txt": {
+  "n": 1,
+  "sha256": "b94dd2721545679708824a810a8a4e5989d5a4af4dab72e76dc7fd412c6113f0"
+ },
+ "pwgbib23_roman.txt": {
+  "n": 6,
+  "sha256": "7a0214ba247a8710ab960339a09102cfe48e1d9b0ece54331d87a163e10c9600"
+ },
+ "pwgbib23_utf8.txt": {
+  "n": 0,
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ },
+ "pwgbib4_roman.txt": {
+  "n": 10,
+  "sha256": "01963cb78bd8e03796e2f099bdcb3d58ccb9239d54e9df4f0f7fcb2cdc45ecc5"
+ },
+ "pwgbib4_utf8.txt": {
+  "n": 0,
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+ }
+}
