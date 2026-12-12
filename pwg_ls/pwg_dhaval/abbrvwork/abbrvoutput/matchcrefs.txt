@@ -69,7 +69,7 @@
     1@No Match@ĀPASTAMBA im PRĀYAŚCITTAV. ŚKDR@A10PASTAMBA im PRA10JAC2K4ITTAV. C2KDR
     1@No Match@ĀPASTAMBA in Ind. St.@A10PASTAMBA in Ind. St.
     2@No Match@ĀPASTAMBA:@A10PASTAMBA:
-    1@No Match@ĀPAst@A10PAst
+    1@Match ~N 1.022 ĀPAST.@ĀPAst@A10PAst
     1@No Match@ĀPIŚALA P.@A10PIC2ALA P.
     1@No Match@ĀPIŚALI bei UJJVAL. zu UṆĀDIS.@A10PIC2ALI bei UG4G4VAL. zu UN2A10DIS.
     2@No Match@ĀRYABH.@A10RJABH.
@@ -1258,7 +1258,7 @@
     1@No Match@BÜHLER) PAÑCAT.@BÜHLER) PAN4K4AT.
     1@No Match@BÜHLER:@BÜHLER:
     1@No Match@BÜLLER@BÜLLER
-    1@No Match@Ś@C2
+    1@Match ~N 1.058 ś.@Ś@C2
     2@Match =N 1.058 ś.@Ś.@C2.
     1@Match ~2 1.078 ŚKDR.@ŚĀBDAR. und JYOTIṢAT. im ŚKDR. VP.@C2A10BDAR. und G4JOTISHAT. im C2KDR. VP.
     1@No Match@ŚĀŚV. a. a. O. MEGH.@C2A10C2V. a. a. O. MEGH.
@@ -2172,7 +2172,7 @@
     1@Match =N 1.086 ŚVETĀŚV. UP.@ŚVETĀŚV. Up.@C2VETA10C2V. Up.
     1@No Match@Śik.@C2ik.
     1@No Match@Śit. beim Schol. zu VS. PRĀT.@C2it. beim Schol. zu VS. PRA10T.
-    5@No Match@Śiv@C2iv
+    5@Match ~N 1.077 ŚIV.@Śiv@C2iv
     1@No Match@Śiva-P. in Verz. d. Oxf. H.@C2iva-P. in Verz. d. Oxf. H.
     1@No Match@Śy. ŚĀŃKH. ŚR.@C2j. C2A10N5KH. C2R.
     1@Match ~ 1.079 Śl.@Śl@C2l
@@ -3635,7 +3635,7 @@
     1@Match ~! 1.119 H. an.@H. an.MED@H. an.MED
     1@Match ~! 1.119 H. an.@H. an.MED. VAIJ. a. a. O@H. an.MED. VAIG4. a. a. O
     1@Match ~! 1.119 H. an.@H. an.MED. t.@H. an.MED. t.
-    3@Match ~P 1.116 H.@H. ś@H. c2
+    3@Match ~N 1.123 H. Ś.@H. ś@H. c2
   976@Match =N 1.123 H. Ś.@H. ś.@H. c2.
     1@Match ~P 1.116 H.@H. im ŚKDR@H. im C2KDR
     1@Match ~P 1.116 H.@H. in Verz. d. Oxf. H.@H. in Verz. d. Oxf. H.
@@ -3951,13 +3951,13 @@
     1@Match =RN 1.135 Ind. St.@Ind. St.II,@Ind. St.II,
     1@Match = 1.133 Ind. des KANDYUR@Ind. des KANDYUR@Ind. des KANDJUR
     1@Match ~P 1.133 Ind. des KANDYUR@Ind. des KANDYUR No.@Ind. des KANDJUR No.
-    1@No Match@Ind. st@Ind. st
+    1@Match ~N 1.135 Ind. St.@Ind. st@Ind. st
     1@No Match@Ind. zu P. u. d. W@Ind. zu P. u. d. W
     1@No Match@Ind. zu TRIK@Ind. zu TRIK
     1@No Match@Ind.)@Ind.)
     1@No Match@Ind.) HALL@Ind.) HALL
     1@No Match@Ind.) TRIK.@Ind.) TRIK.
-    1@No Match@Ind.St@Ind.St
+    1@Match ~N 1.135 Ind. St.@Ind.St@Ind.St
     1@Match =N 1.135 Ind. St.@Ind.St.@Ind.St.
     1@No Match@Index des KANDYUR S.@Index des KANDJUR S.
     2@No Match@Inschr. COLEBR. Misc. Ess. II,@Inschr. COLEBR. Misc. Ess. II,
@@ -5468,20 +5468,20 @@
     2@No Match@MUIR)@MUIR)
     1@No Match@MUIR) VĀYU-P. bei MUIR, Sanscrit Texts, I,@MUIR) VA10JU-P. bei MUIR, Sanscrit Texts, I,
     1@No Match@MUIR) VP. bei MUIR, Sanscrit Texts I,@MUIR) VP. bei MUIR, Sanscrit Texts I,
-    3@No Match@MUIR, ST@MUIR, ST
-   37@No Match@MUIR, ST.@MUIR, ST.
-    1@No Match@MUIR, ST. I,@MUIR, ST. I,
-    5@No Match@MUIR, ST. II,@MUIR, ST. II,
-    1@No Match@MUIR, ST. II,446. fgg. Verz. d. Oxf. H@MUIR, ST. II,446. fgg. Verz. d. Oxf. H
-    1@No Match@MUIR, ST. III,@MUIR, ST. III,
-    3@No Match@MUIR, ST. IV,@MUIR, ST. IV,
-    1@No Match@MUIR, Sanscrit Texts I,@MUIR, Sanscrit Texts I,
-    1@No Match@MUIR, Sanskr Texts III,@MUIR, Sanskr Texts III,
+    3@Match ~! 3.009 MUIR, Sanskr. Texts@MUIR, ST@MUIR, ST
+   37@Match ~! 3.009 MUIR, Sanskr. Texts@MUIR, ST.@MUIR, ST.
+    1@Match ~! 3.009 MUIR, Sanskr. Texts@MUIR, ST. I,@MUIR, ST. I,
+    5@Match ~! 3.009 MUIR, Sanskr. Texts@MUIR, ST. II,@MUIR, ST. II,
+    1@Match ~! 3.009 MUIR, Sanskr. Texts@MUIR, ST. II,446. fgg. Verz. d. Oxf. H@MUIR, ST. II,446. fgg. Verz. d. Oxf. H
+    1@Match ~! 3.009 MUIR, Sanskr. Texts@MUIR, ST. III,@MUIR, ST. III,
+    3@Match ~! 3.009 MUIR, Sanskr. Texts@MUIR, ST. IV,@MUIR, ST. IV,
+    1@Match ~! 3.009 MUIR, Sanskr. Texts@MUIR, Sanscrit Texts I,@MUIR, Sanscrit Texts I,
+    1@Match ~! 3.009 MUIR, Sanskr. Texts@MUIR, Sanskr Texts III,@MUIR, Sanskr Texts III,
     1@Match = 3.009 MUIR, Sanskr. Texts@MUIR, Sanskr. Texts@MUIR, Sanskr. Texts
     1@Match =RN 3.009 MUIR, Sanskr. Texts@MUIR, Sanskr. Texts II,@MUIR, Sanskr. Texts II,
-    1@No Match@MUIR, Sanskrit Texts@MUIR, Sanskrit Texts
-    3@No Match@MUIR, Sanskrit Texts II,@MUIR, Sanskrit Texts II,
-    1@No Match@MUIR, Sanskrit Texts III.@MUIR, Sanskrit Texts III.
+    1@Match ~! 3.009 MUIR, Sanskr. Texts@MUIR, Sanskrit Texts@MUIR, Sanskrit Texts
+    3@Match ~! 3.009 MUIR, Sanskr. Texts@MUIR, Sanskrit Texts II,@MUIR, Sanskrit Texts II,
+    1@Match ~! 3.009 MUIR, Sanskr. Texts@MUIR, Sanskrit Texts III.@MUIR, Sanskrit Texts III.
     1@No Match@MUK. zu AK.@MUK. zu AK.
     2@No Match@MUK. zu AK. ŚKDR@MUK. zu AK. C2KDR
     2@No Match@MUKUṬA@MUKUT2A
@@ -5733,7 +5733,7 @@
     3@Match ~! 3.010 NIGH. PR.@NIGH. PR.) RĀJAN. im ŚKDR@NIGH. PR.) RA10G4AN. im C2KDR
     1@Match ~! 3.010 NIGH. PR.@NIGH. PR.) SUŚR.@NIGH. PR.) SUC2R.
     1@Match ~! 3.010 NIGH. PR.@NIGH. PR.:@NIGH. PR.:
-    1@No Match@NIGH. Pr@NIGH. Pr
+    1@Match ~N 3.010 NIGH. PR.@NIGH. Pr@NIGH. Pr
     1@No Match@NIGHAṆṬU beim Schol. zu R. ed. Bomb@NIGHAN2T2U beim Schol. zu R. ed. Bomb
     2@No Match@NILAK@NILAK
     1@No Match@NILAK. zu AK.@NILAK. zu AK.

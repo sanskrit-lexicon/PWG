@@ -135,6 +135,20 @@ add, and no page to link to.
 The edition PWG used is not recorded in the printed list; the numbering must
 be checked against a scan before a row is written.
 
+## Measured alias batch (12-12-2026)
+
+The `MUIR, ST` family is now in `abbrvaliases.tsv` as four prefix rows
+(`MUIR, ST`; `MUIR, Sanskrit Texts`; `MUIR, Sanscrit Texts`;
+`MUIR, Sanskr Texts` → `MUIR, Sanskr. Texts`). On the frozen fixture
+(`sortedcrefs.txt` + `pwgbib14_roman.txt`) the split moves from
+5,064 records / 313,347 instances matched (4,257 / 30,882 missed) to
+**5,076 / 313,405** matched (4,245 / 30,824 missed): 12 records and 58
+instances recovered, every one a `MUIR` variant, and 0 previously matched
+row changed. The committed `matchcrefs*.txt` were regenerated in the same
+pass; that regeneration also folds in the #272 matcher changes, which had
+not been re-emitted into the committed outputs (313,337 → 313,405 instances
+overall).
+
 ## Next
 
 1. NCC first: run every remaining identification row through the full NCC
@@ -142,7 +156,8 @@ be checked against a scan before a row is written.
    <https://vmlt.in/ncc/search>) before the csl-pywork registry. Volume/page
    cite the hit, or record the negative for works outside NCC's scope.
 2. Alias batch: `MUIR, ST.` (and the `MUIR` variants) to `MUIR, Sanskr.
-   Texts`, measured on the frozen fixture and listed in the review file.
+   Texts`, measured on the frozen fixture and listed in the review file
+   (done 12-12-2026, see *Measured alias batch*).
 3. Print rows for `TARKAS.` and `SAṂKṢIPTAS.` through the cp1252 originals
    and `concat_roman.py`, with a scan as evidence for the edition.
 4. Authority registry (csl-pywork): `c.048 TARKAS.`, `c.199 SAṂKṢIPTAS.`,

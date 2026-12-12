@@ -83,3 +83,7 @@ exact	Inschr. in Journ. of the Am. Or. S.	Journ. of the Am. Or. S.	curated 09-12
 exact	Schol. zu KĀTY. ŚR.	KĀTY. ŚR.	curated 09-12-2026: commentary folds to base text (house Sch. convention)
 exact	Schol. zu P.	P.	curated 09-12-2026: commentary folds to base text (house Sch. convention)
 exact	WILSON	WILS.	curated 09-12-2026: bare WILSON = Wilson's dictionary (WILS.)
+prefix	MUIR, ST	MUIR, Sanskr. Texts	identified 12-12-2026: ST. = Sanskrit Texts (NCC has no OST row; print 3.009 is the authority)
+prefix	MUIR, Sanskrit Texts	MUIR, Sanskr. Texts	identified 12-12-2026: variant of MUIR, Sanskr. Texts
+prefix	MUIR, Sanscrit Texts	MUIR, Sanskr. Texts	identified 12-12-2026: variant of MUIR, Sanskr. Texts
+prefix	MUIR, Sanskr Texts	MUIR, Sanskr. Texts	identified 12-12-2026: dropped-period variant of MUIR, Sanskr. Texts
