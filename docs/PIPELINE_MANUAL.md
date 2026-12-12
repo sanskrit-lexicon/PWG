@@ -1,6 +1,6 @@
 # PWG pipelines — operator manual
 
-_Created: 28-07-2026 · Last updated: 28-07-2026_
+_Created: 28-07-2026 · Last updated: 12-12-2026_
 
 This is the **operator manual** for the PWG repository: how to run, verify, and
 extend its correction, link-target, abbreviation, bibliography, preface and
@@ -119,7 +119,7 @@ flowchart TD
   PC["pagecolumn/ (2026)\npage/column co-location index"]
   V["verbs01/ verbs01a/ (2020-21)\nPWG-MW verb correlation"]
   RU["pwg_ls/pwg_ru_coverage/\n(auto-generated ELSEWHERE:\nSanskritLexicography repo)"]
-  MISC["misc/ greek (done),\nconvertwork (2014, py2.6),\naccentdisplay (partial)"]
+  MISC["misc/ greek (done),\nconvertwork (2014, py2.6),\naccentdisplay (example2 built)"]
   XML --> LS
   LS --> LS1
   LS1 -.-> PYWORK["csl-pywork\npwgauth/pwgbib_input.txt\n(live tooltip source)"]
@@ -148,7 +148,7 @@ flowchart TD
 | [verbs01/](https://github.com/sanskrit-lexicon/PWG/tree/main/verbs01) → [verbs01a/](https://github.com/sanskrit-lexicon/PWG/tree/main/verbs01a) | verb/upasarga identification correlated with MW | Frozen (2020/2021); verbs01a supersedes verbs01 but cannot re-run standalone (external inputs) |
 | [misc/greek/](https://github.com/sanskrit-lexicon/PWG/tree/main/misc/greek) | single-Greek-letter + punctuation markup fix | Done, shipped ("OK as hoped!"); proof file committed |
 | [misc/convertwork/](https://github.com/sanskrit-lexicon/PWG/tree/main/misc/convertwork) | the 2014 HK→SLP1 conversion of the whole digitization | One-time historical, **Python 2.6**, inputs not in repo — do not re-run |
-| [misc/accentdisplay/](https://github.com/sanskrit-lexicon/PWG/tree/main/misc/accentdisplay) | Vedic-accent glyph rendering test-bench | Partial — `example2` never built; bottom of its readme is foreign notes (landmine №8) |
+| [misc/accentdisplay/](https://github.com/sanskrit-lexicon/PWG/tree/main/misc/accentdisplay) | Vedic-accent glyph rendering test-bench | **Runnable (12-12-2026)** — `example2` built: `slp1_deva3.xml` is generated from `slp1_deva2.xml` + 11 measured reordering edges, guarded by `make_deva3.py --check`; specimen ledger in `cases_issue5.md` (trap №2 cleared) |
 | [RussianWords/](https://github.com/sanskrit-lexicon/PWG/tree/main/RussianWords) | Russian etymologies dropped by the digitization | Frozen 2016 evidence dump — PNGs are the authority; the txt's Cyrillic is itself garbled |
 | [pwgheader/](https://github.com/sanskrit-lexicon/PWG/tree/main/pwgheader) | header lines stripped from Malten's digitization + AB VN PDFs | Frozen 2021 record; its script (`pwgall.py`) lives on the Cologne server, Python 2.6 |
 | `deepseek_pilot/` | four-track LLM pilot over the ja-slice | **Branch-only** ([deepseek-pilot](https://github.com/sanskrit-lexicon/PWG/tree/deepseek-pilot)), paused mid-scale-up; not on main |
@@ -606,9 +606,11 @@ that habit.
 2. **`pwg_ls/pwg_dhaval/readme.md` is half PW notes** — everything below the
    `#------------ The following are original notes from PW work` banner is
    retained PW documentation, and the PWG section following is headed `TODO`.
-   Same pattern in `misc/accentdisplay/readme.txt`: the `--- rest of file for
-   later use` section is pasted from `pwg_ls2/pratishakya` and references
-   seven scripts absent from that folder.
+   `misc/accentdisplay/readme.txt` had the same `--- rest of file for later
+   use` tail (pasted from `pwg_ls2/pratishakya`, referencing seven scripts
+   absent from that folder); **cleared 12-12-2026** — the specimen lists moved
+   to `misc/accentdisplay/cases_issue5.md`, the unrelated change commands were
+   dropped, and `slp1_deva3.xml` is now generated rather than hand-built.
 3. **`pwg_ls1/pwgauth/redo_pwgbib.sh` opens with a bare `rm`** and `redo.sh`
    targets a non-existent `web/` tree — dead scripts around live data whose
    real home moved to csl-pywork.

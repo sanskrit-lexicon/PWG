@@ -9,19 +9,25 @@ pipeline (`pwg_ls2/`, `pagecolumn/`, `prefaces/`) plus the ported
 `conftest.py`): metalines from `pwg_ls2/mbh/change_01.txt`, the
 csl-orig header form from `pagecolumn/pwg_page_index.py`, correction
 lines from `pwg_ls2/p/change_01.txt`, and the frozen `abbrvoutput/` files
-for the abbreviation chain._
+for the abbreviation chain. One exception to the `misc/` exclusion:
+`misc/accentdisplay/` — `example2.py` and `make_deva3.py` are generated-and-checked
+machinery (a bounded transducer over measured corpus classes), not a one-off, and
+a silent regression there would mis-encode Vedic accents; the lint exclusion is
+unchanged, only the test scope grows._
 
-## Entry points exercised (51 tests)
+## Entry points exercised (69 tests)
 
 | Entry point (script) | Tests | What is exercised |
 | --- | --- | --- |
-| `pwg_ls/pwg_dhaval/abbrvwork/abbrv0–4.py`, `abbrv7_unused_triage.py`, `abbrv8_v1e_census.py`, `abbrv9_fresh_run.py`, `clean_proper.py` | 19 | `<ls>` scrape shape, proper/improper segregation, cleaning (numbers, parentheses), per-source counting with real AS→Roman transcoding, alias-table loading + normalization, authority-fallback precedence, authority expansion classification + verified-mode filtering, the frozen matcher split (5,064 matched / 313,347 instances vs 4,257 misses / 30,882 instances), the W3 unused-row evidence classes, alias targets existing in the bibliography, the longest-prefix fallback, nested `<is>` text in the `<ls>` extractor, the W4 v1e site scan, the fresh v1e-run replay (extraction, unicode-capital segregation, match), old-PWG m̃/ṃ folding, dropped-period and volume-qualified authority fallbacks |
+| `pwg_ls/pwg_dhaval/abbrvwork/abbrv0–4.py`, `abbrv7_unused_triage.py`, `abbrv8_v1e_census.py`, `abbrv9_fresh_run.py`, `clean_proper.py` | 18 | `<ls>` scrape shape, proper/improper segregation, cleaning (numbers, parentheses), per-source counting with real AS→Roman transcoding, alias-table loading + normalization, authority-fallback precedence, authority expansion classification + verified-mode filtering, the frozen matcher split (5,064 matched / 313,347 instances vs 4,257 misses / 30,882 instances), the W3 unused-row evidence classes, alias targets existing in the bibliography, the longest-prefix fallback, nested `<is>` text in the `<ls>` extractor, the W4 v1e site scan, the fresh v1e-run replay (extraction, unicode-capital segregation, match), old-PWG m̃/ṃ folding, dropped-period and volume-qualified authority fallbacks |
 | `pwg_ls2/*/parseheadline.py` | 5 | real metalines (`<L>16850<pc>292-3…`, `<L>8<pc>1-0004…`), empty-value keys, 8-copy byte-identity drift lock |
 | `pwg_ls2/ak/updateByLine.py` | 6 | `new` replace, `ins` insert-after, `del` remove, `;` comments, old-text mismatch refusal (exit 1), 6-copy byte-identity drift lock |
 | `pwg_ls2/p/diff_to_changes.py` | 3 | change-pair generation, **round-trip contract** `updateByLine(old, diff(old,new)) == new`, zero-change case |
 | `pwg_ls2/p/make_change3_ls.py` | 8 | `init_entries` metaline→`<LEND>` parsing + line bounds, duplicate-L refusal, single-shot `Entry.Ldict` behavior, `make_number_change` forms 1/2/3/3a on real `<ls>` citation shapes |
 | `pagecolumn/pwg_page_index.py` | 5 | `page_of` 2-columns/page, `parse_source` headers+`[PageV-CCCC]` spans, optional `<h>`, float-L Nachtrag form, CLI writes 3 TSV views |
 | `prefaces/build_combined.py` | 3 | PAGES table vs 27×3 per-page files, combined `pwgpref_all.{de,en,ru}.md` carry all 27 sections + TOC + scan-source notes (read-only) |
+| `misc/accentdisplay/example2.py`, `make_deva3.py` | 11 | deva3 reorders all 11 measured accent/mark classes (`^H` -> `0903 0951`, `^\H` -> `0903 0951 0952`, ...); deva2 control still emits the accent first; deva3 is a pure permutation of deva2 (no code point lost); control rows (`da\rta`, `rAma`, unaccented prose) stay byte-identical; committed `example2.html` and `slp1_deva3.xml` are byte-identical to regeneration; deva3 keeps every deva2 entry and adds exactly 11 edges; the generator guard rejects an unmeasured class (`x^^^H`) |
+| `tests/test_varttika_split.py` | 7 | Vārttika composite split (issue160 W4): the splitter rewrites a tag only when the Vārttika ref is the single `<is>` and the tail is a bare number sequence; ambiguous shapes stay untouched and are reported |
 | `tests/test_pref_legend_parity.py` | 3 | pref abbreviation-key and `pwgbib14_roman.txt` code inventories locked against `tests/fixtures/pref_abbr_parity_baseline.json` (regenerate after review with `--update`), legend rows point at existing pref files (skipped without a local `pwg_legend.json`) |
 
 ## Known behaviors locked on purpose
@@ -33,4 +39,4 @@ for the abbreviation chain._
 - `parseheadline.py` / `updateByLine.py` exist as per-workdir copies; the
   active-copy groups are byte-identity locked.
 
-_2026-10-11 · H5799 · OxAlpha; 09-12-2026 · abbreviation chain ported to Python 3 (W1, docs/ROADMAP_abbreviations_2026-12-09.md); 11-12-2026 · W7 front-matter parity locks_
+_2026-10-11 · H5799 · OxAlpha; 09-12-2026 · abbreviation chain ported to Python 3 (W1, docs/ROADMAP_abbreviations_2026-12-09.md); 11-12-2026 · W7 front-matter parity locks; 12-12-2026 · accentdisplay example2 / slp1_deva3_
