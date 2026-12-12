@@ -1,0 +1,53 @@
+# Vārttika <ls> census
+total	2164
+safe	2120
+split	2096
+multi-is	31
+unwrap	24
+post-other	13
+
+# named irreducibles
+6511	multi-is	more than one <is> in the tag | <ls>P. 7,4,93, <is n="Vārttika">Vārtt.</is> 3. 1,2,48, <is n="Vārttika">Vārtt.</is></ls>
+6680	multi-is	more than one <is> in the tag | <ls>P. 6,1,115, <is n="Vārttika">Vārtt.</is> 1. 7,4,67, <is n="Vārttika">Vārtt.</is> 2. 8,2,88, <is n="Vārttika">Vārtt.<
+8741	multi-is	more than one <is> in the tag | <ls>P. 2,4,3, <is n="Vārttika">Vārtt.</is> 2. 6,4,114, <is n="Vārttika">Vārtt.</is> 3</ls>
+16029	post-other	text after the Vārttika number: '3,3,106' | <ls>P. (ed. Calc.) 1,4,65, <is n="Vārttika">Vārtt.</is> 3,3,106</ls>
+22420	multi-is	more than one <is> in the tag | <ls n="P.">1,4,89, <is n="Vārttika">Vārtt.</is> 1,1,14, <is n="Kārikā">Kār.</is></ls>
+23384	post-other	text after the Vārttika number: '2,1,35' | <ls>P. 7,3,69, <is n="Vārttika">Vārtt.</is> 2,1,35</ls>
+30221	multi-is	more than one <is> in the tag | <ls>P. 8,2,16, <is n="Vārttika">Vārtt.</is> 2. 4,2,36, <is n="Vārttika">Vārtt.</is> 4</ls>
+40336	post-other	text after the Vārttika number: '3. 4,3,8' | <ls>P. 4,3,23, <is n="Vārttika">Vārtt.</is> 3. 4,3,8</ls>
+41209	multi-is	more than one <is> in the tag | <ls n="P.">5,3,5, <is n="Vārttika">Vārtt.</is> 1. 8,1,12, <is n="Vārttika">Vārtt.</is> 1</ls>
+49769	multi-is	more than one <is> in the tag | <ls>P. 2,1,4, <is n="Vārttika">Vārtt.</is> 2. 18, <is n="Vārttika">Vārtt.</is> 10</ls>
+56893	multi-is	more than one <is> in the tag | <ls>P. 6,3,52, <is n="Vārttika">Vārtt.</is> 2. 7,2,99, <is n="Vārttika">Vārtt.</is> 3</ls>
+58379	multi-is	more than one <is> in the tag | <ls>P. 1,1,36, <is n="Vārttika">Vārtt.</is> 2,3,13, <is n="Vārttika">Vārtt.</is> 1. 5,1,7, <is n="Vārttika">Vārtt.</is> 
+59076	multi-is	more than one <is> in the tag | <ls>P. 3,3,21, <is n="Vārttika">Vārtt.</is> 1. 4,1,49, <is n="Vārttika">Vārtt.</is> 4</ls>
+61638	multi-is	more than one <is> in the tag | <ls>P. 5,2,37, <is n="Vārttika">Vārtt.</is> 1. 5,1,19, <is n="Kārikā">Kār.</is></ls>
+64763	post-other	text after the Vārttika number: '6. 6,1,88' | <ls>P. 7,3,45, <is n="Vārttika">Vārtt.</is> 6. 6,1,88</ls>
+69754	post-other	text after the Vārttika number: '1. 6,4,83' | <ls>P. 3,2,178, <is n="Vārttika">Vārtt.</is> 1. 6,4,83</ls>
+72955	post-other	text after the Vārttika number: '7,4,93' | <ls n="P.">3,1,48, <is n="Vārttika">Vārtt.</is> 7,4,93</ls>
+72959	post-other	text after the Vārttika number: '7,4,93' | <ls n="P.">3,1,48, <is n="Vārttika">Vārtt.</is> 7,4,93</ls>
+73572	post-other	text after the Vārttika number: '7,4,29' | <ls n="P.">7,2,13, <is n="Vārttika">Vārtt.</is> 7,4,29</ls>
+74711	multi-is	more than one <is> in the tag | <ls>P. 6,1,94, <is n="Vārttika">Vārtt.</is> 2. 4,1,66, <is n="Vārttika">Vārtt.</is></ls>
+111940	post-other	text after the Vārttika number: '2. fgg.' | <ls n="P.">1,4,1, <is n="Vārttika">Vārtt.</is> 2. fgg.</ls>
+117291	multi-is	more than one <is> in the tag | <ls>P. 4,2,93, <is n="Vārttika">Vārtt.</is> 3,71, <is n="Vārttika">Vārtt.</is> 6,2,91</ls>
+119839	post-other	text after the Vārttika number: '3,2,74' | <ls>P. 6,4,66, <is n="Vārttika">Vārtt.</is> 3,2,74</ls>
+140180	multi-is	more than one <is> in the tag | <ls>P. 5,1,20, <is n="Vārttika">Vārtt.</is> 7,3,15, <is n="Vārttika">Vārtt.</is></ls>
+156509	post-other	text after the Vārttika number: '2. 8,2,15' | <ls>P. 6,1,176, <is n="Vārttika">Vārtt.</is> 2. 8,2,15</ls>
+207132	multi-is	more than one <is> in the tag | <ls>P. 5,1,58, <is n="Vārttika">Vārtt.</is> 6. 2,37, <is n="Vārttika">Vārtt.</is> 4</ls>
+215240	multi-is	more than one <is> in the tag | <ls n="P. 2,">1,51, <is n="Vārttika">Vārtt.</is> 3. 5,1,58, <is n="Vārttika">Vārtt.</is> 2</ls>
+228139	post-other	text after the Vārttika number: '1—3' | <ls>P. 4,1,55, <is n="Vārttika">Vārtt.</is> 1—3</ls>
+237248	multi-is	more than one <is> in the tag | <ls>P. 2,2,18, <is n="Vārttika">Vārtt.</is> 4 (<ab>eig.</ab> 5). 24, <is n="Vārttika">Vārtt.</is> 5</ls>
+243743	multi-is	more than one <is> in the tag | <ls>P. 3,1,26, <is n="Vārttika">Vārtt.</is> 2. 8,4,68, <is n="Vārttika">Vārtt.</is> 1</ls>
+255055	multi-is	more than one <is> in the tag | <ls>P. 8,2,6, <is n="Vārttika">Vārtt.</is> 3. 85, <is n="Vārttika">Vārtt.</is> 1</ls>
+260002	multi-is	more than one <is> in the tag | <ls>P. 1,2,48, <is n="Vārttika">Vārtt.</is> 4,3, <is n="Vārttika">Vārtt.</is></ls>
+299158	post-other	text after the Vārttika number: '1. 2 und PAT.' | <ls>P. 5,1,94, <is n="Vārttika">Vārtt.</is> 1. 2 und PAT.</ls>
+315536	multi-is	more than one <is> in the tag | <ls>P. 8,2,6, <is n="Vārttika">Vārtt.</is> 1. 8,3,15, <is n="Vārttika">Vārtt.</is> 2</ls>
+400353	multi-is	more than one <is> in the tag | <ls>P. 3,1,145, <is n="Vārttika">Vārtt.</is> 6,4,24, <is n="Vārttika">Vārtt.</is> 5</ls>
+403101	multi-is	more than one <is> in the tag | <ls>P. 6,4,24, <is n="Vārttika">Vārtt.</is> 3. 3,1,26, <is n="Vārttika">Vārtt.</is> 4</ls>
+411496	multi-is	more than one <is> in the tag | <ls>P. 6,1,37, <is n="Vārttika">Vārtt.</is> 2. 176, <is n="Vārttika">Vārtt.</is> 1. 8,2,15, <is n="Vārttika">Vārtt.</is>
+423730	multi-is	more than one <is> in the tag | <ls>P. 1,1,58, <is n="Vārttika">Vārtt.</is> 2. 7,4,1, <is n="Vārttika">Vārtt.</is> 3. 93, <is n="Vārttika">Vārtt.</is> 1
+442830	multi-is	more than one <is> in the tag | <ls>P. 6,4,120, <is n="Vārttika">Vārtt.</is> 3. 8,2,48, <is n="Vārttika">Vārtt.</is> 2</ls>
+447490	multi-is	more than one <is> in the tag | <ls>P. 4,1,170, <is n="Vārttika">Vārtt.</is> 2. 158, <is n="Vārttika">Vārtt.</is> 2. 2,2,36, <is n="Vārttika">Vārtt.</is
+447490	multi-is	more than one <is> in the tag | <ls n="P.">3,4,24. 6,1,208. 2,3,16, <is n="Vārttika">Vārtt.</is> 1. 4,2,39, <is n="Vārttika">Vārtt.</is> 2</ls>
+454457	multi-is	more than one <is> in the tag | <ls n="P. 6,">2,106, <is n="Vārttika">Vārtt.</is> 1. 165, <is n="Vārttika">Vārtt.</is></ls>
+515256	multi-is	more than one <is> in the tag | <ls>P. 4,1,88, <is n="Vārttika">Vārtt.</is> 3. 5,1,28, <is n="Vārttika">Vārtt.</is> 1</ls>
+557909	multi-is	more than one <is> in the tag | <ls n="P.">1,3,25, <is n="Vārttika">Vārtt.</is> 1. 8,4,2, <is n="Vārttika">Vārtt.</is> 1</ls>
