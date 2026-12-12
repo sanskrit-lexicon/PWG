@@ -61,13 +61,12 @@ Read against the bibliography expansions:
 | `ʼRâga-Tar.` | 10:39 | `*RĀJA-TAR.` = Rājataraṃgiṇī, ed. Troyer | alias (OCR `Râga` for `Râja`) |
 | `Vâḱasp.` | 10:96 | `VĀCASP.` = Vācaspati | alias (ḱ = c) |
 | `Gaṭâdh.` | 08:54 | none | missing candidate |
-| `Râgan.` | 10:38 | none | missing candidate |
+| `Râgan.` | 10:38 | `RĀJAN.` = Rājanirghaṇṭa | alias (Rāga/Rāja) |
 | `Râgav.` | 10:40 | none | missing candidate |
 
-Nine of twelve are the same work under a different spelling; three
-(`Gaṭâdh.` = Gāṭādhara, `Râgan.` = Rāganirghaṇṭa, `Râgav.` = Rāgavallabha) have
-no counterpart and would need the scan as evidence before any bibliography
-row is added.
+Ten of twelve are the same work under a different spelling; two
+(`Gaṭâdh.` = Gāṭādhara, `Râgav.` = Rāgavallabha) have no counterpart and would
+need the scan as evidence before any bibliography row is added.
 
 ## Conclusion for the head works
 
@@ -77,5 +76,30 @@ printed abbreviation pages (`grep` over `prefaces/pwgpref07..19.md`). They
 cannot be added through the cp1252 originals without inventing print rows;
 they stay on the authority path (`abbrv4.py --authority`, `=A`).
 
-The practical residue is therefore the 9+ alias rows (a matcher change, W2
-style) and 3 scan-verification candidates, not bibliography additions.
+The practical residue was therefore alias rows (a matcher change, W2 style)
+and two scan-verification candidates, not bibliography additions; the aliases
+are drained in the follow-up below.
+
+## Alias follow-up (ZDL, 12-12-2026)
+
+The ten alias-shaped pairs were checked against the 413,925 `<ls>` references
+in `abbrvlist.txt`. Eight variant spellings (`Kân.`, `Kâturbhú.`, `Kâurap.`,
+`Kâvjâk.`, `Mṛkkh.`, `Çvut.`, `ʼRâga-Tar.`, `Vâḱasp.`) occur **zero** times in
+the corpus, so an alias would never fire; `Râgan.` is already served by the
+bibliography entry `RĀJAN.`.
+
+Of the 20 fuzzy rows, only three forms occur among unmatched references, and
+all three have print evidence:
+
+| Ref form | Alias target | Print evidence |
+|---|---|---|
+| `PANKAT.` | `PAÑCAT.` (Pañcatantra) | pref 10:22 `Paṅkat.` |
+| `GANARATNAM` | `GAṆAR.` (Gaṇaratnamahodadhi) | pref 08:51 `gaṇa.` |
+| `CHAND. UP.` | `CHĀND. UP.` (Chāndogyopaniṣad) | pref 09:45 `Chând. Up.` |
+
+Measured on the frozen input: matched records 5,076 → **5,079**, matched
+instances 313,405 → **313,408**; misses 4,245 → 4,242 / 30,824 → 30,821; zero
+regressions. The frozen-split test was updated with the same numbers.
+
+`Gaṭâdh.` and `Râgav.` have no bibliography entry and no references, so no
+action is possible until a scan or a corpus hit appears.

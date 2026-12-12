@@ -84,8 +84,11 @@ def test_abbrv4_frozen_match_split():
     recs = a4.match(crefs, bibrecs)
     matched = [r for r in recs if r.bibrec is not None]
     missed = [r for r in recs if r.bibrec is None]
-    assert (len(matched), sum(int(r.c) for r in matched)) == (5076, 313405)
-    assert (len(missed), sum(int(r.c) for r in missed)) == (4245, 30824)
+    # 12-12-2026: three print-evidenced aliases (PANKAT->PAÑCAT.,
+    # GANARATNAM->GAṆAR., CHAND. UP->CHĀND. UP.) moved 3 records / 3 instances
+    # from missed to matched: (5076,313405)/(4245,30824) -> below.
+    assert (len(matched), sum(int(r.c) for r in matched)) == (5079, 313408)
+    assert (len(missed), sum(int(r.c) for r in missed)) == (4242, 30821)
 
 
 
