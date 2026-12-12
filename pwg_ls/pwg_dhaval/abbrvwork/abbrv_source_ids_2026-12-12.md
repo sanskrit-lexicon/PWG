@@ -1,0 +1,113 @@
+# Source identification: SAṂKṢIPTAS., MUIR, ST., VYĀḌI, TARKAS.
+
+_Created: 12-12-2026 · Last updated: 12-12-2026_
+
+Identification pass for four unmatched `<ls>` sources, a continuation of the
+W2 head triage in
+[abbrv_triage_2026-12-09.md](https://github.com/sanskrit-lexicon/PWG/blob/main/pwg_ls/pwg_dhaval/abbrvwork/abbrv_triage_2026-12-09.md).
+They sit below the fresh run's top-20, so the matcher can no longer help:
+each row is either an alias of a print code, a missing bibliography row, or
+an author quoted inside another source. Nothing here changes matching; the
+proposed actions are listed at the end.
+
+Counts are instances in the frozen 2016-17 extraction
+([`pwg_ls2/p/lsextract_pwg.txt`](https://github.com/sanskrit-lexicon/PWG/blob/main/pwg_ls2/p/lsextract_pwg.txt));
+the live fresh run is not committed per form, so live queue counts may
+differ. The identifications do not depend on the counts.
+
+## Summary
+
+| Abbr. | Instances | Identity | Bibliography action | Confidence |
+|---|---|---|---|---|
+| `SAṂKṢIPTAS.` | 218 | Saṃkṣiptasāra, the 8-chapter grammar of Kramadīśvara (its Uṇādipariśiṣṭa is the Uṇādi-vṛtti PWG quotes) | add a print row with the title; the edition needs a scan | high |
+| `MUIR, ST.` | 306 | Muir, Original Sanskrit Texts | exact alias to the existing `MUIR, Sanskr. Texts` (3.009) | certain |
+| `VYĀḌI` | 209 | Vyāḍi, the ancient lexicographer (lost lexicon) | no row: he is quoted inside H.'s and AK.'s commentaries | high |
+| `TARKAS.` | 191 | Tarkasaṃgraha of Annambhaṭṭa | add a print row with an edition | high |
+
+Only `MUIR, Sanskr. Texts` exists in the printed abbreviation list
+([`pwgbib14_roman.txt`](https://github.com/sanskrit-lexicon/PWG/blob/main/pwg_ls/pwgbib/digitization/pwgbib14_roman.txt));
+the other three are Cologne additions whose authority rows are placeholders
+(`c.199`, `c.227`, `c.048`).
+
+## SAṂKṢIPTAS. = Saṃkṣiptasāra (Kramadīśvara)
+
+PWG never cites it as an independent text: it is the container for the
+Uṇādi-vṛtti.
+
+- `UṆĀDIVṚ. im SAṂKṢIPTAS.` (entries 355014, 385688, 413020, 519956, 555846,
+  808265) and `SAṂKṢIPTAS. ŚKDR.` (270648, 320669, 413020, 519956).
+- `SAṂKṢIPTASĀRA, COLEBR. Misc. Ess. II, 46.` (223982) and a commentary
+  `Titel eines Commentars zum Saṃkṣiptasāra` (333932) give the full name.
+- Aufrecht, Catalogus Catalogorum, s.v. Saṃkṣiptasāra (quoted by the Cologne
+  dictionary at <https://www.wisdomlib.org/definition/samkshiptasara>): a
+  grammar in 8 chapters by Kramadīśvara with his own commentary; the
+  Uṇādipariśiṣṭa is by Kramadīśvara; the school is called Rāsavata by
+  Bharata on the Bhaṭṭikāvya.
+- Manuscript witness: EAP781/1/1/174, Sanskrit and Prākrit grammar in 8
+  chapters, author Kramadīśvara, 13th century
+  (<https://eap.bl.uk/archive-file/EAP781-1-1-174>).
+
+So `SAṂKṢIPTAS.`, `SAṂKṢIPTASĀRA` (c.1586) and `SAṂKṢIPTAS. ŚKDR.` (c.1908)
+all denote the same grammar; `ŚKDR.` only names the quoting compendium.
+
+## MUIR, ST. = Muir, Original Sanskrit Texts
+
+- The print row
+  [`3.009`](https://github.com/sanskrit-lexicon/PWG/blob/main/pwg_ls/pwgbib/digitization/pwgbib14_roman.txt)
+  is `MUIR, Sanskr. Texts = Original Sanskrit Texts on the origin and
+  progress of the Religion and Institutions of India ... By Y. MUIR.`
+- `ST.` is simply *Sanskrit Texts*; the authority registry already carries
+  `3.009a MUIR, ST. = MUIR, Sanskr. Texts ?` (tentative only because of the
+  trailing `?`).
+- Variants seen in the corpus: `MUIR, ST.`, `MUIR`, `MUIR, Sanskrit Texts`,
+  `MUIR, Sanscrit Texts`, `J. MUIR`, `Y. MUIR`.
+
+This is a pure alias case: no bibliography row is missing.
+
+## VYĀḌI = the lexicographer Vyāḍi (lost lexicon)
+
+- The print code `H.` is Hemacandra's Abhidhānacintāmaṇi (`1.116`) and `AK.`
+  is the Amarakośa (`1.010`).
+- PWG cites `VYĀḌI zu H. 210`, `VYĀḌI beim Schol. zu H. 104`,
+  `VYĀḌI bei BHAR. zu AK.`, `VYĀḌI und RABHASA bei UJJVAL`,
+  `VYĀḌI im Comm. zu H.`.
+- Aufrecht/NCC s.v. Vyāḍi (Cologne: <https://www.wisdomlib.org/definition/vyadi>):
+  a lexicographer before the 5th century C.E. whose work is not traceable;
+  he is quoted by Hemacandra in the Abhidhānacintāmaṇi, by Rāyamukuṭa and
+  Maheśvara on the Amarakośa, by Ujjvaladatta and others. His lexicon is
+  commonly taken to be the Utpalinīkośa
+  (<https://github.com/sanskrit-kosha/kosha/blob/master/utpalini_vyadi/orig/utpalini.txt>).
+
+VYĀḌI is therefore an author quoted *inside* H. and the AK. commentaries,
+not an edition PWG could have used. There is no honest bibliography row to
+add, and no page to link to.
+
+## TARKAS. = Tarkasaṃgraha (Annambhaṭṭa)
+
+- Cited sections in PWG: 1-22, 25-27, 29, 31, 32, 37-46, 48-59 (maximum 59).
+- These are exactly the kind of numbers of the Tarkasaṃgraha's continuous
+  section numbering; e.g. §19, §26, §29, §45, §46, §48, §49, §51 and §59 are
+  established sections of the text
+  (<https://nithinpalal.com/granthalaya/tarkasangraha>,
+  <http://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/nyaya/antsdi_u.htm>).
+- PWG cites it beside `BHĀṢĀP.` (Bhāṣāpariccheda) and `TATTVAS.`, i.e. the
+  Nyāya-Vaiśeṣika primers.
+- `TARKASAM̃GR.` (18 instances in the frozen extraction) is the same work
+  under a fuller spelling and should be unified with it.
+
+The edition PWG used is not recorded in the printed list; the numbering must
+be checked against a scan before a row is written.
+
+## Next
+
+1. Alias batch: `MUIR, ST.` (and the `MUIR` variants) to `MUIR, Sanskr.
+   Texts`, measured on the frozen fixture and listed in the review file.
+2. Print rows for `TARKAS.` and `SAṂKṢIPTAS.` through the cp1252 originals
+   and `concat_roman.py`, with a scan as evidence for the edition.
+3. Authority registry (csl-pywork): `c.048 TARKAS.`, `c.199 SAṂKṢIPTAS.`,
+   `c.227 VYĀḌI` are `= ?` placeholders; fill them from this document when
+   the registry is edited.
+4. `VYĀḌI` stays an honest mismatch unless the display policy wants
+   author-only entries.
+
+_Dr. Mārcis Gasūns_
