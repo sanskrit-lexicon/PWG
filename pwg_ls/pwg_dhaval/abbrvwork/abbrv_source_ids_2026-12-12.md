@@ -15,6 +15,13 @@ Counts are instances in the frozen 2016-17 extraction
 the live fresh run is not committed per form, so live queue counts may
 differ. The identifications do not depend on the counts.
 
+Cross-check order: the PWG print list
+([`pwgbib14_roman.txt`](https://github.com/sanskrit-lexicon/PWG/blob/main/pwg_ls/pwgbib/digitization/pwgbib14_roman.txt))
+first, then **NCC** (New Catalogus Catalogorum, Madras 1949-2019), then the
+csl-pywork authority registry. NCC rows below were checked 12-12-2026 against
+the NCC full text (volume/page/column given); NCC registers Sanskrit works and
+authors, so an English work such as Muir's can only be checked negatively there.
+
 ## Summary
 
 | Abbr. | Instances | Identity | Bibliography action | Confidence |
@@ -46,6 +53,16 @@ Uṇādi-vṛtti.
 - Manuscript witness: EAP781/1/1/174, Sanskrit and Prākrit grammar in 8
   chapters, author Kramadīśvara, 13th century
   (<https://eap.bl.uk/archive-file/EAP781-1-1-174>).
+- NCC cross-check: **NCC XXXVII p. 93b** has the main entry ("gr. by
+  Kramadīśvara, son of Cakrapāṇi and grandson of Śrīpati of Pūrvagrāma. A text
+  of Jumara school, in 6 chs, has been amended in the C. Rasavatī of
+  Jumaranandin. Hence it is called as Rāsavata ..."). The surrounding NCC
+  volumes agree: XXXIX p. 284b (`Subantapāda` from the Saṃkṣiptasāra),
+  XXXII p. 136a (`Vyākaraṇadurghaṭoddhāra` by Keśavadeva on Goyīcandra's C.
+  on the Saṃkṣiptasāra), XIX p. 302b (`Bhāvārthadīpikā` by Maheśapañcānana).
+  NCC's "6 chs" describes the Jumara-school text; Aufrecht's "8 chs" the
+  work as a whole - same grammar, different recensions, no conflict with the
+  identification.
 
 So `SAṂKṢIPTAS.`, `SAṂKṢIPTASĀRA` (c.1586) and `SAṂKṢIPTAS. ŚKDR.` (c.1908)
 all denote the same grammar; `ŚKDR.` only names the quoting compendium.
@@ -61,6 +78,12 @@ all denote the same grammar; `ŚKDR.` only names the quoting compendium.
   trailing `?`).
 - Variants seen in the corpus: `MUIR, ST.`, `MUIR`, `MUIR, Sanskrit Texts`,
   `MUIR, Sanscrit Texts`, `J. MUIR`, `Y. MUIR`.
+- NCC cross-check (negative by scope): NCC registers Sanskrit works and
+  authors, not English books, so the *Original Sanskrit Texts* cannot appear
+  there. What NCC does list are Muir's Sanskrit works - `Mānasadharmadīpikā`
+  (XX p. 131a), `Mataparīkṣā` (XVIII p. 88b, under `Jān Myūr` VII p. 240b),
+  `Vyavahārāloka` (XXXII p. 131a), `Śarmapaddhati` (XXXIII p. 170b). The PWG
+  print row stays the authority for this abbreviation.
 
 This is a pure alias case: no bibliography row is missing.
 
@@ -77,6 +100,14 @@ This is a pure alias case: no bibliography row is missing.
   Maheśvara on the Amarakośa, by Ujjvaladatta and others. His lexicon is
   commonly taken to be the Utpalinīkośa
   (<https://github.com/sanskrit-kosha/kosha/blob/master/utpalini_vyadi/orig/utpalini.txt>).
+- NCC cross-check: **NCC XXXII p. 145a-146a** registers four distinct Vyāḍis.
+  The lexicographer row is the one PWG cites: "a Lexicographer (before 500
+  C.E.). q. in Ṛkprātiśākhya ... by Hemacandra in Abhidhānacintāmaṇi, Oxf.
+  185b; by Maheśvara in Viśvaprakāśa ... Medinīkara, Ujjvaladatta, Rāyamukuṭa,
+  Bhānujī in their C. on Amarakośa, Oxf. 182b; Śivarāma on Vāsavadattā ...".
+  The other rows (grammarian alias Dākṣāyaṇa, medical author, Buddhist
+  Vyāḍipāda/Vyāḍala) are different persons and do not bear on the PWG
+  citation. No edition of the lexicon is listed.
 
 VYĀḌI is therefore an author quoted *inside* H. and the AK. commentaries,
 not an edition PWG could have used. There is no honest bibliography row to
@@ -94,20 +125,30 @@ add, and no page to link to.
   Nyāya-Vaiśeṣika primers.
 - `TARKASAM̃GR.` (18 instances in the frozen extraction) is the same work
   under a fuller spelling and should be unified with it.
+- NCC cross-check: NCC registers the Tarkasaṃgraha of Annambhaṭṭa as a work
+  with a large commentary tradition - `Annambhaṭṭa` alone returns 70 NCC
+  entries (e.g. `Tarkaprakāśinī` by Caṇḍeśvara, `Bālagādādharī` or `Dīpikā`
+  by Annambhaṭṭa himself on his own Tarkasaṃgraha, `Śeṣārthapūraṇī`,
+  `Padārthasāgara`). The identification of the work is therefore solid; the
+  section numbering still belongs to one edition and needs the scan.
 
 The edition PWG used is not recorded in the printed list; the numbering must
 be checked against a scan before a row is written.
 
 ## Next
 
-1. Alias batch: `MUIR, ST.` (and the `MUIR` variants) to `MUIR, Sanskr.
+1. NCC first: run every remaining identification row through the full NCC
+   text (the NCC corpus used by A68; online mirror
+   <https://vmlt.in/ncc/search>) before the csl-pywork registry. Volume/page
+   cite the hit, or record the negative for works outside NCC's scope.
+2. Alias batch: `MUIR, ST.` (and the `MUIR` variants) to `MUIR, Sanskr.
    Texts`, measured on the frozen fixture and listed in the review file.
-2. Print rows for `TARKAS.` and `SAṂKṢIPTAS.` through the cp1252 originals
+3. Print rows for `TARKAS.` and `SAṂKṢIPTAS.` through the cp1252 originals
    and `concat_roman.py`, with a scan as evidence for the edition.
-3. Authority registry (csl-pywork): `c.048 TARKAS.`, `c.199 SAṂKṢIPTAS.`,
+4. Authority registry (csl-pywork): `c.048 TARKAS.`, `c.199 SAṂKṢIPTAS.`,
    `c.227 VYĀḌI` are `= ?` placeholders; fill them from this document when
    the registry is edited.
-4. `VYĀḌI` stays an honest mismatch unless the display policy wants
+5. `VYĀḌI` stays an honest mismatch unless the display policy wants
    author-only entries.
 
 _Dr. Mārcis Gasūns_
