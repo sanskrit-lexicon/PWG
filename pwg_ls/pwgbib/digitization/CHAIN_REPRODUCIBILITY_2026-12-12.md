@@ -34,8 +34,8 @@ python3 verify_chain.py --report  # show every divergent line
 
 ## Census (12-12-2026)
 
-The chain runs end-to-end, but the committed files are **not** reproducible
-from the originals:
+The chain runs end-to-end. Before the curation overlay, the committed files
+were **not** reproducible from the originals:
 
 | File | Divergent lines | Nature |
 |---|---|---|
@@ -84,5 +84,25 @@ source of truth today, and any row added to them would be lost from
 
 Until one is chosen, W3 additions are blocked: a new bibliography row cannot
 be proven to survive regeneration.
+
+## Resolution (12-12-2026)
+
+MG ruled to proceed with option 2. Implementation:
+
+- [`apply_curation.py`](https://github.com/sanskrit-lexicon/PWG/blob/main/pwg_ls/pwgbib/digitization/apply_curation.py)
+  applies a reviewed overlay after `concat_roman.py`.
+- [`pwgbib14_curation.tsv`](https://github.com/sanskrit-lexicon/PWG/blob/main/pwg_ls/pwgbib/digitization/pwgbib14_curation.tsv)
+  holds the 28 hand-curated lines as `<generated line>` → `<curated line>`.
+  Rows are keyed by text, not by the `v.nnn` line id, because ids renumber when
+  an entry is inserted; every row must apply exactly once or the run fails.
+- `verify_chain.py` now asserts `pwgbib14_roman.txt` reproduces **exactly**
+  (0 divergent lines) after the overlay; only the intermediate artifacts keep
+  the frozen baseline (1/0/0 utf8, 2/6/10 roman).
+
+Adding a bibliography entry to the originals is now safe: it flows through the
+chain into the final file unless an overlay row overrides its line, and an
+overlay row that stops matching fails loudly instead of curating the wrong
+line. The remaining intermediate-level proofreading (transcoder artifacts) is
+documented above and does not affect the final output.
 
 _Dr. Mārcis Gasūns_

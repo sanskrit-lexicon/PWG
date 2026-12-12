@@ -7,12 +7,12 @@ generated (2017), so the chain does NOT reproduce them byte-for-byte.  This
 script makes that divergence measurable instead of silent: it regenerates in a
 temporary directory and compares every output with the committed copy.
 
-A frozen baseline (chain_baseline.json) records the known divergence.  The
-script exits 1 when the divergence changes in either direction, so:
-
-- an accidental edit of an original or a script is caught immediately;
-- moving a proofread correction back into the originals is a deliberate,
-  visible baseline update.
+The final file is compared after the reviewed curation overlay
+(pwgbib14_curation.tsv) is applied, so pwgbib14_roman.txt must reproduce
+exactly; only the intermediate artifacts keep a frozen baseline
+(chain_baseline.json) of known divergence.  The script exits 1 when a
+divergence changes in either direction, so an accidental edit of an original
+or a script is caught immediately.
 
 Usage:
     python3 verify_chain.py            # check against the baseline
@@ -40,8 +40,11 @@ OUTPUTS = (
 )
 INPUTS = (
     ["pwgbib%s_orig.txt" % v for v in VOLUMES]
-    + ["as_roman.xml", "transcoder.py", "as_roman.py", "cp1252-to-utf8.py", "concat_roman.py"]
+    + ["as_roman.xml", "transcoder.py", "as_roman.py", "cp1252-to-utf8.py", "concat_roman.py",
+       "apply_curation.py", "pwgbib14_curation.tsv"]
 )
+FINAL = "pwgbib14_roman.txt"
+CURATED = "pwgbib14_curated.txt"
 
 
 def run(cmd, cwd):
@@ -57,7 +60,8 @@ def regenerate(workdir):
     for v in VOLUMES:
         run([sys.executable, "cp1252-to-utf8.py", "pwgbib%s_orig.txt" % v, "pwgbib%s_utf8.txt" % v], workdir)
         run([sys.executable, "as_roman.py", "pwgbib%s_utf8.txt" % v, "pwgbib%s_roman.txt" % v], workdir)
-    run([sys.executable, "concat_roman.py", "pwgbib14_roman.txt"], workdir)
+    run([sys.executable, "concat_roman.py", FINAL], workdir)
+    run([sys.executable, "apply_curation.py", FINAL, "pwgbib14_curation.tsv", CURATED], workdir)
 
 
 def diff_pairs(committed_path, generated_path):
@@ -89,7 +93,8 @@ def collect():
         regenerate(workdir)
         result = {}
         for name in OUTPUTS:
-            result[name] = diff_pairs(os.path.join(HERE, name), os.path.join(workdir, name))
+            generated = CURATED if name == FINAL else name
+            result[name] = diff_pairs(os.path.join(HERE, name), os.path.join(workdir, generated))
         return result
     finally:
         shutil.rmtree(workdir, ignore_errors=True)
