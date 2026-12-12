@@ -1,4 +1,4 @@
-_Created: 09-07-2016 · Last updated: 05-09-2026_
+_Created: 09-07-2016 · Last updated: 12-12-2026_
 
 ## pwgbib1_orig.txt
 Received from T. Malten, July 2016
@@ -118,5 +118,24 @@ Any of these forms are 'meta' lines.
     [Page...]  In a few cases, a page-column break in the text occurs in the
          middle of a multiple-line entry.  In these cases, we have chosen
          to embed the [Page...] break within the extended <HI> line.
+
+## Python 3 chain (12-12-2026)
+
+The scripts are Python 3. The full chain is:
+
+```
+python3 cp1252-to-utf8.py pwgbib1_orig.txt pwgbib1_utf8.txt
+python3 as_roman.py pwgbib1_utf8.txt pwgbib1_roman.txt
+# same for pwgbib23 and pwgbib4
+python3 concat_roman.py pwgbib14_roman.txt
+python3 apply_curation.py pwgbib14_roman.txt pwgbib14_curation.tsv pwgbib14_roman.txt
+```
+
+`verify_chain.py` runs all of it in a temporary directory and compares the
+result with the committed files. The final file reproduces exactly after the
+curation overlay; the intermediate roman files were proofread by hand after
+generation, so their known divergence is frozen in `chain_baseline.json` and
+the script fails when it changes. Census and the overlay rationale:
+[CHAIN_REPRODUCIBILITY_2026-12-12.md](CHAIN_REPRODUCIBILITY_2026-12-12.md).
 
 _Dr. Mārcis Gasūns_

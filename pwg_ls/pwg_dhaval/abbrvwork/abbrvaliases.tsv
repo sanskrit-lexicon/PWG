@@ -87,3 +87,6 @@ prefix	MUIR, ST	MUIR, Sanskr. Texts	identified 12-12-2026: ST. = Sanskrit Texts 
 prefix	MUIR, Sanskrit Texts	MUIR, Sanskr. Texts	identified 12-12-2026: variant of MUIR, Sanskr. Texts
 prefix	MUIR, Sanscrit Texts	MUIR, Sanskr. Texts	identified 12-12-2026: variant of MUIR, Sanskr. Texts
 prefix	MUIR, Sanskr Texts	MUIR, Sanskr. Texts	identified 12-12-2026: dropped-period variant of MUIR, Sanskr. Texts
+prefix	PANKAT	PAÑCAT.	curated 12-12-2026: print Paṅkat. = Pañcatantra (pref 10:22)
+exact	GANARATNAM	GAṆAR.	curated 12-12-2026: Gaṇaratnamahodadhi (pref 08:51)
+prefix	CHAND. UP	CHĀND. UP.	curated 12-12-2026: Chāndogyopaniṣad variant (print Chând. Up.)

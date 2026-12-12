@@ -54,8 +54,8 @@ def parse_vol(volcode,venumflag):
     page=None
   if volcode == '1':
    if not line.startswith('<>'):
-    print "parse_1 ERROR 1",line.encode('utf-8')
-    exit(1)
+    print("parse_1 ERROR 1",line.encode('utf-8'))
+    sys.exit(1)
    line = line[2:] # skip '<>'
   # special logic for case when 
   # (a) this line has a page element and
