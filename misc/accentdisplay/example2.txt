@@ -1,0 +1,49 @@
+; example2 — input rows (slp1), one per class of accent-run-then-mark in PWG.
+;
+; Derived, not hand-written: `python3 example2.py --gen-rows <pwg.txt>` picks the
+; two shortest corpus tokens per measured class. Corpus: csl-orig
+; v02/pwg/pwg.txt @ cf53a42 (2026-07 correction batch). Classes and counts are
+; recorded in make_deva3.py; the historical specimen ledger is cases_issue5.md.
+;
+; Each row is rendered twice — slp1_deva2 for adhishila (order-preserving),
+; slp1_deva3 for siddhanta (order-adjusting) — see readme.txt.
+; class /H  (2 rows kept, shortest first)
+; x = adevadatta/H
+; x = anta/HSalpa
+; class \H  (2 rows kept, shortest first)
+; x = narA\vaMha^sa\H
+; x = akzA\H
+; class ^H  (2 rows kept, shortest first)
+; x = ji\gyuza^H
+; x = DI\tirasa^sfgra\maMSA^H
+; class ^\H  (2 rows kept, shortest first)
+; x = dU\Qya1^\H
+; x = ruda\tya1^\H
+; class /M  (2 rows kept, shortest first)
+; x = a/MSa
+; x = a/Msa
+; class \M  (2 rows kept, shortest first)
+; x = Ba\rAMSa\M
+; x = Dana\M
+; class ^M  (2 rows kept, shortest first)
+; x = na\stuja^M
+; x = nira^Mha\tiByo^
+; class ^\M  (2 rows kept, shortest first)
+; x = naBa\nya1^\M
+; x = va\rzya1^\M
+; class \~  (2 rows kept, shortest first)
+; x = sarvA\~stAnra^nDayAsmA
+; x = apA\mitrA\~
+; class ^~  (2 rows kept, shortest first)
+; x = pUrva^ScakA\rApa^rA^~
+; x = nira\mitrA^~
+; class /~H  (1 rows kept, shortest first)
+; x = nF/~HpraRetra
+
+; control rows — no accent directly before a post-vocalic mark.
+; deva3 must leave these byte-identical to deva2; they are the negative
+; control for the whole exhibit (a "fix" that touched them would be a bug).
+; x = da\rta
+; x = saMskftam
+; x = rAma
+; x = agnimIle purohitaM yajYasya devamftvijam
