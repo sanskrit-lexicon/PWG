@@ -141,6 +141,65 @@ carry it (csl-pywork#119). The section numbers still need checking against
 that scan: the book runs to 59 pages, so a page-vs-section reading has to be
 ruled out before sections are cited.
 
+## Author-only candidates (13-12-2026)
+
+The `VYĀḌI` display question generalizes: which source codes name a person and
+nothing else? Census over the current verified-authority run (`abbrv4.py
+--authority-mode verified`; `sortedcrefs.txt` and `pwgbib14_roman.txt` of
+13-12-2026), counts = unmatched instances.
+
+Already author-shaped entries (the expansion is a person):
+`AGNISV.` = AGNISVĀMIN, `AMARAD.` = AMARADATTA, `ANNAM̃BH.` = ANNAM̃BHAṬṬA,
+`BAUDH.` = BAUDHĀYANA, `DRĀHY.` = DRĀHYĀYAṆA, `DURGAD.` = DURGĀDĀSA,
+`GOVINDABH.` = GOVINDABHAṬṬA, `KĀLID.` = KĀLIDĀSA, `KĀTY.` = KĀTYĀYANA,
+`KOS.` = KOSEGARTEN, `LOIS.` = LOISELEUR DESLONGCHAMPS,
+`MĀDHAVAK.` = MĀDHAVAKĀRA, `MALLIN.` = MALLINĀTHA, `SĀY.` = SĀYAṆA,
+`ST.` = STENZLER (print list); `BURN.` = Eugène BURNOUF, `HEM.` = HEMACANDRA,
+`LANGL.` = Alexandre Langlois, `VĀCASP.` = VĀCASPATI,
+`YAVANEŚV.` = YAVANEŚVARA (authority).
+
+Bare surnames still `= ?` in the authority, person plausibly named by the
+string:
+
+| code | instances | referent |
+|---|---:|---|
+| `VĀMANA` | 118 | Vāmana |
+| `KAṆ.` | 79 | Kaṇāda |
+| `WEBER` | 42 | Albrecht Weber |
+| `HALL.` | 40 | Fitzedward Hall |
+| `HAUGHT` | 40 | Haughton |
+| `STENZLER` | 34 | A. F. Stenzler |
+| `KERN` | 28 | H. Kern |
+| `LASSEN` | 26 | Christian Lassen |
+| `HĀLA` | 24 | Hāla |
+| `GOLD` | 20 | Goldstücker |
+| `DURGA` | 18 | Durgācārya |
+| `FOUCAUX` | 17 | É. Foucaux |
+| `TROYER` | 16 | Anthony Troyer |
+| `WESTERGAARD` | 13 | N. L. Westergaard |
+| `BROCKHAUS` | 11 | Hermann Brockhaus |
+| `BHARATA` | 11 | Bharata |
+| `PĀṆINI` | 9 | Pāṇini |
+| `WIND` | 9 | Windisch |
+| `BOPP` | 8 | Franz Bopp |
+| `PISCHEL` | 7 | Richard Pischel |
+| `BALLANTYNE` | 7 | J. R. Ballantyne |
+| `SCHIEFNER` | 6 | Anton Schiefner |
+| `ROTH` | 6 | Rudolf Roth |
+| `MANU` | 6 | Manu |
+| `KÖPPEN` | 6 | K. F. Köppen |
+| `KAṆĀDA` | 5 | Kaṇāda |
+| `SCHLEGEL` | 5 | A. W. Schlegel |
+
+Unresolved strings that may be authors but carry no evidence yet: `ŚR.` (18),
+`TR` (15), `BALA` (6), `VĪR.` (5), `SĀH.` (5). `Ind` (21) is Weber's Indische
+Studien and `MACK. Coll.` (69) the Mackenzie Collection - works, not authors.
+
+Only `VYĀḌI` is author-only on evidence (lost lexicon, quoted inside the H. and
+AK. commentaries). Every other row above can probably be tied to a work, so
+the display policy should treat author-only as the fallback for the
+`VYĀḌI` class, not as the default for bare surnames.
+
 ## Measured alias batch (12-12-2026)
 
 The `MUIR, ST` family is now in `abbrvaliases.tsv` as four prefix rows
