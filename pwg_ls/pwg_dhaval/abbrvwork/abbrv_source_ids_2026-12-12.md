@@ -1,6 +1,6 @@
 # Source identification: SAṂKṢIPTAS., MUIR, ST., VYĀḌI, TARKAS.
 
-_Created: 12-12-2026 · Last updated: 12-12-2026_
+_Created: 12-12-2026 · Last updated: 13-12-2026_
 
 Identification pass for four unmatched `<ls>` sources, a continuation of the
 W2 head triage in
@@ -29,7 +29,7 @@ authors, so an English work such as Muir's can only be checked negatively there.
 | `SAṂKṢIPTAS.` | 218 | Saṃkṣiptasāra, the 8-chapter grammar of Kramadīśvara (its Uṇādipariśiṣṭa is the Uṇādi-vṛtti PWG quotes) | add a print row with the title; the edition needs a scan | high |
 | `MUIR, ST.` | 306 | Muir, Original Sanskrit Texts | exact alias to the existing `MUIR, Sanskr. Texts` (3.009) | certain |
 | `VYĀḌI` | 209 | Vyāḍi, the ancient lexicographer (lost lexicon) | no row: he is quoted inside H.'s and AK.'s commentaries | high |
-| `TARKAS.` | 191 | Tarkasaṃgraha of Annambhaṭṭa | add a print row with an edition | high |
+| `TARKAS.` | 191 | Tarkasaṃgraha of Annambhaṭṭa | print row added (#285); edition: Allahabad 1849 (Ballantyne) | high |
 
 Only `MUIR, Sanskr. Texts` exists in the printed abbreviation list
 ([`pwgbib14_roman.txt`](https://github.com/sanskrit-lexicon/PWG/blob/main/pwg_ls/pwgbib/digitization/pwgbib14_roman.txt));
@@ -132,8 +132,73 @@ add, and no page to link to.
   `Padārthasāgara`). The identification of the work is therefore solid; the
   section numbering still belongs to one edition and needs the scan.
 
-The edition PWG used is not recorded in the printed list; the numbering must
-be checked against a scan before a row is written.
+The edition is the Allahabad 1849 one, Ballantyne's: the PW/PWKVN sibling
+preface records `Tarkas. = Tarkasaṁgraha, Allahabad 1849 (Roth)`, and the 1849
+Allahabad imprint is Ballantyne's edition of the text
+(<https://catalog.hathitrust.org/Record/011531001>, scan
+<https://archive.org/details/lecturesonnyyap00annagoog>). The authority rows
+carry it (csl-pywork#119). The section numbers still need checking against
+that scan: the book runs to 59 pages, so a page-vs-section reading has to be
+ruled out before sections are cited.
+
+## Author-only candidates (13-12-2026)
+
+The `VYĀḌI` display question generalizes: which source codes name a person and
+nothing else? Census over the current verified-authority run (`abbrv4.py
+--authority-mode verified`; `sortedcrefs.txt` and `pwgbib14_roman.txt` of
+13-12-2026), counts = unmatched instances.
+
+Already author-shaped entries (the expansion is a person):
+`AGNISV.` = AGNISVĀMIN, `AMARAD.` = AMARADATTA, `ANNAM̃BH.` = ANNAM̃BHAṬṬA,
+`BAUDH.` = BAUDHĀYANA, `DRĀHY.` = DRĀHYĀYAṆA, `DURGAD.` = DURGĀDĀSA,
+`GOVINDABH.` = GOVINDABHAṬṬA, `KĀLID.` = KĀLIDĀSA, `KĀTY.` = KĀTYĀYANA,
+`KOS.` = KOSEGARTEN, `LOIS.` = LOISELEUR DESLONGCHAMPS,
+`MĀDHAVAK.` = MĀDHAVAKĀRA, `MALLIN.` = MALLINĀTHA, `SĀY.` = SĀYAṆA,
+`ST.` = STENZLER (print list); `BURN.` = Eugène BURNOUF, `HEM.` = HEMACANDRA,
+`LANGL.` = Alexandre Langlois, `VĀCASP.` = VĀCASPATI,
+`YAVANEŚV.` = YAVANEŚVARA (authority).
+
+Bare surnames still `= ?` in the authority, person plausibly named by the
+string:
+
+| code | instances | referent |
+|---|---:|---|
+| `VĀMANA` | 118 | Vāmana |
+| `KAṆ.` | 79 | Kaṇāda |
+| `WEBER` | 42 | Albrecht Weber |
+| `HALL.` | 40 | Fitzedward Hall |
+| `HAUGHT` | 40 | Haughton |
+| `STENZLER` | 34 | A. F. Stenzler |
+| `KERN` | 28 | H. Kern |
+| `LASSEN` | 26 | Christian Lassen |
+| `HĀLA` | 24 | Hāla |
+| `GOLD` | 20 | Goldstücker |
+| `DURGA` | 18 | Durgācārya |
+| `FOUCAUX` | 17 | É. Foucaux |
+| `TROYER` | 16 | Anthony Troyer |
+| `WESTERGAARD` | 13 | N. L. Westergaard |
+| `BROCKHAUS` | 11 | Hermann Brockhaus |
+| `BHARATA` | 11 | Bharata |
+| `PĀṆINI` | 9 | Pāṇini |
+| `WIND` | 9 | Windisch |
+| `BOPP` | 8 | Franz Bopp |
+| `PISCHEL` | 7 | Richard Pischel |
+| `BALLANTYNE` | 7 | J. R. Ballantyne |
+| `SCHIEFNER` | 6 | Anton Schiefner |
+| `ROTH` | 6 | Rudolf Roth |
+| `MANU` | 6 | Manu |
+| `KÖPPEN` | 6 | K. F. Köppen |
+| `KAṆĀDA` | 5 | Kaṇāda |
+| `SCHLEGEL` | 5 | A. W. Schlegel |
+
+Unresolved strings that may be authors but carry no evidence yet: `ŚR.` (18),
+`TR` (15), `BALA` (6), `VĪR.` (5), `SĀH.` (5). `Ind` (21) is Weber's Indische
+Studien and `MACK. Coll.` (69) the Mackenzie Collection - works, not authors.
+
+Only `VYĀḌI` is author-only on evidence (lost lexicon, quoted inside the H. and
+AK. commentaries). Every other row above can probably be tied to a work, so
+the display policy should treat author-only as the fallback for the
+`VYĀḌI` class, not as the default for bare surnames.
 
 ## Measured alias batch (12-12-2026)
 
@@ -159,10 +224,11 @@ overall).
    Texts`, measured on the frozen fixture and listed in the review file
    (done 12-12-2026, see *Measured alias batch*).
 3. Print rows for `TARKAS.` and `SAṂKṢIPTAS.` through the cp1252 originals
-   and `concat_roman.py`, with a scan as evidence for the edition.
-4. Authority registry (csl-pywork): `c.048 TARKAS.`, `c.199 SAṂKṢIPTAS.`,
-   `c.227 VYĀḌI` are `= ?` placeholders; fill them from this document when
-   the registry is edited.
+   and `concat_roman.py` (done #285); the `TARKAS.` edition is Allahabad 1849
+   (Ballantyne) - check the section numbers against its scan.
+4. Authority registry (csl-pywork): `c.048 TARKAS.` is filled; `c.088`,
+   `c.1436`, `c.2348` (the Tarkasaṃgraha spellings) carry the edition in
+   csl-pywork#119; `c.199 SAṂKṢIPTAS.` and `c.227 VYĀḌI` were filled in #118.
 5. `VYĀḌI` stays an honest mismatch unless the display policy wants
    author-only entries.
 
