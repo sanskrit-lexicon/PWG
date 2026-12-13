@@ -1,5 +1,5 @@
 {
-  "anchored": 394,
+  "anchored": 395,
   "anchors": {
     "A Dict. Beng. and S.": {
       "file": "pwgpref07.md",
@@ -1646,6 +1646,11 @@
       "line": 47,
       "match": "exact"
     },
+    "Yaj. V.": {
+      "file": "pwgpref09.md",
+      "line": 15,
+      "match": "variant"
+    },
     "Yavaneśv.": {
       "file": "pwgpref09.md",
       "line": 16,
@@ -1974,11 +1979,5 @@
   },
   "keys_total": 395,
   "legend": "csl-guides/scripts/out/pwg_legend.json",
-  "unresolvable": [
-    {
-      "key": "Yaj. V.",
-      "reason": "missing_key",
-      "recorded": "pwgpref09.md:11"
-    }
-  ]
+  "unresolvable": []
 }

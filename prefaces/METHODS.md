@@ -1,6 +1,6 @@
 # PWG front-matter OCR — methods and citation
 
-_Created: 24-07-2026 · Last updated: 05-09-2026_
+_Created: 24-07-2026 · Last updated: 13-12-2026_
 
 This note documents how the **PWG** (`prefaces/`) front-matter editions were produced so they can be treated as citable research objects. Page inventory and reading notes live in [README.md](https://github.com/sanskrit-lexicon/PWG/blob/main/prefaces/README.md). Public index: [OCR'd prefaces](https://sanskrit-lexicon.github.io/csl-guides/dictionaries/ocr-prefaces). Operator manual: [Preface OCR pipeline](https://sanskrit-lexicon.github.io/csl-guides/dictionaries/preface-ocr-pipeline).
 
@@ -157,6 +157,14 @@ remain trustworthy; every `sources` line anchor is stale since the 24-07-2026 em
 csl-guides re-emit is owed), so consumers must look keys up by content, not by line
 number. Gate: `python3 prefaces/spot_check_legend.py --check` (red on the one known
 `Yaj. V.` row until it is resolved upstream).
+
+**13-12-2026 addendum:** the one `MISSING_KEY` row is resolved as a documented spelling
+variant, not a missing entry. The preface prints «Jaǵ. V. = Jaǵurveda.»
+(`pwgpref09.md:15`; German `J` for Skt. `y`, `ǵ` for `y` before a/e/i), while the legend
+key is the body form `Yaj. V.` whose recorded expansion is already `Jaǵurveda.`; the
+authority file agrees (`YAJ. V. = YAJURVEDA`, `pwgbib_input.txt` 1.140). Both checkers
+(`reanchor_legend.py`, `spot_check_legend.py`) now carry the documented variant, so the
+census reads `VARIANT=21`, `MISSING_KEY=0`, and both gates are green.
 
 ## Regeneration
 
