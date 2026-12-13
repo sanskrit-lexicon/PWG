@@ -109,15 +109,16 @@ def main():
     ap.add_argument('--check', action='store_true')
     args = ap.parse_args()
 
+    if args.check and not os.path.exists(args.legend):
+        # legend input unavailable (e.g. CI has no sibling csl-guides
+        # checkout): the gate is UNEVALUABLE here, not drifted — skip
+        # loudly; the full enforcement runs wherever the legend lives.
+        print('GATE SKIP: legend not found (%s) — cannot evaluate' % args.legend)
+        return
+
     new = derive(args.legend)
     new_json = json.dumps(new, ensure_ascii=False, indent=2, sort_keys=True) + '\n'
     if args.check:
-        if not os.path.exists(args.legend):
-            # legend input unavailable (e.g. CI has no sibling csl-guides
-            # checkout): the gate is UNEVALUABLE here, not drifted — skip
-            # loudly; the full enforcement runs wherever the legend lives.
-            print('GATE SKIP: legend not found (%s) — cannot evaluate' % args.legend)
-            return
         committed = io_open(OUT)
         if committed is None:
             print('GATE FAIL: %s missing — run the tool without --check to anchor' % OUT)
