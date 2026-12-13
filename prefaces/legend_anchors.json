@@ -1,0 +1,1984 @@
+{
+  "anchored": 394,
+  "anchors": {
+    "A Dict. Beng. and S.": {
+      "file": "pwgpref07.md",
+      "line": 18,
+      "match": "exact"
+    },
+    "AK.": {
+      "file": "pwgpref07.md",
+      "line": 23,
+      "match": "exact"
+    },
+    "AV.": {
+      "file": "pwgpref07.md",
+      "line": 39,
+      "match": "exact"
+    },
+    "AV. Anukr.": {
+      "file": "pwgpref07.md",
+      "line": 41,
+      "match": "exact"
+    },
+    "AV. Pariś.": {
+      "file": "pwgpref07.md",
+      "line": 44,
+      "match": "exact"
+    },
+    "AV. Prât.": {
+      "file": "pwgpref07.md",
+      "line": 45,
+      "match": "exact"
+    },
+    "Adbh. Br.": {
+      "file": "pwgpref07.md",
+      "line": 16,
+      "match": "exact"
+    },
+    "Adbhutas.": {
+      "file": "pwgpref07.md",
+      "line": 17,
+      "match": "exact"
+    },
+    "Agnisv.": {
+      "file": "pwgpref07.md",
+      "line": 19,
+      "match": "exact"
+    },
+    "Ait. Br.": {
+      "file": "pwgpref07.md",
+      "line": 21,
+      "match": "exact"
+    },
+    "Ait. Up.": {
+      "file": "pwgpref07.md",
+      "line": 22,
+      "match": "exact"
+    },
+    "Ait. Âr.": {
+      "file": "pwgpref16.md",
+      "line": 14,
+      "match": "exact"
+    },
+    "Amar.": {
+      "file": "pwgpref07.md",
+      "line": 24,
+      "match": "exact"
+    },
+    "Amarad.": {
+      "file": "pwgpref07.md",
+      "line": 25,
+      "match": "exact"
+    },
+    "Amṛtav. Up.": {
+      "file": "pwgpref07.md",
+      "line": 26,
+      "match": "exact"
+    },
+    "Anekârthadhv.": {
+      "file": "pwgpref07.md",
+      "line": 30,
+      "match": "exact"
+    },
+    "Anh.": {
+      "file": "pwgpref07.md",
+      "line": 31,
+      "match": "exact"
+    },
+    "Annaṃbh.": {
+      "file": "pwgpref07.md",
+      "line": 32,
+      "match": "exact"
+    },
+    "Anukr.": {
+      "file": "pwgpref07.md",
+      "line": 33,
+      "match": "exact"
+    },
+    "Anup. S.": {
+      "file": "pwgpref07.md",
+      "line": 34,
+      "match": "exact"
+    },
+    "Arǵ.": {
+      "file": "pwgpref07.md",
+      "line": 36,
+      "match": "exact"
+    },
+    "As. Res.": {
+      "file": "pwgpref07.md",
+      "line": 38,
+      "match": "exact"
+    },
+    "Avad. Śat.": {
+      "file": "pwgpref07.md",
+      "line": 40,
+      "match": "exact"
+    },
+    "Baudh.": {
+      "file": "pwgpref16.md",
+      "line": 15,
+      "match": "exact"
+    },
+    "Benf. Chr.": {
+      "file": "pwgpref07.md",
+      "line": 47,
+      "match": "exact"
+    },
+    "Benf. Gr.": {
+      "file": "pwgpref07.md",
+      "line": 48,
+      "match": "exact"
+    },
+    "Berichte d. k. s. Ges. d. Ww.": {
+      "file": "pwgpref16.md",
+      "line": 16,
+      "match": "exact"
+    },
+    "Bhag.": {
+      "file": "pwgpref07.md",
+      "line": 49,
+      "match": "exact"
+    },
+    "Bhar.": {
+      "file": "pwgpref07.md",
+      "line": 52,
+      "match": "exact"
+    },
+    "Bhartṛ.": {
+      "file": "pwgpref07.md",
+      "line": 53,
+      "match": "exact"
+    },
+    "Bhav. P.": {
+      "file": "pwgpref07.md",
+      "line": 57,
+      "match": "exact"
+    },
+    "Bhâg. P.": {
+      "file": "pwgpref07.md",
+      "line": 50,
+      "match": "exact"
+    },
+    "Bhânud.": {
+      "file": "pwgpref07.md",
+      "line": 51,
+      "match": "exact"
+    },
+    "Bhâvapr.": {
+      "file": "pwgpref07.md",
+      "line": 56,
+      "match": "exact"
+    },
+    "Bhûripr.": {
+      "file": "pwgpref07.md",
+      "line": 58,
+      "match": "exact"
+    },
+    "Brahma-P.": {
+      "file": "pwgpref07.md",
+      "line": 61,
+      "match": "exact"
+    },
+    "Brahmav. P.": {
+      "file": "pwgpref07.md",
+      "line": 62,
+      "match": "exact"
+    },
+    "Brahmop.": {
+      "file": "pwgpref07.md",
+      "line": 64,
+      "match": "exact"
+    },
+    "Brahmâṇḍa-P.": {
+      "file": "pwgpref07.md",
+      "line": 60,
+      "match": "exact"
+    },
+    "Brâhman.": {
+      "file": "pwgpref07.md",
+      "line": 59,
+      "match": "exact"
+    },
+    "Bull. hist.-phil.": {
+      "file": "pwgpref07.md",
+      "line": 69,
+      "match": "exact"
+    },
+    "Burn. Intr.": {
+      "file": "pwgpref07.md",
+      "line": 70,
+      "match": "exact"
+    },
+    "Burn. Lot. de la b. l.": {
+      "file": "pwgpref07.md",
+      "line": 71,
+      "match": "exact"
+    },
+    "Bâlab.": {
+      "file": "pwgpref07.md",
+      "line": 46,
+      "match": "exact"
+    },
+    "Bṛh. Dev.": {
+      "file": "pwgpref07.md",
+      "line": 68,
+      "match": "exact"
+    },
+    "Bṛh. Âr. Up.": {
+      "file": "pwgpref07.md",
+      "line": 65,
+      "match": "exact"
+    },
+    "Bṛh. Âr. Up. (Pol.)": {
+      "file": "pwgpref07.md",
+      "line": 66,
+      "match": "exact"
+    },
+    "Bṛhaddharma-P.": {
+      "file": "pwgpref16.md",
+      "line": 17,
+      "match": "exact"
+    },
+    "Bṛhasp.": {
+      "file": "pwgpref07.md",
+      "line": 67,
+      "match": "exact"
+    },
+    "Chând. Up.": {
+      "file": "pwgpref09.md",
+      "line": 45,
+      "match": "exact"
+    },
+    "Colebr. Alg.": {
+      "file": "pwgpref08.md",
+      "line": 31,
+      "match": "exact"
+    },
+    "Colebr. Misc. Ess.": {
+      "file": "pwgpref08.md",
+      "line": 32,
+      "match": "exact"
+    },
+    "DAŚABH.": {
+      "file": "pwgpref19.md",
+      "line": 16,
+      "match": "exact"
+    },
+    "Datt. Mîm.": {
+      "file": "pwgpref08.md",
+      "line": 41,
+      "match": "exact"
+    },
+    "Daç.": {
+      "file": "pwgpref08.md",
+      "line": 38,
+      "match": "exact"
+    },
+    "Daçak.": {
+      "file": "pwgpref08.md",
+      "line": 39,
+      "match": "exact"
+    },
+    "Dev.": {
+      "file": "pwgpref08.md",
+      "line": 42,
+      "match": "exact"
+    },
+    "Devî-P.": {
+      "file": "pwgpref16.md",
+      "line": 22,
+      "match": "exact"
+    },
+    "Dhar.": {
+      "file": "pwgpref08.md",
+      "line": 43,
+      "match": "exact"
+    },
+    "Dhyânav. Up.": {
+      "file": "pwgpref08.md",
+      "line": 45,
+      "match": "exact"
+    },
+    "Dhâtup.": {
+      "file": "pwgpref08.md",
+      "line": 44,
+      "match": "exact"
+    },
+    "Divya-Av.": {
+      "file": "pwgpref08.md",
+      "line": 46,
+      "match": "exact"
+    },
+    "Draup.": {
+      "file": "pwgpref08.md",
+      "line": 47,
+      "match": "exact"
+    },
+    "Drâhy.": {
+      "file": "pwgpref16.md",
+      "line": 23,
+      "match": "exact"
+    },
+    "Durgad.": {
+      "file": "pwgpref08.md",
+      "line": 48,
+      "match": "exact"
+    },
+    "Durgârkât.": {
+      "file": "pwgpref16.md",
+      "line": 24,
+      "match": "exact"
+    },
+    "Dâj. oder Dâjabh.": {
+      "file": "pwgpref08.md",
+      "line": 40,
+      "match": "exact"
+    },
+    "GOLD. MĀN.": {
+      "file": "pwgpref19.md",
+      "line": 18,
+      "match": "exact"
+    },
+    "Garbhop.": {
+      "file": "pwgpref08.md",
+      "line": 53,
+      "match": "exact"
+    },
+    "Gaudap.": {
+      "file": "pwgpref08.md",
+      "line": 55,
+      "match": "exact"
+    },
+    "Gaṇar.": {
+      "file": "pwgpref08.md",
+      "line": 52,
+      "match": "exact"
+    },
+    "Gaṭâdh.": {
+      "file": "pwgpref08.md",
+      "line": 54,
+      "match": "exact"
+    },
+    "Gel. Anzz. d. k. b. Ak. d. Ww.": {
+      "file": "pwgpref08.md",
+      "line": 56,
+      "match": "exact"
+    },
+    "Ghaṭ.": {
+      "file": "pwgpref08.md",
+      "line": 57,
+      "match": "exact"
+    },
+    "Gild. Bibl.": {
+      "file": "pwgpref08.md",
+      "line": 14,
+      "match": "exact"
+    },
+    "Gild. Scriptorum Arabum etc.": {
+      "file": "pwgpref16.md",
+      "line": 26,
+      "match": "exact"
+    },
+    "Gobh.": {
+      "file": "pwgpref16.md",
+      "line": 28,
+      "match": "exact"
+    },
+    "Gorr.": {
+      "file": "pwgpref08.md",
+      "line": 61,
+      "match": "exact"
+    },
+    "Got. S.": {
+      "file": "pwgpref08.md",
+      "line": 62,
+      "match": "exact"
+    },
+    "Govindabh.": {
+      "file": "pwgpref08.md",
+      "line": 63,
+      "match": "exact"
+    },
+    "Gîtag.": {
+      "file": "pwgpref08.md",
+      "line": 59,
+      "match": "exact"
+    },
+    "Gṛhyasâṃgr.": {
+      "file": "pwgpref08.md",
+      "line": 64,
+      "match": "exact"
+    },
+    "H.": {
+      "file": "pwgpref08.md",
+      "line": 31,
+      "match": "exact"
+    },
+    "H. an.": {
+      "file": "pwgpref08.md",
+      "line": 68,
+      "match": "exact"
+    },
+    "H. ç.": {
+      "file": "pwgpref08.md",
+      "line": 72,
+      "match": "exact"
+    },
+    "Haeb. Chrest.": {
+      "file": "pwgpref08.md",
+      "line": 66,
+      "match": "exact"
+    },
+    "Halâj.": {
+      "file": "pwgpref08.md",
+      "line": 67,
+      "match": "exact"
+    },
+    "Harisv.": {
+      "file": "pwgpref08.md",
+      "line": 70,
+      "match": "exact"
+    },
+    "Hariv.": {
+      "file": "pwgpref08.md",
+      "line": 71,
+      "match": "exact"
+    },
+    "Hindu Th.": {
+      "file": "pwgpref08.md",
+      "line": 74,
+      "match": "exact"
+    },
+    "Hiouen-Thsang": {
+      "file": "pwgpref08.md",
+      "line": 75,
+      "match": "exact"
+    },
+    "Hiouen-thsang I": {
+      "file": "pwgpref16.md",
+      "line": 29,
+      "match": "exact"
+    },
+    "Hit.": {
+      "file": "pwgpref08.md",
+      "line": 76,
+      "match": "exact"
+    },
+    "Hit. Pr.": {
+      "file": "pwgpref08.md",
+      "line": 77,
+      "match": "exact"
+    },
+    "Hiḍ.": {
+      "file": "pwgpref08.md",
+      "line": 73,
+      "match": "exact"
+    },
+    "Hort. Calc.": {
+      "file": "pwgpref08.md",
+      "line": 80,
+      "match": "exact"
+    },
+    "Hort. beng.": {
+      "file": "pwgpref08.md",
+      "line": 79,
+      "match": "exact"
+    },
+    "Horâś.": {
+      "file": "pwgpref08.md",
+      "line": 78,
+      "match": "exact"
+    },
+    "Hâr.": {
+      "file": "pwgpref08.md",
+      "line": 69,
+      "match": "exact"
+    },
+    "Ind. St.": {
+      "file": "pwgpref08.md",
+      "line": 84,
+      "match": "exact"
+    },
+    "Ind. des Kandjur": {
+      "file": "pwgpref08.md",
+      "line": 82,
+      "match": "exact"
+    },
+    "Indr.": {
+      "file": "pwgpref08.md",
+      "line": 83,
+      "match": "exact"
+    },
+    "Institutt.": {
+      "file": "pwgpref08.md",
+      "line": 85,
+      "match": "exact"
+    },
+    "JOURN. of the AM. OR. S.": {
+      "file": "pwgpref19.md",
+      "line": 20,
+      "match": "exact"
+    },
+    "Jogat.": {
+      "file": "pwgpref09.md",
+      "line": 17,
+      "match": "exact"
+    },
+    "Journ. as.": {
+      "file": "pwgpref09.md",
+      "line": 18,
+      "match": "exact"
+    },
+    "Jyot.": {
+      "file": "pwgpref08.md",
+      "line": 60,
+      "match": "exact"
+    },
+    "Jâb. Up.": {
+      "file": "pwgpref08.md",
+      "line": 50,
+      "match": "exact"
+    },
+    "Jâǵnikad. Paddh. zu Kâtj. Çr.": {
+      "file": "pwgpref16.md",
+      "line": 30,
+      "match": "exact"
+    },
+    "KALPADRUMĀV.": {
+      "file": "pwgpref19.md",
+      "line": 22,
+      "match": "exact"
+    },
+    "KAṬHINĀV.": {
+      "file": "pwgpref19.md",
+      "line": 26,
+      "match": "exact"
+    },
+    "KRIYĀSAM.": {
+      "file": "pwgpref19.md",
+      "line": 28,
+      "match": "exact"
+    },
+    "Kaiv. Up.": {
+      "file": "pwgpref09.md",
+      "line": 22,
+      "match": "exact"
+    },
+    "Kaiy.": {
+      "file": "pwgpref09.md",
+      "line": 21,
+      "match": "exact"
+    },
+    "Kap.": {
+      "file": "pwgpref16.md",
+      "line": 33,
+      "match": "exact"
+    },
+    "Karmaprad.": {
+      "file": "pwgpref16.md",
+      "line": 34,
+      "match": "exact"
+    },
+    "Kathâs.": {
+      "file": "pwgpref09.md",
+      "line": 31,
+      "match": "exact"
+    },
+    "Kaush. Br.": {
+      "file": "pwgpref09.md",
+      "line": 38,
+      "match": "exact"
+    },
+    "Kaush. Up.": {
+      "file": "pwgpref09.md",
+      "line": 39,
+      "match": "exact"
+    },
+    "Kauç.": {
+      "file": "pwgpref09.md",
+      "line": 36,
+      "match": "exact"
+    },
+    "Kavikalpadr.": {
+      "file": "pwgpref09.md",
+      "line": 40,
+      "match": "exact"
+    },
+    "Kaṭhop.": {
+      "file": "pwgpref09.md",
+      "line": 32,
+      "match": "exact"
+    },
+    "Kenop.": {
+      "file": "pwgpref09.md",
+      "line": 43,
+      "match": "exact"
+    },
+    "Khandom.": {
+      "file": "pwgpref09.md",
+      "line": 44,
+      "match": "exact"
+    },
+    "Kos.": {
+      "file": "pwgpref09.md",
+      "line": 47,
+      "match": "exact"
+    },
+    "Koshṭhîpr.": {
+      "file": "pwgpref09.md",
+      "line": 48,
+      "match": "exact"
+    },
+    "Kshur. Up.": {
+      "file": "pwgpref16.md",
+      "line": 36,
+      "match": "exact"
+    },
+    "Kumâras.": {
+      "file": "pwgpref09.md",
+      "line": 50,
+      "match": "exact"
+    },
+    "Kunt.": {
+      "file": "pwgpref09.md",
+      "line": 51,
+      "match": "exact"
+    },
+    "Kuvalay.": {
+      "file": "pwgpref09.md",
+      "line": 53,
+      "match": "exact"
+    },
+    "Kâdamb.": {
+      "file": "pwgpref09.md",
+      "line": 20,
+      "match": "exact"
+    },
+    "Kâlas.": {
+      "file": "pwgpref09.md",
+      "line": 23,
+      "match": "exact"
+    },
+    "Kâlid.": {
+      "file": "pwgpref09.md",
+      "line": 24,
+      "match": "exact"
+    },
+    "Kâlikâ-P.": {
+      "file": "pwgpref09.md",
+      "line": 25,
+      "match": "exact"
+    },
+    "Kân.": {
+      "file": "pwgpref09.md",
+      "line": 26,
+      "match": "exact"
+    },
+    "Kâr.": {
+      "file": "pwgpref09.md",
+      "line": 27,
+      "match": "exact"
+    },
+    "Kât.": {
+      "file": "pwgpref09.md",
+      "line": 28,
+      "match": "exact"
+    },
+    "Kâturbhú.": {
+      "file": "pwgpref09.md",
+      "line": 35,
+      "match": "exact"
+    },
+    "Kâty.": {
+      "file": "pwgpref09.md",
+      "line": 33,
+      "match": "exact"
+    },
+    "Kâty. Paddh.": {
+      "file": "pwgpref16.md",
+      "line": 35,
+      "match": "exact"
+    },
+    "Kâty. Śr.": {
+      "file": "pwgpref09.md",
+      "line": 34,
+      "match": "exact"
+    },
+    "Kâurap.": {
+      "file": "pwgpref09.md",
+      "line": 37,
+      "match": "exact"
+    },
+    "Kâvjâk.": {
+      "file": "pwgpref09.md",
+      "line": 41,
+      "match": "exact"
+    },
+    "Kâvya-Pr.": {
+      "file": "pwgpref09.md",
+      "line": 42,
+      "match": "exact"
+    },
+    "Kâç.": {
+      "file": "pwgpref09.md",
+      "line": 19,
+      "match": "exact"
+    },
+    "Kâṭ.": {
+      "file": "pwgpref09.md",
+      "line": 29,
+      "match": "exact"
+    },
+    "Kâṭh.": {
+      "file": "pwgpref09.md",
+      "line": 30,
+      "match": "exact"
+    },
+    "Kûrma-P.": {
+      "file": "pwgpref09.md",
+      "line": 52,
+      "match": "exact"
+    },
+    "KĀPIŚĀV.": {
+      "file": "pwgpref19.md",
+      "line": 24,
+      "match": "exact"
+    },
+    "LA.": {
+      "file": "pwgpref09.md",
+      "line": 54,
+      "match": "exact"
+    },
+    "Laghuj.": {
+      "file": "pwgpref09.md",
+      "line": 55,
+      "match": "exact"
+    },
+    "Lalit.": {
+      "file": "pwgpref09.md",
+      "line": 56,
+      "match": "exact"
+    },
+    "Lalitam.": {
+      "file": "pwgpref16.md",
+      "line": 37,
+      "match": "exact"
+    },
+    "Lebensb.": {
+      "file": "pwgpref09.md",
+      "line": 59,
+      "match": "exact"
+    },
+    "Lit.": {
+      "file": "pwgpref09.md",
+      "line": 62,
+      "match": "exact"
+    },
+    "Liṅga-P.": {
+      "file": "pwgpref09.md",
+      "line": 61,
+      "match": "exact"
+    },
+    "Lois.": {
+      "file": "pwgpref09.md",
+      "line": 14,
+      "match": "exact"
+    },
+    "Lâṭy.": {
+      "file": "pwgpref09.md",
+      "line": 58,
+      "match": "exact"
+    },
+    "Lîlâv.": {
+      "file": "pwgpref16.md",
+      "line": 38,
+      "match": "exact"
+    },
+    "M.": {
+      "file": "pwgpref09.md",
+      "line": 64,
+      "match": "exact"
+    },
+    "MBh.": {
+      "file": "pwgpref09.md",
+      "line": 84,
+      "match": "exact"
+    },
+    "MUIR, Sanskr. Texts": {
+      "file": "pwgpref19.md",
+      "line": 30,
+      "match": "exact"
+    },
+    "Madhus.": {
+      "file": "pwgpref09.md",
+      "line": 68,
+      "match": "exact"
+    },
+    "Mahop.": {
+      "file": "pwgpref09.md",
+      "line": 72,
+      "match": "exact"
+    },
+    "Mahân.": {
+      "file": "pwgpref16.md",
+      "line": 44,
+      "match": "exact"
+    },
+    "Mahânâr. Up.": {
+      "file": "pwgpref09.md",
+      "line": 69,
+      "match": "exact"
+    },
+    "Mahîdh.": {
+      "file": "pwgpref09.md",
+      "line": 71,
+      "match": "exact"
+    },
+    "Maitr. Up.": {
+      "file": "pwgpref09.md",
+      "line": 73,
+      "match": "exact"
+    },
+    "Malamâsat.": {
+      "file": "pwgpref09.md",
+      "line": 74,
+      "match": "exact"
+    },
+    "Mallin.": {
+      "file": "pwgpref09.md",
+      "line": 77,
+      "match": "exact"
+    },
+    "Mat. ind.": {
+      "file": "pwgpref09.md",
+      "line": 81,
+      "match": "exact"
+    },
+    "Mathurân.": {
+      "file": "pwgpref16.md",
+      "line": 47,
+      "match": "exact"
+    },
+    "Matsya-P.": {
+      "file": "pwgpref09.md",
+      "line": 82,
+      "match": "exact"
+    },
+    "Matsyop.": {
+      "file": "pwgpref09.md",
+      "line": 83,
+      "match": "exact"
+    },
+    "Maç.": {
+      "file": "pwgpref09.md",
+      "line": 65,
+      "match": "exact"
+    },
+    "Mańǵuçrîn.": {
+      "file": "pwgpref09.md",
+      "line": 80,
+      "match": "exact"
+    },
+    "Med.": {
+      "file": "pwgpref09.md",
+      "line": 85,
+      "match": "exact"
+    },
+    "Megh.": {
+      "file": "pwgpref09.md",
+      "line": 86,
+      "match": "exact"
+    },
+    "Molesw.": {
+      "file": "pwgpref16.md",
+      "line": 48,
+      "match": "exact"
+    },
+    "Muṇḍ. Up.": {
+      "file": "pwgpref09.md",
+      "line": 92,
+      "match": "exact"
+    },
+    "Muṇḍamâlât.": {
+      "file": "pwgpref16.md",
+      "line": 49,
+      "match": "exact"
+    },
+    "Mâdhavak.": {
+      "file": "pwgpref09.md",
+      "line": 66,
+      "match": "exact"
+    },
+    "Mâdhj. Rec.": {
+      "file": "pwgpref09.md",
+      "line": 67,
+      "match": "exact"
+    },
+    "Mâjât.": {
+      "file": "pwgpref16.md",
+      "line": 45,
+      "match": "exact"
+    },
+    "Mârk. P.": {
+      "file": "pwgpref16.md",
+      "line": 46,
+      "match": "exact"
+    },
+    "Mâṇḍ. Up.": {
+      "file": "pwgpref09.md",
+      "line": 78,
+      "match": "exact"
+    },
+    "Mâṇḍ. Up. Kâr.": {
+      "file": "pwgpref09.md",
+      "line": 79,
+      "match": "exact"
+    },
+    "Mél. asiat.": {
+      "file": "pwgpref09.md",
+      "line": 87,
+      "match": "exact"
+    },
+    "Mém. sur l'Inde (Reinaud,)": {
+      "file": "pwgpref09.md",
+      "line": 88,
+      "match": "exact"
+    },
+    "Mṛkkh.": {
+      "file": "pwgpref09.md",
+      "line": 90,
+      "match": "exact"
+    },
+    "N.": {
+      "file": "pwgpref09.md",
+      "line": 35,
+      "match": "exact"
+    },
+    "NIGH. PR.": {
+      "file": "pwgpref19.md",
+      "line": 32,
+      "match": "exact"
+    },
+    "Naigh.": {
+      "file": "pwgpref09.md",
+      "line": 94,
+      "match": "exact"
+    },
+    "Navar.": {
+      "file": "pwgpref09.md",
+      "line": 98,
+      "match": "exact"
+    },
+    "Nidâna-S.": {
+      "file": "pwgpref09.md",
+      "line": 99,
+      "match": "exact"
+    },
+    "Nir.": {
+      "file": "pwgpref10.md",
+      "line": 17,
+      "match": "exact"
+    },
+    "Nyâya-S.": {
+      "file": "pwgpref10.md",
+      "line": 19,
+      "match": "exact"
+    },
+    "Nânârthak.": {
+      "file": "pwgpref09.md",
+      "line": 96,
+      "match": "exact"
+    },
+    "Nâr.": {
+      "file": "pwgpref09.md",
+      "line": 97,
+      "match": "exact"
+    },
+    "Nârâjanaḱakr.": {
+      "file": "pwgpref16.md",
+      "line": 50,
+      "match": "exact"
+    },
+    "Nîl. oder Nîlak.": {
+      "file": "pwgpref10.md",
+      "line": 16,
+      "match": "variant"
+    },
+    "Nîtipr.": {
+      "file": "pwgpref10.md",
+      "line": 18,
+      "match": "exact"
+    },
+    "P.": {
+      "file": "pwgpref10.md",
+      "line": 20,
+      "match": "exact"
+    },
+    "Padap.": {
+      "file": "pwgpref10.md",
+      "line": 21,
+      "match": "exact"
+    },
+    "Param. Up.": {
+      "file": "pwgpref16.md",
+      "line": 52,
+      "match": "exact"
+    },
+    "Parâç.": {
+      "file": "pwgpref10.md",
+      "line": 24,
+      "match": "exact"
+    },
+    "Parâśarapaddh.": {
+      "file": "pwgpref16.md",
+      "line": 51,
+      "match": "exact"
+    },
+    "Pat.": {
+      "file": "pwgpref10.md",
+      "line": 26,
+      "match": "exact"
+    },
+    "Pat. Yogâś.": {
+      "file": "pwgpref10.md",
+      "line": 27,
+      "match": "exact"
+    },
+    "Pathyâpathyav.": {
+      "file": "pwgpref16.md",
+      "line": 53,
+      "match": "exact"
+    },
+    "Paṅkat.": {
+      "file": "pwgpref10.md",
+      "line": 22,
+      "match": "exact"
+    },
+    "Paṅkav. Br.": {
+      "file": "pwgpref10.md",
+      "line": 23,
+      "match": "exact"
+    },
+    "Pent.": {
+      "file": "pwgpref10.md",
+      "line": 28,
+      "match": "exact"
+    },
+    "Prab. oder Prabodh.": {
+      "file": "pwgpref10.md",
+      "line": 29,
+      "match": "variant"
+    },
+    "Pravar. oder Pravarâdhy.": {
+      "file": "pwgpref10.md",
+      "line": 33,
+      "match": "variant"
+    },
+    "Praśnop.": {
+      "file": "pwgpref10.md",
+      "line": 30,
+      "match": "exact"
+    },
+    "Prâjaçkittav.": {
+      "file": "pwgpref10.md",
+      "line": 31,
+      "match": "exact"
+    },
+    "Prât. oder Prâtiś.": {
+      "file": "pwgpref10.md",
+      "line": 32,
+      "match": "variant"
+    },
+    "Pur.": {
+      "file": "pwgpref10.md",
+      "line": 34,
+      "match": "exact"
+    },
+    "Purush.": {
+      "file": "pwgpref10.md",
+      "line": 35,
+      "match": "exact"
+    },
+    "Pushpas.": {
+      "file": "pwgpref10.md",
+      "line": 36,
+      "match": "exact"
+    },
+    "Pâr. Gṛhy.": {
+      "file": "pwgpref10.md",
+      "line": 25,
+      "match": "exact"
+    },
+    "PĀÇAKAK.": {
+      "file": "pwgpref19.md",
+      "line": 34,
+      "match": "exact"
+    },
+    "R.": {
+      "file": "pwgpref10.md",
+      "line": 37,
+      "match": "exact"
+    },
+    "RV.": {
+      "file": "pwgpref10.md",
+      "line": 53,
+      "match": "exact"
+    },
+    "RV. Prât. oder Prâtiś.": {
+      "file": "pwgpref10.md",
+      "line": 54,
+      "match": "variant"
+    },
+    "Ragh.": {
+      "file": "pwgpref10.md",
+      "line": 41,
+      "match": "exact"
+    },
+    "Ragh. (ed. Calc.)": {
+      "file": "pwgpref10.md",
+      "line": 42,
+      "match": "exact"
+    },
+    "Raghun.": {
+      "file": "pwgpref16.md",
+      "line": 54,
+      "match": "exact"
+    },
+    "Ramân.": {
+      "file": "pwgpref10.md",
+      "line": 44,
+      "match": "exact"
+    },
+    "Rasam.": {
+      "file": "pwgpref10.md",
+      "line": 46,
+      "match": "exact"
+    },
+    "Ratim.": {
+      "file": "pwgpref10.md",
+      "line": 47,
+      "match": "exact"
+    },
+    "Ratnak.": {
+      "file": "pwgpref10.md",
+      "line": 48,
+      "match": "exact"
+    },
+    "Ratnam.": {
+      "file": "pwgpref10.md",
+      "line": 49,
+      "match": "exact"
+    },
+    "Ratnâv.": {
+      "file": "pwgpref10.md",
+      "line": 50,
+      "match": "exact"
+    },
+    "Roxb. Fl. ind.": {
+      "file": "pwgpref10.md",
+      "line": 51,
+      "match": "exact"
+    },
+    "Rt.": {
+      "file": "pwgpref10.md",
+      "line": 52,
+      "match": "exact"
+    },
+    "Râgan.": {
+      "file": "pwgpref10.md",
+      "line": 38,
+      "match": "exact"
+    },
+    "Râgav.": {
+      "file": "pwgpref10.md",
+      "line": 40,
+      "match": "exact"
+    },
+    "Râjam.": {
+      "file": "pwgpref10.md",
+      "line": 43,
+      "match": "exact"
+    },
+    "Râmatarkav.": {
+      "file": "pwgpref10.md",
+      "line": 45,
+      "match": "exact"
+    },
+    "RĀSHTRAPĀLAP.": {
+      "file": "pwgpref19.md",
+      "line": 36,
+      "match": "exact"
+    },
+    "SADDH. P.": {
+      "file": "pwgpref19.md",
+      "line": 38,
+      "match": "exact"
+    },
+    "SOM. NAL.": {
+      "file": "pwgpref19.md",
+      "line": 40,
+      "match": "exact"
+    },
+    "SV.": {
+      "file": "pwgpref10.md",
+      "line": 79,
+      "match": "exact"
+    },
+    "Saddh. L.": {
+      "file": "pwgpref10.md",
+      "line": 55,
+      "match": "exact"
+    },
+    "Saddh. P. 4.": {
+      "file": "pwgpref10.md",
+      "line": 59,
+      "match": "exact"
+    },
+    "Sarvop. S.": {
+      "file": "pwgpref10.md",
+      "line": 65,
+      "match": "exact"
+    },
+    "Saun.": {
+      "file": "pwgpref10.md",
+      "line": 66,
+      "match": "exact"
+    },
+    "Saṃskârat.": {
+      "file": "pwgpref16.md",
+      "line": 56,
+      "match": "exact"
+    },
+    "Saṅgîtad.": {
+      "file": "pwgpref10.md",
+      "line": 62,
+      "match": "exact"
+    },
+    "Sch. oder Schol.": {
+      "file": "pwgpref10.md",
+      "line": 68,
+      "match": "variant"
+    },
+    "Shaḍv. Br.": {
+      "file": "pwgpref10.md",
+      "line": 69,
+      "match": "exact"
+    },
+    "Siddh. K.": {
+      "file": "pwgpref10.md",
+      "line": 72,
+      "match": "exact"
+    },
+    "Siddhântam.": {
+      "file": "pwgpref10.md",
+      "line": 71,
+      "match": "exact"
+    },
+    "Siddhântaśir.": {
+      "file": "pwgpref10.md",
+      "line": 70,
+      "match": "exact"
+    },
+    "Skanda-P.": {
+      "file": "pwgpref10.md",
+      "line": 73,
+      "match": "exact"
+    },
+    "Smarad.": {
+      "file": "pwgpref16.md",
+      "line": 57,
+      "match": "exact"
+    },
+    "St.": {
+      "file": "pwgpref10.md",
+      "line": 74,
+      "match": "exact"
+    },
+    "Subh.": {
+      "file": "pwgpref16.md",
+      "line": 58,
+      "match": "exact"
+    },
+    "Sukhab.": {
+      "file": "pwgpref16.md",
+      "line": 59,
+      "match": "exact"
+    },
+    "Sund.": {
+      "file": "pwgpref10.md",
+      "line": 76,
+      "match": "exact"
+    },
+    "Suvarṇapr.": {
+      "file": "pwgpref10.md",
+      "line": 78,
+      "match": "exact"
+    },
+    "Suśr.": {
+      "file": "pwgpref10.md",
+      "line": 75,
+      "match": "exact"
+    },
+    "Sâh. D.": {
+      "file": "pwgpref10.md",
+      "line": 60,
+      "match": "exact"
+    },
+    "Sâj.": {
+      "file": "pwgpref10.md",
+      "line": 61,
+      "match": "exact"
+    },
+    "Sâras.": {
+      "file": "pwgpref10.md",
+      "line": 64,
+      "match": "exact"
+    },
+    "Sâv.": {
+      "file": "pwgpref10.md",
+      "line": 67,
+      "match": "exact"
+    },
+    "Sâṃkhyak.": {
+      "file": "pwgpref10.md",
+      "line": 63,
+      "match": "exact"
+    },
+    "Sûryas.": {
+      "file": "pwgpref10.md",
+      "line": 77,
+      "match": "exact"
+    },
+    "TBr.": {
+      "file": "pwgpref16.md",
+      "line": 61,
+      "match": "exact"
+    },
+    "TS.": {
+      "file": "pwgpref10.md",
+      "line": 87,
+      "match": "exact"
+    },
+    "TS. Anukr.": {
+      "file": "pwgpref10.md",
+      "line": 88,
+      "match": "exact"
+    },
+    "Taitt. Br.": {
+      "file": "pwgpref10.md",
+      "line": 81,
+      "match": "exact"
+    },
+    "Taitt. Prât.": {
+      "file": "pwgpref10.md",
+      "line": 82,
+      "match": "exact"
+    },
+    "Taitt. Âr.": {
+      "file": "pwgpref10.md",
+      "line": 80,
+      "match": "exact"
+    },
+    "Tantras.": {
+      "file": "pwgpref10.md",
+      "line": 83,
+      "match": "exact"
+    },
+    "Tattvas.": {
+      "file": "pwgpref16.md",
+      "line": 60,
+      "match": "exact"
+    },
+    "Tejov. Up.": {
+      "file": "pwgpref10.md",
+      "line": 84,
+      "match": "exact"
+    },
+    "Tib. Lebensb. Śâky.": {
+      "file": "pwgpref10.md",
+      "line": 85,
+      "match": "exact"
+    },
+    "Tithyâdit.": {
+      "file": "pwgpref16.md",
+      "line": 62,
+      "match": "exact"
+    },
+    "Trans. R. A. S.": {
+      "file": "pwgpref16.md",
+      "line": 63,
+      "match": "exact"
+    },
+    "Trik.": {
+      "file": "pwgpref10.md",
+      "line": 35,
+      "match": "exact"
+    },
+    "UPAG. AV.": {
+      "file": "pwgpref19.md",
+      "line": 42,
+      "match": "exact"
+    },
+    "Udvâhat.": {
+      "file": "pwgpref16.md",
+      "line": 64,
+      "match": "exact"
+    },
+    "Up. und Upak.": {
+      "file": "pwgpref16.md",
+      "line": 65,
+      "match": "exact"
+    },
+    "Upal.": {
+      "file": "pwgpref10.md",
+      "line": 91,
+      "match": "exact"
+    },
+    "Utt. Râmac.": {
+      "file": "pwgpref10.md",
+      "line": 92,
+      "match": "exact"
+    },
+    "Uṇ.": {
+      "file": "pwgpref10.md",
+      "line": 89,
+      "match": "exact"
+    },
+    "Uṇâdik.": {
+      "file": "pwgpref10.md",
+      "line": 90,
+      "match": "exact"
+    },
+    "VAGRĀSANASĀDHANAM.": {
+      "file": "pwgpref19.md",
+      "line": 44,
+      "match": "exact"
+    },
+    "VP.": {
+      "file": "pwgpref11.md",
+      "line": 41,
+      "match": "exact"
+    },
+    "VS.": {
+      "file": "pwgpref11.md",
+      "line": 42,
+      "match": "exact"
+    },
+    "VS. Prât.": {
+      "file": "pwgpref11.md",
+      "line": 43,
+      "match": "exact"
+    },
+    "Vaidy.": {
+      "file": "pwgpref10.md",
+      "line": 93,
+      "match": "exact"
+    },
+    "Vaiǵ.": {
+      "file": "pwgpref10.md",
+      "line": 94,
+      "match": "exact"
+    },
+    "Var.": {
+      "file": "pwgpref10.md",
+      "line": 98,
+      "match": "exact"
+    },
+    "Varâh. Bṛh.": {
+      "file": "pwgpref10.md",
+      "line": 99,
+      "match": "exact"
+    },
+    "Varâh. Bṛh. S.": {
+      "file": "pwgpref11.md",
+      "line": 16,
+      "match": "exact"
+    },
+    "Varâh. L. Jât.": {
+      "file": "pwgpref11.md",
+      "line": 17,
+      "match": "exact"
+    },
+    "Veda-P.": {
+      "file": "pwgpref11.md",
+      "line": 22,
+      "match": "exact"
+    },
+    "Vedântas.": {
+      "file": "pwgpref11.md",
+      "line": 21,
+      "match": "exact"
+    },
+    "Vedântas. (Allah.)": {
+      "file": "pwgpref16.md",
+      "line": 67,
+      "match": "exact"
+    },
+    "Verh. d. k. s. G. d. Ww.": {
+      "file": "pwgpref16.md",
+      "line": 69,
+      "match": "exact"
+    },
+    "Verz. d. B. H.": {
+      "file": "pwgpref11.md",
+      "line": 23,
+      "match": "exact"
+    },
+    "Verz. d. Kopenh. H.": {
+      "file": "pwgpref11.md",
+      "line": 24,
+      "match": "exact"
+    },
+    "Verz. d. Pet. H.": {
+      "file": "pwgpref11.md",
+      "line": 25,
+      "match": "exact"
+    },
+    "Vet.": {
+      "file": "pwgpref11.md",
+      "line": 26,
+      "match": "exact"
+    },
+    "Veṇis.": {
+      "file": "pwgpref16.md",
+      "line": 68,
+      "match": "exact"
+    },
+    "Vid.": {
+      "file": "pwgpref11.md",
+      "line": 28,
+      "match": "exact"
+    },
+    "Vidagdhamukham.": {
+      "file": "pwgpref16.md",
+      "line": 70,
+      "match": "exact"
+    },
+    "Vikr. oder Vikram.": {
+      "file": "pwgpref11.md",
+      "line": 29,
+      "match": "variant"
+    },
+    "Vivâdac.": {
+      "file": "pwgpref11.md",
+      "line": 31,
+      "match": "exact"
+    },
+    "Vivâdârṇ.": {
+      "file": "pwgpref16.md",
+      "line": 71,
+      "match": "exact"
+    },
+    "Viśv.": {
+      "file": "pwgpref11.md",
+      "line": 27,
+      "match": "exact"
+    },
+    "Vop. oder Vopad.": {
+      "file": "pwgpref11.md",
+      "line": 40,
+      "match": "variant"
+    },
+    "Vyavahârat.": {
+      "file": "pwgpref11.md",
+      "line": 32,
+      "match": "exact"
+    },
+    "Vyutp.": {
+      "file": "pwgpref11.md",
+      "line": 33,
+      "match": "exact"
+    },
+    "Vâlakh.": {
+      "file": "pwgpref10.md",
+      "line": 97,
+      "match": "exact"
+    },
+    "Vâr. P.": {
+      "file": "pwgpref16.md",
+      "line": 66,
+      "match": "exact"
+    },
+    "Vârtt.": {
+      "file": "pwgpref11.md",
+      "line": 18,
+      "match": "exact"
+    },
+    "Vâsav.": {
+      "file": "pwgpref11.md",
+      "line": 19,
+      "match": "exact"
+    },
+    "Vâyu-P.": {
+      "file": "pwgpref10.md",
+      "line": 95,
+      "match": "exact"
+    },
+    "Vâḱasp.": {
+      "file": "pwgpref10.md",
+      "line": 96,
+      "match": "exact"
+    },
+    "Vîram.": {
+      "file": "pwgpref11.md",
+      "line": 30,
+      "match": "exact"
+    },
+    "West.": {
+      "file": "pwgpref11.md",
+      "line": 44,
+      "match": "exact"
+    },
+    "Wils.": {
+      "file": "pwgpref11.md",
+      "line": 45,
+      "match": "exact"
+    },
+    "Wind. Sancara": {
+      "file": "pwgpref11.md",
+      "line": 46,
+      "match": "exact"
+    },
+    "Wise": {
+      "file": "pwgpref11.md",
+      "line": 47,
+      "match": "exact"
+    },
+    "Yavaneśv.": {
+      "file": "pwgpref09.md",
+      "line": 16,
+      "match": "exact"
+    },
+    "Yogas.": {
+      "file": "pwgpref16.md",
+      "line": 31,
+      "match": "exact"
+    },
+    "Yuktikalpat.": {
+      "file": "pwgpref16.md",
+      "line": 32,
+      "match": "exact"
+    },
+    "Z. d. d. m. G.": {
+      "file": "pwgpref11.md",
+      "line": 19,
+      "match": "exact"
+    },
+    "Z. f. d. K. d. M.": {
+      "file": "pwgpref11.md",
+      "line": 49,
+      "match": "exact"
+    },
+    "Z. f. d. W. d. Spr.": {
+      "file": "pwgpref11.md",
+      "line": 50,
+      "match": "exact"
+    },
+    "Z. f. vgl. Spr.": {
+      "file": "pwgpref11.md",
+      "line": 51,
+      "match": "exact"
+    },
+    "Zur Geschichte u. s. w. (Lassen,)": {
+      "file": "pwgpref11.md",
+      "line": 52,
+      "match": "exact"
+    },
+    "Zur L. u. G. d. W.": {
+      "file": "pwgpref11.md",
+      "line": 53,
+      "match": "exact"
+    },
+    "\\Bhaṭṭ.": {
+      "file": "pwgpref07.md",
+      "line": 55,
+      "match": "variant"
+    },
+    "\\Bhâshâp.": {
+      "file": "pwgpref07.md",
+      "line": 54,
+      "match": "variant"
+    },
+    "\\Brahma-S.": {
+      "file": "pwgpref07.md",
+      "line": 63,
+      "match": "variant"
+    },
+    "\\Kir.": {
+      "file": "pwgpref09.md",
+      "line": 46,
+      "match": "variant"
+    },
+    "\\Kull.": {
+      "file": "pwgpref09.md",
+      "line": 49,
+      "match": "variant"
+    },
+    "\\Lalit. Calc.": {
+      "file": "pwgpref09.md",
+      "line": 57,
+      "match": "variant"
+    },
+    "\\Mahâv.": {
+      "file": "pwgpref09.md",
+      "line": 70,
+      "match": "variant"
+    },
+    "\\Mit.": {
+      "file": "pwgpref09.md",
+      "line": 89,
+      "match": "variant"
+    },
+    "\\Mudrâr.": {
+      "file": "pwgpref09.md",
+      "line": 91,
+      "match": "variant"
+    },
+    "\\Mâlat.": {
+      "file": "pwgpref09.md",
+      "line": 75,
+      "match": "variant"
+    },
+    "\\Mâlav.": {
+      "file": "pwgpref09.md",
+      "line": 76,
+      "match": "variant"
+    },
+    "\\Naish.": {
+      "file": "pwgpref09.md",
+      "line": 95,
+      "match": "variant"
+    },
+    "an.": {
+      "file": "pwgpref07.md",
+      "line": 27,
+      "match": "exact"
+    },
+    "avj.": {
+      "file": "pwgpref07.md",
+      "line": 42,
+      "match": "exact"
+    },
+    "gaṇa.": {
+      "file": "pwgpref08.md",
+      "line": 51,
+      "match": "exact"
+    },
+    "v. l.": {
+      "file": "pwgpref11.md",
+      "line": 39,
+      "match": "exact"
+    },
+    "ved.": {
+      "file": "pwgpref11.md",
+      "line": 20,
+      "match": "exact"
+    },
+    "Âhnikat.": {
+      "file": "pwgpref07.md",
+      "line": 20,
+      "match": "exact"
+    },
+    "Ânandal.": {
+      "file": "pwgpref07.md",
+      "line": 28,
+      "match": "exact"
+    },
+    "Ânandav.": {
+      "file": "pwgpref07.md",
+      "line": 29,
+      "match": "exact"
+    },
+    "Âpast.": {
+      "file": "pwgpref07.md",
+      "line": 35,
+      "match": "exact"
+    },
+    "Ârun. Up.": {
+      "file": "pwgpref07.md",
+      "line": 37,
+      "match": "exact"
+    },
+    "Âśv. Gṛhy.": {
+      "file": "pwgpref07.md",
+      "line": 15,
+      "match": "exact"
+    },
+    "Âśv. Śr.": {
+      "file": "pwgpref07.md",
+      "line": 14,
+      "match": "exact"
+    },
+    "ÇKDr.": {
+      "file": "pwgpref08.md",
+      "line": 12,
+      "match": "exact"
+    },
+    "Çabdar.": {
+      "file": "pwgpref08.md",
+      "line": 12,
+      "match": "exact"
+    },
+    "Çatr.": {
+      "file": "pwgpref16.md",
+      "line": 19,
+      "match": "exact"
+    },
+    "Çaun. Kât.": {
+      "file": "pwgpref08.md",
+      "line": 26,
+      "match": "exact"
+    },
+    "Çiv.": {
+      "file": "pwgpref08.md",
+      "line": 28,
+      "match": "exact"
+    },
+    "Çiç.": {
+      "file": "pwgpref08.md",
+      "line": 27,
+      "match": "exact"
+    },
+    "Çl.": {
+      "file": "pwgpref08.md",
+      "line": 30,
+      "match": "exact"
+    },
+    "Çuk. oder Çukas.": {
+      "file": "pwgpref08.md",
+      "line": 36,
+      "match": "exact"
+    },
+    "Çvut.": {
+      "file": "pwgpref08.md",
+      "line": 35,
+      "match": "exact"
+    },
+    "Çâk.": {
+      "file": "pwgpref08.md",
+      "line": 14,
+      "match": "exact"
+    },
+    "Çâkaṭ.": {
+      "file": "pwgpref16.md",
+      "line": 18,
+      "match": "exact"
+    },
+    "Çânt.": {
+      "file": "pwgpref08.md",
+      "line": 20,
+      "match": "exact"
+    },
+    "Çâńk. oder Çâńkar.": {
+      "file": "pwgpref08.md",
+      "line": 16,
+      "match": "exact"
+    },
+    "Çîdhar.": {
+      "file": "pwgpref08.md",
+      "line": 33,
+      "match": "exact"
+    },
+    "Îçop.": {
+      "file": "pwgpref08.md",
+      "line": 81,
+      "match": "exact"
+    },
+    "Śabdârn.": {
+      "file": "pwgpref08.md",
+      "line": 13,
+      "match": "exact"
+    },
+    "Śat. Br.": {
+      "file": "pwgpref08.md",
+      "line": 25,
+      "match": "exact"
+    },
+    "Śatar. Up.": {
+      "file": "pwgpref08.md",
+      "line": 24,
+      "match": "exact"
+    },
+    "Śrâddhat.": {
+      "file": "pwgpref16.md",
+      "line": 20,
+      "match": "exact"
+    },
+    "Śrâddhaviv.": {
+      "file": "pwgpref16.md",
+      "line": 21,
+      "match": "exact"
+    },
+    "Śvetâśv. Up.": {
+      "file": "pwgpref08.md",
+      "line": 37,
+      "match": "exact"
+    },
+    "Śâk. Ch.": {
+      "file": "pwgpref08.md",
+      "line": 15,
+      "match": "exact"
+    },
+    "Śântiś.": {
+      "file": "pwgpref08.md",
+      "line": 21,
+      "match": "exact"
+    },
+    "Śârńg.": {
+      "file": "pwgpref08.md",
+      "line": 22,
+      "match": "exact"
+    },
+    "Śârńg. Paddh.": {
+      "file": "pwgpref08.md",
+      "line": 23,
+      "match": "exact"
+    },
+    "Śâńkh. Br.": {
+      "file": "pwgpref08.md",
+      "line": 17,
+      "match": "exact"
+    },
+    "Śâńkh. Gṛhy.": {
+      "file": "pwgpref08.md",
+      "line": 18,
+      "match": "exact"
+    },
+    "Śâńkh. Śr.": {
+      "file": "pwgpref08.md",
+      "line": 19,
+      "match": "exact"
+    },
+    "Śṛńgârat.": {
+      "file": "pwgpref08.md",
+      "line": 34,
+      "match": "exact"
+    },
+    "Ǵaim.": {
+      "file": "pwgpref16.md",
+      "line": 25,
+      "match": "exact"
+    },
+    "Ǵjotishat.": {
+      "file": "pwgpref16.md",
+      "line": 27,
+      "match": "exact"
+    },
+    "ʼRâga-Tar.": {
+      "file": "pwgpref10.md",
+      "line": 39,
+      "match": "exact"
+    }
+  },
+  "keys_total": 395,
+  "legend": "csl-guides/scripts/out/pwg_legend.json",
+  "unresolvable": [
+    {
+      "key": "Yaj. V.",
+      "reason": "missing_key",
+      "recorded": "pwgpref09.md:11"
+    }
+  ]
+}
