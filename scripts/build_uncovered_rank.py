@@ -33,9 +33,14 @@ import unicodedata as ud
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UNCOVERED = os.path.join(REPO, "pwg_ls", "pwg_ru_coverage", "uncovered_sources.json")
-LS_COUNTS = os.path.join(
-    os.path.dirname(REPO), "csl-observatory", "data", "pwg_scan_index_tracker",
+_LS_COUNTS_REL = os.path.join(
+    "csl-observatory", "data", "pwg_scan_index_tracker",
     "ls_counts", "pwg_ls_counts_current.tsv")
+LS_COUNTS_CANDIDATES = [
+    os.path.join(os.path.dirname(REPO), _LS_COUNTS_REL),                       # sibling of the checkout
+    os.path.join(os.path.expanduser("~"), "Documents", "GitHub", _LS_COUNTS_REL),  # shared GitHub/ checkout
+]
+LS_COUNTS = next((c for c in LS_COUNTS_CANDIDATES if os.path.exists(c)), None)
 OUT_SVG = os.path.join(REPO, "docs", "viz", "uncovered_rank.svg")
 OUT_STATS = os.path.join(REPO, "docs", "viz", "uncovered_rank.stats.json")
 LABEL_TOP = 25
@@ -114,7 +119,7 @@ def load_uncovered():
 
 def load_full_counts():
     """abbrev -> full-dictionary <ls> count (work-family), observatory current table."""
-    if not os.path.exists(LS_COUNTS):
+    if not LS_COUNTS:
         return {}
     out = {}
     with io.open(LS_COUNTS, encoding="utf-8") as f:
@@ -142,20 +147,15 @@ def build_svg(works, stats):
     W, H = 900, 420
     L, R, T, B = 60, 30, 40, 50
     n = len(works)
+    pts = [(w["abbr"], w["occurrences"]) for w in works]
     total = sum(w["occurrences"] for w in works)
+    occmax = max(o for _, o in pts)
     k = stats["top_decile_k"]
 
-    def xy(rank, occ):
-        x = L + (math.log10(rank)) / math.log10(n) * (W - L - R)
-        ylo, yhi = 1, max(occ for _, occ in works)
-        y = B + (math.log10(occ) - math.log10(ylo)) / (math.log10(yhi) - math.log10(ylo)) * (H - T - B)
-        return W - x, H - y  # SVG y grows downward; flip rank axis (1 at right is odd) -> keep simple: rank 1 at left
-
-    # simpler: rank 1 at LEFT
+    # rank 1 at LEFT
     def xy2(rank, occ):
         x = L + (math.log10(rank)) / math.log10(n) * (W - L - R)
-        occmax = max(occ for _, occ in works)
-        y = H - B - (math.log10(occ) - math.log10(1)) / (math.log10(occmax) - math.log10(1)) * (H - T - B)
+        y = H - B - math.log10(occ) / math.log10(occmax) * (H - T - B)
         return x, y
 
     s = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -173,7 +173,7 @@ def build_svg(works, stats):
         s.append('<line x1="%.0f" y1="%d" x2="%.0f" y2="%d" stroke="#ddd"/>' % (x, T, x, H - B))
         s.append('<text x="%.0f" y="%d" text-anchor="middle" fill="#555">%d</text>' % (x, H - B + 14, t))
     for t in (1, 10, 100):
-        y = H - B - math.log10(t) / math.log10(max(occ for _, occ in works)) * (H - T - B)
+        y = H - B - math.log10(t) / math.log10(occmax) * (H - T - B)
         s.append('<line x1="%d" y1="%.0f" x2="%d" y2="%.0f" stroke="#ddd"/>' % (L, y, W - R, y))
         s.append('<text x="%d" y="%.0f" text-anchor="end" fill="#555">%d</text>' % (L - 6, y + 4, t))
     s.append('<text x="%d" y="%d" fill="#555">rank (log)</text>' % (W - R - 60, H - B + 30))
@@ -183,12 +183,12 @@ def build_svg(works, stats):
     s.append('<line x1="%.0f" y1="%d" x2="%.0f" y2="%d" stroke="#b00" stroke-dasharray="4 3"/>' % (xb, T, xb, H - B))
     s.append('<text x="%.0f" y="%d" fill="#b00">top decile (n=%d) = %.1f%%</text>' % (xb + 6, T + 12, k, stats["top_decile_share"] * 100))
     # points
-    for rank, (abbr, occ) in enumerate(works, 1):
+    for rank, (abbr, occ) in enumerate(pts, 1):
         x, y = xy2(rank, occ)
         color = "#b00" if rank <= k else "#266"
         s.append('<circle cx="%.1f" cy="%.1f" r="2.4" fill="%s"/>' % (x, y, color))
     # labels for top N (alternate above/below to reduce overlap)
-    for rank, (abbr, occ) in enumerate(works[:LABEL_TOP], 1):
+    for rank, (abbr, occ) in enumerate(pts[:LABEL_TOP], 1):
         x, y = xy2(rank, occ)
         dy = -6 if rank % 2 else 14
         s.append('<text x="%.1f" y="%.1f" text-anchor="middle" font-size="10" fill="#222">%s (%d)</text>'
@@ -233,8 +233,10 @@ def main():
     if len(pairs) >= 10:
         rho = spearman(pairs)
         stats["projection_spearman_rho_subsetrank_vs_fulldictcount"] = round(rho, 4) if rho is not None else None
-        top10_full = [full.get(nfd(w["abbr"]), (None, None))[1] for w in works[:10]]
-        stats["projection_top10_fulldict_counts"] = top10_full
+        stats["projection_top10_fulldict_counts"] = [
+            full.get(nfd(w["abbr"]), (None, None))[1] for w in works[:10]]
+    else:
+        stats["projection_spearman_rho_subsetrank_vs_fulldictcount"] = None
 
     import datetime
     stats["generated"] = datetime.date.today().isoformat()
