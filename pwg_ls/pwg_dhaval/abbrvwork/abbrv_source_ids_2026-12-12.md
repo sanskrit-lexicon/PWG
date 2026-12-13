@@ -195,10 +195,47 @@ Unresolved strings that may be authors but carry no evidence yet: `ŚR.` (18),
 `TR` (15), `BALA` (6), `VĪR.` (5), `SĀH.` (5). `Ind` (21) is Weber's Indische
 Studien and `MACK. Coll.` (69) the Mackenzie Collection - works, not authors.
 
-Only `VYĀḌI` is author-only on evidence (lost lexicon, quoted inside the H. and
-AK. commentaries). Every other row above can probably be tied to a work, so
-the display policy should treat author-only as the fallback for the
-`VYĀḌI` class, not as the default for bare surnames.
+### Still unsure, and how sister dictionaries can settle it (13-12-2026)
+
+The table above settles the *person* behind each string, never the work. Three
+groups remain:
+
+- **Bare surname, work unnamed** - every row of the table.
+- **Homograph risk** - `MANU` may be Manusmṛti (a text, cited by chapter and
+  verse) rather than the author; `BHARATA` the Nāṭyaśāstra or Bhārata;
+  `KAṆ.` and `KAṆĀDA` are two codes for Kaṇāda, yet PWG's own
+  `pwgpref09.md` also has `Kân. = Kânakja in Haeb. Chrest.`; `DURGA` is not
+  `DURGAD.` (= Durgādāsa) and `VĀMANA` is not `VĀMANA-P.` (the Purāṇa).
+- **No evidence at all** - `ŚR.` (18), `TR` (15), `BALA` (6), `VĪR.` (5),
+  `SĀH.` (5).
+
+Comparing with the sister dictionaries is the cheapest solver, because they
+share the sigla vocabulary and often carry the same siglum with a qualifier
+that names the work:
+
+- **PWG itself spells the qualifier somewhere**: `WEBER, RĀMAT. UP.` (35
+  instances), `WESTERGAARD, Radd. III.` (4), `HAUGHTON, A Dict. BENG. and S.`
+  (2), `PISCHEL, de Gramm. prācr.`, `ROTH, Zur L. u. G. d. W.`, `SĀH. D.`
+  (Sāhityadarpaṇa). The qualified sibling usually names the work behind the
+  bare form.
+- **PW carries the same abbreviations with expansions** in `pwpref*`:
+  `Kan. = Kanâda's Vaiçeshikadarçana in der Bibl. ind.`,
+  `Vâmana = Vâmana's Kâvjâlaṁkâravṛtti, Ausg. von Cappeller`,
+  `Weber, Lit.` (21 `<ls>` in `pw.txt`). PW is also the dictionary that
+  settled `Tarkas. = Tarkasaṁgraha, Allahabad 1849 (Roth)`.
+- **The Cologne authority registry is shared** by all dictionaries, so one
+  verified expansion serves every one of them.
+
+A hit in another dictionary is a proposal, not proof: `WEBER` is
+`WEBER, Lit.` in one place and `WEBER, RĀMAT. UP.` in another, and the same
+surname can denote different works in different dictionaries. The PWG
+citation context (neighbouring sources, chapter/verse shape) has to confirm
+before an authority row is written.
+
+Author-only picture: only `VYĀḌI` is author-only on evidence (lost lexicon,
+quoted inside the H. and AK. commentaries); the other bare surnames should
+first be tied to a work. The display policy should therefore treat
+author-only as the fallback for the `VYĀḌI` class, not as the default.
 
 ## Measured alias batch (12-12-2026)
 
@@ -229,7 +266,7 @@ overall).
 4. Authority registry (csl-pywork): `c.048 TARKAS.` is filled; `c.088`,
    `c.1436`, `c.2348` (the Tarkasaṃgraha spellings) carry the edition in
    csl-pywork#119; `c.199 SAṂKṢIPTAS.` and `c.227 VYĀḌI` were filled in #118.
-5. `VYĀḌI` stays an honest mismatch unless the display policy wants
-   author-only entries.
+5. Author-only display: only `VYĀḌI` qualifies on evidence; tie the other
+   bare surnames to a work first (see *Still unsure*).
 
 _Dr. Mārcis Gasūns_
