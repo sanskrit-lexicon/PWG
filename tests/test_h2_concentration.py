@@ -30,8 +30,8 @@ def test_gini_known_values():
     assert b.gini([]) == 0.0
     assert b.gini([0, 0, 0]) == 0.0
     assert b.gini([5, 5, 5, 5]) == pytest.approx(0.0)
-    assert b.gini([1, 1, 1, 7]) == pytest.approx(0.5)
-    assert b.gini([7, 1, 1, 1]) == pytest.approx(0.5)  # order-independent
+    assert b.gini([1, 1, 1, 7]) == pytest.approx(0.45)  # (n+1-2*W/cum)/n: (5-3.2)/4
+    assert b.gini([7, 1, 1, 1]) == pytest.approx(0.45)  # order-independent
     assert b.gini([10, 0, 0, 0]) == pytest.approx(0.75)
 
 
@@ -54,6 +54,8 @@ def test_spearman_sign():
 def test_builder_parity_from_committed_inputs():
     """--check must pass: committed SVG + stats are byte-reproducible."""
     import subprocess
+    import sys
     r = subprocess.run(
-        [BUILDER, "--check"], capture_output=True, text=True, timeout=120)
+        [sys.executable, str(BUILDER), "--check"], capture_output=True, text=True,
+        timeout=120)
     assert r.returncode == 0, r.stdout + r.stderr
