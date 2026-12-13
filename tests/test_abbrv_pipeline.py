@@ -87,8 +87,14 @@ def test_abbrv4_frozen_match_split():
     # 12-12-2026: three print-evidenced aliases (PANKAT->PAÑCAT.,
     # GANARATNAM->GAṆAR., CHAND. UP->CHĀND. UP.) moved 3 records / 3 instances
     # from missed to matched: (5076,313405)/(4245,30824) -> below.
-    assert (len(matched), sum(int(r.c) for r in matched)) == (5079, 313408)
-    assert (len(missed), sum(int(r.c) for r in missed)) == (4242, 30821)
+    # 13-12-2026 (H8894): W3 bibliography additions — 13 works (Verz. d. Oxf.
+    # H., SARVADARŚANAS., KĀM. NĪTIS., PAÑCAR., UṆĀDIS., UJJVAL + combined-form
+    # alias, WASSILYEW, WEBER RĀMAT. UP., WILSON Sel. Works, CARAKA, HEM.
+    # YOGAŚ., TAITT. UP., KĀVYĀD.) through the concat sources + concat_roman.py:
+    # (5079,313408)/(4242,30821) -> below; 15,301 unmatched instances converted,
+    # 0 regressions.
+    assert (len(matched), sum(int(r.c) for r in matched)) == (5144, 328709)
+    assert (len(missed), sum(int(r.c) for r in missed)) == (4177, 15520)
 
 
 
@@ -243,7 +249,12 @@ def test_abbrv9_fresh_run_matches_fixture(tmp_path):
     assert result["improper"] == 1
     by_clean = {r.a: r for r in result["recs"]}
     assert by_clean["Vārtt."].bibrec is not None
-    assert by_clean["Vārtt."].bibrec.lineid == "1.309"
+    # 13-12-2026 (H8894): Vārtt. lineid shifted 1.309 -> 1.319 — the 10 vol-1
+    # legend entries inserted above it (CARAKA, HEM. YOGAŚ., KĀM. NĪTIS.,
+    # KĀVYĀD., PAÑCAR., SARVADARŚANAS., TAITT. UP., UJJVAL, UṆĀDIS., Verz. d.
+    # Oxf. H.) renumbered the concat output; renumbering itself is the
+    # determinism this pin guards.
+    assert by_clean["Vārtt."].bibrec.lineid == "1.319"
     assert by_clean["ṚV."].bibrec is not None
 
 
