@@ -247,7 +247,14 @@ def main():
 
     if args.check:
         ok = True
-        for path, content in ((OUT_SVG, svg), (OUT_STATS, js)):
+        checks = [(OUT_SVG, svg)]
+        if LS_COUNTS:
+            # stats carry the projection block, which needs the observatory
+            # counts; compare only where that input exists (CI: SVG only)
+            checks.append((OUT_STATS, js))
+        else:
+            print("stats skipped: csl-observatory ls_counts not available here")
+        for path, content in checks:
             committed = io.open(path, encoding="utf-8").read() if os.path.exists(path) else ""
             same = committed == content
             print("%-40s %s" % (os.path.relpath(path, REPO), "OK" if same else "DIFF"))
