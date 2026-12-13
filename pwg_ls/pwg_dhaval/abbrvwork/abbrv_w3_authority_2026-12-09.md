@@ -1,6 +1,6 @@
 # W3 authority reconciliation
 
-_Created: 09-12-2026 · Last updated: 11-12-2026_
+_Created: 09-12-2026 · Last updated: 13-12-2026_
 
 Census for W3 of
 [docs/ROADMAP_abbreviations_2026-12-09.md](https://github.com/sanskrit-lexicon/PWG/blob/main/docs/ROADMAP_abbreviations_2026-12-09.md):
@@ -96,12 +96,35 @@ The verified run is committed as
 `abbrvoutput/matchcrefs_authority_verified.txt`; the default and `all` outputs
 are byte-identical to their pre-change records.
 
+## Authority resync (13-12-2026)
+
+The Tarkasaṃgraha rows were filled in the registry (csl-pywork#119: `TARKAS.`,
+`TARKASAM̃GR.`, `TARKASAṂGRAHA`, `TARKASAṂGR.` = Tarkasaṃgraha des Annambhaṭṭa,
+ed. Ballantyne, Allahabad 1849) and the three committed artifacts were
+regenerated against the merged registry:
+
+| run | matched | of which authority | misses |
+|---|---|---|---|
+| `--authority-mode verified` | 5,680 rec / 332,684 inst | 533 / 3,851 | 3,641 / 11,545 |
+| `--authority` (all) | 7,884 / 339,750 | 2,737 / 10,917 | 1,437 / 4,479 |
+
+Crosswalk: 376 joined codes (369 exact, 7 normalized), all with a real
+expansion; 2,684 authority-only codes; 30 normalized-key collisions. Of the
+15,396 unmatched instances (default run), the authority covers 5,001 - 1,821
+with a real expansion.
+
+The default-run numbers moved since 11-12 as well (print-bibliography rows
+merged in the meantime), so this resync is not attributable to the
+Tarkasaṃgraha rows alone: it brings all three committed artifacts in line with
+the registry as of today.
+
 ## Next
 
 1. For rows the printed volumes do list: verify against the scans in
    `csldoc`, then add through the originals.
 2. Fill the `= ?` authority entries (9,874 instances) from the printed lists
    before considering a default flip.
-3. Re-run `abbrv.sh` + `abbrv6_authority_crosswalk.py` and compare.
+3. Re-run `abbrv.sh` + `abbrv6_authority_crosswalk.py` and compare (done
+   13-12-2026, see *Authority resync*).
 
 _Dr. Mārcis Gasūns_
