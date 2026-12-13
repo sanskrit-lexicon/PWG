@@ -1,0 +1,76 @@
+{
+  "generated": "2026-12-13",
+  "gini": 0.7456,
+  "h2_claim_ge_40pct": true,
+  "input": "committed snapshot",
+  "occurrences_uncovered_total": 5297,
+  "projection_join": {
+    "joined_of": [
+      257,
+      463
+    ]
+  },
+  "projection_spearman_rho_subsetrank_vs_fulldictcount": -0.6555,
+  "projection_top10_fulldict_counts": [
+    20305,
+    1879,
+    2834,
+    3339,
+    1996,
+    2728,
+    2358,
+    1742,
+    2550,
+    4171
+  ],
+  "top10": [
+    {
+      "abbr": "SUŚR.",
+      "occurrences": 286
+    },
+    {
+      "abbr": "CHĀND. UP.",
+      "occurrences": 191
+    },
+    {
+      "abbr": "PRAB.",
+      "occurrences": 170
+    },
+    {
+      "abbr": "KAUŚ.",
+      "occurrences": 157
+    },
+    {
+      "abbr": "MṚCCH.",
+      "occurrences": 144
+    },
+    {
+      "abbr": "ŚĀṄKH. ŚR.",
+      "occurrences": 140
+    },
+    {
+      "abbr": "KĀM. NĪTIS.",
+      "occurrences": 130
+    },
+    {
+      "abbr": "ĀŚV. GṚHY.",
+      "occurrences": 124
+    },
+    {
+      "abbr": "LĀṬY.",
+      "occurrences": 119
+    },
+    {
+      "abbr": "SARVADARŚANAS.",
+      "occurrences": 112
+    }
+  ],
+  "top_decile_ci": [
+    0.6218,
+    0.6478
+  ],
+  "top_decile_k": 46,
+  "top_decile_share": 0.6349,
+  "uncovered_occurrences_in_list": 5297,
+  "works": 463
+}
