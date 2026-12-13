@@ -40,6 +40,12 @@ DEFAULT_LEGEND = next((p for p in _LEGEND_CANDIDATES if p and os.path.exists(p))
                      _LEGEND_CANDIDATES[1])
 
 
+# Keep in sync with reanchor_legend.py (documented spelling variants).
+DOCUMENTED_VARIANTS = {
+    'Yaj. V.': ('Jaǵ. V.',),
+}
+
+
 def key_variants(key):
     """Yield the key and its documented normalization variants (in order)."""
     yield key
@@ -52,6 +58,10 @@ def key_variants(key):
             if part:
                 yield part
                 yield part.lstrip('\\')
+    # Documented transliteration variant (same table as reanchor_legend.py):
+    # German «Jaǵ.» = Skt. «Yaj.» (J for y, ǵ for y before a/e/i).
+    for variant in DOCUMENTED_VARIANTS.get(key, ()):
+        yield variant
 
 
 def first_source(row):

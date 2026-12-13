@@ -24,6 +24,9 @@ def test_locate_first_match_and_variants():
     # documented variant (' oder ' split) still resolves as variant
     lines2 = ["x", "PRABODH. = PRABODHACANDRODAYA."]
     assert rl.locate(lines2, "PRAB. oder PRABODH.") == (2, "variant")
+    # documented transliteration variant: Yaj. V. -> printed Jaǵ. V.
+    lines3 = ["x", "**Jaǵ. V.** = Jaǵurveda."]
+    assert rl.locate(lines3, "Yaj. V.") == (2, "variant")
     assert rl.locate(lines2, "NOSUCHKEY") == (None, None)
 
 

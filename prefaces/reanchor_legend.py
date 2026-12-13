@@ -37,6 +37,16 @@ _LEGEND_CANDIDATES = [
 DEFAULT_LEGEND = next((p for p in _LEGEND_CANDIDATES if p and os.path.exists(p)),
                       _LEGEND_CANDIDATES[1])
 
+# Documented spelling variants the exact key cannot reach by substring.
+# German indological transliteration writes Skt. y as j (and ǵ for y before
+# a/e/i): the preface prints «Jaǵ. V. = Jaǵurveda.» (pwgpref09.md:15), while
+# the legend key is the body form «Yaj. V.» whose recorded expansion is
+# already «Jaǵurveda.»; the authority file agrees (YAJ. V. = YAJURVEDA,
+# pwgbib_input.txt 1.140). Same entry, two transliteration conventions.
+DOCUMENTED_VARIANTS = {
+    'Yaj. V.': ('Jaǵ. V.',),
+}
+
 
 def key_variants(key):
     yield key
@@ -49,6 +59,8 @@ def key_variants(key):
             if part:
                 yield part
                 yield part.lstrip('\\')
+    for variant in DOCUMENTED_VARIANTS.get(key, ()):
+        yield variant
 
 
 def read_pref(path):
