@@ -93,8 +93,12 @@ def test_abbrv4_frozen_match_split():
     # YOGAŚ., TAITT. UP., KĀVYĀD.) through the concat sources + concat_roman.py:
     # (5079,313408)/(4242,30821) -> below; 15,301 unmatched instances converted,
     # 0 regressions.
-    assert (len(matched), sum(int(r.c) for r in matched)) == (5144, 328709)
-    assert (len(missed), sum(int(r.c) for r in missed)) == (4177, 15520)
+    # 13-12-2026 (ZCU leg 2): TARKAS. + SAṂKṢIPTAS. print rows (concat source)
+    # + three TARKAS. fuller-spelling aliases: +3 records / +124 census
+    # instances matched (114 TARKAS. + 9 TARKASAM̃GR. + 1 TARKASAM̃GRAHA),
+    # 0 regressions.
+    assert (len(matched), sum(int(r.c) for r in matched)) == (5147, 328833)
+    assert (len(missed), sum(int(r.c) for r in missed)) == (4174, 15396)
 
 
 
@@ -254,7 +258,9 @@ def test_abbrv9_fresh_run_matches_fixture(tmp_path):
     # KĀVYĀD., PAÑCAR., SARVADARŚANAS., TAITT. UP., UJJVAL, UṆĀDIS., Verz. d.
     # Oxf. H.) renumbered the concat output; renumbering itself is the
     # determinism this pin guards.
-    assert by_clean["Vārtt."].bibrec.lineid == "1.319"
+    # 13-12-2026 (ZCU leg 2): SAṂKṢIPTAS. + TARKAS. (both above Vārtt.) shift
+    # the pin two more: 1.319 -> 1.321.
+    assert by_clean["Vārtt."].bibrec.lineid == "1.321"
     assert by_clean["ṚV."].bibrec is not None
 
 

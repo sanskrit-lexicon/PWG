@@ -281,74 +281,76 @@ USED   1.281 <HI code="ṢAḌV. BR.">ṢAḌV. BR. = ṢAḌVIM̃ŚABRĀHMAṆA
 USED   1.282 <HI code="SIDDHĀNTAŚIR.">SIDDHĀNTAŚIR. = SIDDHĀNTAŚIROMAṆI, nach Anführungen im ŚKDR.
 USED   1.283 <HI code="SIDDHĀNTAM.">SIDDHĀNTAM. = SIDDHĀNTAMUKTĀVALĪ, nach Anführungen im ŚKDR.
 USED   1.284 <HI code="SIDDH. K.">SIDDH. K. = SIDDHĀNTAKAUMUDĪ, die Calc. Ausg. in 4º (GILD. Bibl. 245).
-USED   1.285 <HI code="SARVADARŚANAS.">SARVADARŚANAS. = SARVADARŚANASAM̃GRAHA.
-USED   1.286 <HI code="SKANDA-P.">SKANDA-P. = SKANDAPURĀṆA.
-USED   1.287 <HI code="ST.">ST. = STENZLER.
-USED   1.288 <HI code="SUŚR.">SUŚR. = SUŚRUTA, ed. Calc. (GILD. Bibl. 367); citirt nach Band, Seite<lb>und Zeile. Den Titel der HESSLER'schen Uebersetzung s. bei GILD.<lb>Bibl. 368.
-USED   1.289 <HI code="SUND.">SUND. = SUNDOPASUNDOPĀKHYĀNA, ed. BOPP (GILD. Bibl. 97).
-USED   1.290 <HI code="SŪRYAS.">SŪRYAS. = SŪRYASIDDHĀNTA, nach Anführungen in HAUGHTON, A Dict.<lb>Beng. and S.
-USED   1.291 <HI code="SUVARṆAPR.">SUVARṆAPR. = SUVARṆAPRABHĀSA, ein buddhistisches Werk.
-USED   1.292 <HI code="SV.">SV. = SĀMAVEDA. Die Hymnen des SĀMA-VEDA, herausgegeben, übersetzt<lb>und mit Glossar versehen von THEODOR BENFEY. Leipzig 1848. 8º.<lb>Die Eintheilung BENFEY'S ist beibehalten.
-USED   1.293 <HI code="TAITT. ĀR.">TAITT. ĀR. = TAITTIRĪYĀRAṆYAKA.
-USED   1.294 <HI code="TAITT. BR.">TAITT. BR. = TAITTIRĪYABRĀHMAṆA.
-USED   1.295 <HI code="TAITT. PRĀT.">TAITT. PRĀT. = PRĀTIŚĀKHYA zur TAITTIRĪYASAM̃HITĀ. S. ROTH in der<lb>Einl. z. NIR. S. XLVII.
-USED   1.296 <HI code="TAITT. UP.">TAITT. UP. = TAITTIRĪYAOPAṆIṢAD.
-USED   1.297 <HI code="TANTRAS.">TANTRAS. = TANTRASĀRA, nach Anführungen im ŚKDR.
-USED   1.298 <HI code="TEJOV. UP.">TEJOV. UP. = TEJOVINDŪPANIṢAD.
-UNUSED 1.299 <HI code="Tib. Lebensb. Śāky.">Tib. Lebensb. Śāky. = Tibetische Lebensbeschreibung Śākyamuni's,<lb>das Original von dem oben unter Lebensb. (SCHIEFNER) aufgeführten<lb>Auszuge.
-USED   1.300 <HI code="TRIK.">TRIK. = TRIKĀṆḌAŚEṢA, ed. Calc. (GILD. Bibl. 258).
-USED   1.301 <HI code="TS.">TS. = TAITTIRĪYASAM̃HITĀ. 7 Kāṇḍa, eingetheilt in Praśna, Anuvāka<lb>und Kaṇḍikā. Die letzten bezeichnen nicht Satzabschnitte, sondern<lb>umfassen ye 50 Wörter. Hdschr.
-USED   1.302 <HI code="TS. ANUKR.">TS. ANUKR. = ANUKRAMANIKĀ der TS. Hdschr.
-USED   1.303 <HI code="UJJVAL">UJJVAL = UJJVALADATTA, Commentator des UṆĀDIS.
-USED   1.304 <HI code="Uṇ.">Uṇ. = Die Uṇādi-Affixe. Herausgegeben und mit Anmerkungen und<lb>verschiedenen Indices versehen von OTTO BÖHTLINGK. St. Petersburg<lb>1844.
-USED   1.305 <HI code="UṆĀDIK.">UṆĀDIK. = UṆĀDIKOṢA, nach Anführungen im ŚKDR.
-USED   1.306 <HI code="UṆĀDIS.">UṆĀDIS. = UṆĀDISŪTRA.
-USED   1.307 <HI code="UPAL.">UPAL. = UPALEKHA de KRAMAPĀṬHA libellus. Ed. G. PERTSCH. Berolini<lb>1854. 8º.
-USED   1.308 <HI code="*UTT. RĀMAC.">*UTT. RĀMAC. = UTTARA-RĀMACARITRA, ed. Calc. (GILD. Bibl. 212).
-USED   1.309 <HI code="VAIDY.">VAIDY. = VAIDYAKA.
-USED   1.310 <HI code="VAIJ.">VAIJ. = VAIJAYANTĪ, ein Wörterbuch. Excerpte daraus, angeführt in den<lb>Scholien zu KIR. und ŚIŚ., verdanken wir Professor STENZLER.
-USED   1.311 <HI code="VĀYU-P.">VĀYU-P. = VĀYUPURĀṆA.
-USED   1.312 <HI code="VĀCASP.">VĀCASP. = VĀCASPATI.
-USED   1.313 <HI code="VĀLAKH.">VĀLAKH. = VĀLAKHILYA, die zwischen ṚV. 8, 48 und 49 eingeschobe-<lb>nen Lieder.
-USED   1.314 <HI code="Var.">Var. = Variante.
-USED   1.315 <HI code="Verz. d. Oxf. H.">Verz. d. Oxf. H. = AUFRECHT, Verzeichniss der Oxforder Handschriften, 1864.
-USED   1.316 <HI code="VARĀH. BṚH.">VARĀH. BṚH. = VARĀHAMIHIRA'S BṚHAJJĀTAKA. [Pagè-a+ 33]
-USED   1.317 <HI code="VARĀH. BṚH. S.">VARĀH. BṚH. S. = VARĀHAMIHIRA'S BṚHATSAM̃HITĀ.
-USED   1.318 <HI code="VARĀH. L. JĀT.">VARĀH. L. JĀT. = VARĀHAMIHIRA'S LAGHUJĀTAKA.
-UNUSED 1.319 <HI code="Vārtt.">Vārtt. = Vārttika von KĀTYĀYANA in BÖHTLINGK'S Ausg. des PĀṆINI.
-USED   1.320 <HI code="VĀSAV.">VĀSAV. = VĀSAVADATTĀ; s. Z. d. d. m. G. VIII, 530. fgg.
-UNUSED 1.321 <HI code="ved.">ved. = vedisch.
-USED   1.322 <HI code="*VEDĀNTAS.">*VEDĀNTAS. = VEDĀNTASĀRA, ed. Calc. (Gild. Bibl. 279).
-USED   1.323 <HI code="VEDA-P.">VEDA-P. = VEDAPURĀṆA.
-USED   1.324 <HI code="Verz. d. B. H.">Verz. d. B. H. = WEBER'S Verzeichniss der Berliner Sanskrit-Hand-<lb>schriften. Bildet den ersten Band von: Die Handschriften-Verzeich-<lb>nisse der Königlichen Bibliothek, herausgegeben von dem König-<lb>lichen Oberbibliothekar, Geheimen Regierungsrath Dr. PERTZ. Berlin<lb>1853. 8º.
-USED   1.325 <HI code="Verz. d. Kopenh. H.">Verz. d. Kopenh. H. = WESTERGAARD'S Verzeichniss der Kopenhagener<lb>Sanskrit-Handschriften in: Codices orientales bibliothecae regiae<lb>Havniensis yussu et auspiciis regis Daniae augustissimi Christiani<lb>octavi enumerati et descripti. Pars prior, codices indicos continens.<lb>Havniae 1846. 4º.
-USED   1.326 <HI code="Verz. d. Pet. H.">Verz. d. Pet. H. = BÖHTLINGK'S Verzeichniss der Petersburger Sanskrit-<lb>Handschriften in: DORN, das Asiatische Museum der Kais. Akad. der<lb>Wiss. St. Petersburg 1846. S. 720. fgg.
-USED   1.327 <HI code="VET.">VET. = VETĀLAPAÑCAVIM̃ŚATI in LASSEN'S Anthologie (LA).
-USED   1.328 <HI code="VIŚV.">VIŚV. = VIŚVĀMITRA'S Kampf in BÖHTLINGK'S Chrestomathie.
-USED   1.329 <HI code="VID.">VID. = Geschichte des VIDŪṢAKA in BÖHTLINGK'S Chrestomathie.
-USED   1.330 <HI code="VIKR. oder VIKRAM.">VIKR. oder VIKRAM. = VIKRAMORVAŚĪ, ed. BOLLENSEN (GILD. Bibl. 206).<lb>Eine einfache Zahl verweist auf einen Śloka, eine doppelte--auf<lb>Seite und Zeile.
-USED   1.331 <HI code="*VĪRAM.">*VĪRAM. = VĪRAMITRODAYA.
-USED   1.332 <HI code="*VIVĀDAC.">*VIVĀDAC. = VIVĀDACINTĀMAṆI, ed. Calc. (GILD. Bibl. 351).
-USED   1.333 <HI code="*VYAVAHĀRAT.">*VYAVAHĀRAT. = VYAVAHĀRATATTVA, ed. Calc. (GILD. Bibl. 342).
-USED   1.334 <HI code="VYUTP.">VYUTP. = VYUTPATTI oder MAHĀVYUTPATTI (s. Mél. asiat. II, 382), ein<lb>sanskrit-tibetisches Wörterbuch aus dem TAÑJUR (Bd. 123 der Sūtra,<lb>S. 223--377). Die Mittheilungen aus diesem Werke nebst andern<lb>auf den Budhismus bezüglichen Notizen verdanken wir A. SCHIEFNER. [Pagè-b+ 32]
-UNUSED 1.335 <HI code="v. l.">v. l. = varia lectio.
-USED   1.336 <HI code="VOP. oder VOPAD.">VOP. oder VOPAD. = VOPADEVA'S Grammatik, nach BÖHTLINGK'S Ausgabe<lb>(GILD. Bibl. 249, {%a.%} S. 170).
-USED   1.337 <HI code="VP.">VP. = VIṢṆUPURĀṆA. Es wird die WILSON'sche Uebersetzung (GILD.<lb>Bibl. 133) citirt.
-USED   1.338 <HI code="VS.">VS. = VĀJASANEYISAM̃HITĀ. The VĀYASANEYI-SANHITĀ in the MĀDHYANDINA<lb>-- and the KĀṆVA-ŚĀKHĀ with the commentary of MAHĪDHARA, edited<lb>by Dr. ALBRECHT WEBER. Berlin Ferd. Dümmler's Verlagṣandlung.<lb>London Williams and Norgate. 1852. 4º.
-USED   1.339 <HI code="VS. PRĀT.">VS. PRĀT. = PRĀTIŚĀKHYA zur VĀJASANEYISAM̃HITĀ, citirt nach Adhyāya<lb>und Sūtra. Hdschr. S. ROTH in der Einl. z. NIR. S. XLVI.
-USED   1.340 <HI code="WASSILYEW">WASSILYEW = W. WASSILJEW, Buddhismus, seine Dogmen, Geschichte und Literatur. Th. 1. St. Petersburg 1857.
-USED   1.341 <HI code="WEBER, RĀMAT. UP.">WEBER, RĀMAT. UP. = RĀMATĀPAṆĪYOPAṆIṢAD, herausgegeben von A. WEBER.
-USED   1.342 <HI code="WEST.">WEST. = WESTERGAARD'S Radices (GILD. Bibl. 42).
-USED   1.343 <HI code="WILS.">WILS. = WILSON'S Wörterbuch (GILD. Bibl. 37).
-USED   1.344 <HI code="WILSON, Sel. Works">WILSON, Sel. Works = Select Works of HORACE HAYMAN WILSON, herausgegeben von F. E. HALL.
-USED   1.345 <HI code="WIND. Sancara">WIND. Sancara = FRID. H. H. WINDISCHMANNI Sancara sive de theo-<lb>logumenis Vedanticorum. Bonnae 1833.
-USED   1.346 <HI code="WISE">WISE = Commentary on the Hindu System of Medicine, by T. A.<lb>WISE, M. D. Calcutta 1845. 8º.
-USED   1.347 <HI code="Z. d. d. m. G.">Z. d. d. m. G. = Zeitschrift der Deutschen morgenländischen Gesell-<lb>schaft. Leipzig.
-USED   1.348 <HI code="Z. f. d. K. d. M.">Z. f. d. K. d. M. = Zeitschrift für die Kunde des Morgenlandes. Göt-<lb>tingen (Bd. I--III) und Bonn (Bd. IV--VII).
-UNUSED 1.349 <HI code="Z. f. d. W. d. Spr.">Z. f. d. W. d. Spr. = Zeitschrift für die Wissenschaft der Sprache.<lb>Herausgegeben von Dr. A. HOEFER.
-USED   1.350 <HI code="Z. f. vgl. Spr.">Z. f. vgl. Spr. = Zeitschrift für vergleichende Sprachforschung auf dem<lb>Gebiete des Deutschen, Griechischen und Lateinischen herausgege-<lb>ben von Dr. THEODOR AUFRECHT und Dr. ADALBERT KUHN. Berlin.
-UNUSED 1.351 <HI code="Zur Geschichte u. s. w. (LASSEN,)">Zur Geschichte u. s. w. (LASSEN,) = Zur Geschichte der Griechischen<lb>und Indoskythischen Könige in Baktrien, Kabul und Indien durch<lb>Entzifferung. der Altkabulischen Legenden auf ihren Münzen, von<lb>CHRISTIAN LASSEN. Bonn 1838. 8º.
-USED   1.352 <HI code="Zur L. u. G. d. w. (ROTH)">Zur L. u. G. d. w. (ROTH) = Zur Literatur und Geschichte des Weda.<lb>Drei Abhandlungen von RUDOLPH ROTH. Stuttgart 1846.
+UNUSED 1.285 <HI code="SAṂKṢIPTAS.">SAṂKṢIPTAS. = SAṂKṢIPTASĀRA, Grammatik des KRAMADĪŚVARA.
+USED   1.286 <HI code="SARVADARŚANAS.">SARVADARŚANAS. = SARVADARŚANASAM̃GRAHA.
+USED   1.287 <HI code="SKANDA-P.">SKANDA-P. = SKANDAPURĀṆA.
+USED   1.288 <HI code="ST.">ST. = STENZLER.
+USED   1.289 <HI code="SUŚR.">SUŚR. = SUŚRUTA, ed. Calc. (GILD. Bibl. 367); citirt nach Band, Seite<lb>und Zeile. Den Titel der HESSLER'schen Uebersetzung s. bei GILD.<lb>Bibl. 368.
+USED   1.290 <HI code="SUND.">SUND. = SUNDOPASUNDOPĀKHYĀNA, ed. BOPP (GILD. Bibl. 97).
+USED   1.291 <HI code="SŪRYAS.">SŪRYAS. = SŪRYASIDDHĀNTA, nach Anführungen in HAUGHTON, A Dict.<lb>Beng. and S.
+USED   1.292 <HI code="SUVARṆAPR.">SUVARṆAPR. = SUVARṆAPRABHĀSA, ein buddhistisches Werk.
+USED   1.293 <HI code="SV.">SV. = SĀMAVEDA. Die Hymnen des SĀMA-VEDA, herausgegeben, übersetzt<lb>und mit Glossar versehen von THEODOR BENFEY. Leipzig 1848. 8º.<lb>Die Eintheilung BENFEY'S ist beibehalten.
+USED   1.294 <HI code="TAITT. ĀR.">TAITT. ĀR. = TAITTIRĪYĀRAṆYAKA.
+USED   1.295 <HI code="TAITT. BR.">TAITT. BR. = TAITTIRĪYABRĀHMAṆA.
+USED   1.296 <HI code="TAITT. PRĀT.">TAITT. PRĀT. = PRĀTIŚĀKHYA zur TAITTIRĪYASAM̃HITĀ. S. ROTH in der<lb>Einl. z. NIR. S. XLVII.
+USED   1.297 <HI code="TAITT. UP.">TAITT. UP. = TAITTIRĪYAOPAṆIṢAD.
+USED   1.298 <HI code="TANTRAS.">TANTRAS. = TANTRASĀRA, nach Anführungen im ŚKDR.
+USED   1.299 <HI code="TARKAS.">TARKAS. = TARKASAṂGRAHA des ANNAM̃BHAṬṬA.
+USED   1.300 <HI code="TEJOV. UP.">TEJOV. UP. = TEJOVINDŪPANIṢAD.
+UNUSED 1.301 <HI code="Tib. Lebensb. Śāky.">Tib. Lebensb. Śāky. = Tibetische Lebensbeschreibung Śākyamuni's,<lb>das Original von dem oben unter Lebensb. (SCHIEFNER) aufgeführten<lb>Auszuge.
+USED   1.302 <HI code="TRIK.">TRIK. = TRIKĀṆḌAŚEṢA, ed. Calc. (GILD. Bibl. 258).
+USED   1.303 <HI code="TS.">TS. = TAITTIRĪYASAM̃HITĀ. 7 Kāṇḍa, eingetheilt in Praśna, Anuvāka<lb>und Kaṇḍikā. Die letzten bezeichnen nicht Satzabschnitte, sondern<lb>umfassen ye 50 Wörter. Hdschr.
+USED   1.304 <HI code="TS. ANUKR.">TS. ANUKR. = ANUKRAMANIKĀ der TS. Hdschr.
+USED   1.305 <HI code="UJJVAL">UJJVAL = UJJVALADATTA, Commentator des UṆĀDIS.
+USED   1.306 <HI code="Uṇ.">Uṇ. = Die Uṇādi-Affixe. Herausgegeben und mit Anmerkungen und<lb>verschiedenen Indices versehen von OTTO BÖHTLINGK. St. Petersburg<lb>1844.
+USED   1.307 <HI code="UṆĀDIK.">UṆĀDIK. = UṆĀDIKOṢA, nach Anführungen im ŚKDR.
+USED   1.308 <HI code="UṆĀDIS.">UṆĀDIS. = UṆĀDISŪTRA.
+USED   1.309 <HI code="UPAL.">UPAL. = UPALEKHA de KRAMAPĀṬHA libellus. Ed. G. PERTSCH. Berolini<lb>1854. 8º.
+USED   1.310 <HI code="*UTT. RĀMAC.">*UTT. RĀMAC. = UTTARA-RĀMACARITRA, ed. Calc. (GILD. Bibl. 212).
+USED   1.311 <HI code="VAIDY.">VAIDY. = VAIDYAKA.
+USED   1.312 <HI code="VAIJ.">VAIJ. = VAIJAYANTĪ, ein Wörterbuch. Excerpte daraus, angeführt in den<lb>Scholien zu KIR. und ŚIŚ., verdanken wir Professor STENZLER.
+USED   1.313 <HI code="VĀYU-P.">VĀYU-P. = VĀYUPURĀṆA.
+USED   1.314 <HI code="VĀCASP.">VĀCASP. = VĀCASPATI.
+USED   1.315 <HI code="VĀLAKH.">VĀLAKH. = VĀLAKHILYA, die zwischen ṚV. 8, 48 und 49 eingeschobe-<lb>nen Lieder.
+USED   1.316 <HI code="Var.">Var. = Variante.
+USED   1.317 <HI code="Verz. d. Oxf. H.">Verz. d. Oxf. H. = AUFRECHT, Verzeichniss der Oxforder Handschriften, 1864.
+USED   1.318 <HI code="VARĀH. BṚH.">VARĀH. BṚH. = VARĀHAMIHIRA'S BṚHAJJĀTAKA. [Pagè-a+ 33]
+USED   1.319 <HI code="VARĀH. BṚH. S.">VARĀH. BṚH. S. = VARĀHAMIHIRA'S BṚHATSAM̃HITĀ.
+USED   1.320 <HI code="VARĀH. L. JĀT.">VARĀH. L. JĀT. = VARĀHAMIHIRA'S LAGHUJĀTAKA.
+UNUSED 1.321 <HI code="Vārtt.">Vārtt. = Vārttika von KĀTYĀYANA in BÖHTLINGK'S Ausg. des PĀṆINI.
+USED   1.322 <HI code="VĀSAV.">VĀSAV. = VĀSAVADATTĀ; s. Z. d. d. m. G. VIII, 530. fgg.
+UNUSED 1.323 <HI code="ved.">ved. = vedisch.
+USED   1.324 <HI code="*VEDĀNTAS.">*VEDĀNTAS. = VEDĀNTASĀRA, ed. Calc. (Gild. Bibl. 279).
+USED   1.325 <HI code="VEDA-P.">VEDA-P. = VEDAPURĀṆA.
+USED   1.326 <HI code="Verz. d. B. H.">Verz. d. B. H. = WEBER'S Verzeichniss der Berliner Sanskrit-Hand-<lb>schriften. Bildet den ersten Band von: Die Handschriften-Verzeich-<lb>nisse der Königlichen Bibliothek, herausgegeben von dem König-<lb>lichen Oberbibliothekar, Geheimen Regierungsrath Dr. PERTZ. Berlin<lb>1853. 8º.
+USED   1.327 <HI code="Verz. d. Kopenh. H.">Verz. d. Kopenh. H. = WESTERGAARD'S Verzeichniss der Kopenhagener<lb>Sanskrit-Handschriften in: Codices orientales bibliothecae regiae<lb>Havniensis yussu et auspiciis regis Daniae augustissimi Christiani<lb>octavi enumerati et descripti. Pars prior, codices indicos continens.<lb>Havniae 1846. 4º.
+USED   1.328 <HI code="Verz. d. Pet. H.">Verz. d. Pet. H. = BÖHTLINGK'S Verzeichniss der Petersburger Sanskrit-<lb>Handschriften in: DORN, das Asiatische Museum der Kais. Akad. der<lb>Wiss. St. Petersburg 1846. S. 720. fgg.
+USED   1.329 <HI code="VET.">VET. = VETĀLAPAÑCAVIM̃ŚATI in LASSEN'S Anthologie (LA).
+USED   1.330 <HI code="VIŚV.">VIŚV. = VIŚVĀMITRA'S Kampf in BÖHTLINGK'S Chrestomathie.
+USED   1.331 <HI code="VID.">VID. = Geschichte des VIDŪṢAKA in BÖHTLINGK'S Chrestomathie.
+USED   1.332 <HI code="VIKR. oder VIKRAM.">VIKR. oder VIKRAM. = VIKRAMORVAŚĪ, ed. BOLLENSEN (GILD. Bibl. 206).<lb>Eine einfache Zahl verweist auf einen Śloka, eine doppelte--auf<lb>Seite und Zeile.
+USED   1.333 <HI code="*VĪRAM.">*VĪRAM. = VĪRAMITRODAYA.
+USED   1.334 <HI code="*VIVĀDAC.">*VIVĀDAC. = VIVĀDACINTĀMAṆI, ed. Calc. (GILD. Bibl. 351).
+USED   1.335 <HI code="*VYAVAHĀRAT.">*VYAVAHĀRAT. = VYAVAHĀRATATTVA, ed. Calc. (GILD. Bibl. 342).
+USED   1.336 <HI code="VYUTP.">VYUTP. = VYUTPATTI oder MAHĀVYUTPATTI (s. Mél. asiat. II, 382), ein<lb>sanskrit-tibetisches Wörterbuch aus dem TAÑJUR (Bd. 123 der Sūtra,<lb>S. 223--377). Die Mittheilungen aus diesem Werke nebst andern<lb>auf den Budhismus bezüglichen Notizen verdanken wir A. SCHIEFNER. [Pagè-b+ 32]
+UNUSED 1.337 <HI code="v. l.">v. l. = varia lectio.
+USED   1.338 <HI code="VOP. oder VOPAD.">VOP. oder VOPAD. = VOPADEVA'S Grammatik, nach BÖHTLINGK'S Ausgabe<lb>(GILD. Bibl. 249, {%a.%} S. 170).
+USED   1.339 <HI code="VP.">VP. = VIṢṆUPURĀṆA. Es wird die WILSON'sche Uebersetzung (GILD.<lb>Bibl. 133) citirt.
+USED   1.340 <HI code="VS.">VS. = VĀJASANEYISAM̃HITĀ. The VĀYASANEYI-SANHITĀ in the MĀDHYANDINA<lb>-- and the KĀṆVA-ŚĀKHĀ with the commentary of MAHĪDHARA, edited<lb>by Dr. ALBRECHT WEBER. Berlin Ferd. Dümmler's Verlagṣandlung.<lb>London Williams and Norgate. 1852. 4º.
+USED   1.341 <HI code="VS. PRĀT.">VS. PRĀT. = PRĀTIŚĀKHYA zur VĀJASANEYISAM̃HITĀ, citirt nach Adhyāya<lb>und Sūtra. Hdschr. S. ROTH in der Einl. z. NIR. S. XLVI.
+USED   1.342 <HI code="WASSILYEW">WASSILYEW = W. WASSILJEW, Buddhismus, seine Dogmen, Geschichte und Literatur. Th. 1. St. Petersburg 1857.
+USED   1.343 <HI code="WEBER, RĀMAT. UP.">WEBER, RĀMAT. UP. = RĀMATĀPAṆĪYOPAṆIṢAD, herausgegeben von A. WEBER.
+USED   1.344 <HI code="WEST.">WEST. = WESTERGAARD'S Radices (GILD. Bibl. 42).
+USED   1.345 <HI code="WILS.">WILS. = WILSON'S Wörterbuch (GILD. Bibl. 37).
+USED   1.346 <HI code="WILSON, Sel. Works">WILSON, Sel. Works = Select Works of HORACE HAYMAN WILSON, herausgegeben von F. E. HALL.
+USED   1.347 <HI code="WIND. Sancara">WIND. Sancara = FRID. H. H. WINDISCHMANNI Sancara sive de theo-<lb>logumenis Vedanticorum. Bonnae 1833.
+USED   1.348 <HI code="WISE">WISE = Commentary on the Hindu System of Medicine, by T. A.<lb>WISE, M. D. Calcutta 1845. 8º.
+USED   1.349 <HI code="Z. d. d. m. G.">Z. d. d. m. G. = Zeitschrift der Deutschen morgenländischen Gesell-<lb>schaft. Leipzig.
+USED   1.350 <HI code="Z. f. d. K. d. M.">Z. f. d. K. d. M. = Zeitschrift für die Kunde des Morgenlandes. Göt-<lb>tingen (Bd. I--III) und Bonn (Bd. IV--VII).
+UNUSED 1.351 <HI code="Z. f. d. W. d. Spr.">Z. f. d. W. d. Spr. = Zeitschrift für die Wissenschaft der Sprache.<lb>Herausgegeben von Dr. A. HOEFER.
+USED   1.352 <HI code="Z. f. vgl. Spr.">Z. f. vgl. Spr. = Zeitschrift für vergleichende Sprachforschung auf dem<lb>Gebiete des Deutschen, Griechischen und Lateinischen herausgege-<lb>ben von Dr. THEODOR AUFRECHT und Dr. ADALBERT KUHN. Berlin.
+UNUSED 1.353 <HI code="Zur Geschichte u. s. w. (LASSEN,)">Zur Geschichte u. s. w. (LASSEN,) = Zur Geschichte der Griechischen<lb>und Indoskythischen Könige in Baktrien, Kabul und Indien durch<lb>Entzifferung. der Altkabulischen Legenden auf ihren Münzen, von<lb>CHRISTIAN LASSEN. Bonn 1838. 8º.
+USED   1.354 <HI code="Zur L. u. G. d. w. (ROTH)">Zur L. u. G. d. w. (ROTH) = Zur Literatur und Geschichte des Weda.<lb>Drei Abhandlungen von RUDOLPH ROTH. Stuttgart 1846.
 USED   2.001 <HI code="AIT. ĀR.">AIT. ĀR. = AITAREYĀRAṆYAKA; nach Mittheilungen von A. WEBER.
 USED   2.002 <HI code="BAUDH.">BAUDH. = BAUDHĀYANA.
 UNUSED 2.003 <HI code="Berichte d. k. s. Ges. d. Ww.">Berichte d. k. s. Ges. d. Ww. = Berichte der königlich-sächsischen<lb>Gesellschaft der Wissenschaften.
