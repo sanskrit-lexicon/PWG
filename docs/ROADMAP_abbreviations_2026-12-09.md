@@ -154,6 +154,15 @@ registry as a labelled secondary source (`=A`), taking unmatched instances
 bibliography rows were copied (provenance). 11-12-2026: placeholder review
 (half the authority mass has no expansion) → `--authority-mode verified`,
 8,755 authority instances all with real titles (unmatched 22,792).
+**Status 13-12-2026 (H8894):** bibliography additions landed — 13
+triage-decisioned works added through the concat sources (never hand-editing
+`pwgbib14_roman.txt`; historical 16-row curation captured as
+`pwgbib14_code_fixups.json` + `pwgbib14_apply_fixups.py` with a byte-identity
+control proof): default-run unmatched 30,821 → **15,520** (15,301 converted,
+0 regressions); matched 313,408 → 328,709; records 422 → 435 (411 used).
+Report: [abbrv_w3_additions_H8894_2026-12-13.md](https://github.com/sanskrit-lexicon/PWG/blob/main/pwg_ls/pwg_dhaval/abbrvwork/abbrv_w3_additions_H8894_2026-12-13.md).
+Parked: `ŚABDĀRTHAK. bei WILSON` (unverified identification), markup-defect
+fragments (W4).
 11-12-2026: the UNUSED bibliography rows are triaged by
 `abbrv7_unused_triage.py` → `abbrv_w3_unused_2026-12-11.md`: of the 23
 UNUSED lines in the committed usage file (the 09-12 baseline table said 24;
