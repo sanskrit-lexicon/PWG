@@ -27,7 +27,13 @@ import abbrv4
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_PWGBIB = os.path.join(HERE, '../../pwgbib/digitization/pwgbib14_roman.txt')
-DEFAULT_AUTHORITY = (
+# 14-12-2026 (bughunt N5): PWG_AUTHORITY (env) overrides the machine-specific
+# fallback below, which stays only as the last resort for the box the script
+# was written on. On any other clone, export PWG_AUTHORITY (or pass
+# --authority) pointing at your csl-pywork pwgbib_input.txt; a missing file
+# still exits 1 with a clean message.
+DEFAULT_AUTHORITY = os.environ.get(
+    'PWG_AUTHORITY',
     '/Users/mac/Documents/GitHub/csl-pywork/v02/distinctfiles/pwg/'
     'pywork/pwgauth/pwgbib_input.txt'
 )
