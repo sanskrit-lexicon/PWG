@@ -388,4 +388,21 @@ surfacing as silent output drift.
 `[Page…]` markers monotonic per volume, gaps beyond a known set → flag: catches scan-drop
 errors in future csl-orig ingests. Nice-to-have.
 
+### O1b status (14-12 late lane): measured, designed, implementation owed
+
+The re-derived 216-row overlay decomposes (measured by content-strip + committed-position
+classification, this lane): **74 cascade-reclassifiable** rows (difflib's raw opcode pairing
+around each insertion boundary emits fake replace pairs — gen `HĀR.` ↔ com `HEM. YOGAŚ.`
+when HEM. YOGAŚ. is merely inserted before HĀR.), ~30 boundary junk of the same family not
+caught by the first pass, **~28 legacy hand-curations** (semantically load-bearing), and the
+remainder genuine content diffs. The fix is a **content-first derive alignment**: inside each
+replace block, match committed lines to id-stripped-equal generated partners one-to-one
+under the shift model, suppress those (the engine renumbers), treat unmatched committed
+lines as insertions anchored on the preceding generated line, and refuse unmatched
+generated tails (content dropped). Sketched this lane, **not executed**: the walk ordering
+(replace-before-insertion inside one block) has a mispairing subtlety that surfaced in the
+unit fixtures, and this is the published bibliography's pipeline — the rewrite owes
+RCA-grade alignment tests before it touches main. Owner: a fresh lane with the sketch above;
+~2–3 h. Expected end state: overlay ≈ 43 rows (28 + 15).
+
 _Dr. Mārcis Gasūns_
