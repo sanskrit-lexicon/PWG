@@ -214,7 +214,13 @@ def clean_special(a,clean):
 # Feb 16, 2016 (ejf).  Refactor, so that all the 'cleaning' logic
 # for one element (a,b,c,d) of properrefs is done in this function.
 # The reason is so that another program can re-use these details.
+_CLEAN_CACHE = {}
 def clean_one_properref(a,b,d):
+ # Memoised on `a` only: b and d are unused, and the body (re.sub chain +
+ # clean_special table lookup) is pure in `a`. Callers invoke this per
+ # citation instance (~344k) for ~9.3k unique abbreviations.
+ if a in _CLEAN_CACHE:
+  return _CLEAN_CACHE[a]
  # Nov 28, 2015. ejf first remove (...)  and [...]
  clean = a
  clean = re.sub(r'(.)\(.*?\)',r'\1',clean)
@@ -234,4 +240,5 @@ def clean_one_properref(a,b,d):
  clean = re.sub(r' +$','',clean)
  # Dec 13, 2015. Special cleaning
  clean = clean_special(a,clean)
+ _CLEAN_CACHE[a] = clean
  return clean
