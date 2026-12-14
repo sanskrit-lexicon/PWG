@@ -399,10 +399,20 @@ remainder genuine content diffs. The fix is a **content-first derive alignment**
 replace block, match committed lines to id-stripped-equal generated partners one-to-one
 under the shift model, suppress those (the engine renumbers), treat unmatched committed
 lines as insertions anchored on the preceding generated line, and refuse unmatched
-generated tails (content dropped). Sketched this lane, **not executed**: the walk ordering
-(replace-before-insertion inside one block) has a mispairing subtlety that surfaced in the
-unit fixtures, and this is the published bibliography's pipeline — the rewrite owes
-RCA-grade alignment tests before it touches main. Owner: a fresh lane with the sketch above;
-~2–3 h. Expected end state: overlay ≈ 43 rows (28 + 15).
+generated tails (content dropped). **IMPLEMENTED same day, fresh cold lane (O1b landed):** the sketch's
+walk-ordering trap turned out to sit one level higher — difflib itself must run on
+**id-stripped** lines (raw ids renumber under insertions, so raw-line diffing fragments one
+logical cascade into fake replace+insert block pairs; the first attempt's unit fixtures
+exposed exactly this). Structure = difflib over stripped lines; events carved per block
+content-first: (a) id-stripped-equal partner under the shift model → suppressed (engine
+renumbers); (b) unmatched committed line whose generated neighbour still has a downstream
+partner → INSERTION anchored on the last consumed line; (c) otherwise → REPLACEMENT in
+place, id slot validated as apply() will; unconsumed generated tail → refuse (content
+lost). RCA-grade pins added for each measured family: cascade-insertion-collapse,
+insertion+replacement mixed, replacement-in-place, page-row invariance, id-drift refusal,
+in-block loss refusal. **Result: overlay 216 → 43 rows (28 1:1 + 15 insertions)** — the
+28 survivors are exactly the load-bearing hand-curations (code fixes, `Yourn. as.`→
+`Journ. as.`, `BHAT4T4A`→`BHAṬṬA`); zero junk rows. Gate re-verified exit 0, final diff 0,
+suite **121 passed**, ruff clean.
 
 _Dr. Mārcis Gasūns_
