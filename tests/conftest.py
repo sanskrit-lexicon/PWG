@@ -38,6 +38,27 @@ def load_module(name, relpath):
     return mod
 
 
+def tracked_files(suffix):
+    """Repo-relative paths ending in ``suffix``, git-tracked only.
+
+    Gates walk tracked files, not the filesystem: an untracked tree in the
+    working copy (a sibling checkout, a scratch dir) must not break or
+    pollute CI gates — the shellcheck gate was live-red in a dirty shared
+    tree while green in CI for exactly this reason (14-12-2026 drain).
+    Falls back to a filesystem walk when git is unavailable, mirroring
+    test_copy_parity.py's original pattern.
+    """
+    try:
+        out = subprocess.run(
+            ["git", "ls-files"], cwd=REPO, capture_output=True, text=True,
+            check=True).stdout
+        return sorted(f for f in out.splitlines() if f.endswith(suffix))
+    except Exception:
+        return sorted(
+            str(p.relative_to(REPO)) for p in REPO.rglob("*" + suffix)
+            if ".git" not in p.parts and "__pycache__" not in p.parts)
+
+
 def run_py(script, args, cwd=None):
     """Run a repo script as a real subprocess (CLI entry point)."""
     return subprocess.run(

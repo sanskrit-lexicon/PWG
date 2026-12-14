@@ -7,14 +7,21 @@ import io
 import codecs
 import datetime
 import sys
-# use transcoder from another directory
-sys.path.append('../../pwgbib/digitization')
+from pathlib import Path
+# use transcoder from another directory — resolved from this script's own
+# location, not the caller's CWD (14-12-2026 drain of bughunt O6; previously
+# '../../pwgbib/digitization' + transcoder_set_dir('') made the chain
+# runnable correctly only from abbrvwork/ itself, failing loud elsewhere).
+_HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(_HERE / "../../pwgbib/digitization"))
 import transcoder
 # we must use a different as_roman transcoder here than was
 # used in pwgbib/digitization
-# Specifically, for 'C2'
+# Specifically, for 'C2' (-> ś here; the digitization chain maps ç -> ś
+# instead — the two as_roman*.xml copies diverge INTENTIONALLY, do not
+# single-source them; bughunt 14-12 O6 reconsidered 14-12-2026 drain).
 #transcoder.transcoder_set_dir('../../pwgbib/digitization')
-transcoder.transcoder_set_dir('')
+transcoder.transcoder_set_dir(str(_HERE))
 
 from clean_proper import clean_one_properref  # Feb 16, 2016
 def printtimestamp():

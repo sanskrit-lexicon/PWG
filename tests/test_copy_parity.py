@@ -30,7 +30,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from conftest import REPO
+from conftest import REPO, tracked_files
 
 BASELINE = REPO / "tests" / "fixtures" / "copy_parity_baseline.json"
 EXCLUDED = {"parseheadline.py", "updateByLine.py"}
@@ -39,14 +39,8 @@ MIN_SIZE = 100  # bytes; keeps trivial placeholders out of the lock
 
 
 def _tracked_py():
-    try:
-        out = subprocess.run(
-            ["git", "ls-files"], cwd=REPO, capture_output=True, text=True,
-            check=True).stdout
-        return [f for f in out.splitlines() if f.endswith(".py")]
-    except Exception:
-        return [str(p.relative_to(REPO)) for p in REPO.rglob("*.py")
-                if ".git" not in p.parts]
+    # Shared walk (conftest.tracked_files, hoisted 14-12-2026 from here).
+    return tracked_files(".py")
 
 
 def _md5(relpath):

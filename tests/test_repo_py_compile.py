@@ -10,6 +10,8 @@ import py_compile
 import warnings
 from pathlib import Path
 
+from conftest import tracked_files
+
 REPO = Path(__file__).resolve().parents[1]
 
 #: Declared-py2 / archive prefixes — never walked. Each is declared by policy:
@@ -35,13 +37,14 @@ SKIP_PARTS = {"__pycache__", ".git"}
 
 
 def _maintained_py_files():
-    for path in sorted(REPO.rglob("*.py")):
-        if SKIP_PARTS & set(path.parts):
+    # Tracked files only (conftest.tracked_files): untracked trees in a
+    # working copy must not enter the gate — CI sees tracked files only.
+    for rel in tracked_files(".py"):
+        if SKIP_PARTS & set(Path(rel).parts):
             continue
-        rel = path.relative_to(REPO).as_posix()
         if rel.startswith(DECLARED_PY2_PREFIXES):
             continue
-        yield rel, path
+        yield rel, REPO / rel
 
 
 def test_every_maintained_python_file_parses_under_py3():

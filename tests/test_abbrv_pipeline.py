@@ -43,13 +43,27 @@ def test_abbrv3_counts_occurrences(tmp_path):
     src = tmp_path / "properrefs.txt"
     src.write_text("RV. 1@A10C2V@1\nRV. 2@A10C2V@2\nMBH.@M B@3\n", encoding="utf-8")
     dst = tmp_path / "sortedcrefs.txt"
-    # cwd matters: abbrv3.py reads as_roman1.xml from the working directory.
-    r = run_py(ABBRVWORK / "abbrv3.py", [src, dst], cwd=ABBRVWORK)
+    # 14-12-2026 drain (bughunt O6): abbrv3 resolves its transcoder + xml
+    # from its own script dir, so any CWD works — pinned from REPO root.
+    r = run_py(ABBRVWORK / "abbrv3.py", [src, dst], cwd=REPO)
     assert r.returncode == 0, r.stderr
     rows = [line.split("@") for line in dst.read_text(encoding="utf-8").splitlines()]
     counts = {row[1]: row[2] for row in rows}
     assert counts["RV."] == "2"
     assert counts["MBH"] == "1"
+
+
+def test_abbrv3_c2_mapping_is_the_intentional_as_roman1_divergence(tmp_path):
+    """Bughunt 14-12 O6 reconsidered: as_roman1.xml (abbrv3) vs as_roman.xml
+    (digitization) diverge INTENTIONALLY — C2 -> Ś here, ç -> ś there.
+    Single-sourcing the maps would silently change one chain's output."""
+    src = tmp_path / "properrefs.txt"
+    src.write_text("C2.@k@1\n", encoding="utf-8")
+    dst = tmp_path / "sortedcrefs.txt"
+    r = run_py(ABBRVWORK / "abbrv3.py", [src, dst], cwd=REPO)
+    assert r.returncode == 0, r.stderr
+    row = dst.read_text(encoding="utf-8").splitlines()[0].split("@")
+    assert row[0] == "Ś"  # transcoded form; row[1] is the untouched C2
 
 
 def test_abbrv0_scrapes_ls():
