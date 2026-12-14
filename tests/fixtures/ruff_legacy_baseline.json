@@ -1,0 +1,149 @@
+{
+ "generated": "2026-12-14 (bughunt 14-12 V3)",
+ "findings": [
+  [
+   "pwg_ls2/RV/changecode/changes_01b.py",
+   48,
+   "F821",
+   "Undefined name `change3parm_case`"
+  ],
+  [
+   "pwg_ls2/RV/lsextract.py",
+   46,
+   "F821",
+   "Undefined name `ls_questionmark`"
+  ],
+  [
+   "pwg_ls2/ak/lsextract_all.py",
+   46,
+   "F821",
+   "Undefined name `ls_questionmark`"
+  ],
+  [
+   "pwg_ls2/ak/lsextract_all.py",
+   338,
+   "F821",
+   "Undefined name `abbrev`"
+  ],
+  [
+   "pwg_ls2/ak/lsextract_all.py",
+   338,
+   "F821",
+   "Undefined name `lsentries`"
+  ],
+  [
+   "pwg_ls2/ak/make_change.py",
+   9,
+   "F821",
+   "Undefined name `metaline1`"
+  ],
+  [
+   "pwg_ls2/ak/make_change.py",
+   42,
+   "F821",
+   "Undefined name `ls_questionmark`"
+  ],
+  [
+   "pwg_ls2/hariv/make_change2_ls.py",
+   670,
+   "F821",
+   "Undefined name `changef`"
+  ],
+  [
+   "pwg_ls2/lsnum1/lsextract_all.py",
+   46,
+   "F821",
+   "Undefined name `ls_questionmark`"
+  ],
+  [
+   "pwg_ls2/lsnum1/make_change_b.py",
+   89,
+   "F821",
+   "Undefined name `ls`"
+  ],
+  [
+   "pwg_ls2/lsnum1/make_change_b.py",
+   749,
+   "F821",
+   "Undefined name `lastls`"
+  ],
+  [
+   "pwg_ls2/lsunknown/lsextract_all.py",
+   46,
+   "F821",
+   "Undefined name `ls_questionmark`"
+  ],
+  [
+   "pwg_ls2/lsunknown/lsextract_all.py",
+   339,
+   "F821",
+   "Undefined name `abbrev`"
+  ],
+  [
+   "pwg_ls2/lsunknown/lsextract_all.py",
+   339,
+   "F821",
+   "Undefined name `lsentries`"
+  ],
+  [
+   "pwg_ls2/mbh1/lsextract.py",
+   46,
+   "F821",
+   "Undefined name `ls_questionmark`"
+  ],
+  [
+   "pwg_ls2/mbh1/lsextract_all.py",
+   46,
+   "F821",
+   "Undefined name `ls_questionmark`"
+  ],
+  [
+   "pwg_ls2/mbh1/lsextract_all.py",
+   325,
+   "F821",
+   "Undefined name `abbrev`"
+  ],
+  [
+   "pwg_ls2/mbh1/lsextract_all.py",
+   325,
+   "F821",
+   "Undefined name `lsentries`"
+  ],
+  [
+   "pwg_ls2/mbh1/make_change_space.py",
+   46,
+   "F821",
+   "Undefined name `ls_questionmark`"
+  ],
+  [
+   "pwg_ls2/pratishakya/changes_remark.py",
+   48,
+   "F821",
+   "Undefined name `ls_questionmark`"
+  ],
+  [
+   "pwg_ls2/pratishakya/lsextract.py",
+   46,
+   "F821",
+   "Undefined name `ls_questionmark`"
+  ],
+  [
+   "pwg_ls2/ramayana0/lsextract_v1.py",
+   46,
+   "F821",
+   "Undefined name `ls_questionmark`"
+  ],
+  [
+   "pwg_ls2/ramayana0/lsextract_v2.py",
+   46,
+   "F821",
+   "Undefined name `ls_questionmark`"
+  ],
+  [
+   "pwg_ls2/ramayana0/lsextract_v3.py",
+   46,
+   "F821",
+   "Undefined name `ls_questionmark`"
+  ]
+ ]
+}

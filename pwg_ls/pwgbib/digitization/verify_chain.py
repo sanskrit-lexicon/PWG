@@ -86,8 +86,17 @@ def diff_pairs(committed_path, generated_path):
 
 
 def fingerprint(pairs):
+    # O3 (bughunt 14-12): the sorted hash is order-blind — a line scramble
+    # inside a known-divergence set would pass. The seq hash pins order too.
+    # The final file at diff-0 is already sequence-exact; this hardens the
+    # intermediates' frozen-divergence baselines.
     payload = json.dumps(sorted(pairs), ensure_ascii=False, sort_keys=True)
-    return {"n": len(pairs), "sha256": hashlib.sha256(payload.encode("utf-8")).hexdigest()}
+    seq_payload = json.dumps(pairs, ensure_ascii=False)
+    return {
+        "n": len(pairs),
+        "sha256": hashlib.sha256(payload.encode("utf-8")).hexdigest(),
+        "seq_sha256": hashlib.sha256(seq_payload.encode("utf-8")).hexdigest(),
+    }
 
 
 def collect(emit_dir=None):
