@@ -430,12 +430,20 @@ if __name__ == "__main__":
  filein1 = argv[1] # pwgbib14_roman.txt
  filematch = argv[2] # abbrvoutpu/matchcrefs.txt
  # read and parse filein
+ # 14-12-2026 (bughunt N6): malformed @-rows die here with file+line
+ # context, not as a bare unpack ValueError inside Match.
+ crefs=[]
  with io.open(filein,"r",encoding="utf-8") as f:
   # fields: 
   #   cleaned abbreviation in roman
   #   cleaned abbreviation in AS
   #   count
-  crefs = [x.rstrip('\r\n').split('@') for x in f]
+  for ln,line in enumerate(f,1):
+   row = line.rstrip('\r\n').split('@')
+   if len(row) != 3:
+    print("%s line %d: expected 3 @-fields, got %d: %r" %(filein,ln,len(row),line.rstrip('\r\n')))
+    sys.exit(1)
+   crefs.append(row)
  print(len(crefs))
  # read pwgbib14
  bibrecs = init_bibrecs(filein1)
