@@ -431,4 +431,34 @@ in-block loss refusal. **Result: overlay 216 → 43 rows (28 1:1 + 15 insertions
 `Journ. as.`, `BHAT4T4A`→`BHAṬṬA`); zero junk rows. Gate re-verified exit 0, final diff 0,
 suite **121 passed**, ruff clean.
 
+### O4 follow-up sweep (14-12 late lane): the 18 REDs resolved per class
+
+The first hygiene-census run surfaced 18 RED shared main trees; MG ruled «go» on the
+rescue pass. Per-class outcomes:
+
+- **kosha — LANDED**: 3 real unpushed commits (09–11-12, eval/nlp: ACL metrics uplift,
+  multi-label WSD, sanskrit_util canonicalization) cherry-picked clean onto fresh main,
+  PR [gasyoun/kosha#793](https://github.com/gasyoun/kosha/pull/793) merged (admin — base
+  branch policy). ffsync's `skip-unpushed` refusal was correct: the tree carried work,
+  not drift.
+- **SanskritGrammar — PARKED at PR [gasyoun/SanskritGrammar#1282](https://github.com/gasyoun/SanskritGrammar/pull/1282)**:
+  the 13-day-old basis-tuple commit (P-02 Yartseva, 44 tests pass) conflicts
+  SEMANTICALLY — upstream rebuilt `kontragram/data/contrastive/relations.tsv` (new
+  schema, legacy reclassification) across 53 commits. Landing needs the 9 tuples
+  re-expressed in the new schema + tests re-run: domain work on the methodology,
+  documented on the PR. Not auto-merged.
+- **deepseek-harness — DE-RISKED**: the shared tree had sat on `feat/goal-subgoals`
+  (11 coherent commits, 24-10) for 7 weeks. Branch pushed to the fork
+  (`gasyoun/deepseek-harness`, 42688e3720); the shared tree returned to master and
+  ff-merged to origin tip. Upstream PR impossible from gasyoun (no CreatePullRequest
+  rights on the upstream org) — fork-only rescue.
+- **8 beaverbeard book repos — BLOCKED, @DECIDE filed**: the identical SKILL.md edits
+  (opencode/autoinvoke=false) are 25–55 days stale vs upstream frontmatter rewrites,
+  and gasyoun has no push rights on beaverbeard. Fresh minimal metadata patches were
+  built and verified against current upstream content (apply clean); landing awaits the
+  access ruling. GTD @DECIDE minted (Veche).
+- **Veche detached HEAD + Systema-Sanscriticum (behind=54, dirty=3, ahead=2, prod)** —
+  untouched by design: claim-held / production; heal legs exist, ruling stays with MG.
+
+_Dr. Mārcis Gasūns_
 _Dr. Mārcis Gasūns_
