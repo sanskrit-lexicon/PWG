@@ -2,6 +2,7 @@
 #!/usr/bin/env python
 # This Python file uses the following encoding: utf-8
 import re
+import io
 import codecs
 import datetime
 import sys
@@ -45,7 +46,7 @@ if __name__ == "__main__":
  filenum = sys.argv[2] # abbrvoutput/purenumberabbrvlist.txt
  fileprop = sys.argv[3] # abbrvoutput/properrefs.txt
  # read and parse filein
- with codecs.open(filein,"r","utf-8") as f:
+ with io.open(filein,"r",encoding="utf-8") as f:
   abbrvlist = [x.rstrip('\r\n').split('@') for x in f]
  print(len(abbrvlist))
  print("Segregating references with only numbers to abbrvoutput/purenumberabbrvlist.txt and ")

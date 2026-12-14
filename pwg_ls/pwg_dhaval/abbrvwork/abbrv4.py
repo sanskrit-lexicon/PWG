@@ -4,6 +4,7 @@
 # abbrv3.py
 import os
 import re
+import io
 import codecs
 import datetime
 import sys
@@ -27,7 +28,7 @@ def aliases():
     path = os.path.join(os.path.dirname(os.path.abspath(__file__)), ALIAS_FILE)
     exact = {}
     prefix = []
-    with codecs.open(path, 'r', 'utf-8') as f:
+    with io.open(path, 'r', encoding='utf-8') as f:
         for line in f:
             line = line.rstrip('\r\n')
             if not line or line.startswith('#'):
@@ -124,7 +125,7 @@ def load_authority(path, verified_only=False):
     idx = {}
     collisions = set()
     skipped = 0
-    with codecs.open(path, 'r', 'utf-8') as f:
+    with io.open(path, 'r', encoding='utf-8') as f:
         for line in f:
             fields = line.rstrip('\r\n').split('\t')
             if len(fields) < 4:
@@ -191,7 +192,7 @@ class Bibrec(object):
   self.used = False  # do any references match to this one?
 
 def init_bibrecs(filein):
- with codecs.open(filein,"r","utf-8") as f:
+ with io.open(filein,"r",encoding="utf-8") as f:
   recs=[]
   for x in f:
    rec = Bibrec(x)
@@ -416,7 +417,7 @@ if __name__ == "__main__":
  filein1 = argv[1] # pwgbib14_roman.txt
  filematch = argv[2] # abbrvoutpu/matchcrefs.txt
  # read and parse filein
- with codecs.open(filein,"r","utf-8") as f:
+ with io.open(filein,"r",encoding="utf-8") as f:
   # fields: 
   #   cleaned abbreviation in roman
   #   cleaned abbreviation in AS

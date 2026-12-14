@@ -5,6 +5,7 @@
 # 02-28-2017. This version also keeps the original LS field,
 # as well as the cleaned LS field.
 import re
+import io
 import codecs
 import datetime
 import sys
@@ -42,7 +43,7 @@ if __name__ == "__main__":
  filein = sys.argv[1]  # abbrvoutput/properrefs.txt
  fileclean = sys.argv[2] # abbrvoutput/cleanrefs.txt
  # read and parse filein
- with codecs.open(filein,"r","utf-8") as f:
+ with io.open(filein,"r",encoding="utf-8") as f:
   properrefs = [x.rstrip('\r\n').split('@') for x in f]
  print(len(properrefs))
 

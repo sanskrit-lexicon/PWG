@@ -24,7 +24,7 @@
 """
 #
 from __future__ import print_function
-import re,sys
+import re, sys, io
 import codecs
 sys.stdout.reconfigure(encoding='utf-8') 
 class Change(object):
@@ -66,7 +66,7 @@ class Change(object):
 
 def init_changein(changein ):
  changes = [] # ret
- f = codecs.open(changein,encoding='utf-8',mode='r')
+ f = io.open(changein,encoding='utf-8',mode='r')
  n = 0
  sep='XXXX'
  for line in f:
@@ -89,7 +89,7 @@ def update(filein,changein,fileout):
  # determine change structure from changein file
  changes = init_changein(changein)
  # initialize input records
- with codecs.open(filein,encoding='utf-8',mode='r') as f:
+ with io.open(filein,encoding='utf-8',mode='r') as f:
   # recs is a list of lines, to accomodate 'ins' and 'del'
   recs = [[line.rstrip('\n\r')] for line in f]
   print(len(recs),"lines read from",filein)
