@@ -27,14 +27,29 @@ volume, so they must never be keys):
     (because its source line changed) fails the run instead of silently
     curating the wrong line.
 
+Engine renumbering (bughunt 14-12-2026 O1, MG: go): every line of the final
+file carries a leading `v.nnn` sequence id derived from the volume's line
+positions, so K insertion rows into a volume renumber ALL subsequent lines of
+that volume. Instead of carrying one noisy 1:1 row per shifted line (the
+re-derived overlay had ~200 of them after 15 insertions), apply() renumbers
+passthrough lines in place: an insertion whose committed id equals the
+anchor's committed id + 1 increments that volume's shift; every later
+passthrough of the same volume is emitted with id+shift; 1:1 payloads keep
+their committed text unchanged. Any id that does not fit this model (a payload
+id, or a shifted id, out of step with the accumulated shift) fails the run
+loudly — the overlay never silently renumbers beyond the model.
+
 --derive rebuilds the overlay from the committed file; it aligns the generated
 and committed line sequences (difflib), turns differing line pairs into 1:1
 rows and committed-only lines into `+` insertion rows anchored on the last
-matching generated line before them. It refuses (fail-closed, never silently)
-when the committed file LOSES lines the chain generates (curation cannot drop
-generated lines — that divergence belongs in the reviewed originals), when an
-insertion would sit before the first generated line (no anchor exists), or
-when a key/anchor is not unique in the generated stream.
+matching generated line before them, and — using the same shift model —
+suppresses rows that differ only by the renumbered id (the engine renumbers
+those). It refuses (fail-closed, never silently) when the committed file LOSES
+lines the chain generates (curation cannot drop generated lines — that
+divergence belongs in the reviewed originals), when an insertion would sit
+before the first generated line (no anchor exists), when a key/anchor is not
+unique in the generated stream, or when a committed id is out of step with
+the shift model.
 
 Usage:
     python3 apply_curation.py <generated> <curation.tsv> <output>
@@ -45,6 +60,40 @@ import difflib
 import sys
 
 INSERT_MARK = "+"
+import re
+
+ID_RE = re.compile(r"^(\d+)\.(\d{3}) ")
+
+
+def _parse_id(line):
+    """Leading `v.nnn` id of a final-file line → (vol, seq) or (None, None)."""
+    m = ID_RE.match(line)
+    if not m:
+        return None, None
+    return m.group(1), int(m.group(2))
+
+
+def _bump_shift(inserted_line, shifts):
+    """One inserted ENTRY advances its volume's committed sequence by one."""
+    vol, seq = _parse_id(inserted_line)
+    if vol is not None and seq != 0:
+        shifts[vol] = shifts.get(vol, 0) + 1
+
+
+def _renumber(line, shift):
+    """Emit the line with its leading id advanced by `shift`.
+
+    Seq-0 rows (`v.000` page/volume-note markers) are shift-INVARIANT: the
+    committed bibliography numbers them 0 regardless of inserted entries
+    (probed 14-12: committed `[Page…]` rows carry v.000 throughout), so only
+    entry rows (seq > 0) renumber.
+    """
+    if not shift:
+        return line
+    m = ID_RE.match(line)
+    if not m or int(m.group(2)) == 0:
+        return line
+    return "%s.%03d %s" % (m.group(1), int(m.group(2)) + shift, line[m.end():])
 
 
 def read_lines(path):
@@ -84,15 +133,37 @@ def apply(generated, curation_path, output):
     out = []
     used = {}
     used_ins = {}
+    shifts = {}  # volume -> accumulated inserted-entry count at this position
     for n, line in enumerate(gen, 1):
+        vol, seq = _parse_id(line)
         if line in rows:
             used[line] = n
-            out.append(rows[line])
+            payload = rows[line]
+            pvol, pseq = _parse_id(payload)
+            if pvol is not None and vol is not None and seq != 0:
+                if pvol != vol or pseq != seq + shifts.get(vol, 0):
+                    raise SystemExit(
+                        "overlay row for line %d carries committed id %s.%03d but the "
+                        "shift model says %s.%03d (gen seq %d + shift %d) — the committed "
+                        "numbering is out of step with the insertions; re-derive the overlay"
+                        % (n, pvol, pseq, pvol, seq + shifts.get(vol, 0), seq, shifts.get(vol, 0)))
+            out.append(payload)
         else:
-            out.append(line)
+            out.append(_renumber(line, shifts.get(vol, 0) if vol else 0))
         for ins in inserts.get(line, ()):
+            ivol, iseq = _parse_id(ins)
             used_ins.setdefault(line, 0)
             used_ins[line] += 1
+            if ivol is None or vol is None or ivol != vol:
+                raise SystemExit(
+                    "insertion anchored at line %d must carry the anchor volume's id "
+                    "(got %r)" % (n, ins[:80]))
+            expected = seq + shifts.get(ivol, 0) + 1
+            if iseq != expected:
+                raise SystemExit(
+                    "insertion after line %d carries committed id %s.%03d but the shift "
+                    "model says %s.%03d — re-derive the overlay" % (n, ivol, iseq, ivol, expected))
+            shifts[ivol] = shifts.get(ivol, 0) + 1
             out.append(ins)
     unused = sorted(set(rows) - set(used))
     if unused:
@@ -125,6 +196,7 @@ def derive(generated, committed, curation_path):
     gen = read_lines(generated)
     com = read_lines(committed)
     sm = difflib.SequenceMatcher(None, gen, com, autojunk=False)
+    shifts = {}  # volume -> accumulated insertions, mirrored from apply()
     events = []  # (kind, key, payload) in committed order
     for tag, i1, i2, j1, j2 in sm.get_opcodes():
         if tag == "equal":
@@ -143,18 +215,29 @@ def derive(generated, committed, curation_path):
             anchor = gen[i1 - 1]
             for j in range(j1, j2):
                 events.append(("insert", anchor, com[j]))
+                _bump_shift(com[j], shifts)
             continue
         # replace: pair the overlap per line; committed leftovers are
-        # insertions after the last paired generated line.
+        # insertions after the last paired generated line. Pairs that differ
+        # only by the renumbered id (shift model) are suppressed — the engine
+        # renumbers passthrough lines itself (O1).
         pair = min(i2 - i1, j2 - j1)
         for k in range(pair):
             g, c = gen[i1 + k], com[j1 + k]
-            if g != c:
-                events.append(("row", g, c))
+            if g == c:
+                continue
+            gvol, gseq = _parse_id(g)
+            cvol, cseq = _parse_id(c)
+            if (gvol is not None and cvol == gvol
+                    and ID_RE.sub("", g, count=1) == ID_RE.sub("", c, count=1)
+                    and (cseq == gseq == 0 or cseq == gseq + shifts.get(gvol, 0))):
+                continue
+            events.append(("row", g, c))
         if j2 - j1 > pair:
             anchor = gen[i1 + pair - 1]
             for j in range(j1 + pair, j2):
                 events.append(("insert", anchor, com[j]))
+                _bump_shift(com[j], shifts)
     keys = {k for kind, k, _ in events if kind == "row"}
     anchors = {k for kind, k, _ in events if kind == "insert"}
     _check_unique(gen, keys, "source")

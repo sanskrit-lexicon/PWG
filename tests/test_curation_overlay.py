@@ -28,31 +28,56 @@ def _write(tmp_path, name, lines):
 
 
 def test_apply_insertion_and_replacement_round_trip(tmp_path):
+    # O1 model: the inserted entry carries the anchor's committed seq + 1 and
+    # every later passthrough of that volume is renumbered by the engine.
     gen = _write(tmp_path, "gen.txt", ["1.001 alpha", "1.002 beta", "1.003 gamma"])
-    com = _write(tmp_path, "com.txt", ["1.001 alpha!", "1.002 beta", "1.002+ NEW ROW", "1.003 gamma"])
+    com = _write(tmp_path, "com.txt", ["1.001 alpha!", "1.002 beta", "1.003 NEW ROW", "1.004 gamma"])
     cur = str(tmp_path / "curation.tsv")
     _run(["--derive", gen, com, cur])
+    rows = [l for l in Path(cur).read_text(encoding="utf-8").splitlines() if l and not l.startswith("#")]
+    # difflib may align the tiny fixture either of two valid ways; both must
+    # carry at least one '+' insertion row and round-trip byte-exactly.
+    assert any(r.split("\t")[1].startswith("+") for r in rows), rows
     out = str(tmp_path / "out.txt")
     _run([gen, cur, out])
     expected = Path(com).read_text(encoding="utf-8").splitlines()
     assert Path(out).read_text(encoding="utf-8").splitlines() == expected
 
 
-def test_apply_two_insertions_same_anchor_keep_order(tmp_path):
-    gen = _write(tmp_path, "gen.txt", ["a", "b"])
-    com = _write(tmp_path, "com.txt", ["a", "first", "second", "b"])
+def test_apply_two_insertions_same_anchor_keep_order_and_renumber(tmp_path):
+    gen = _write(tmp_path, "gen.txt", ["1.001 a", "1.002 b"])
+    com = _write(tmp_path, "com.txt", ["1.001 a", "1.002 first", "1.003 second", "1.004 b"])
     cur = str(tmp_path / "curation.tsv")
     _run(["--derive", gen, com, cur])
     out = str(tmp_path / "out.txt")
     _run([gen, cur, out])
-    assert Path(out).read_text(encoding="utf-8").splitlines() == ["a", "first", "second", "b"]
+    assert Path(out).read_text(encoding="utf-8").splitlines() == [
+        "1.001 a", "1.002 first", "1.003 second", "1.004 b"]
 
 
 def test_apply_fails_on_anchor_that_stopped_matching(tmp_path):
-    gen = _write(tmp_path, "gen.txt", ["something else", "also changed"])
-    cur = _write(tmp_path, "curation.tsv", ["a\t+inserted"])
+    gen = _write(tmp_path, "gen.txt", ["1.009 something else", "1.010 also changed"])
+    cur = _write(tmp_path, "curation.tsv", ["1.008 old anchor\t+1.009 inserted"])
     proc = _run([gen, cur, str(tmp_path / "out.txt")], expect_ok=False)
     assert "insertion anchors no longer match" in proc.stderr
+
+
+def test_apply_insertion_id_out_of_step_fails_loudly(tmp_path):
+    # O1 drift guard: an insertion payload whose committed id does not equal
+    # anchor seq + shift + 1 means the committed numbering broke the model.
+    gen = _write(tmp_path, "gen.txt", ["1.001 a", "1.002 b"])
+    cur = _write(tmp_path, "curation.tsv", ["1.001 a\t+1.005 bogus numbering"])
+    proc = _run([gen, cur, str(tmp_path / "out.txt")], expect_ok=False)
+    assert "shift" in proc.stderr and "re-derive" in proc.stderr
+
+
+def test_apply_renumbers_passthrough_after_insertion(tmp_path):
+    gen = _write(tmp_path, "gen.txt", ["1.001 a", "1.002 b"])
+    cur = _write(tmp_path, "curation.tsv", ["1.001 a\t+1.002 inserted"])
+    out = str(tmp_path / "out.txt")
+    _run([gen, cur, out])
+    # 'b' is a passthrough: engine shifts its id 1.002 -> 1.003.
+    assert Path(out).read_text(encoding="utf-8").splitlines() == ["1.001 a", "1.002 inserted", "1.003 b"]
 
 
 def test_apply_fails_on_unused_replacement_row(tmp_path):
