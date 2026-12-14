@@ -327,6 +327,22 @@ wedging every unattended landing fleet-wide (30 launchd REDs). The pieces exist
 (worktree-ttl sweep, launchd liveness) but nothing alerts on «shared main tree
 behind > N or dirty > 1 day». A small sweep + launchd row closes the recurrence.
 
+**DONE same day (O4 landed, GLM 5.3 Flash, fresh lane):** hourly launchd lane
+`com.gasyoun.uprava-main-tree-hygiene` (Uprava PR [#9359](https://github.com/gasyoun/Uprava/pull/9359),
+merged) sweeps every shared main tree under `~/Documents/GitHub`: RED on behind > 20
+commits, detached HEAD, no origin default, tracked-dirty > 24h; untracked scratch never
+red; fetch-fail = AMBER. Digest family `~/DataLake/Veche/digests/main_tree_hygiene_<date>.md`
++ `_latest` (keep 14, H8511 lake). Runner = git-archive bootstrap of fetched origin/main
+(H6330 lesson, fail-closed 4 pre-merge — verified live). Registry rows landed in-pass:
+writer contracts (H2696 false-positive ×2), launchd manifest (170 tasks), sentinels lane
+roles (producer, H7151). **First live run 19:41 MSK: 106 green / 15 yellow / 18 RED** —
+top wedges: Veche detached HEAD (claim-held by H8968, untouched), Systema-Sanscriticum
+behind=54 dirty=3 ahead=2 (watcher repo — production), deepseek-harness behind=31730,
+SanskritGrammar behind=53 ahead=1, kosha behind=24 dirty, and a 7-repo family
+(agranovsky/bakhtin/chukovsky/milchin/rozental/slopotron/vinogradov + gdrive-to-markdown)
+with 25-55-day-old dirty tracked files. LANDERS: nothing lands via a lander — no
+registration owed (the lane writes only lake digests + its own log).
+
 ### O5 — the real matcher lever is authority-data curation, not code (MG-owned, csl-pywork)
 
 Post-W3 the residual top-20 is authority-bound: 18 `?` placeholder rows + 2 tentative
