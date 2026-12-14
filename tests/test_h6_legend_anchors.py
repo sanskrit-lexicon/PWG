@@ -2,8 +2,9 @@
 
 The committed prefaces/legend_anchors.json must stay byte-current with the
 committed prefaces — any preface edit that moves a matched line trips the
-gate until re-anchoring. Also pins the resolution semantics (first-match,
-variant order) on a tiny fixture.
+gate until re-anchoring. Also pins the resolution semantics (headword
+locus over substring mention, variant order, `mention` fallback) on
+tiny fixtures.
 """
 import importlib.util
 import subprocess
@@ -28,6 +29,49 @@ def test_locate_first_match_and_variants():
     lines3 = ["x", "**Jaǵ. V.** = Jaǵurveda."]
     assert rl.locate(lines3, "Yaj. V.") == (2, "variant")
     assert rl.locate(lines2, "NOSUCHKEY") == (None, None)
+
+
+def test_locate_prefers_headword_over_earlier_mention():
+    """Substring mentions inside other entries are not the entry locus.
+
+    Regression (14-12-2026): first-substring-hit anchored 7 keys at
+    cross-reference lines (e.g. `Gild. Bibl.` at the Çâk. entry that
+    merely cites it). The headword line must win wherever it occurs.
+    """
+    lines = [
+        "**Çâk.** = Çikuntala, in der Ausgabe von Böhtlingk (Gild. Bibl. 191).",
+        "intro",
+        "**Gild. Bibl.** = Bibliothecae sanskritae.",
+    ]
+    assert rl.locate(lines, "Gild. Bibl.") == (3, "exact")
+    # plain (pwgpref19-style) headword at line start
+    lines2 = ["see DAŚABH. 12 in text", "DAŚABH. = daśabhūmi."]
+    assert rl.locate(lines2, "DAŚABH.") == (2, "exact")
+
+
+def test_locate_starred_headword_and_mention_fallback():
+    # starred entries print `**\*KEY** =`; the legend key is `\KEY`
+    lines = ["x", "**\\*Mit.** = Mitâksharâ."]
+    assert rl.locate(lines, "\\Mit.") == (2, "exact")
+    # no headword anywhere: substring hit is labelled `mention`, not a locus
+    lines2 = ["a passing mention of GAṆ. here"]
+    assert rl.locate(lines2, "GAṆ.") == (1, "mention")
+    assert rl.locate(lines2, "NOSUCHKEY") == (None, None)
+
+
+def test_spot_check_locate_sync_and_recorded_line():
+    """spot_check_legend shares the headword semantics (keep-in-sync lock)."""
+    scl_spec = importlib.util.spec_from_file_location(
+        "spot_check_legend", REPO / "prefaces" / "spot_check_legend.py")
+    scl = importlib.util.module_from_spec(scl_spec)
+    scl_spec.loader.exec_module(scl)
+    lines = ["mention of Gild. Bibl. 191", "**Gild. Bibl.** = Bibliothecae."]
+    assert scl.locate(lines, "Gild. Bibl.") == rl.locate(lines, "Gild. Bibl.")[0]
+    assert scl.locate_substring(lines, "Gild. Bibl.") == 1
+    # multi-source rows (`;`-joined) record the anchor of the first file
+    assert scl.recorded_line("pwgpref10.md:47;pwgpref16.md:53") == 47
+    assert scl.recorded_line("pwgpref09.md:11") == 11
+    assert scl.recorded_line("pwgpref09.md:") is None
 
 
 def test_derive_counts_on_tiny_legend(tmp_path):

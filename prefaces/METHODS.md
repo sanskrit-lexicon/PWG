@@ -1,6 +1,6 @@
 # PWG front-matter OCR — methods and citation
 
-_Created: 24-07-2026 · Last updated: 13-12-2026_
+_Created: 24-07-2026 · Last updated: 14-12-2026_
 
 This note documents how the **PWG** (`prefaces/`) front-matter editions were produced so they can be treated as citable research objects. Page inventory and reading notes live in [README.md](https://github.com/sanskrit-lexicon/PWG/blob/main/prefaces/README.md). Public index: [OCR'd prefaces](https://sanskrit-lexicon.github.io/csl-guides/dictionaries/ocr-prefaces). Operator manual: [Preface OCR pipeline](https://sanskrit-lexicon.github.io/csl-guides/dictionaries/preface-ocr-pipeline).
 
@@ -165,6 +165,39 @@ key is the body form `Yaj. V.` whose recorded expansion is already `Jaǵurveda.`
 authority file agrees (`YAJ. V. = YAJURVEDA`, `pwgbib_input.txt` 1.140). Both checkers
 (`reanchor_legend.py`, `spot_check_legend.py`) now carry the documented variant, so the
 census reads `VARIANT=21`, `MISSING_KEY=0`, and both gates are green.
+
+**14-12-2026 addendum (acl-uplift, headword-locus correction):** the H6 re-anchor
+([#283](https://github.com/sanskrit-lexicon/PWG/pull/283)) shared the census script's
+first-substring-hit locator, and that instrument mis-anchors any key whose string is
+first *mentioned* inside another entry's expansion. Re-running both committed checkers
+with headword-preferred location (bold `**KEY** =` / plain `KEY =` at line start,
+starred `**\*KEY** =` forms included; substring hits demoted to a labelled `mention`
+fallback — 0 of 395 rows need it) against the same 24-07-2026 legend snapshot
+(`generated: 2026-07-24`, sha256 `eda35dc402495567…`, denominator 395 rows):
+
+| Metric (24-07 snapshot) | Value |
+|---|---|
+| Key resolution (`AT_LINE`+`DRIFT`+`VARIANT`) | 395/395 (`DRIFT=374`, `VARIANT=21`, `AT_LINE=0`, `MISSING_KEY=0`) |
+| Line deltas (headword locus − recorded) | `+2` ×296, `+4` ×99 — no other values in 395/395 |
+| Per-file modal shift, at-modal share | `pwgpref07` +2 (57/57), `pwgpref08` +2 (73/73), `pwgpref09` +4 (84/84), `pwgpref10` +2 (81/81, incl. the `;`-joined `Ratnam.` row), `pwgpref11` +2 (33/33), `pwgpref16` +2 (52/52), `pwgpref19` +4 (15/15) |
+| Instrument harm (naive substring hit ≠ headword locus) | 7/395 located rows (1.8%) |
+| Expansion verbatim in the recorded file | 395/395 rows with an existing source file |
+
+The 7 harm rows are exactly the keys whose first substring hit is a cross-reference
+mention; their committed anchors in `legend_anchors.json` (and, via the 13-12-2026
+csl-guides re-emit, the live legend `sources`) pointed at the mentioning entry:
+`Gild. Bibl.` `pwgpref08.md:14`→`:58`, `H.` `:31`→`:65`, `ÇKDr.` `:12`→`:29`,
+`Lois.` `pwgpref09.md:14`→`:63`, `N.` `:35`→`:93`, `Trik.` `pwgpref10.md:35`→`:86`,
+`Z. d. d. m. G.` `pwgpref11.md:19`→`:48`. The regenerated map anchors 395/395 keys at
+their headword lines (`exact=386`, `variant=9`, `mention=0`, `unresolvable=[]`); both
+gates pass against the 24-07 snapshot and against the 13-12-2026 re-emitted legend
+(`spot_check --check` exit 0 there reads `AT_LINE=367`, `DRIFT=7` — the 7 corrections —
+`VARIANT=21`). Caveat, stated rather than smoothed over: the headword locus is the
+gold *definition* used here (the `**KEY** =` entry line); a key printed only as a
+mention would fall back to substring location and be labelled `mention` in the map —
+none of the 395 current keys does. Residual: csl-guides must re-vendor the corrected
+map and re-emit `pwg_legend.json` for the 7 live `sources` values to move (GTD row in
+Uprava, same pass as this change).
 
 ## Regeneration
 

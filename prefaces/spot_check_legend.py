@@ -10,6 +10,13 @@ that join here, in the repo that owns the source text:
   - the key (or a documented normalization variant of it) occurs in that file;
   - whether it occurs at the recorded line.
 
+The entry locus is the HEADWORD line (bold ``**KEY** = ...`` or plain
+``KEY = ...`` at line start), kept in sync with reanchor_legend.py: a bare
+substring mention inside another entry's expansion is not the locus
+(first-substring-hit mis-anchored 7 keys at cross-reference lines until
+14-12-2026). The summary also reports per-file drift and instrument-harm
+metrics (headword hit vs naive substring hit) with denominators.
+
 Deterministic: the sample is drawn with a fixed seed. Stdlib only.
 
 Exit codes (`--check`): 0 = every row resolves to a file, 1 = a row points at
@@ -27,6 +34,7 @@ import json
 import os
 import random
 import sys
+from collections import Counter, defaultdict
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 _LEGEND_REL = os.path.join('csl-guides', 'scripts', 'out', 'pwg_legend.json')
@@ -75,13 +83,66 @@ def read_pref(path):
         return f.read().splitlines()
 
 
-def locate(lines, key):
-    """First 1-based line containing the key or a variant, else None."""
+def _headword_hit(lines, variant):
+    """First line where `variant` is the entry headword, else None.
+
+    Bold form ``**KEY** = ...`` (also ``**KEY ...`` when a qualifier
+    follows inside the bold) or plain ``KEY = ...`` at line start.
+    Starred entries print as ``**\\*KEY** = ...`` while their legend
+    keys carry a leading backslash (``\\Mit.``) — both forms are tried.
+    Keep in sync with reanchor_legend.py.
+    """
+    forms = [variant]
+    if variant.startswith('\\'):
+        forms.append(variant[1:])
+    prefixes = []
+    for form in forms:
+        prefixes += ['**' + form + '**', '**' + form + ' ', form + ' =',
+                     '**\\*' + form + '**', '**\\*' + form + ' ',
+                     '\\*' + form + ' =']
+    for i, line in enumerate(lines):
+        if line.startswith(tuple(prefixes)):
+            return i + 1
+    return None
+
+
+def locate_substring(lines, key):
+    """Naive first-substring-hit line (pre-14-12-2026 instrument), else None."""
     for variant in key_variants(key):
         for i, line in enumerate(lines):
             if variant in line:
                 return i + 1
     return None
+
+
+def locate(lines, key):
+    """Entry-locus line for the key or a variant, else None.
+
+    Headword loci win over substring mentions in variant order; the
+    substring scan is only a fallback. Keep in sync with
+    reanchor_legend.py.
+    """
+    variants = list(key_variants(key))
+    for variant in variants:
+        hit = _headword_hit(lines, variant)
+        if hit is not None:
+            return hit
+    for variant in variants:
+        for i, line in enumerate(lines):
+            if variant in line:
+                return i + 1
+    return None
+
+
+def recorded_line(src):
+    """Recorded 1-based line from a `pwgprefNN.md:<line>` source, else None.
+
+    Multi-source rows join entries with `;` (e.g. `Ratnam.`:
+    `pwgpref10.md:47;pwgpref16.md:53`) — the first entry's line is the
+    recorded anchor for the first source file.
+    """
+    token = src.partition(':')[2].split(';')[0].split(',')[0].strip()
+    return int(token) if token.isdigit() else None
 
 
 def classify(row, prefdir, cache):
@@ -93,7 +154,7 @@ def classify(row, prefdir, cache):
     hit = locate(lines, row['key'])
     if hit is None:
         return 'MISSING_KEY', src, None
-    recorded = int(lnum) if lnum.isdigit() else None
+    recorded = recorded_line(src)
     if recorded == hit and row['key'] in lines[hit - 1]:
         return 'AT_LINE', src, hit
     if row['key'] in lines[hit - 1]:
@@ -121,15 +182,46 @@ def main():
     for _, status, _, _ in results:
         counts[status] = counts.get(status, 0) + 1
     deltas = {}
+    per_file_deltas = defaultdict(list)
+    harm = []
+    located = 0
     for row, status, src, hit in results:
-        if status in ('DRIFT', 'VARIANT') and hit is not None:
-            recorded = int(src.partition(':')[2]) if src.partition(':')[2].isdigit() else 0
+        recorded = recorded_line(src)
+        if status in ('DRIFT', 'VARIANT') and hit is not None and recorded is not None:
             deltas[hit - recorded] = deltas.get(hit - recorded, 0) + 1
+            per_file_deltas[src.partition(':')[0]].append(hit - recorded)
+        if hit is not None:
+            located += 1
+            fname = src.partition(':')[0]
+            naive = locate_substring(cache[fname], row['key'])
+            if naive is not None and naive != hit:
+                harm.append((row['key'], src, naive, hit))
+    texts = {fname: '\n'.join(lines) for fname, lines in cache.items()
+             if lines is not None}
+    expansion_hit = 0
+    expansion_base = 0
+    for row, _status, src, _hit in results:
+        fname = src.partition(':')[0]
+        if fname in texts:
+            expansion_base += 1
+            if (row.get('expansion') or '') in texts[fname]:
+                expansion_hit += 1
 
     print(f'legend: {args.legend}')
     print(f'rows: {len(rows)}  ' + '  '.join(f'{k}={v}' for k, v in sorted(counts.items())))
     print('line deltas (actual - recorded): '
           + ', '.join(f'{d:+d} x{n}' for d, n in sorted(deltas.items(), key=lambda x: -x[1])[:6]))
+    print('per-file drift (modal shift; at-modal / rows with a numeric delta):')
+    for fname in sorted(per_file_deltas):
+        file_deltas = per_file_deltas[fname]
+        modal, modal_n = Counter(file_deltas).most_common(1)[0]
+        print(f'  {fname}: modal={modal:+d} at-modal={modal_n}/{len(file_deltas)}')
+    print(f'instrument harm (naive substring hit != headword locus): '
+          f'{len(harm)}/{located} located rows')
+    for key, src, naive, hit in harm[:10]:
+        print(f'  {key} {src}: substring={naive} headword={hit}')
+    print(f'expansion verbatim in recorded file: {expansion_hit}/{expansion_base} '
+          f'rows with an existing source file')
     print(f'\nseeded sample (seed={args.seed}, n={args.sample}):')
     print('| key | source | status | actual line |')
     print('|---|---|---|---|')
