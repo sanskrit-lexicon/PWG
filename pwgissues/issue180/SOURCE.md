@@ -12,6 +12,7 @@ Retroactive pointer under the snapshot policy in
 | `compare_meta_base_0c_0d.txt` | 6,390,655 B | Pairwise metaline comparison, versions 0c–0d |
 | `compare_meta_base_0d_0m.txt` | 6,390,655 B | Pairwise metaline comparison, versions 0d–0m (byte-identical to the 0c–0d file) |
 | `alignv1c/compare_meta.txt` | ~6.4 MB | Same comparison family, alignv1c subfolder |
+| `diff_pwg_0_1.txt` | ~1.9 MB | Pairwise diff, versions 0–1 (same family) |
 
 - **Canonical source:** the versioned PWG texts in
   [csl-orig](https://github.com/sanskrit-lexicon/csl-orig/tree/main/v02/pwg)
