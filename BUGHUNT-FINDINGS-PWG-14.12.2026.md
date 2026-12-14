@@ -184,4 +184,111 @@ report-only** — day mode: say «fix N1-N2» (or name numbers) and they land as
 fix PR. No HIGH credential/infra finding → **no GTD row owed**. Residue ledger: N1–N6
 are recorded above with fix shapes; nothing else was deferred without a row.
 
+## Supplement — second lane, 14-12-2026 evening
+
+Second `/bughunt` invocation in chat by MG, after the morning lane had landed and the
+N1–N6 fix chain (#292, #296, #298, #299, #301) had merged. This lane (same executor)
+re-verified that fix chain at the then-HEAD `13414d9` and hunted the one
+recently-changed surface no report had covered: `pwg_ls/pwgbib/digitization/` — the
+chain #276 ported to Python 3, which the live `abbrv3` imports from. Rebased onto
+`origin/main` `ab80ecc` (#303, docs-only) before landing; all findings re-confirmed
+unaffected. Probe base for line links below: `13414d923ba945fe2b3ba28fb53f88d415094224`.
+
+### Fix-chain verification (N0–N6 at `13414d9`)
+
+All six fixes present and effective; suite grew 77 → **87 passed**, ruff clean:
+
+- **N1** — both embedded-form fallbacks membership-guarded ([abbrv4.py:304](https://github.com/sanskrit-lexicon/PWG/blob/13414d923ba945fe2b3ba28fb53f88d415094224/pwg_ls/pwg_dhaval/abbrvwork/abbrv4.py#L304), `:308`).
+- **N2** — flag-arity guard exits 2 with a usage message ([abbrv4.py:405](https://github.com/sanskrit-lexicon/PWG/blob/13414d923ba945fe2b3ba28fb53f88d415094224/pwg_ls/pwg_dhaval/abbrvwork/abbrv4.py#L405)), positional check at `:426`.
+- **N3** — `makeabbrv.sh` is now a dated tombstone with the steps commented and a pointer to `abbrv.sh`.
+- **N4** — dead `starts`/`startpairs` literals gone (`grep '^starts = ' clean_proper.py` → no hits).
+- **N5** — `PWG_AUTHORITY` env override present ([abbrv6_authority_crosswalk.py:37](https://github.com/sanskrit-lexicon/PWG/blob/13414d923ba945fe2b3ba28fb53f88d415094224/pwg_ls/pwg_dhaval/abbrvwork/abbrv6_authority_crosswalk.py#L37)).
+- **N6** — file+line contextual errors in [abbrv1.py:56](https://github.com/sanskrit-lexicon/PWG/blob/13414d923ba945fe2b3ba28fb53f88d415094224/pwg_ls/pwg_dhaval/abbrvwork/abbrv1.py#L56) and [abbrv3.py:70](https://github.com/sanskrit-lexicon/PWG/blob/13414d923ba945fe2b3ba28fb53f88d415094224/pwg_ls/pwg_dhaval/abbrvwork/abbrv3.py#L70).
+
+### S1 — HIGH · chain reproducibility gate red on main since 13-12 (#281), and wired into nothing
+
+- Gate: [verify_chain.py](https://github.com/sanskrit-lexicon/PWG/blob/13414d923ba945fe2b3ba28fb53f88d415094224/pwg_ls/pwgbib/digitization/verify_chain.py) · baseline: [chain_baseline.json](https://github.com/sanskrit-lexicon/PWG/blob/13414d923ba945fe2b3ba28fb53f88d415094224/pwg_ls/pwgbib/digitization/chain_baseline.json) (untouched since #276) · introducers: #281 (+13 rows to `pwgbib1_roman.txt`) and #285 (+2), both also rewriting `pwgbib14_roman.txt`.
+
+The gate's own contract: regenerate the cp1252 → utf8 → roman chain in a temp dir,
+compare every output; the intermediates keep a frozen divergence baseline, but the
+**final file "must reproduce exactly"** after the curation overlay. Live run on
+committed inputs (evidence):
+
+```
+$ python3 verify_chain.py
+pwgbib1_roman.txt        diff lines 17 (baseline  2) CHANGED
+pwgbib14_roman.txt       diff lines 235 (baseline  0) CHANGED
+exit=1
+```
+
+The arithmetic nails the mechanism: baseline divergence for `pwgbib1_roman.txt` was 2;
+#281+#285 inserted exactly 15 rows into the committed (hand-curated, derived) input →
+17. For the final file, [apply_curation.py](https://github.com/sanskrit-lexicon/PWG/blob/13414d923ba945fe2b3ba28fb53f88d415094224/pwg_ls/pwgbib/digitization/apply_curation.py)
+maps generated→curated lines **1:1, keyed by exact generated text**, with a line-count
+invariant and a fail-on-unused-row guard — it **cannot express row insertions**, and the
+[pwgbib14_curation.tsv](https://github.com/sanskrit-lexicon/PWG/blob/13414d923ba945fe2b3ba28fb53f88d415094224/pwg_ls/pwgbib/digitization/pwgbib14_curation.tsv)
+overlay (30 lines) was never re-derived, so regeneration lacks the W3 rows and every
+line after the first insertion diverges (the 235-line shift cascade).
+
+Aggravator: `grep -rn verify_chain tests/ .github/` → **no hits**. The gate is a
+standalone script wired into neither the pytest suite nor CI, so main has been red
+against its own reproducibility contract since 13-12 with CI green — and the morning
+lane's standard gates (this report, above) didn't run it either, which is how it
+survived yesterday's hunt. This is the N0 class (parity gate red) in its worse variant:
+silent, because nothing executes the check.
+
+**Fix shape (recommended):** give the overlay anchor-based add-row semantics (keep
+text-keying — the `v.nnn` ids renumber on insert), re-derive the overlay from committed
+vs regenerated, re-baseline `pwgbib1_roman.txt` 2 → 17 via `verify_chain.py --update`,
+then wire `verify_chain.py` into `tests/` so it cannot rot again. The weaker alternative
+(bare `--update` accepting a 235-line divergence on the *final* file) guts the gate's
+contract. Either way this rewrites provenance metadata of the published bibliography —
+**MG's data ruling, not self-fixed in this lane**; GTD `@DO` row minted this pass.
+
+**Class verdict: INSTANCE** — sibling sweep: every other gate in this repo is a pytest
+test under `tests/` (wired into CI); `verify_chain.py` is the only standalone,
+un-wired gate.
+
+### S2 — MEDIUM · four Python-2-only scripts survive inside the directory #276 declared py3-ported
+
+`python3 -m py_compile` over the digitization dir (evidence; ✔ = compiles):
+
+| script | result | defect |
+|---|---|---|
+| [roman_as.py](https://github.com/sanskrit-lexicon/PWG/blob/13414d923ba945fe2b3ba28fb53f88d415094224/pwg_ls/pwgbib/digitization/roman_as.py) | SyntaxError (`:18`) | py2 `print` statements — and [CLAUDE.md](https://github.com/sanskrit-lexicon/PWG/blob/main/CLAUDE.md) documents it as a **live** converter ("Live AS↔Roman converters: `as_roman.py` and `roman_as.py`") |
+| [traninvert.py](https://github.com/sanskrit-lexicon/PWG/blob/13414d923ba945fe2b3ba28fb53f88d415094224/pwg_ls/pwgbib/digitization/traninvert.py) | SyntaxError | py2 `print` + `unichr` (`:17`); the digitization `readme.md` documents it as the generator of `roman_as.xml` |
+| [tranwork.py](https://github.com/sanskrit-lexicon/PWG/blob/13414d923ba945fe2b3ba28fb53f88d415094224/pwg_ls/pwgbib/digitization/tranwork.py) | SyntaxError | same shape (`:16`, `:18`) |
+| [check_as_ea.py](https://github.com/sanskrit-lexicon/PWG/blob/13414d923ba945fe2b3ba28fb53f88d415094224/pwg_ls/pwgbib/digitization/check_as_ea.py) | SyntaxError (`:18`) | py2 parenthesized-lambda; **plus** a latent `iteritems()` `AttributeError` at [`:30`](https://github.com/sanskrit-lexicon/PWG/blob/13414d923ba945fe2b3ba28fb53f88d415094224/pwg_ls/pwgbib/digitization/check_as_ea.py#L30) that surfaces the moment parsing is fixed (probe: the script dies at parse before `check_ea` can run) |
+| transcoder.py, as_roman.py, concat_roman.py, apply_curation.py, verify_chain.py, pwgbib14_apply_fixups.py, cp1252-to-utf8.py | ✔ | py3-clean — #276's port is real, it just stopped short |
+
+Why every gate missed it: `pwg_ls/` is ruff-excluded by policy, and `verify_chain.py`
+exercises only the romanization direction (`as_roman.py`, py3-clean) — the reverse
+converter and the three 2017 utilities are executed by no test, no lint, no gate.
+
+**Class verdict: CLASS**, sibling sweep recorded (whole-repo py_compile over the
+ruff-excluded dirs): `abbrvwork_v0/*` (12 files — the declared py2 archive, per the N3
+tombstone; not findings), `abbrvwork/{abbrv,parsepw,stdabbrv,abbrv_orig,pwgls}.py`
+(documented py2-dead by the same tombstone; not new), `pwg_ls1/pwgauth/{pwgbib_input,bibrec}.py`
+([ruff.toml](https://github.com/sanskrit-lexicon/PWG/blob/13414d923ba945fe2b3ba28fb53f88d415094224/ruff.toml)
+declares `pwg_ls1/` "Python 2"; not new). The **new** instances of the class are exactly
+the four digitization files above. Fix shape: mechanical py3 port (~30 lines total —
+`print()`, `unichr`→`chr`, `iteritems`→`items`, lambda de-parenthesized), `py_compile`
++ one smoke run each; fixable on request (day mode). A "PARSEABLE-BUT" sweep
+(`iteritems`/`unichr` residues in scripts that do compile) returned empty — no
+AttributeError-class stragglers beyond `check_as_ea.py`'s line 30.
+
+### What verified GREEN (supplement scope)
+
+- **No wall-clock stamps** in any chain script (`grep date.today|datetime.now|time.time` → no hits) — the N0 class does not recur here.
+- The **exercised half** of the chain reproduces within known divergence: `pwgbib23` 6/6, `pwgbib4` 10/10, utf8 outputs 0–1/1 — unchanged from baseline; only the two files the W3 commits touched diverged.
+- Secrets sweep over the new surface: no hits.
+
+### Disposition (supplement)
+
+**S1 (HIGH) not self-fixed in this lane**: the repair rewrites published-bibliography
+provenance metadata and carries a genuine two-shape fork (overlay extension vs contract
+weakening) — GTD `@DO` row minted this pass linking this report; say «fix S1» to have
+the recommended shape landed as its own lane after the ruling. **S2 (MEDIUM)
+report-only** — say «fix S2». No credential/infra exposure found; no other GTD rows owed.
+
 _Dr. Mārcis Gasūns_
