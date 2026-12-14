@@ -37,6 +37,17 @@ def main():
     norm = {}
     for c, n in normed:
         norm.setdefault(n, c)
+    # Indexes for the prefix/contained scans below (both emit only when
+    # exactly one code matches, so bucket order cannot affect output):
+    # prefix codes by their first 4 normalized chars (a match needs
+    # len(n) >= 4 and cn.startswith(n)); contained codes by normalized
+    # length (a match needs 4 <= len(cn) <= len(n)).
+    pref_index = {}
+    cont_index = {}
+    for c, cn in normed:
+        if len(cn) >= 4:
+            pref_index.setdefault(cn[:4], []).append((c, cn))
+            cont_index.setdefault(len(cn), []).append((c, cn))
     rows = []
     unmatched = 0
     for rec in recs:
@@ -48,10 +59,14 @@ def main():
         proposals = []
         if n in norm:
             proposals.append(('normalized-exact', norm[n]))
-        pref = [c for c, cn in normed if cn.startswith(n) and len(n) >= 4]
+        pref = []
+        if len(n) >= 4:
+            pref = [c for c, cn in pref_index.get(n[:4], ())
+                    if cn.startswith(n)]
         if len(pref) == 1:
             proposals.append(('prefix', pref[0]))
-        cont = [c for c, cn in normed if len(cn) >= 4 and cn in n]
+        cont = [c for ln in range(4, len(n) + 1)
+                for c, cn in cont_index.get(ln, ()) if cn in n]
         if len(cont) == 1:
             proposals.append(('contained', cont[0]))
         best = []
