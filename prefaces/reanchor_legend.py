@@ -13,6 +13,15 @@ Unresolvable keys (no file / no match) are listed under "unresolvable" with
 their stale recorded source, never dropped silently. csl-guides' re-emit
 consumes this map instead of re-searching.
 
+Locate semantics (14-12-2026 correction): the entry locus is the HEADWORD
+line — bold ``**KEY** = ...`` (pwgpref07-11, 16) or plain ``KEY = ...`` at
+line start (pwgpref19). A bare substring mention inside another entry's
+expansion is not the locus: first-substring-hit anchored 7 keys at
+cross-reference lines (`Gild. Bibl.`, `H.`, `Lois.`, `N.`, `Trik.`,
+`Z. d. d. m. G.`, `ÇKDr.`) before this correction. Substring-only hits
+remain as a fallback, labelled match kind ``mention`` so consumers can
+flag them instead of trusting them as entry loci.
+
 `--check` rebuilds the map in memory and byte-compares it with the committed
 file: ANY preface edit that moves a matched line trips the gate until the map
 is re-anchored. No timestamps — pure content parity.
@@ -70,12 +79,43 @@ def read_pref(path):
         return f.read().splitlines()
 
 
+def _headword_hit(lines, variant):
+    """First line where `variant` is the entry headword, else None.
+
+    Bold form ``**KEY** = ...`` (also ``**KEY ...`` when a qualifier
+    follows inside the bold) or plain ``KEY = ...`` at line start.
+    Starred entries print as ``**\\*KEY** = ...`` while their legend
+    keys carry a leading backslash (``\\Mit.``) — both forms are tried.
+    """
+    forms = [variant]
+    if variant.startswith('\\'):
+        forms.append(variant[1:])
+    prefixes = []
+    for form in forms:
+        prefixes += ['**' + form + '**', '**' + form + ' ', form + ' =',
+                     '**\\*' + form + '**', '**\\*' + form + ' ',
+                     '\\*' + form + ' =']
+    for i, line in enumerate(lines):
+        if line.startswith(tuple(prefixes)):
+            return i + 1
+    return None
+
+
 def locate(lines, key):
-    """(1-based line, match kind) for the key or a variant, else (None, None)."""
-    for vi, variant in enumerate(key_variants(key)):
+    """(1-based line, match kind) for the key or a variant, else (None, None).
+
+    Headword loci win over substring mentions in variant order (see the
+    module docstring); the substring fallback is labelled ``mention``.
+    """
+    variants = list(key_variants(key))
+    for vi, variant in enumerate(variants):
+        hit = _headword_hit(lines, variant)
+        if hit is not None:
+            return hit, ('exact' if vi == 0 else 'variant')
+    for variant in variants:
         for i, line in enumerate(lines):
             if variant in line:
-                return i + 1, ('exact' if vi == 0 else 'variant')
+                return i + 1, 'mention'
     return None, None
 
 

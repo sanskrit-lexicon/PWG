@@ -373,7 +373,7 @@
     },
     "Gild. Bibl.": {
       "file": "pwgpref08.md",
-      "line": 14,
+      "line": 58,
       "match": "exact"
     },
     "Gild. Scriptorum Arabum etc.": {
@@ -413,7 +413,7 @@
     },
     "H.": {
       "file": "pwgpref08.md",
-      "line": 31,
+      "line": 65,
       "match": "exact"
     },
     "H. an.": {
@@ -783,7 +783,7 @@
     },
     "Lois.": {
       "file": "pwgpref09.md",
-      "line": 14,
+      "line": 63,
       "match": "exact"
     },
     "Lâṭy.": {
@@ -953,7 +953,7 @@
     },
     "N.": {
       "file": "pwgpref09.md",
-      "line": 35,
+      "line": 93,
       "match": "exact"
     },
     "NIGH. PR.": {
@@ -1413,7 +1413,7 @@
     },
     "Trik.": {
       "file": "pwgpref10.md",
-      "line": 35,
+      "line": 86,
       "match": "exact"
     },
     "UPAG. AV.": {
@@ -1668,7 +1668,7 @@
     },
     "Z. d. d. m. G.": {
       "file": "pwgpref11.md",
-      "line": 19,
+      "line": 48,
       "match": "exact"
     },
     "Z. f. d. K. d. M.": {
@@ -1699,62 +1699,62 @@
     "\\Bhaṭṭ.": {
       "file": "pwgpref07.md",
       "line": 55,
-      "match": "variant"
+      "match": "exact"
     },
     "\\Bhâshâp.": {
       "file": "pwgpref07.md",
       "line": 54,
-      "match": "variant"
+      "match": "exact"
     },
     "\\Brahma-S.": {
       "file": "pwgpref07.md",
       "line": 63,
-      "match": "variant"
+      "match": "exact"
     },
     "\\Kir.": {
       "file": "pwgpref09.md",
       "line": 46,
-      "match": "variant"
+      "match": "exact"
     },
     "\\Kull.": {
       "file": "pwgpref09.md",
       "line": 49,
-      "match": "variant"
+      "match": "exact"
     },
     "\\Lalit. Calc.": {
       "file": "pwgpref09.md",
       "line": 57,
-      "match": "variant"
+      "match": "exact"
     },
     "\\Mahâv.": {
       "file": "pwgpref09.md",
       "line": 70,
-      "match": "variant"
+      "match": "exact"
     },
     "\\Mit.": {
       "file": "pwgpref09.md",
       "line": 89,
-      "match": "variant"
+      "match": "exact"
     },
     "\\Mudrâr.": {
       "file": "pwgpref09.md",
       "line": 91,
-      "match": "variant"
+      "match": "exact"
     },
     "\\Mâlat.": {
       "file": "pwgpref09.md",
       "line": 75,
-      "match": "variant"
+      "match": "exact"
     },
     "\\Mâlav.": {
       "file": "pwgpref09.md",
       "line": 76,
-      "match": "variant"
+      "match": "exact"
     },
     "\\Naish.": {
       "file": "pwgpref09.md",
       "line": 95,
-      "match": "variant"
+      "match": "exact"
     },
     "an.": {
       "file": "pwgpref07.md",
@@ -1818,7 +1818,7 @@
     },
     "ÇKDr.": {
       "file": "pwgpref08.md",
-      "line": 12,
+      "line": 29,
       "match": "exact"
     },
     "Çabdar.": {
