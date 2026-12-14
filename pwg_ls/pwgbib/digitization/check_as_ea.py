@@ -15,9 +15,9 @@ def check_as(lines,fout):
   line = line.replace('[Page1','')
   results = re.findall(r'[a-zA-Z][0-9]+',line)
   c.update(results)
- keys = sorted(c.keys(),key=lambda(x): x.encode('ascii').lower())
+ keys = sorted(c.keys(),key=lambda x: x.encode('ascii').lower())
  
- #for (key,value) in c.iteritems():
+ #for (key,value) in c.items():
  for key in keys:
   value = c[key]
   fout.write("%s %s\n" %(key,value))
@@ -27,7 +27,7 @@ def check_ea(lines,fout):
  for line in lines:
   results = [x for x in line if (ord(x) > 127)]
   c.update(results)
- for (key,value) in c.iteritems():
+ for (key,value) in c.items():
   fout.write("%s %s\n" %(key,value))
 
 #-----------------------------------------------------
