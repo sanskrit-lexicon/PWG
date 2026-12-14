@@ -15,9 +15,9 @@ def unused_convertrecs(recs,tranin,tranout):
    rec.titleunicode = transcoder.transcoder_processString(rec.title,tranin,tranout)
    m = re.search(r'[a-zA-Z][1-9]',rec.abbrvunicode + " " + rec.titleunicode )
    if m:
-    print "TRANSCODER WARNING: ",m.group(0).encode('utf-8')
+    print("TRANSCODER WARNING: ",m.group(0).encode('utf-8'))
   except:
-   print "convertrecs problem",n,rec.line.encode('utf-8')
+   print("convertrecs problem",n,rec.line.encode('utf-8'))
    #exit(1)
 
 def unused_writerecs(recs,fileout):
@@ -55,7 +55,7 @@ if __name__ == "__main__":
   fout.write(lineout)
  f.close()
  fout.close()
- print n,"lines from",filein,"converted from AS to ROMAN transliteration"
- print "lines written to",fileout
+ print(n,"lines from",filein,"converted from AS to ROMAN transliteration")
+ print("lines written to",fileout)
 
 

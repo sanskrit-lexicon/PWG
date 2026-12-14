@@ -5,16 +5,16 @@
 import codecs,sys,re
 
 def my_replace(m):
- """  assume x is string of form '\uxxxx', where x is a hex number
+ r"""  assume x is string of form '\uxxxx', where x is a hex number
  """
  x = m.group(0)
  y = x[2:] # drop the '\u'
  try:
   z = int(y,16) #convert to base 16 integer,  z is a code point
  except:
-  print "ERROR. y=",y,"x=",x
+  print("ERROR. y=",y,"x=",x)
   exit(1)
- u = unichr(z)  # the corresponding unicode character
+ u = chr(z)  # the corresponding unicode character
  return u
  
 if __name__ == "__main__":
@@ -32,4 +32,4 @@ if __name__ == "__main__":
   fout.write(lineout)
  f.close()
  fout.close()
- print nchg,"lines changed out of ",n,"lines read"
+ print(nchg,"lines changed out of ",n,"lines read")
