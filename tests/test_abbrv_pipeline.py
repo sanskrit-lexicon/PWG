@@ -356,3 +356,19 @@ def test_abbrv4_cli_missing_positionals_is_usage_error():
     assert r.returncode == 2, (r.stdout, r.stderr)
     assert "usage:" in r.stdout
     assert "Traceback" not in r.stderr
+
+
+def test_abbrv_shell_drivers_portable():
+    """Bughunt 14-12-2026 N3: no bare `python` in the shell drivers, and the
+    py2-era makeabbrv.sh steps stay commented out."""
+    for name in ("abbrv.sh", "makeabbrv.sh"):
+        text = (ABBRVWORK / name).read_text(encoding="utf-8")
+        active = [l for l in text.splitlines()
+                  if l.strip() and not l.strip().startswith("#")]
+        bare = [l for l in active if l.lstrip().startswith("python ")]
+        assert not bare, f"{name}: bare `python` must be `python3`: {bare}"
+    make = (ABBRVWORK / "makeabbrv.sh").read_text(encoding="utf-8")
+    active = [l for l in make.splitlines()
+              if l.strip() and not l.strip().startswith("#")]
+    dead = [l for l in active if "as_roman" in l or "displayhtml" in l]
+    assert not dead, f"makeabbrv.sh: py2-era steps must stay commented (N3): {dead}"
