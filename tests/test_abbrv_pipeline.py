@@ -385,3 +385,14 @@ def test_clean_proper_no_dead_tables():
                if l.lstrip().startswith(var + " = [") and "]" not in l]
         assert not bad, f"dead {var} literal is back: {bad}"
         assert src.count(var + " = []") == 1
+
+
+def test_abbrv6_authority_env_override(monkeypatch):
+    """Bughunt 14-12-2026 N5: PWG_AUTHORITY overrides the machine-specific
+    default; unset, the documented last-resort fallback stays."""
+    monkeypatch.setenv("PWG_AUTHORITY", "/some/other/clone/pwgbib_input.txt")
+    a6 = load("abbrv6_authority_crosswalk")
+    assert a6.DEFAULT_AUTHORITY == "/some/other/clone/pwgbib_input.txt"
+    monkeypatch.delenv("PWG_AUTHORITY", raising=False)
+    a6 = load("abbrv6_authority_crosswalk")
+    assert "/Users/mac/" in a6.DEFAULT_AUTHORITY
