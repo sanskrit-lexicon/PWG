@@ -238,8 +238,11 @@ def main():
     else:
         stats["projection_spearman_rho_subsetrank_vs_fulldictcount"] = None
 
-    import datetime
-    stats["generated"] = datetime.date.today().isoformat()
+    # Deterministic stamp: track the committed input layer, never the wall
+    # clock. A date.today() stamp here made the byte-parity gate (test
+    # test_builder_parity_from_committed_inputs) fail every day after the
+    # artifacts were committed; the true generation date lives in git history.
+    stats["generated"] = str(d.get("regenerated", "snapshot"))
     stats["input"] = "committed %s" % d.get("regenerated", "snapshot")
 
     svg = build_svg(works, stats)

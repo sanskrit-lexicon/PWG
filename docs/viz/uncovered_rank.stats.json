@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13",
+  "generated": "snapshot",
   "gini": 0.7456,
   "h2_claim_ge_40pct": true,
   "input": "committed snapshot",
