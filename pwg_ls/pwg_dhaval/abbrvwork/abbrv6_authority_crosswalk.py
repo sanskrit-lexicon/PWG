@@ -22,6 +22,7 @@ import argparse
 import codecs
 import os
 import re
+import sys
 
 import abbrv4
 
@@ -64,8 +65,15 @@ def read_authority(path):
 def read_unmatched(path):
     out = []
     with codecs.open(path, 'r', 'utf-8') as f:
-        for line in f:
-            count, kind, ref = line.rstrip('\r\n').split('@')[:3]
+        # 14-12-2026 (bughunt N6): a short @-row dies with file+line
+        # context, not as a bare unpack ValueError.
+        for ln, line in enumerate(f, 1):
+            fields = line.rstrip('\r\n').split('@')
+            if len(fields) < 3:
+                print('%s line %d: expected >= 3 @-fields, got %d: %r'
+                      % (path, ln, len(fields), line.rstrip('\r\n')))
+                sys.exit(1)
+            count, kind, ref = fields[:3]
             if kind == 'No Match':
                 out.append((int(count), ref))
     return out

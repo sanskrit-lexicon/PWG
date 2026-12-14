@@ -46,8 +46,16 @@ if __name__ == "__main__":
  filenum = sys.argv[2] # abbrvoutput/purenumberabbrvlist.txt
  fileprop = sys.argv[3] # abbrvoutput/properrefs.txt
  # read and parse filein
+ # 14-12-2026 (bughunt N6): malformed @-rows die here with file+line
+ # context, not as a bare unpack ValueError in segregatepurenumbers.
+ abbrvlist=[]
  with io.open(filein,"r",encoding="utf-8") as f:
-  abbrvlist = [x.rstrip('\r\n').split('@') for x in f]
+  for ln,line in enumerate(f,1):
+   row = line.rstrip('\r\n').split('@')
+   if len(row) != 3:
+    print("%s line %d: expected 3 @-fields, got %d: %r" %(filein,ln,len(row),line.rstrip('\r\n')))
+    sys.exit(1)
+   abbrvlist.append(row)
  print(len(abbrvlist))
  print("Segregating references with only numbers to abbrvoutput/purenumberabbrvlist.txt and ")
  print("proper references to abbrvoutput/properrefs.txt at", printtimestamp())

@@ -396,3 +396,37 @@ def test_abbrv6_authority_env_override(monkeypatch):
     monkeypatch.delenv("PWG_AUTHORITY", raising=False)
     a6 = load("abbrv6_authority_crosswalk")
     assert "/Users/mac/" in a6.DEFAULT_AUTHORITY
+
+
+def test_abbrv_chain_malformed_tsv_is_contextual_error(tmp_path):
+    """Bughunt 14-12-2026 N6: a malformed @-row dies at the loading stage with
+    file+line context and exit 1 — not a bare unpack ValueError downstream."""
+    import pytest
+
+    bad = tmp_path / "bad.txt"
+    bad.write_text("RV.@A10C2V@1\n\nMBH.@M\n", encoding="utf-8")
+    out = tmp_path / "out.txt"
+    for script, args in (
+        ("abbrv1.py", [bad, out, out]),
+        ("abbrv3.py", [bad, out]),
+        ("abbrv4.py", [bad, tmp_path / "bib.txt", out]),
+    ):
+        r = run_py(ABBRVWORK / script, args, cwd=ABBRVWORK)
+        assert r.returncode == 1, (script, r.stdout, r.stderr)
+        assert f"{bad} line 2: expected 3 @-fields, got 1" in r.stdout, script
+        assert "Traceback" not in r.stderr, script
+
+
+def test_abbrv6_unmatched_reader_flags_short_row(tmp_path):
+    """Bughunt 14-12-2026 N6: read_unmatched flags a short @-row by line."""
+    import pytest
+
+    a6 = load("abbrv6_authority_crosswalk")
+    bad = tmp_path / "matchcrefs.txt"
+    bad.write_text(
+        "    1@Match = RV. 1.001 RV.@RV.@x\n"
+        "shortrow\n",
+        encoding="utf-8")
+    with pytest.raises(SystemExit) as exc:
+        a6.read_unmatched(str(bad))
+    assert exc.value.code == 1
