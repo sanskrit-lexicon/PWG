@@ -22,6 +22,8 @@ from pathlib import Path
 
 import pytest
 
+from conftest import tracked_files
+
 REPO = Path(__file__).resolve().parents[1]
 BASELINE = REPO / "tests" / "fixtures" / "ruff_legacy_baseline.json"
 
@@ -36,14 +38,14 @@ pytestmark = pytest.mark.skipif(shutil.which("ruff") is None, reason="ruff not i
 
 
 def _scope_files():
+    # Tracked files only (conftest.tracked_files), as in test_repo_py_compile.
     files = []
-    for path in sorted(REPO.rglob("*.py")):
-        if SKIP_PARTS & set(path.parts):
+    for rel in tracked_files(".py"):
+        if SKIP_PARTS & set(Path(rel).parts):
             continue
-        rel = path.relative_to(REPO).as_posix()
         if rel.startswith(DECLARED_PY2_PREFIXES):
             continue
-        files.append(str(path))
+        files.append(str(REPO / rel))
     return files
 
 
