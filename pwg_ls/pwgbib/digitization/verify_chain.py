@@ -18,6 +18,9 @@ Usage:
     python3 verify_chain.py            # check against the baseline
     python3 verify_chain.py --update   # rewrite the baseline (after a reviewed change)
     python3 verify_chain.py --report   # human-readable diff of every file
+    python3 verify_chain.py --emit-generated DIR   # also copy the regenerated
+                                       # pre-curation outputs into DIR (for
+                                       # apply_curation.py --derive)
 """
 
 import difflib
@@ -87,10 +90,17 @@ def fingerprint(pairs):
     return {"n": len(pairs), "sha256": hashlib.sha256(payload.encode("utf-8")).hexdigest()}
 
 
-def collect():
+def collect(emit_dir=None):
     workdir = tempfile.mkdtemp(prefix="pwgbib_chain_")
     try:
         regenerate(workdir)
+        if emit_dir:
+            # bughunt 14-12-2026 S1: hand the regenerated (pre-curation)
+            # outputs to apply_curation.py --derive; the emitted
+            # pwgbib14_roman.txt is the concat output BEFORE the overlay.
+            os.makedirs(emit_dir, exist_ok=True)
+            for name in OUTPUTS:
+                shutil.copy(os.path.join(workdir, name), os.path.join(emit_dir, name))
         result = {}
         for name in OUTPUTS:
             generated = CURATED if name == FINAL else name
@@ -103,7 +113,14 @@ def collect():
 def main(argv):
     update = "--update" in argv
     report = "--report" in argv
-    result = collect()
+    emit_dir = None
+    if "--emit-generated" in argv:
+        i = argv.index("--emit-generated")
+        if i + 1 >= len(argv):
+            raise SystemExit("--emit-generated requires a directory argument")
+        emit_dir = argv[i + 1]
+        argv = argv[:i] + argv[i + 2:]
+    result = collect(emit_dir)
 
     if update:
         baseline = {name: fingerprint(pairs) for name, pairs in result.items()}
