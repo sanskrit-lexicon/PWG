@@ -310,3 +310,49 @@ def test_abbrv4_authority_period_and_prefix(tmp_path):
         assert m.type == "~AP" and m.authrec.lineid == "c.001"
     finally:
         a4.AUTH_INDEX.clear()
+
+
+def test_abbrv4_embedded_forms_match_real_bibliography():
+    """Bughunt 14-12-2026 N1 positive pin: both 2017-era embedded forms match."""
+    a4 = load("abbrv4")
+    a4.Bibrec.d.clear(); a4.AUTH_INDEX.clear()
+    bibrecs = a4.init_bibrecs(str(BIB))
+    m = a4.Match(("QQQ im ŚKDR", "QQQ im ŚKDR", "1")); m.match_one(bibrecs)
+    assert m.type == "~2" and m.bibrec.code == "ŚKDR."
+    m = a4.Match(("BENFEY story", "BENFEY story", "1")); m.match_one(bibrecs)
+    assert m.type == "~2" and m.bibrec.code == "BENF. Chr."
+
+
+def test_abbrv4_embedded_forms_degrade_to_miss_on_subset_bibliography(tmp_path):
+    """Bughunt 14-12-2026 N1: a bib without ŚKDR./BENF. Chr. must not KeyError.
+
+    The embedded-form heuristics depend on the *input bibliography*; a subset
+    run lacking the target code must fall through to a normal miss, the way
+    every other unmatched heuristic path does.
+    """
+    a4 = load("abbrv4")
+    a4.Bibrec.d.clear(); a4.AUTH_INDEX.clear()
+    bib = tmp_path / "bib.txt"
+    bib.write_text('1.000 [Volume 1]\n1.001 <HI code="RV.">RV. = RGVEDA.\n', encoding="utf-8")
+    bibrecs = a4.init_bibrecs(str(bib))
+    m = a4.Match(("QQQ im ŚKDR", "QQQ im ŚKDR", "1")); m.match_one(bibrecs)
+    assert m.bibrec is None and m.authrec is None
+    m = a4.Match(("BENFEY story", "BENFEY story", "1")); m.match_one(bibrecs)
+    assert m.bibrec is None and m.authrec is None
+
+
+def test_abbrv4_cli_flag_without_value_is_usage_error():
+    """Bughunt 14-12-2026 N2: a flag without its value exits 2, no IndexError."""
+    for flag in ("--authority", "--authority-mode"):
+        r = run_py(ABBRVWORK / "abbrv4.py", [flag], cwd=ABBRVWORK)
+        assert r.returncode == 2, (flag, r.stdout, r.stderr)
+        assert "requires a value" in r.stdout
+        assert "Traceback" not in r.stderr
+
+
+def test_abbrv4_cli_missing_positionals_is_usage_error():
+    """Bughunt 14-12-2026 N2: wrong positional arity prints usage, no IndexError."""
+    r = run_py(ABBRVWORK / "abbrv4.py", ["only.txt"], cwd=ABBRVWORK)
+    assert r.returncode == 2, (r.stdout, r.stderr)
+    assert "usage:" in r.stdout
+    assert "Traceback" not in r.stderr

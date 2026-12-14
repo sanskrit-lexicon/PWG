@@ -296,18 +296,19 @@ class Match(object):
    self.type='=1'
    self.bibrec = Bibrec.d[abbrv]
    return
-  # Look for a few 'embedded forms'
+  # Look for a few 'embedded forms'.  The target code must exist in the
+  # input bibliography; a subset run without it falls through to the
+  # remaining paths (and finally a normal miss) instead of raising
+  # KeyError (bughunt 14-12-2026 N1).
   abbrv = self.a
-  if u' im ŚKDR' in abbrv:
-   abbrv1 = u'ŚKDR.'
+  if u' im ŚKDR' in abbrv and u'ŚKDR.' in Bibrec.d:
    self.type='~2'
-   self.bibrec = Bibrec.d[abbrv1]
+   self.bibrec = Bibrec.d[u'ŚKDR.']
    return
-  if abbrv.startswith('BENFEY'):
+  if abbrv.startswith('BENFEY') and u'BENF. Chr.' in Bibrec.d:
    # assume it is this collection of stories
-   abbrv1 = u'BENF. Chr.'
    self.type='~2'
-   self.bibrec = Bibrec.d[abbrv1]
+   self.bibrec = Bibrec.d[u'BENF. Chr.']
    return
   # Authority registry: opt-in secondary source; print matches always win
   if AUTH_INDEX:
@@ -398,21 +399,33 @@ def stats_bibrec(bibrecs):
  print(len(bibrecs),"records written to",fileout)
  print(nused,"of these records used in matching")
 
+def flagval(argv, i, flag):
+    """Bughunt 14-12-2026 N2: a flag without its value is a usage error (exit 2),
+    not an IndexError traceback."""
+    if (i + 1) >= len(argv):
+        print("usage error: %s requires a value" % flag)
+        sys.exit(2)
+    return argv[i + 1]
+
+
 if __name__ == "__main__":
  argv = sys.argv[1:]
  authority = None
  authority_mode = 'all'
  if '--authority-mode' in argv:
   i = argv.index('--authority-mode')
-  authority_mode = argv[i+1]
+  authority_mode = flagval(argv, i, '--authority-mode')
   del argv[i:i+2]
   if authority_mode not in ('all','verified'):
    print("--authority-mode must be 'all' or 'verified'")
    sys.exit(2)
  if '--authority' in argv:
   i = argv.index('--authority')
-  authority = argv[i+1]
+  authority = flagval(argv, i, '--authority')
   del argv[i:i+2]
+ if len(argv) != 3:
+  print("usage: abbrv4.py [--authority FILE] [--authority-mode all|verified] sortedcrefs.txt pwgbib14_roman.txt matchout.txt")
+  sys.exit(2)
  filein = argv[0]  # abbrvoutput/sortedcrefs.txt
  filein1 = argv[1] # pwgbib14_roman.txt
  filematch = argv[2] # abbrvoutpu/matchcrefs.txt
