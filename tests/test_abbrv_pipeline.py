@@ -378,6 +378,10 @@ def test_clean_proper_no_dead_tables():
     """Bughunt 14-12-2026 N4: the 2017-disabled curated tables stay deleted —
     no built-then-discarded literals behind the live assignments."""
     src = (ABBRVWORK / "clean_proper.py").read_text(encoding="utf-8")
-    assert "starts = [" not in src, "dead starts literal is back"
-    assert "startpairs = [" not in src, "dead startpairs literal is back"
-    assert src.count("starts = []") == 1 and src.count("startpairs = []") == 1
+    for var in ("starts", "startpairs"):
+        # a revived literal opens with `var = [` and no closing `]` on the
+        # same line; the live empty assignment `var = []` must stay alone
+        bad = [l for l in src.splitlines()
+               if l.lstrip().startswith(var + " = [") and "]" not in l]
+        assert not bad, f"dead {var} literal is back: {bad}"
+        assert src.count(var + " = []") == 1
