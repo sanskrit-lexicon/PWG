@@ -344,4 +344,48 @@ match files; more matcher aliases buy nothing there (W4/W5 measured this).
   `transcoder_set_dir('')`) — fragile-but-loud; pathlib-relative imports would make the
   chain runnable from anywhere.
 
+## Validators / linters / evals ledger (14-12, MG question in chat)
+
+What exists now: pytest 100 (parse gates O2 + digitization + chain gate wired into CI + frozen
+abbrv splits + pref/abbr parity baselines + pagecolumn + prefaces + updateByLine), ruff
+(maintained dirs), `verify_chain.py` (data chain), changelog-lint, org `data-validate` pilot,
+pre-commit. Candidates, ranked by mission value:
+
+### V1 — change-file validator (HIGH, core mission, ~2 h)
+`updateByLine.py` changefiles (`ins`/`del`/`;` grammar, UTF-8 no BOM) have no input gate: a
+correction PR with a wrong line number or mangled format lands broken. A validator that
+dry-runs a changefile against the target file and reports unmatched line numbers / bad
+directives / BOM would catch correction errors pre-merge. Extend `tests/test_updatebyline.py`.
+
+### V2 — matcher-code drift gate (HIGH, cheap — the pattern already exists)
+The abbrv chain measures `<ls>` matches but nothing pins "no NEW unknown codes appear".
+`pref_abbr_parity_baseline.json` already pioneered the committed-baseline pattern — extend it:
+fresh-run misses diffed against the frozen baseline, new unknown code → CI red until reviewed.
+
+### V3 — minimal-ruff for legacy dirs (MEDIUM, ~30 min)
+`pwg_ls*`, `verbs01*` get NO ruff today, which is how `unichr`-class NameErrors survived.
+Run ruff with only E9+F821 (syntax + undefined names) over the excluded dirs — style stays
+off, the crash classes stay on. Complements the O2 parse gate (which covers syntax only).
+
+### V4 — shellcheck for *.sh (MEDIUM, ~30 min)
+H7788 fixed SC2164 at 19 sites by hand — shellcheck in pre-commit/CI systematizes it
+(redo.sh lanes, makeabbrv.sh, drivers).
+
+### V5 — periodic fresh-run matcher eval (MEDIUM, ~1 h + a lane)
+`abbrv9_fresh_run.py` exists as a one-shot census; scheduled weekly with drift-vs-previous
+reporting it becomes a continuous matcher-health eval (costs one launchd row + a registry row).
+
+### V6 — UTF-8/no-BOM gate (SMALL, ~15 min)
+The changefile contract mandates UTF-8 no BOM; the post-write hook enforces it for agent
+writes only. A tiny CI validator over tracked .txt/.tsv/.md pins it repo-wide.
+
+### V7 — transcoder non-involution baseline (SMALL, ~45 min)
+roman→as→roman is not guaranteed involutive; measure the fixed-point set on a sample and
+freeze it chain_baseline-style — map edits then show their asymmetry delta instead of
+surfacing as silent output drift.
+
+### V8 — page-marker continuity validator (LOW, ~1 h)
+`[Page…]` markers monotonic per volume, gaps beyond a known set → flag: catches scan-drop
+errors in future csl-orig ingests. Nice-to-have.
+
 _Dr. Mārcis Gasūns_
