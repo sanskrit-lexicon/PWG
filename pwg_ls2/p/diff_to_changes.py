@@ -8,10 +8,10 @@
   then new1.txt is same as new.txt.
 """
 from __future__ import print_function
-import sys, re,codecs
+import sys, re, io, codecs
 
 def read_lines(filein):
- with codecs.open(filein,encoding='utf-8',mode='r') as f:
+ with io.open(filein,encoding='utf-8',mode='r') as f:
   lines = [x.rstrip('\r\n') for x in f]
  return lines
 
