@@ -39,17 +39,21 @@ their committed text unchanged. Any id that does not fit this model (a payload
 id, or a shifted id, out of step with the accumulated shift) fails the run
 loudly — the overlay never silently renumbers beyond the model.
 
---derive rebuilds the overlay from the committed file; it aligns the generated
-and committed line sequences (difflib), turns differing line pairs into 1:1
-rows and committed-only lines into `+` insertion rows anchored on the last
-matching generated line before them, and — using the same shift model —
-suppresses rows that differ only by the renumbered id (the engine renumbers
-those). It refuses (fail-closed, never silently) when the committed file LOSES
-lines the chain generates (curation cannot drop generated lines — that
-divergence belongs in the reviewed originals), when an insertion would sit
-before the first generated line (no anchor exists), when a key/anchor is not
-unique in the generated stream, or when a committed id is out of step with
-the shift model.
+--derive rebuilds the overlay from the committed file.  Structure comes from
+difflib run over ID-STRIPPED lines (O1b): the `v.nnn` ids renumber under
+insertions, so diffing raw lines fragments one logical cascade into fake
+replace+insert block pairs.  Each differing block is then re-aligned
+content-first: committed lines match their id-stripped-equal generated
+partners under the shift model and are suppressed (the engine renumbers
+them); an unmatched committed line is an INSERTION (anchored on the last
+consumed generated line) when its generated neighbour still has a partner
+downstream in the block, otherwise it REPLACES that neighbour in place.  It
+refuses (fail-closed, never silently) when the committed file LOSES lines
+the chain generates (curation cannot drop generated lines — that divergence
+belongs in the reviewed originals), when an insertion would sit before the
+first generated line (no anchor exists), when a key/anchor is not unique in
+the generated stream, or when a committed id is out of step with the shift
+model.
 
 Usage:
     python3 apply_curation.py <generated> <curation.tsv> <output>
@@ -192,10 +196,94 @@ def _check_unique(gen, keys, what):
         raise SystemExit("%s line is not unique, cannot key the overlay: %s" % (what, dup[0][:120]))
 
 
+def _strip_id(line):
+    """Line with its leading `v.nnn` id removed (id-free content key)."""
+    return ID_RE.sub("", line, count=1)
+
+
+def _align_replace(gen, com, i1, i2, j1, j2, shifts, events):
+    """Content-first alignment of one replace block (bughunt 14-12 O1b).
+
+    Walk the committed block in order against the generated block:
+
+    (a) a committed line whose id-stripped content equals an unused generated
+        line's, same volume, id valid under the accumulated shift (or both
+        seq 0) — MATCHED: suppressed, the engine renumbers it;
+    (b) an unmatched committed line whose generated neighbour (next unused)
+        still has an id-stripped partner later in the committed block —
+        INSERTION of new content, anchored on the last consumed generated
+        line (or the block's predecessor); the shift advances;
+    (c) otherwise — REPLACEMENT of the generated neighbour in place, its id
+        slot validated exactly as apply() will check it.
+
+    Fail-closed: a generated line left unconsumed after the walk means the
+    committed file lost content — refuse.
+    """
+    g_block = gen[i1:i2]
+    c_block = com[j1:j2]
+    stripped_g = [_strip_id(g) for g in g_block]
+    stripped_c = [_strip_id(c) for c in c_block]
+    gi = 0        # next unconsumed index in g_block
+    anchor_i = -1  # gen index of last consumed line; -1 = block predecessor
+    for j, c in enumerate(c_block):
+        cvol, cseq = _parse_id(c)
+        hit = None
+        for k in range(gi, len(g_block)):
+            gvol, gseq = _parse_id(g_block[k])
+            if (gvol is not None and gvol == cvol
+                    and stripped_g[k] == stripped_c[j]
+                    and (cseq == gseq == 0 or cseq == gseq + shifts.get(gvol, 0))):
+                hit = k
+                break
+        if hit is not None:
+            gi = hit + 1
+            anchor_i = hit
+            continue
+        if gi >= len(g_block) or stripped_g[gi] in stripped_c[j + 1:]:
+            # insertion of new content
+            if anchor_i < 0:
+                if i1 == 0:
+                    raise SystemExit(
+                        "committed file starts with %r; the add-row overlay anchors "
+                        "AFTER an existing generated line and cannot express a leading "
+                        "insertion" % c[:120])
+                anchor = gen[i1 - 1]
+            else:
+                anchor = g_block[anchor_i]
+            events.append(("insert", anchor, c))
+            _bump_shift(c, shifts)
+            continue
+        # replacement in place — validate the id slot as apply() will
+        g = g_block[gi]
+        gvol, gseq = _parse_id(g)
+        if gvol is None or cvol is None or gvol != cvol:
+            raise SystemExit(
+                "committed line %r cannot replace generated line %r: volumes differ"
+                % (c[:120], g[:120]))
+        if cseq != 0 and cseq != gseq + shifts.get(gvol, 0):
+            raise SystemExit(
+                "committed id %s.%03d is out of step with the shift model "
+                "(%s.%03d + %d) at the replacement of %r — re-derive the overlay"
+                % (cvol, cseq, gvol, gseq, shifts.get(gvol, 0), g[:120]))
+        events.append(("row", g, c))
+        anchor_i = gi
+        gi += 1
+    if gi < len(g_block):
+        raise SystemExit(
+            "committed file LOSES %d generated line(s) inside a replace block "
+            "starting %r; the overlay cannot drop generated lines — fix the "
+            "chain or review the originals" % (len(g_block) - gi, g_block[gi][:120]))
+
+
 def derive(generated, committed, curation_path):
     gen = read_lines(generated)
     com = read_lines(committed)
-    sm = difflib.SequenceMatcher(None, gen, com, autojunk=False)
+    # Structure from difflib over ID-STRIPPED lines (O1b): raw ids renumber
+    # under insertions, so raw-line blocks fragment one logical cascade into
+    # fake replace+insert pairs.  Events are carved content-first per block.
+    gen_s = [_strip_id(x) for x in gen]
+    com_s = [_strip_id(x) for x in com]
+    sm = difflib.SequenceMatcher(None, gen_s, com_s, autojunk=False)
     shifts = {}  # volume -> accumulated insertions, mirrored from apply()
     events = []  # (kind, key, payload) in committed order
     for tag, i1, i2, j1, j2 in sm.get_opcodes():
@@ -217,27 +305,7 @@ def derive(generated, committed, curation_path):
                 events.append(("insert", anchor, com[j]))
                 _bump_shift(com[j], shifts)
             continue
-        # replace: pair the overlap per line; committed leftovers are
-        # insertions after the last paired generated line. Pairs that differ
-        # only by the renumbered id (shift model) are suppressed — the engine
-        # renumbers passthrough lines itself (O1).
-        pair = min(i2 - i1, j2 - j1)
-        for k in range(pair):
-            g, c = gen[i1 + k], com[j1 + k]
-            if g == c:
-                continue
-            gvol, gseq = _parse_id(g)
-            cvol, cseq = _parse_id(c)
-            if (gvol is not None and cvol == gvol
-                    and ID_RE.sub("", g, count=1) == ID_RE.sub("", c, count=1)
-                    and (cseq == gseq == 0 or cseq == gseq + shifts.get(gvol, 0))):
-                continue
-            events.append(("row", g, c))
-        if j2 - j1 > pair:
-            anchor = gen[i1 + pair - 1]
-            for j in range(j1 + pair, j2):
-                events.append(("insert", anchor, com[j]))
-                _bump_shift(com[j], shifts)
+        _align_replace(gen, com, i1, i2, j1, j2, shifts, events)
     keys = {k for kind, k, _ in events if kind == "row"}
     anchors = {k for kind, k, _ in events if kind == "insert"}
     _check_unique(gen, keys, "source")
