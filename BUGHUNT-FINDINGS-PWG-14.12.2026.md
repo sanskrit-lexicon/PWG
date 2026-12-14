@@ -291,4 +291,57 @@ weakening) — GTD `@DO` row minted this pass linking this report; say «fix S1�
 the recommended shape landed as its own lane after the ruling. **S2 (MEDIUM)
 report-only** — say «fix S2». No credential/infra exposure found; no other GTD rows owed.
 
+## Optimisation ledger (post-fix observations, 14-12 evening lane)
+
+Candidates surfaced by this session's evidence, ranked by value/cost. Advisory — none
+block; each is executable on request.
+
+### O1 — overlay id-renumber noise: renumber in the engine, not in the data (MEDIUM, ~1-2 h)
+
+The re-derived overlay carries **251 rows, of which ~200 exist only to renumber** `v.nnn`
+ids after the 15 W3 insertions (the text-keyed format forces one row per shifted line).
+Each future addition to the curated volume files re-derives a bigger noisy overlay.
+Structural fix: store insertions with their intended ids and have `apply_curation` shift
+subsequent generated ids programmatically per volume — the overlay shrinks to ~43 rows
+(28 curations + 15 insertions) and becomes human-reviewable again. Gate stays the pin.
+
+### O2 — repo-wide py3 parse gate: kill the py2-residue class everywhere (SMALL, ~30 min)
+
+S2's four strays were invisible because `pwg_ls/` is ruff-excluded and only
+`digitization/` got a parse test. One `tests/test_repo_py_compile.py` walking every
+non-archive `*.py` (exempt list: `misc/`, `pwgissues/`, `abbrvwork_v0/`) would surface
+the ~7 remaining py2-only strays in `abbrvwork/` and `pwg_ls1/pwgauth/` for a one-time
+sweep or explicit exemption — the class dies repo-wide.
+
+### O3 — verify_chain fingerprint is order-blind on non-empty diffs (SMALL, ~15 min)
+
+`fingerprint()` hashes `sorted(pairs)` — a line scramble inside an intermediate's
+KNOWN-divergence set would pass. Add an order-sensitive hash alongside (`--update`
+refreshes; the final file at diff-0 is already sequence-exact, so this hardens only the
+intermediates). Found while repairing S1; deliberately out of that lane's scope.
+
+### O4 — main-tree hygiene sweep: prevent the next 598-commit drift (SMALL, ~1 h)
+
+This box's Veche clone sat 598 commits behind with uncommitted staged rows for ~2 days,
+wedging every unattended landing fleet-wide (30 launchd REDs). The pieces exist
+(worktree-ttl sweep, launchd liveness) but nothing alerts on «shared main tree
+behind > N or dirty > 1 day». A small sweep + launchd row closes the recurrence.
+
+### O5 — the real matcher lever is authority-data curation, not code (MG-owned, csl-pywork)
+
+Post-W3 the residual top-20 is authority-bound: 18 `?` placeholder rows + 2 tentative
+(roadmap docs). Every curated `?` row in csl-pywork unlocks real expansions into the
+match files; more matcher aliases buy nothing there (W4/W5 measured this).
+
+### O6 — small hygiene cluster (each ≤15 min)
+
+- `CHANGELOG.md`'s `[Unreleased]` comment says direct bullets are hook-blocked
+  (H3355 era) — today's six lanes all appended directly; the hook is dead or the
+  comment lies. Re-wire or fix the comment.
+- `as_roman1.xml` (abbrvwork, used by the live `abbrv3`) vs `as_roman.xml`
+  (digitization chain): two diverging copies of the transcoding map — single-source.
+- `abbrv3`'s CWD-relative coupling (`sys.path.append('../../…')` +
+  `transcoder_set_dir('')`) — fragile-but-loud; pathlib-relative imports would make the
+  chain runnable from anywhere.
+
 _Dr. Mārcis Gasūns_
