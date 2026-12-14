@@ -441,12 +441,17 @@ rescue pass. Per-class outcomes:
   PR [gasyoun/kosha#793](https://github.com/gasyoun/kosha/pull/793) merged (admin — base
   branch policy). ffsync's `skip-unpushed` refusal was correct: the tree carried work,
   not drift.
-- **SanskritGrammar — PARKED at PR [gasyoun/SanskritGrammar#1282](https://github.com/gasyoun/SanskritGrammar/pull/1282)**:
-  the 13-day-old basis-tuple commit (P-02 Yartseva, 44 tests pass) conflicts
-  SEMANTICALLY — upstream rebuilt `kontragram/data/contrastive/relations.tsv` (new
-  schema, legacy reclassification) across 53 commits. Landing needs the 9 tuples
-  re-expressed in the new schema + tests re-run: domain work on the methodology,
-  documented on the PR. Not auto-merged.
+- **SanskritGrammar — RESOLVED at PR [gasyoun/SanskritGrammar#1282](https://github.com/gasyoun/SanskritGrammar/pull/1282)**:
+  the 13-day-old basis-tuple commit (P-02 Yartseva) met an upstream SCHEMA change
+  (53 commits decomposed categories into pair-level rows + id_crosswalk + legacy
+  archive). The rebase turned out FAITHFUL, not domain-hostile: P-02's own roadmap row
+  prescribes the basis tuple «for all three pairs», and upstream already carries old
+  category judgments as note-column provenance («not carried as a verdict»). The 9
+  tuples were carried in exactly that shape onto 42 pair-level rows + 15 legacy rows,
+  verdict columns untouched. **67/67 contrastive tests pass**; the only full-suite
+  failure (Whitney-generator) fails identically on the unmodified tree — pre-existing
+  missing local corpus, unrelated. Auto-merge armed (required gates run); the hourly
+  ffsync lossless heal then reconciles the shared tree via byte-identical twins.
 - **deepseek-harness — DE-RISKED**: the shared tree had sat on `feat/goal-subgoals`
   (11 coherent commits, 24-10) for 7 weeks. Branch pushed to the fork
   (`gasyoun/deepseek-harness`, 42688e3720); the shared tree returned to master and
