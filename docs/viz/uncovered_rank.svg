@@ -509,5 +509,5 @@
 <text x="473.8" y="132.4" text-anchor="middle" font-size="10" fill="#222">ṚV. PRĀT. (53)</text>
 <text x="479.4" y="154.6" text-anchor="middle" font-size="10" fill="#222">ĀPAST. ŚR. (51)</text>
 <text x="484.8" y="139.4" text-anchor="middle" font-size="10" fill="#222">ŚĀṄKH. GṚHY. (47)</text>
-<text x="60" y="412" fill="#777" font-size="10">builder: scripts/build_uncovered_rank.py (stdlib) · inputs: uncovered_sources.json + csl-observatory ls_counts_current.tsv · 2026-12-13</text>
+<text x="60" y="412" fill="#777" font-size="10">builder: scripts/build_uncovered_rank.py (stdlib) · inputs: uncovered_sources.json + csl-observatory ls_counts_current.tsv · snapshot</text>
 </svg>
