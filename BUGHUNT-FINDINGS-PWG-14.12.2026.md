@@ -555,4 +555,32 @@ Night machinery verified by live probes and one fresh census snapshot:
   remainder is the 8 beaverbeard repos (access ruling pending), 3 no-origin
   scratch sandboxes, and Uprava-relanding-49555 (ZEW, OxAlpha).
 
+
+### Evening arc — 15-12 (interactive rulings)
+
+- **Three interactive verdicts (MG)**: beaverbeard push GRANTED; Veche healer
+  re-armed; session wrap after.
+- **beaverbeard**: the grant is not yet live (SSH push probe denied to gasyoun
+  18:2x; no collaborator invites on the account; no local beaverbeard creds) —
+  the invite from the beaverbeard account is MG's credentials step. All 8 fresh
+  SKILL.md patches (`opencode/autoinvoke: "false"`, frontmatter-only, upstream
+  formatting untouched) were rebuilt against current origin tips and armed with
+  a one-shot landing script (`~/DataLake/PWG/beaverbeard_landing/land.sh`:
+  invite-accept → push-probe → PR → squash-merge → stash stale edit by-owner →
+  ff tree; aborts cleanly while denied). GTD `ZJB` resolved with the ruling;
+  agent `@DO ZL9` carries the landing (~15 min after the invite).
+- **Veche treadmill quantified**: drains push ~30 commits/h against the RED
+  threshold (behind > 20) — one-off heals decay in under an hour; behind was 51
+  by 18:2x. `veche-quiet-reconcile-v3` re-armed (20-min quiet-window + H7980
+  lock predicate + twin-proof reset, first fire 18:47, expires 22:00).
+- **claude-config re-RED**: the corrupt 07:18 fleet-sweep residue confirmed by
+  workflow fingerprint (7 `[main, main]` hits); a lane went live mid-pass
+  (procs 0→2, the H5711-drain resume) — left untouched, residue stays for its
+  owner.
+- **Stray `./origin/main/` in Uprava**: GONE (removed by another actor) —
+  `git log origin/main` pathspec healed; the moot @DECIDE narrative closed.
+- **Census**: 14 RED at 17:57 (8 beaverbeard + Veche + claude-config +
+  Uprava-relanding-49555 + 3 scratch sandboxes); projection after the invite +
+  landing ≈ 5.
+
 _Dr. Mārcis Gasūns_
