@@ -1,0 +1,601 @@
+sample_id	form	instances	assigned_code	assigned_expansion	verdict	correct_code_if_known
+S001	BENF. Chr.	17	BENF. Chr.	BENF. Chr. = BENFEY' Chrestomathie aus Sanskritwerken. Leipzig. 1853.		
+S002	N. pr. R.	1	N.	N. = NALOPĀKHYĀNA in BÖHTLINGK'S Chrestomathie (GILD. Bibl. 49). Die<lb>BOPP'sche Ausgabe (GILD. Bibl. 99) ist durch N. (BOPP) bezeichnet.		
+S003	BHĀG. P. nach ŚKDR	1	BHĀG. P.	BHĀG. P. = BHĀGAVATAPURĀṆA, nach Anführungen im VP. und ŚKDR.<lb>Von {#U#} an sind die 9 von BURNOUF edirten Skandha (Gild. Bibl. 125)<lb>ausgebeutet worden.		
+S004	MṚCCH	4	MṚCCH.	MṚCCH. = MṚCCHAKAṬIKĀ, ed. STENZLER (GILD. Bibl. 186).		
+S005	ŚUK. Pet. Hdschr.	1	ŚUK.	ŚUK. oder ŚUKAS. = ŚUKASAPTATI in LASSEN'S Anthologie (GILD. Bibl. 48).		
+S006	KARMALOCANA im ŚKDR. - SUŚR.	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S007	DHARMA-P. im ŚKDR. Spr.	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S008	SKANDA-P. in Verz. d. Oxf. H.	38	SKANDA-P.	SKANDA-P. = SKANDAPURĀṆA.		
+S009	DHĀTUP. SIDDH. K. zu P.	1	DHĀTUP.	DHĀTUP. = DHĀTUPĀṬHA in WESTERGAARD'S Radices (GILD. Bibl. 42).		
+S010	GOLĀDHY. TRIPRAŚN.	3				
+S011	TRIK. H. an. MED. HĀR. RATNAM.	1	TRIK.	TRIK. = TRIKĀṆḌAŚEṢA, ed. Calc. (GILD. Bibl. 258).		
+S012	WILSON, Sel. Works,	1	WILSON, Sel. Works	WILSON, Sel. Works = Select Works of HORACE HAYMAN WILSON, herausgegeben von F. E. HALL.		
+S013	UŚANAS bei KULL. zu d. St	1				
+S014	WILSON'S SĀM̃KHYAK. S.	2				
+S015	RĀJAN. im ŚKDR. R.	5	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		
+S016	BENFEY	90	BENF. Chr.	BENF. Chr. = BENFEY' Chrestomathie aus Sanskritwerken. Leipzig. 1853.		
+S017	YĀJÑ. im ŚKDR	1	YĀJÑ.	YĀJÑ. = YĀJÑAVALKYA'S Gesetzbuch. Sanskrit und Deutsch herausge-<lb>geben von Dr. ADOLPH FRIEDRICH STENZLER. Berlin und London 1849.		
+S018	MIT. II,71,a,7 und in VĪRAMITRODAYA	1	MIT.	*MIT. = MITĀKṢARĀ, ed. Calc. 1829 (GILD. Bibl. 314).		
+S019	Schol. zu SĀM̃KHYAK. S.	1				
+S020	ŚĀK	8	ŚĀK.	ŚĀK. = ŚĀKUNTALA, das Drama in der Ausgabe von BÖHTLINGK (GILD.<lb>Bibl. 191). Eine einfache Zahl bezeichnet den Śloka, eine doppelte<lb>-- Seite und Zeile.		
+S021	HORĀŚ.	4	HORĀŚ.	HORĀŚ. = HORĀŚĀSTRA.		
+S022	ŚKDR. u. WILS. nach RĀJAN	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S023	ŚĀRŃG. SAM̃H	26	ŚĀRŃG. SAM̃H.	ŚĀRŃG. SAM̃H. = SAM̃HITĀ des ŚĀRŃGADHARA. Bombai 1853. Citirt nach<lb>Kāṇḍa, Adhyāya und der Reihenfolge der in der Ausgabe angenom<lb>menen Paragraphen.		
+S024	BHAVIṢYA-P. in Verz. d. B. H.	1				
+S025	ŚĀRŃGADHARA im ŚKDR	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S026	KṢĪRASV	1				
+S027	AK. S. IX	1	AK.	AK. = AMARAKOṢA nach der Ausgabe von COLEBROOKE und LOISELEUR<lb>DESLONGCHAMPS (GILD. Bibl. 251. 253).		
+S028	LAGHUJ	1	LAGHUJ.	LAGHUJ. = VARĀHAMIHIRA'S LAGHUJĀTAKA.		
+S029	BURNOUF. in Lot. de la b. l.	1				
+S030	BHĀG. P. I, LXV. N.	1	BHĀG. P.	BHĀG. P. = BHĀGAVATAPURĀṆA, nach Anführungen im VP. und ŚKDR.<lb>Von {#U#} an sind die 9 von BURNOUF edirten Skandha (Gild. Bibl. 125)<lb>ausgebeutet worden.		
+S031	Y. MUIR in As. Y. new s. I,	1				
+S032	WEBER, JYOT.	221	WEBER, JYOT.	WEBER, JYOT. = WEBER, Ueber den Vedakalender, Namens Jyoti-<lb>ṣam. Berlin, 1862.		
+S033	SCHIEFNER	6				
+S034	BHĀGAVṚTTI  in SIDDH. K. zu P.	1				
+S035	KĀTY. zu VS.	1	KĀTY.	KĀTY. = KĀTYĀYANA.		
+S036	ŚRĪDHARASV. zu d. St. im ŚKDR	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S037	BṚH. DEV	1	BṚH. DEV.	BṚH. DEV. = BṚHADDEVATĀ; S. R{%O%}TH, zur L. u. G. d. W. S. 49.		
+S038	SUŚRUTA zählt	1				
+S039	NIGH. PR. nach DHANV	1	NIGH. PR.	NIGH. PR. = NIGHAṆṬA PRAKĀŚA von BĀPŪ GAŃGĀDHARA. Bombay 1839. 4º.		
+S040	SKANDAP. in Verz. d. Oxf. H.	4				
+S041	Titel einer Schrift	1				
+S042	ŚABDAR. im ŚKDR. Nach ŚKDR	2	ŚABDAR.	ŚABDAR. = ŚABDARATNĀVALĪ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		
+S043	H. an	970	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S044	TATTVAS.	168	TATTVAS.	TATTVAS. = A Lecture on the Sánkhya Philosophy, embracing the text<lb>of the Tattwa Samása. Mirzapore 1850.		
+S045	COLEBR. Misc. Ess. I,236. II,298.	1	COLEBR. Misc. Ess.	COLEBR. Misc. Ess. = COLEBROOKE'S Miscellaneous Essays. 2 Bände. Lon-<lb>don 1837.		
+S046	KĀTY. PADDH.	4	KĀTY. PADDH.	KĀTY. PADDH. = YĀJÑIKADEVA'S PADDHATI zu KĀTYĀYANA'S ŚRAUTASŪTRA.		
+S047	MṚCCH. ebend. No.	1	MṚCCH.	MṚCCH. = MṚCCHAKAṬIKĀ, ed. STENZLER (GILD. Bibl. 186).		
+S048	SKANDA-P. ebend.	3	SKANDA-P.	SKANDA-P. = SKANDAPURĀṆA.		
+S049	ŚKDR. nach dem SĀRASAM̃GRAHA	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S050	PARIŚ. in Verz. d. B. H.	1				
+S051	MED.  Anh.	1	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		
+S052	WILSON). DAŚAK.	1				
+S053	CHANDOM	1	CHANDOM.	CHANDOM. = CHANDOMAÑJARĪ, ein Werk über Metrik; nach Anführungen<lb>im ŚKDR.		
+S054	JUMARAVYĀKARAṆA	1				
+S055	AV. PARIŚ.	13	AV. PARIŚ.	AV. PARIŚ. = PARIŚIṢṬA des ATHARVAVEDA.		
+S056	KĀṬH. a. a. O	1	KĀṬH.	KĀṬH. = KĀṬHAKA-Recension des YĀJ. V.		
+S057	Verz. d. Pet. H.	2	Verz. d. Pet. H.	Verz. d. Pet. H. = BÖHTLINGK'S Verzeichniss der Petersburger Sanskrit-<lb>Handschriften in: DORN, das Asiatische Museum der Kais. Akad. der<lb>Wiss. St. Petersburg 1846. S. 720. fgg.		
+S058	ŚKDR. nach dem JYOTIST	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S059	CHĀND. Up.	6	CHĀND. UP.	CHĀND. UP. = KHĀNDOGYOPANIṢAD, nach der Ausgabe von RÖER in der<lb>Bibliotheca indica.		
+S060	COLEBR. Misc. Ess. II,49. Journ. of the Am. Or. S	1	COLEBR. Misc. Ess.	COLEBR. Misc. Ess. = COLEBROOKE'S Miscellaneous Essays. 2 Bände. Lon-<lb>don 1837.		
+S061	ŚAUNAKA bei MALLIN. zu RAGH.	2	ŚAUN. CAT.	ŚAUN. CAT. = ŚAUNAKA'S CATURĀDHYĀYIKĀ, citirt nach Adhyāya und<lb>Sūtra. = Av. Prāt.		
+S062	N. pr. eines Flusses R.	1	N.	N. = NALOPĀKHYĀNA in BÖHTLINGK'S Chrestomathie (GILD. Bibl. 49). Die<lb>BOPP'sche Ausgabe (GILD. Bibl. 99) ist durch N. (BOPP) bezeichnet.		
+S063	ŚKDR.	3	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S064	RĀJAN. im ŚKDR. AUṢ.	11	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		
+S065	RĀJAN. im ŚKDR. DHANV. in NIGH. PR	1	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		
+S066	VYUTP	3	VYUTP.	VYUTP. = VYUTPATTI oder MAHĀVYUTPATTI (s. Mél. asiat. II, 382), ein<lb>sanskrit-tibetisches Wörterbuch aus dem TAÑJUR (Bd. 123 der Sūtra,<lb>S. 223--377). Die Mittheilungen aus diesem Werke nebst andern<lb>auf den Budhismus bezüglichen Notizen verdanken wir A. SCHIEFNER. [Pagè-b+ 32]		
+S067	ŚKDR. und WILSON v. l	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S068	VOP.) DHŪTUP.	1				
+S069	BHAR. beim Sch. zu ŚĀK.	1	BHAR.	BHAR. = BHARATA, ein Autor über Schauspielkunst, verschieden vom<lb>Scholiasten zum AK. (dieser nach Anführungen im ŚKDR.).		
+S070	Schol. zu MEGH.	2				
+S071	ŚUK. ed. Bomb.	4	ŚUK.	ŚUK. oder ŚUKAS. = ŚUKASAPTATI in LASSEN'S Anthologie (GILD. Bibl. 48).		
+S072	Dv. Verz. d. Oxf. H.	2				
+S073	ŚĀK. Ch.	7	ŚĀK. CH.	ŚĀK. CH. = CHEZY'S Ausgabe des ŚĀKUNTALA (GILD. Bibl. 187).		
+S074	H. an.) MBH.	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S075	PAÑKAT.	1				
+S076	STENZ.	1				
+S077	VIKRAMAC.	3				
+S078	PĀR. GṚHY	1	PĀR. GṚHY.	PĀR. GṚHY. = PĀRASKARA'S GṚHYASŪTRĀṆI.		
+S079	PUR.	1	PUR.	PUR. = PURĀṆA.		
+S080	VARĀH. BṚH. S	79	VARĀH. BṚH. S.	VARĀH. BṚH. S. = VARĀHAMIHIRA'S BṚHATSAM̃HITĀ.		
+S081	BHAR.	1	BHAR.	BHAR. = BHARATA, ein Autor über Schauspielkunst, verschieden vom<lb>Scholiasten zum AK. (dieser nach Anführungen im ŚKDR.).		
+S082	ŚĀRŃG. PADDH	2	ŚĀRŃG. PADDH.	ŚĀRŃG. PADDH. = ŚĀRŃGADHARA'S PADDHATI; vgl. Bulletin historico-philo-<lb>logique de l'Académie Impériale des sciences de St.-Pétersbourg.<lb>T. VIII, S. 113. fgg. oder Mélanges asiatiques, T. I, S. 279. fgg.		
+S083	KĪCAKAVADHA bei UJJVAL. zu UṆĀDIS.	1				
+S084	H. ś	3	H. Ś.	H. Ś. = die Śeṣa's zu HEMACANDRA'S ABHIDHĀNACINTĀMAṆI (s. unter H.),<lb>S. 421--443.		
+S085	KAṬHINĀV.	3	KAṬHINĀV.	KAṬHINĀV. = KAṬHINĀVADĀNA, handschriftlich in der Pariser Bibliothek,<lb>nach Mittheilungen von SCHIEFNER.		
+S086	HARADATTA beim Schol. zu P.	1				
+S087	WILKINS' MS. bei HAUGHTON:	1				
+S088	ŚKDR. u. WILS. nach TRIK.	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S089	DEVĪBHĀG. P. in Verz. d. Oxf. H.	3				
+S090	BṚH. ĀR. UP.	194	BṚH. ĀR. UP.	BṚH. ĀR. UP. = BṚHADĀRAṆYAKOPANIṢAD, nach der Ausgabe von RÖER<lb>in der Bibliotheca indica.		
+S091	LANGLOIS	20				
+S092	ŚABDAR. im ŚKDR. ŚĀK.	4	ŚABDAR.	ŚABDAR. = ŚABDARATNĀVALĪ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		
+S093	Schol.).	14				
+S094	JĀTAKA im ŚKDR	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S095	PRAB	3	PRAB.	PRAB. oder PRABODH. = PRABODHACANDRODAYA, ed. BROCKHAUS (GILD.<lb>Bibl. 216).		
+S096	VYĀḌIbeim Schol. zu H.	1				
+S097	DHŪRTAS	1	DHŪRTAS.	DHŪRTAS. = DHŪRTASAMĀGAMA in LASSEN'S Anthologie (GILD. Bibl. 48).		
+S098	BRAHMAVAIV. P. im ŚKDR.; vgl. Verz. d. Oxf. H.	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S099	Comm. zu TBR.	12				
+S100	AVAD. ŚAT.	1	AVAD. ŚAT.	AVAD. ŚAT. = AVADĀNAŚATAKA, eine buddhistische Legendensammlung.		
+S101	VEDĀNTASŪTRA	1				
+S102	Verz. d. B. H. No. No.	1	Verz. d. B. H.	Verz. d. B. H. = WEBER'S Verzeichniss der Berliner Sanskrit-Hand-<lb>schriften. Bildet den ersten Band von: Die Handschriften-Verzeich-<lb>nisse der Königlichen Bibliothek, herausgegeben von dem König-<lb>lichen Oberbibliothekar, Geheimen Regierungsrath Dr. PERTZ. Berlin<lb>1853. 8º.		
+S103	H. an.MED. VAIJ. a. a. O	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S104	R. Einl. ŚĀK.	1	R.	R. = RĀMĀYAṆA. Ohne eine nähere Angabe ist bei den zwei ersten<lb>Büchern die Ausgabe von SCHLEGEL (GILD. Bibl. 84), bei den vier<lb>letzten die von GORRESIO (GILD. Bibl. 85) gemeint.		
+S105	ṚV.PRĀT.	3	ṚV. PRĀT.	ṚV. PRĀT. oder PRĀTIŚ. = PRĀTIŚĀKHYA zun ṚGVEDA, citirt nach Paṭala<lb>und Versen. Hdschr. S. ROTH in der Einl z. NIR. S. XLVII.		
+S106	ŚĀRADĀT. in SARVADARŚANAS.	1				
+S107	Schol. BENFEY	1				
+S108	KANĀDA in ZdmG	1				
+S109	ŚABDAR. im ŚKDR. HIḌ.	1	ŚABDAR.	ŚABDAR. = ŚABDARATNĀVALĪ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		
+S110	MBH. bei LASSEN, Pentap.	1	Pent. (LASSEN)	Pent. (LASSEN) = CHRISTIANI LASSENII commentatio geographica atque<lb>historica de Pentapotamia indica. Bonnae ad Rhenum 1827.		
+S111	LIA. I. Anh. XLI	1	LIA.	LIA. = LASSEN'S Indische Alterthumskunde.		
+S112	BHĀṢĀPAR	1				
+S113	DEVARĀJA	1				
+S114	H	25	H.	H. = HEMACANDRA'S ABHIDHĀNACINTĀMAṆI, ein systematisch angeordnetes<lb>synonymisches Lexicon. Herausgegeben, übersetzt und mit Anmer-<lb>kungen begleitet von OTTO BÖHTLINGK und CHARLES RIEU. St. Peters-<lb>burg 1847.		
+S115	BṚHASP. in DĀY.	2	BṚHASP.	BṚHASP. = BṚHASPATI, Verfasser eines Gesetzbuchs; nach Anführungen<lb>in MIT. und DĀY.		
+S116	HIT. Pr.	120	HIT. Pr.	HIT. Pr. = Prooemium im HIT.		
+S117	BHAG.	1372	BHAG.	BHAG. = BHAGAVADGĪTĀ, Ausg. von SCHLEGEL (GILD. Bibl. 116).		
+S118	KARAKA	3				
+S119	RĀVAṆA im ŚIVASTOTRA, ŚKDR	1				
+S120	P,	1				
+S121	KU- MĀRAS.	1				
+S122	SMṚTI Schol. zu H.	1				
+S123	MACK. Coll. I,62. Verz. d. Oxf. H.	1				
+S124	H. an. VAIJ. beim Sch. zu ŚIŚ.	2	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S125	Bibl. Ind. VII,	1				
+S126	PARAMAH. UP. in Ind. St.	1	PARAM. UP.	PARAM. UP. = PARAMAHAM̃SOPANIṢAD.		
+S127	UJJVAL. a. a. O.) TRIK.	1				
+S128	YOGAS. in Verz. d. Oxf. H.	2	YOGAS.	YOGAS. = YOGASŪTRA (The Aphorisms of the Yoga Philosophy of Patan-<lb>jali. l. Allahabad 1852. II. ebend. 1853.).		
+S129	BṚH. DEV.	1	BṚH. DEV.	BṚH. DEV. = BṚHADDEVATĀ; S. R{%O%}TH, zur L. u. G. d. W. S. 49.		
+S130	ŚKDR.) dass. AK.	1				
+S131	MIT	7	MIT.	*MIT. = MITĀKṢARĀ, ed. Calc. 1829 (GILD. Bibl. 314).		
+S132	HIT	4	HIT.	HIT. = HITOPADEŚA, ed. SCHLEGEL und LASSEN (GILD. Bibl. 225). Eine<lb>darauf folgende römische Zahl bezeichnet das Buch, eine arabische<lb>--die Seite; die zweite Zahl bezeichnet dort den Śloka, hier die<lb>Zeile.		
+S133	PRAB.	1142	PRAB.	PRAB. oder PRABODH. = PRABODHACANDRODAYA, ed. BROCKHAUS (GILD.<lb>Bibl. 216).		
+S134	Sch. zu DAŚAK.	1	Sch.	Sch. oder Schol. = Scholiast.		
+S135	MACK. Coll. I,27. Verz. d. Oxf. H.	1				
+S136	NAVAR.	3	NAVAR.	NAVAR. = NAVARATNA in HAEB. {%C%}hrest. S. 1--3.		
+S137	SĀY.	1	SĀY.	SĀY. = SĀYAṆA.		
+S138	ŚĀK. CH	1	ŚĀK. CH.	ŚĀK. CH. = CHEZY'S Ausgabe des ŚĀKUNTALA (GILD. Bibl. 187).		
+S139	VARĀHA-P. imŚKDR	1				
+S140	MBH. III	1	MBH.	MBH. = MAHĀBHĀRATA, ed. Calc. (GILD. Bibl. 93). Von S. 521 des Wörter-<lb>buchs sind die drei ersten Bücher, von S. 601 auch die fünf letzten,<lb>von {#U#} an auch das 13te Buch ausgebeutet worden.		
+S141	PAÑCAT.:	1				
+S142	TROYER'S	1				
+S143	SAM̃SK. K	11	SAM̃SK. K.	SAM̃SK. K. = SAM̃SKĀRAKAUSTUBHA von ANANTADEVA. Lith. Ausg. in folio<lb>ohne Angabe des Ortes und des Yahres.		
+S144	BHĀG. P.	10871	BHĀG. P.	BHĀG. P. = BHĀGAVATAPURĀṆA, nach Anführungen im VP. und ŚKDR.<lb>Von {#U#} an sind die 9 von BURNOUF edirten Skandha (Gild. Bibl. 125)<lb>ausgebeutet worden.		
+S145	DIVYĀVADĀNA	1				
+S146	VAIJ. bei WILSON, DAŚAK. S.	1	VAIJ.	VAIJ. = VAIJAYANTĪ, ein Wörterbuch. Excerpte daraus, angeführt in den<lb>Scholien zu KIR. und ŚIŚ., verdanken wir Professor STENZLER.		
+S147	GAṆAPATIMUHŪRTA im ŚKDR	2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S148	ṚV. PRĀT	9	ṚV. PRĀT.	ṚV. PRĀT. oder PRĀTIŚ. = PRĀTIŚĀKHYA zun ṚGVEDA, citirt nach Paṭala<lb>und Versen. Hdschr. S. ROTH in der Einl z. NIR. S. XLVII.		
+S149	LALIT.	183	LALIT.	LALIT. = RGYA TCH'ER ROL PA (LALITAVISTĀRA) ou Développement des<lb>yeux, traduit etc. par PH. ÉD. FOUCAUX. Deuxième partie--Traduc-<lb>tion franśaise. Paris 1848.		
+S150	BHAṬṬ	5	BHAṬṬ.	*BHAṬṬ. = BHAṬṬIKĀVYA, ed. Calc. (GILD. Bibl. 137).		
+S151	BOPP:	1				
+S152	RĀJAN. im ŚKDR. WILS	1	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		
+S153	TANTRASĀRA in Verz. d. Oxf. H.	3				
+S154	RĀJAN. und ŚABDAM. im ŚKDR	1	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		
+S155	ĀŚV. GṚHY	16	ĀŚV. GṚHY.	ĀŚV. GṚHY. = ĀŚVALĀYANA'S GṚHYASŪTRĀṆI in 4 Adhyāya. Hdschr.		
+S156	H. ś.	976	H. Ś.	H. Ś. = die Śeṣa's zu HEMACANDRA'S ABHIDHĀNACINTĀMAṆI (s. unter H.),<lb>S. 421--443.		
+S157	H. an. MED. BALA	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S158	GOBH.	430	GOBH.	GOBH. = GOBHILA'S GṚHYASŪTRA; nach Mittheilungen von A. WEBER.		
+S159	ŚKDR.) H. an.	3				
+S160	Sch. zu SĀH. D.	2	Sch.	Sch. oder Schol. = Scholiast.		
+S161	ŚABDAR. nach ŚKDR	4	ŚABDAR.	ŚABDAR. = ŚABDARATNĀVALĪ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		
+S162	LA	1	LA.	LA. = LASSEN'S Anthologie (GILD. Bibl. 48).		
+S163	KAṬHOP.	311	KAṬHOP.	KAṬHOP. = KAṬHOPANIṢAD in der Bibliotheca indica.		
+S164	H. an.	1907	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S165	BṚH. ĀR. UP. ed. POLEY S.	1	BṚH. ĀR. UP. (POL.)	BṚH, ĀR. UP. (POL.) = id., in der Ausgabe von POLEY (GILD. Bibl. 78).		
+S166	DVIRŪPAK. im ŚKDR. Nach H. an.	1	DVIRŪPAK.	DVIRŪPAK. = DVIRŪPAKOṢA, eine Sammlung von Wörtern, die in Bezug<lb>auf die Orthographie in doppelter Gestalt erscheinen; nach Anfüh-<lb>rungen im ŚKDR.		
+S167	HIT. IV,	42	HIT.	HIT. = HITOPADEŚA, ed. SCHLEGEL und LASSEN (GILD. Bibl. 225). Eine<lb>darauf folgende römische Zahl bezeichnet das Buch, eine arabische<lb>--die Seite; die zweite Zahl bezeichnet dort den Śloka, hier die<lb>Zeile.		
+S168	MAÑJUŚRĪN.	2	MAÑJUŚRĪN.	MAÑJUŚRĪN. = ĀRYAMAÑJUŚRĪNĀMASAM̃GĪTI, s. Verz. d. Pet. H. No. 121.		
+S169	NĪLAK. N	1	NĪLAK.	NĪLAK. = A rational refutation of the Hindu philosophical systems by<lb>Nehemiah Nīlakaṇṭha, Śāstrí Gore, translated from the original Hindí,<lb>printed and manuscript, by Fitz-Edward HALL. Calcutta, 1862.		
+S170	HIOUEN-THSANG II,	17	HIOUEN-THSANG I	HIOUEN-THSANG I = Mémoires sur les contrées occidentales, traduits<lb>du sanscrit en chinois, en l'an 648, par Hiouen-thsang, et du chinois<lb>en franśais par M. Stanislas Yulien. Tome premier.		
+S171	ŚAM̃K	42	ŚAM̃K.	ŚAM̃K. oder ŚAM̃KAR. = ŚAM̃KARA (ein Scholiast des ŚĀKUNTALA) und ŚAM̃-<lb>KARĀCĀRYA.		
+S172	KAUŚ	2	KAUŚ.	KAUŚ. = KAUŚIKA'S SŪTRA zum ATHARVAVEDA. 14 Adhyāya. Die Kaṇ-<lb>ḍikā sind durchgezählt. Hdschr.		
+S173	GHAṬ.	31	GHAṬ.	GHAṬ. = GHAṬAKARPARA, ed. Calc. (GILD. Bibl. 162).		
+S174	VARĀH. BṚH.	444	VARĀH. BṚH.	VARĀH. BṚH. = VARĀHAMIHIRA'S BṚHAJJĀTAKA. [Pagè-a+ 33]		
+S175	KĀM.NĪTIS.	3	KĀM. NĪTIS.	KĀM. NĪTIS. = KĀMANDAKĪYANĪTISĀRA.		
+S176	BRAHMAVAIV. P. im ŚKDR. H.	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S177	AV. PRĀT	3	AV. PRĀT.	AV. PRĀT. = PRĀTIŚĀKHYA zum ATHARVAVEDA. Citirt nach Adhyāya<lb>und Sūtra. Hdschr. Siehe ROTH'S Einl. z. NIRUKTA, S. XLVII.		
+S178	SĀRAS	1	SĀRAS.	SĀRAS. = SĀRASUNDARĪ, ein Commentar zum AMARAKOṢA; nach Anfüh-<lb>rungen im ŚKDR.		
+S179	AK. a. a. O	2	AK.	AK. = AMARAKOṢA nach der Ausgabe von COLEBROOKE und LOISELEUR<lb>DESLONGCHAMPS (GILD. Bibl. 251. 253).		
+S180	BHARATA im DVIRŪPAK. nach ŚKDR. Spr.	1				
+S181	VP. I,	2	VP.	VP. = VIṢṆUPURĀṆA. Es wird die WILSON'sche Uebersetzung (GILD.<lb>Bibl. 133) citirt.		
+S182	GAṆAR	3	GAṆAR.	GAṆAR. = GAṆARATNAMAHODADHI, s. BÖHTLINGK, Einleitung zum PĀṆINI<lb>(GILD. Bibl. 244), II, S. XXXIX.		
+S183	KṚṢISAM̃GRAHA	2				
+S184	CAURAP.	182	CAURAP.	CAURAP. = CAURAPAÑCĀŚIKĀ, ed. BOHLEN (GILD. Bibl. 156).		
+S185	VEDĀNTAPARIBHĀṢĀ	1				
+S186	DURGOTSAVAPRAYOGA	1				
+S187	KUMĀRAS.	1268	KUMĀRAS.	KUMĀRAS. = KUMĀRASAM̃BHAVA, ed. STENZLER (GILD. Bibl. 136).		
+S188	ṢAḌV. BR.	183	ṢAḌV. BR.	ṢAḌV. BR. = ṢAḌVIM̃ŚABRĀHMAṆA.		
+S189	JAṬĀDH	13	JAṬĀDH.	JAṬĀDH. = JAṬĀDHARA, ein Lexicograph; nach Anführungen im CKDR.		
+S190	H. Ś.	2	H. Ś.	H. Ś. = die Śeṣa's zu HEMACANDRA'S ABHIDHĀNACINTĀMAṆI (s. unter H.),<lb>S. 421--443.		
+S191	TROYER in RĀJA-TAR. II,	2				
+S192	K. Pr. Ak. d. Ww.	2				
+S193	BRAHMOP	1	BRAHMOP.	BRAHMOP. = BRAHMOPANIṢAD.		
+S194	ZdmG.IX, LXXX	1	Z. d. d. m. G.	Z. d. d. m. G. = Zeitschrift der Deutschen morgenländischen Gesell-<lb>schaft. Leipzig.		
+S195	H. an.) H. an. MED	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S196	TAITT. ĀR.	217	TAITT. ĀR.	TAITT. ĀR. = TAITTIRĪYĀRAṆYAKA.		
+S197	RĀJAN. im ŚKDr	1	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		
+S198	ŚABDAR. im ŚKDR. VOP.	1	ŚABDAR.	ŚABDAR. = ŚABDARATNĀVALĪ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		
+S199	As. Res. I,	1	As. Res.	As. Res. = Asiatick Researches; or, transactions of the Society insti-<lb>tuted in Bengal, for inquiring into the History and Antiquities, the<lb>Arts, Sciences, and Literature, of Asia. London.		
+S200	MUKUṬA zu AK. im ŚKDR	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S201	Sch.:	7				
+S202	ŚABDAR. im ŚKDR. NIR.	2	ŚABDAR.	ŚABDAR. = ŚABDARATNĀVALĪ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		
+S203	PRAB. N	1	PRAB.	PRAB. oder PRABODH. = PRABODHACANDRODAYA, ed. BROCKHAUS (GILD.<lb>Bibl. 216).		
+S204	CĀṆ	1	CĀṆ.	CĀṆ. = CĀṆAKYA in HAEB. Chrest. S. 312--322.		
+S205	COLEBR. a. a. O	1				
+S206	GRHYASAM̃GR.	1				
+S207	ĀŚV. ŚR.	890	ĀŚV. ŚR.	ĀŚV. ŚR. = ĀŚVALĀYANA'S ŚRAUTASŪTRĀṆI in 12 Adhyāya. Handschrift.		
+S208	RĀJA-TAR.	4126	RĀJA-TAR.	*RĀJA-TAR. = RĀJATARAM̃GIṆĪ, ed. TROYER (GILD. Bibl. 148) für die 6<lb>ersten Taram̃ga's; für die folgenden die Calc. Ausg. (GILD. Bibl. 147).		
+S209	VAHNI-P., SĀGARŪPĀKHYĀNA nach ŚKDR	1				
+S210	KAIV. UP. in Ind. St.	3	KAIV. UP.	KAIV. UP. = KAIVALYOPANIṢAD.		
+S211	VIDYĀVINODA zu AK. nach ŚKDR	1				
+S212	As. Res. XX,	1	As. Res.	As. Res. = Asiatick Researches; or, transactions of the Society insti-<lb>tuted in Bengal, for inquiring into the History and Antiquities, the<lb>Arts, Sciences, and Literature, of Asia. London.		
+S213	SĀH. D.	2246	SĀH. D.	SĀH. D. = SĀHITYADARPAṆA, auf den 10 ersten Bogen nach der Ausgabe<lb>von 1828 (GILD. Bibl. 264), auf den folgenden Bogen, wenn nicht<lb>die Yahreszahl 1828 ausdrücklich bemerkt wird, nach der Ausgabe<lb>von RÖER in der Bibliotheca indica. Eine einfache Zahl verweist auf<lb>die Kārikā, eine doppelte auf Seite und Zeile.		
+S214	KĀDAMB. I,	1	KĀDAMB.	KĀDAMB. = KĀDAMBARĪ.		
+S215	H. an.) MED	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S216	MED. die Bed	1	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		
+S217	MAHĀNĀT.	1				
+S218	SĀY	502	SĀY.	SĀY. = SĀYAṆA.		
+S219	H. an. ŚABDAR. MBH.	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S220	TAITT. Up.	1	TAITT. UP.	TAITT. UP. = TAITTIRĪYAOPAṆIṢAD.		
+S221	NIR.	1945	NIR.	NIR. = YĀSKA'S NIRUKTA sammt den NIGHAṆṬAVA'S herausgegeben und<lb>erklärt von RUDOLPH ROTH. Göttingen 1852.		
+S222	ŚKDR. und WILS. nach HĀR.	2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S223	TRIK. H. an. MED. ViŚVA im ŚKDR	1	TRIK.	TRIK. = TRIKĀṆḌAŚEṢA, ed. Calc. (GILD. Bibl. 258).		
+S224	Schol. zu MUṆḌ. UP. S.	1				
+S225	KĀṬH.	651	KĀṬH.	KĀṬH. = KĀṬHAKA-Recension des YĀJ. V.		
+S226	KULL.) M.	10				
+S227	Ak. d. Ww.	3				
+S228	JAIM.	29	JAIM.	JAIM. = JAIMINI (The Aphorisms of the Mímánsá Philosophy by Yai-<lb>mini. With extracts from the commentaries. Allahabad. 1851. In<lb>unserm Besitz nur ein Fragment von 36 Seiten.).		
+S229	BṚHASPATI in VYAVAHĀRAT.	1				
+S230	Sch. zu. H.	1	Sch.	Sch. oder Schol. = Scholiast.		
+S231	CHĀHND. UP.	1				
+S232	BHAṬṬOTPALA in Verz. d. B. H. S.	1				
+S233	St. P.	1				
+S234	BRAHMAV. P.	2	BRAHMAV. P.	BRAHMAV. P. = BRAHMAVAIVARTAPURĀṆA.		
+S235	SUŚR.	5976	SUŚR.	SUŚR. = SUŚRUTA, ed. Calc. (GILD. Bibl. 367); citirt nach Band, Seite<lb>und Zeile. Den Titel der HESSLER'schen Uebersetzung s. bei GILD.<lb>Bibl. 368.		
+S236	ST.	1	ST.	ST. = STENZLER.		
+S237	VĀMANA - P.	1				
+S238	BANERYEA	3	BANERYEA und BANERYEA, Dial.	BANERYEA und BANERYEA, Dial. = Dialogues on the Hindu Philosophy,<lb>comprising the Nyaya, the Sankhya, the Vedant; to which is added<lb>a discussion of the authority of the Vedas. By Rev. K. M. BANERYEA.<lb>London, 1861.		
+S239	JYOTISTATTVA im ŚKDR	24	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S240	VṚDDHA-MANU in VIVĀDAC.	1				
+S241	SUMANTU in PRĀYAŚCITTAV. nach ŚKDR. MĀRK. P.	1				
+S242	ALBYROUNY'S	1				
+S243	DHŪRTAS.	305	DHŪRTAS.	DHŪRTAS. = DHŪRTASAMĀGAMA in LASSEN'S Anthologie (GILD. Bibl. 48).		
+S244	ŚABDAC. im ŚKDR	1229	ŚABDAC.	ŚABDAC. = ŚABDACANDRIKĀ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		
+S245	H. an.) RAGH.	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S246	Verz. d. OXf. H.	1	Verz. d. Oxf. H.	Verz. d. Oxf. H. = AUFRECHT, Verzeichniss der Oxforder Handschriften, 1864.		
+S247	VIŚV	1	VIŚV.	VIŚV. = VIŚVĀMITRA'S Kampf in BÖHTLINGK'S Chrestomathie.		
+S248	SIDDHĀNTAŚIR,3,64. SĀM̃KHYAK.	1				
+S249	HAUGHTON	30	HAUGHTON	A Dict. Beng. and S. (HAUGHTON,) = A Dictionary Bengali and Sanskrit,<lb>explained in English.		
+S250	SUŚR	76	SUŚR.	SUŚR. = SUŚRUTA, ed. Calc. (GILD. Bibl. 367); citirt nach Band, Seite<lb>und Zeile. Den Titel der HESSLER'schen Uebersetzung s. bei GILD.<lb>Bibl. 368.		
+S251	KĀŚ. in der SIDDH. K. zu P.	1	KĀŚ.	KĀŚ. = KĀŚIKĀVṚTTI; s. die Einleitung zu BÖHTLINGK'S Ausgabe des<lb>PĀṆINI, S. LIII.		
+S252	PRAVAR. in Verz. d. B. H.	1				
+S253	G10AṬĀDH. im ŚKDR	2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S254	NIGH. PR.) SUŚR.	1	NIGH. PR.	NIGH. PR. = NIGHAṆṬA PRAKĀŚA von BĀPŪ GAŃGĀDHARA. Bombay 1839. 4º.		
+S255	HALL in der Einl. zu SĀM̃KHYAPR. S.	2	HALL	HALL = A contribution towards an index to the Bibliography of the<lb>Indian philosophical systems. By Fitzedward HALL. Calcutta, 1859.		
+S256	WILS.). TRIK.	1				
+S257	RATNAG.	2	RATNAG.	RATNAG. = ĀRYAPRAJÑĀPĀRAMITĀRATNAGUṆASAM̃CAYAGĀTHĀ, handschriftlich<lb>im Asiat. Museum der Kais. Akad. d. Ww. in St. Petersburg, nach<lb>Mittheilungen von A. SCHIEFNER.		
+S258	Un.	1				
+S259	KAUṢ. UP	4	KAUṢ. UP.	KAUṢ. UP. = KAUṢĪTAKYUPANIṢAD.		
+S260	SĀY.)	11				
+S261	KĀR.	1	Kār.	Kār. = Kārikā.		
+S262	DRAUP.	205	DRAUP.	DRAUP. = DRAUPADĪPRAMĀTHA, ed. BOPP (GILD. Bibl. 106).		
+S263	KĀŚĪKH.	80	KĀŚĪKH.	KĀŚĪKH. = KĀŚĪKHAṆḌA, nach Anführungen in AUFRECHT'S Index zum<lb>HALĀYUDHA.		
+S264	H. an. MED. SĀH. D.	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S265	POLEY	3				
+S266	DURGAS. im ŚKDR	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S267	BHĀGURI beim Sch. zu H.	1				
+S268	H. an.) H. an.	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S269	ŚABDĀRṆ. beim Sch. zu ŚIŚ.	3	ŚABDĀRṆ.	ŚABDĀRṆ. = ŚABDĀRṆAVA, ein Wörterbuch; nach Anführungen im ŚKDR.		
+S270	LĪLĀV. in Verz. d. B. H. No.	1	LĪLĀV.	LĪLĀV. = LĪLĀVATĪ.		
+S271	Schol. zu H. bei AUFRECHT	1				
+S272	P.	15908	P.	P. = PĀṆINI'S acht Bücher grammatischer Regeln (GILD. Bibl. 244).		
+S273	H. HALĀY	1	H.	H. = HEMACANDRA'S ABHIDHĀNACINTĀMAṆI, ein systematisch angeordnetes<lb>synonymisches Lexicon. Herausgegeben, übersetzt und mit Anmer-<lb>kungen begleitet von OTTO BÖHTLINGK und CHARLES RIEU. St. Peters-<lb>burg 1847.		
+S274	Ind. ŚKDR. und WILS	1				
+S275	H. an. MED. VIŚVA bei UJJVAL. zu UṆĀDIS	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S276	VAIJ. bei WILSON, DAŚAK.	3	VAIJ.	VAIJ. = VAIJAYANTĪ, ein Wörterbuch. Excerpte daraus, angeführt in den<lb>Scholien zu KIR. und ŚIŚ., verdanken wir Professor STENZLER.		
+S277	SV.	3	SV.	SV. = SĀMAVEDA. Die Hymnen des SĀMA-VEDA, herausgegeben, übersetzt<lb>und mit Glossar versehen von THEODOR BENFEY. Leipzig 1848. 8º.<lb>Die Eintheilung BENFEY'S ist beibehalten.		
+S278	LAUGĀKṢI beim Sch. zu KĀTY. ŚR.	1				
+S279	G10YOT. im ŚKDR	2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S280	P.,	1	P.	P. = PĀṆINI'S acht Bücher grammatischer Regeln (GILD. Bibl. 244).		
+S281	ŚKDR. u. d. W	3	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S282	UPAPURĀṆA Ind. St.	3				
+S283	COLEBR. Misc. Ess. II,158 . a. c. d	1	COLEBR. Misc. Ess.	COLEBR. Misc. Ess. = COLEBROOKE'S Miscellaneous Essays. 2 Bände. Lon-<lb>don 1837.		
+S284	ŚAT. BR	66	ŚAT. BR.	ŚAT. BR. = The ŚATAPATHABRĀHMAṆA in the Mādhyandina-Śākhā,<lb>with extracts made from the commentaries of SĀYAṆA, HARISVĀMIN<lb>and DVIVEDAGANGA, edited by Dr. ALBRECHT WEBER. Berlin FERD. DÜMM-<lb>LER'S Buchhandlung. London WILLIAMS and NORGATE. 1849.		
+S285	WASSILYEW	332	WASSILYEW	WASSILYEW = W. WASSILJEW, Buddhismus, seine Dogmen, Geschichte und Literatur. Th. 1. St. Petersburg 1857.		
+S286	BHAVIṢYA-P.  in Verz. d. Oxf. H.	1				
+S287	KAUŚ. in Ind. St.	1	KAUŚ.	KAUŚ. = KAUŚIKA'S SŪTRA zum ATHARVAVEDA. 14 Adhyāya. Die Kaṇ-<lb>ḍikā sind durchgezählt. Hdschr.		
+S288	DURGĀD. zu VOP. ŚKDR. VYUTP.	1				
+S289	VET.	241	VET.	VET. = VETĀLAPAÑCAVIM̃ŚATI in LASSEN'S Anthologie (LA).		
+S290	DAKṢA	1				
+S291	CARAKA	429	CARAKA	CARAKA = CARAKASAM̃HITĀ, ein medizinisches Werk.		
+S292	GĪT	8	GĪT.	*GĪT. oder GĪTAG. = GĪTAGOVINDA, ed. LASSEN (GILD. Bibl. 168).		
+S293	KEDĀRA	1				
+S294	ŚABDĀRṆ	1	ŚABDĀRṆ.	ŚABDĀRṆ. = ŚABDĀRṆAVA, ein Wörterbuch; nach Anführungen im ŚKDR.		
+S295	VOP	95	VOP.	VOP. oder VOPAD. = VOPADEVA'S Grammatik, nach BÖHTLINGK'S Ausgabe<lb>(GILD. Bibl. 249, {%a.%} S. 170).		
+S296	SOM. NAL.	13	SOM. NAL.	SOM. NAL. = Die Sage von NALA und DAMAYANTI nach der Bearbeitung<lb>des SOMADEVA herausgegeben von HERMANN BROCKHAUS. Leipzig 1859.		
+S297	H. an. - HĀR.	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S298	LIA.	56	LIA.	LIA. = LASSEN'S Indische Alterthumskunde.		
+S299	Lot. de la b. l.	185	BURN. Lot. de la b. l.	BURN. Lot. de la b. l. = Le Lotus de la bonne loi, traduit du Sanscrit<lb>etc. par M. E. BURNOUF. Paris 1852.		
+S300	PADMA-P. im ŚKDR. und VP.	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S301	ĀŚV. GṚHY. S.	2	ĀŚV. GṚHY.	ĀŚV. GṚHY. = ĀŚVALĀYANA'S GṚHYASŪTRĀṆI in 4 Adhyāya. Hdschr.		
+S302	RĀJAN. u. d. W	1	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		
+S303	JYOT	2	JYOT.	JYOT. = JYOTIṢA.		
+S304	NĪLAK. zu N.	2	NĪLAK.	NĪLAK. = A rational refutation of the Hindu philosophical systems by<lb>Nehemiah Nīlakaṇṭha, Śāstrí Gore, translated from the original Hindí,<lb>printed and manuscript, by Fitz-Edward HALL. Calcutta, 1862.		
+S305	RATNAM.	443	RATNAM.	RATNAM. = RATNAMĀLĀ, ein Wörterbuch; nach Anführungen im ŚKDR.		
+S306	DĀŚAK.	1				
+S307	BÜLLER	1				
+S308	TRIK.; die Calc. Ausg. und ŚKDR	1				
+S309	TEJOV. UP.	1	TEJOV. UP.	TEJOV. UP. = TEJOVINDŪPANIṢAD.		
+S310	VARĀH. BṚH. S.	4384	VARĀH. BṚH. S.	VARĀH. BṚH. S. = VARĀHAMIHIRA'S BṚHATSAM̃HITĀ.		
+S311	HIOUEN-THSANG III,175	1	HIOUEN-THSANG I	HIOUEN-THSANG I = Mémoires sur les contrées occidentales, traduits<lb>du sanscrit en chinois, en l'an 648, par Hiouen-thsang, et du chinois<lb>en franśais par M. Stanislas Yulien. Tome premier.		
+S312	BRAHMAVAIV.-P., KṚṢṆAJANMAKH.	2				
+S313	HIT. PR.	2	HIT. Pr.	HIT. Pr. = Prooemium im HIT.		
+S314	NAYANĀNANDA	2				
+S315	KṢITIŚ.	1				
+S316	BHAṬṬ.	1428	BHAṬṬ.	*BHAṬṬ. = BHAṬṬIKĀVYA, ed. Calc. (GILD. Bibl. 137).		
+S317	ĀRYABH.	2				
+S318	MOLESW.) RĀJAN.	1				
+S319	SAM̃GĪTADARPAṆA und SAM̃GĪTADĀM. im ŚKDR	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S320	ŚKDR. nach dem YĀMITRAVEDHA und JYOTISTATTVA; VARĀH. BṚH.	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S321	NĀDAPURĀṆA ebend	1				
+S322	NAIṢ.	158	NAIṢ.	*NAIṢ. = NAIṢADHACARITA, ed. Calc. (GILD. Bibl. 143).		
+S323	ŚABDĀRTHAKALPATARU	1				
+S324	MAŚ.	4	MAŚ.	MAŚ. oder MAŚ. S. = MAŚAKA'S KALPASŪTRĀṆI.		
+S325	CAKRAD. zu SUŚR.	2				
+S326	Verz. d. B. H	3	Verz. d. B. H.	Verz. d. B. H. = WEBER'S Verzeichniss der Berliner Sanskrit-Hand-<lb>schriften. Bildet den ersten Band von: Die Handschriften-Verzeich-<lb>nisse der Königlichen Bibliothek, herausgegeben von dem König-<lb>lichen Oberbibliothekar, Geheimen Regierungsrath Dr. PERTZ. Berlin<lb>1853. 8º.		
+S327	Comm. zu CHĀND. UP. S.	1				
+S328	GOPATHA-BR.	1				
+S329	Sch. zu AK	4	Sch.	Sch. oder Schol. = Scholiast.		
+S330	GRAHAYAJÑAT. im ŚKDR	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S331	ADHIKARAṆAMĀLĀ im ŚKDR. COLEBR. Misc. Ess. I,	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S332	SĀM̃KHYAPRAV. Einl.	1				
+S333	UJJVAL. m	1				
+S334	DAŚAK. S.	1	DAŚAK.	*DAŚAK. = DAŚAKUMĀRACARITA, ed. WILSON (GILD. Bibl. 236).		
+S335	MED. in NIGH. PR	2	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		
+S336	BENF. Gr.	1	BENF. Gr.	BENF. Gr. = BENFEY, Vollständige Grammatik der Sanskritsprache. Leip-<lb>zig 1852.		
+S337	N. einer Schule KĀṬH. in Ind. St.	1	N.	N. = NALOPĀKHYĀNA in BÖHTLINGK'S Chrestomathie (GILD. Bibl. 49). Die<lb>BOPP'sche Ausgabe (GILD. Bibl. 99) ist durch N. (BOPP) bezeichnet.		
+S338	BRAHMA-P.	24	BRAHMA-P.	BRAHMA-P. = BRAHMAPURĀṆA in LASSEN'S Anthologie (GILD. Bibl. 48).		
+S339	Śiv	5	ŚIV.	ŚIV. = ŚIVANĀMASAHASRA, handschriftlich im Asiatischen Museum der<lb>Kais. Ak. der Wissenschaften.		
+S340	BALLANT). SĀH. D.	1				
+S341	HARIV. LANGL. II,	22	HARIV.	*HARIV. = HARIVAM̃ŚA im 4ten Bande des MBH. Aus diesem Werke haben<lb>wir die Nomina propria mit Benutzung des Index in der LANGLOIS'-<lb>schen Uebersetzung (GILD. Bibl. 122) aufgenommen.		
+S342	BRAHMA-P., UTTAR.	1	BRAHMA-P.	BRAHMA-P. = BRAHMAPURĀṆA in LASSEN'S Anthologie (GILD. Bibl. 48).		
+S343	BRĀHMAṆ.	121	BRĀHMAṆ.	BRĀHMAṆ. = BRĀHMAṆAVILĀPA in BOPP'S Ardschuna's Reise zu Indra's<lb>Himmel u. s. w. Berlin 1824.		
+S344	NĀRADA in MIT.	19				
+S345	ŚABDAC. im ŚKDR. M.	2	ŚABDAC.	ŚABDAC. = ŚABDACANDRIKĀ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		
+S346	SKANDA-P., ŚĪTALĀSTOTRA im ŚKDR	1	SKANDA-P.	SKANDA-P. = SKANDAPURĀṆA.		
+S347	BĀLAB.	52	BĀLAB.	BĀLAB. = BĀLABODHANĪ in WINDISCHMANN'S Sancara (GILD. Bibl. 275).		
+S348	H. an. VIŚVA. a. a. O	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S349	BRAHMAVAIV. P., ŚRĪKṚṢṆAJANMAKH., DHENUKĀSURAV.	1				
+S350	TAITT. UP. p.	1	TAITT. UP.	TAITT. UP. = TAITTIRĪYAOPAṆIṢAD.		
+S351	ŚABDAR. im ŚKDR. KĀM. NĪTIS.	1	ŚABDAR.	ŚABDAR. = ŚABDARATNĀVALĪ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		
+S352	NYĀYASŪTRA	1				
+S353	BHĀG. P.), HARIV.	1				
+S354	MED.	30	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		
+S355	VIŚVAPR. bei WILS	2				
+S356	VARĀHAMIHIRA	2				
+S357	SĀM̃KHYAK.	171	SĀM̃KHYAK.	SĀM̃KHYAK. = SĀM̃KHYAKĀRIKĀ, ed. WILSON (GILD. Bibl. 271), mit Benutzung<lb>des Index in LASSEN'S Ausgabe (GILD. Bibl. 270).		
+S358	UJJVAL. KĀṬH.	1				
+S359	Schol. zu TS.	1				
+S360	PRĀT	6	PRĀT.	PRĀT. oder PRĀTIŚ. = PRĀTIŚĀKHYA.		
+S361	H. an.MED. t.	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S362	PRĀT.	1	PRĀT.	PRĀT. oder PRĀTIŚ. = PRĀTIŚĀKHYA.		
+S363	SĀY.) AIT. BR.	9				
+S364	KĀTY. ŚR	3	KĀTY. ŚR.	KĀTY. ŚR. = KĀTYĀYANA'S ŚRAUTASŪTRĀṆI. 26 Adhyāya. Hdschr.		
+S365	Schol. zu SĀH. D.	1				
+S366	ŚKDR. nach H	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S367	SUBHŪTI zu AK. im ŚKDR	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S368	Ś	1	ś.	ś. = śeṣa (s. H.).		
+S369	WILSON, Sel. Works	556	WILSON, Sel. Works	WILSON, Sel. Works = Select Works of HORACE HAYMAN WILSON, herausgegeben von F. E. HALL.		
+S370	Mél. asiat.	9	Mél. asiat.	Mél. asiat. = Mélanges asiatiques tirés du Bulletin historico-philologique<lb>de l'Académie Impériale des sciences de St.-Pétersbourg.		
+S371	MONIER WILLIAMS S.	1				
+S372	PARĀŚARAP. im ŚKDR	2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S373	HIOUEN-THSANG I,442. fg. KATHĀS.	1	HIOUEN-THSANG I	HIOUEN-THSANG I = Mémoires sur les contrées occidentales, traduits<lb>du sanscrit en chinois, en l'an 648, par Hiouen-thsang, et du chinois<lb>en franśais par M. Stanislas Yulien. Tome premier.		
+S374	SĀH. D	15	SĀH. D.	SĀH. D. = SĀHITYADARPAṆA, auf den 10 ersten Bogen nach der Ausgabe<lb>von 1828 (GILD. Bibl. 264), auf den folgenden Bogen, wenn nicht<lb>die Yahreszahl 1828 ausdrücklich bemerkt wird, nach der Ausgabe<lb>von RÖER in der Bibliotheca indica. Eine einfache Zahl verweist auf<lb>die Kārikā, eine doppelte auf Seite und Zeile.		
+S375	MAHIDH.) VS.	2				
+S376	TAITT. Br.	1	TAITT. BR.	TAITT. BR. = TAITTIRĪYABRĀHMAṆA.		
+S377	MBH. R. und BHĀG. P	3	MBH.	MBH. = MAHĀBHĀRATA, ed. Calc. (GILD. Bibl. 93). Von S. 521 des Wörter-<lb>buchs sind die drei ersten Bücher, von S. 601 auch die fünf letzten,<lb>von {#U#} an auch das 13te Buch ausgebeutet worden.		
+S378	WILSON, Sel.Works	1	WILSON, Sel. Works	WILSON, Sel. Works = Select Works of HORACE HAYMAN WILSON, herausgegeben von F. E. HALL.		
+S379	RĀMĀŚR. zu AK. ŚKDR. VARĀH. BṚH. S.	1				
+S380	SUVARṆAPR	1	SUVARṆAPR.	SUVARṆAPR. = SUVARṆAPRABHĀSA, ein buddhistisches Werk.		
+S381	MALLIN	22	MALLIN.	MALLIN. = MALLINĀTHA.		
+S382	AV. PARIŚ	1	AV. PARIŚ.	AV. PARIŚ. = PARIŚIṢṬA des ATHARVAVEDA.		
+S383	AK. H. an. MED. HĀR.	2	AK.	AK. = AMARAKOṢA nach der Ausgabe von COLEBROOKE und LOISELEUR<lb>DESLONGCHAMPS (GILD. Bibl. 251. 253).		
+S384	TBR. II,	4	TBR.	TBR. = TAITTIRĪYABRĀHMAṆA.		
+S385	KUMĀRAS	13	KUMĀRAS.	KUMĀRAS. = KUMĀRASAM̃BHAVA, ed. STENZLER (GILD. Bibl. 136).		
+S386	ŚĀŃKH. BR. bei WEBER, Nax.	1	ŚĀŃKH. BR.	ŚĀŃKH. BR. = ŚĀŃKHĀYANA'S BRĀHMAṆA.		
+S387	KULL.	1	KULL.	*KULL. = KULLŪKA, ein Scholiast des MANU, vollständig abgedruckt unter<lb>andern in der Calc. Ausg. von 1830 (GILD. Bibl. 288).		
+S388	DAṆḌIN im ŚKDR	2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S389	MÜLLER in ZdmG.IX, L	1				
+S390	ROXB. Fl. ind. I,	1	ROXB. Fl. ind.	ROXB. Fl. ind. = Flora indica or Description of Indian plants. By the<lb>late WILLIAM ROXBURGH. Serampore 1832. Vol. I. II. III. 8º.		
+S391	RĀJAṆ.	1				
+S392	JAGADDHARA zu MĀLATĪM. bei HALL, DAŚAR.	1				
+S393	NĀR. zu ŚĀŃKH. GṚHY.	2	NĀR.	NĀR. = NĀRĀYAṆA, ein Scholiast von ŚAŃKH. GṚHY.		
+S394	Cit. bei KULL. zu M.	4				
+S395	MAD. in NIGH. PR	8				
+S396	H. an.) AK.	3	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S397	TITHYĀDIT.im ŚKDR	1				
+S398	KĀLAS.	17	KĀLAS.	KĀLAS. = KĀLASAM̃KALITA, citirt nach HAUGHTON'S Wörterbuch.		
+S399	BALLANT.	1				
+S400	PADMAN	1				
+S401	BHAR	32	BHAR.	BHAR. = BHARATA, ein Autor über Schauspielkunst, verschieden vom<lb>Scholiasten zum AK. (dieser nach Anführungen im ŚKDR.).		
+S402	VIŚVA bei WILSON	2				
+S403	NĀRADA'S PAÑCARĀTRA,	1				
+S404	ŚĀRŃG. PADDH.	16	ŚĀRŃG. PADDH.	ŚĀRŃG. PADDH. = ŚĀRŃGADHARA'S PADDHATI; vgl. Bulletin historico-philo-<lb>logique de l'Académie Impériale des sciences de St.-Pétersbourg.<lb>T. VIII, S. 113. fgg. oder Mélanges asiatiques, T. I, S. 279. fgg.		
+S405	VAJRĀSANASĀDHANAMĀLĀ	1				
+S406	MED. (Calc. Ausg	1	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		
+S407	VEDĀNTAS.	20	VEDĀNTAS.	*VEDĀNTAS. = VEDĀNTASĀRA, ed. Calc. (Gild. Bibl. 279).		
+S408	COLEBR.Alg.	1	COLEBR. Alg.	COLEBR. Alg. = Algebra, with Arithmetic and Mensuration, from the<lb>Sanscrit of BRAHMEGUPTA and BHÁSCARA. Translated by H. TH. COLE-<lb>BROOKE. London 1817. Nach Anführungen in HAUGHTON, A Dict.<lb>Beng. and S.		
+S409	NYĀYAMĀLĀV.	12	NYĀYAMĀLĀV.	NYĀYAMĀLĀV. = NYĀYAMĀLĀVISTARA, nach Anführungen bei MUIR, Sans- [Page1219-1b+ 21]<lb>krit Texts.		
+S410	KĀṬHAKA-Rec	1				
+S411	BHAR. zu AK. ŚKDR.):	1	BHAR.	BHAR. = BHARATA, ein Autor über Schauspielkunst, verschieden vom<lb>Scholiasten zum AK. (dieser nach Anführungen im ŚKDR.).		
+S412	BHAVIṢYOTTARA-P	2				
+S413	VIŚVA:	1				
+S414	ŚVETĀŚV. UP	7	ŚVETĀŚV. UP.	ŚVETĀŚV. UP. = ŚVETĀŚVATAROPANIṢAD in der Bibliotheca indica.		
+S415	P.; vgl. MĀRK. P.	1				
+S416	HALĀY. zu CHANDAS in Ind. St.	1	HALĀY.	HALĀY. = HALĀYUDHA, ein Lexicograph; nach Anführungen im ŚKDR.		
+S417	KAIY. ebend	1	KAIY.	KAIY. = KAIYAṬA, ein Erklärer von PATAÑJALI'S MAHĀBHĀṢYA.		
+S418	SV. II,5,	1	SV.	SV. = SĀMAVEDA. Die Hymnen des SĀMA-VEDA, herausgegeben, übersetzt<lb>und mit Glossar versehen von THEODOR BENFEY. Leipzig 1848. 8º.<lb>Die Eintheilung BENFEY'S ist beibehalten.		
+S419	UTPATTITANTRA	1				
+S420	VP. II,	8	VP.	VP. = VIṢṆUPURĀṆA. Es wird die WILSON'sche Uebersetzung (GILD.<lb>Bibl. 133) citirt.		
+S421	ŚATR	2	ŚATR.	ŚATR. = ŚATRUM̃JAYAMĀHĀTMYA, nach den von A. WEBER herausgegebe-<lb>nen Fragmenten in den Abhandlungen für die Kunde des Morgen-<lb>landes.		
+S422	HEMAC. in Verz. d. Oxf. H. No.	1				
+S423	HARIV. und VP	3	HARIV.	*HARIV. = HARIVAM̃ŚA im 4ten Bande des MBH. Aus diesem Werke haben<lb>wir die Nomina propria mit Benutzung des Index in der LANGLOIS'-<lb>schen Uebersetzung (GILD. Bibl. 122) aufgenommen.		
+S424	SAM̃GĪTANĀRĀYAṆA im ŚKDR	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S425	SV	18	SV.	SV. = SĀMAVEDA. Die Hymnen des SĀMA-VEDA, herausgegeben, übersetzt<lb>und mit Glossar versehen von THEODOR BENFEY. Leipzig 1848. 8º.<lb>Die Eintheilung BENFEY'S ist beibehalten.		
+S426	SĀM̃KHYA - Lehre gilt, TRIK.	1				
+S427	JĀMBAVATIVIJAYAKĀVYA bei BHAR. zu AK. ŚKDR	1				
+S428	AUFRECHT) Verz. d. Oxf. H	1				
+S429	H. an.) MED. h.	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S430	NĪLAK.	118	NĪLAK.	NĪLAK. = A rational refutation of the Hindu philosophical systems by<lb>Nehemiah Nīlakaṇṭha, Śāstrí Gore, translated from the original Hindí,<lb>printed and manuscript, by Fitz-Edward HALL. Calcutta, 1862.		
+S431	H. an. SĀRAKAUMUDĪ und SUKHABODHA im ŚKDR	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S432	H. an.) AK. MED	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S433	H. an.) COLEBR. Alg.	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S434	BṚHASP. beim Schol. zu KĀTY. ŚR.	1	BṚHASP.	BṚHASP. = BṚHASPATI, Verfasser eines Gesetzbuchs; nach Anführungen<lb>in MIT. und DĀY.		
+S435	H. an.MED	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S436	VS. PRĀT	6	VS. PRĀT.	VS. PRĀT. = PRĀTIŚĀKHYA zur VĀJASANEYISAM̃HITĀ, citirt nach Adhyāya<lb>und Sūtra. Hdschr. S. ROTH in der Einl. z. NIR. S. XLVI.		
+S437	AV. PRĀT.	236	AV. PRĀT.	AV. PRĀT. = PRĀTIŚĀKHYA zum ATHARVAVEDA. Citirt nach Adhyāya<lb>und Sūtra. Hdschr. Siehe ROTH'S Einl. z. NIRUKTA, S. XLVII.		
+S438	AV. ANUKR	2	AV. ANUKR.	AV. ANUKR. = ANUKRAMAṆIKĀ des ATHARVAVEDA, 10 Paṭala. Hdschr.		
+S439	CHAND. UP.	1	CHĀND. UP.	CHĀND. UP. = KHĀNDOGYOPANIṢAD, nach der Ausgabe von RÖER in der<lb>Bibliotheca indica.		
+S440	AJAYAPĀLA im  ŚKDR	1				
+S441	UJJVAL. H. an.	2				
+S442	MĀRK. P.	2389	MĀRK. P.	MĀRK. P. = MĀRKĀṆḌEYAPURĀṆA in der Bibliotheca indica.		
+S443	HIT. III,	62	HIT.	HIT. = HITOPADEŚA, ed. SCHLEGEL und LASSEN (GILD. Bibl. 225). Eine<lb>darauf folgende römische Zahl bezeichnet das Buch, eine arabische<lb>--die Seite; die zweite Zahl bezeichnet dort den Śloka, hier die<lb>Zeile.		
+S444	GAṆIṬĀDHY. BHAGAṆĀDHY.	1				
+S445	GAṆIT. SPAṢṬĀDH.	7				
+S446	H. an. MED. ĀŚV. ŚR.	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S447	WILS.):	1				
+S448	ŚKDR. nach RĀMĀŚRAMA zu AK.	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S449	PRĀYAŚCITTEND	12				
+S450	H. an.; m. nach MED	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S451	ŚABDAC. bei WILSON	14	ŚABDAC.	ŚABDAC. = ŚABDACANDRIKĀ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		
+S452	TRIK. H. an. f. MED. VAIJ. und VIŚVA a. a. O. ŚIŚ.	1	TRIK.	TRIK. = TRIKĀṆḌAŚEṢA, ed. Calc. (GILD. Bibl. 258).		
+S453	Schol. zu BHAṬṬ.	12				
+S454	SĀY. in der Einl. zu AIT. BR.; vgl. BURNOUF in der Einl. zu BHĀG. P. I, X	1	SĀY.	SĀY. = SĀYAṆA.		
+S455	WILS. SUŚR.	1	WILS.	WILS. = WILSON'S Wörterbuch (GILD. Bibl. 37).		
+S456	SV.).	1				
+S457	ŚAM̃K. zu BĀDAR.	1	ŚAM̃K.	ŚAM̃K. oder ŚAM̃KAR. = ŚAM̃KARA (ein Scholiast des ŚĀKUNTALA) und ŚAM̃-<lb>KARĀCĀRYA.		
+S458	NĀNĀRTHARATNAM	3				
+S459	BURNOUF in BHĀG. P. I, XLVIII	1				
+S460	BURN.	1				
+S461	VP.). SAM̃SK. K.	1				
+S462	MBH. bei LASSEN, De Pent.	1	Pent. (LASSEN)	Pent. (LASSEN) = CHRISTIANI LASSENII commentatio geographica atque<lb>historica de Pentapotamia indica. Bonnae ad Rhenum 1827.		
+S463	SCHIEFNER, Leb.	1				
+S464	LĪLĀV.	1	LĪLĀV.	LĪLĀV. = LĪLĀVATĪ.		
+S465	MIT. zu YĀJÑ.	2	MIT.	*MIT. = MITĀKṢARĀ, ed. Calc. 1829 (GILD. Bibl. 314).		
+S466	WILS. nach HĀR.	1	WILS.	WILS. = WILSON'S Wörterbuch (GILD. Bibl. 37).		
+S467	H. an. MED. KATHĀS.	2	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S468	RATNAK	1	RATNAK.	RATNAK. = RATNAKOṢA, ein Wörterbuch; nach Anführungen im ŚKDR.		
+S469	an.	20	an.	an. = ANEKĀRTHASAM̃GRAHA (s. H. an.).		
+S470	R. ed. Ser.	3	R.	R. = RĀMĀYAṆA. Ohne eine nähere Angabe ist bei den zwei ersten<lb>Büchern die Ausgabe von SCHLEGEL (GILD. Bibl. 84), bei den vier<lb>letzten die von GORRESIO (GILD. Bibl. 85) gemeint.		
+S471	SAMPUṬODBHAVA	1				
+S472	MED. im ŚKDR. und bei WILSON	1	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		
+S473	WILSON, Sel. Works I,	79	WILSON, Sel. Works	WILSON, Sel. Works = Select Works of HORACE HAYMAN WILSON, herausgegeben von F. E. HALL.		
+S474	JÑĀNABHAIRAVATANTRA im ŚKDR	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S475	BRAHMAV. P	1	BRAHMAV. P.	BRAHMAV. P. = BRAHMAVAIVARTAPURĀṆA.		
+S476	ZdmG.IX, LXXIII. ŚĀŃKH. ŚR	1	Z. d. d. m. G.	Z. d. d. m. G. = Zeitschrift der Deutschen morgenländischen Gesell-<lb>schaft. Leipzig.		
+S477	DHĀTUP	62	DHĀTUP.	DHĀTUP. = DHĀTUPĀṬHA in WESTERGAARD'S Radices (GILD. Bibl. 42).		
+S478	MADHYAM.	25	MADHYAM.	MADHYAM. = MADHYAMAKAVṚTTI, handschriftlich in der Kais. Bibl. zu<lb>Paris, nach Mittheilungen von A. SCHIEFNER.		
+S479	AGNI-P. beim Schol. zu KĀVYĀD.	1				
+S480	Schol.) HARIV.	9				
+S481	TRIK.:	1				
+S482	MED.KAUŚ.	1				
+S483	ŚKDR. VARĀH. BṚH. S	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S484	UTPALA zu	2				
+S485	VIŚVASĀRAT. im ŚKDR	2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S486	HIT. II,	96	HIT.	HIT. = HITOPADEŚA, ed. SCHLEGEL und LASSEN (GILD. Bibl. 225). Eine<lb>darauf folgende römische Zahl bezeichnet das Buch, eine arabische<lb>--die Seite; die zweite Zahl bezeichnet dort den Śloka, hier die<lb>Zeile.		
+S487	Comm.). M	1				
+S488	ANEKĀRTHADHVANIM	2				
+S489	YĀJÑ.	1921	YĀJÑ.	YĀJÑ. = YĀJÑAVALKYA'S Gesetzbuch. Sanskrit und Deutsch herausge-<lb>geben von Dr. ADOLPH FRIEDRICH STENZLER. Berlin und London 1849.		
+S490	RAGH. ed. Calc.	74	RAGH. (ed. Calc.)	RAGH. (ed. Calc.) = RAGHUVAM̃ŚA, ed. Calc. (GILD. Bibl. 135).		
+S491	Schol.). WILSON, Sel. Works	1				
+S492	TARĀN.	1				
+S493	AV. oxyt. ŚAT. BR. parox. P.	1	AV.	AV. = ATHARVAVEDASAM̃HITĀ, herausg. von R. ROTH und W. D. WHITNEY.<lb>Berlin bei F. DÜMMLER. 1855. 8º. In den ersten Bogen des Wörter-<lb>buchs finden sich mehrere Citate, deren Zahlen mit der in der Aus-<lb>gabe angenommenen Zählung nicht ganz zusammentreffen. Man kann<lb>den Unterschied dadurch ausgleichen, dass man in den zusammen-<lb>gesetzten Liedern (Paryāyasūkta), welche in der Ausgabe als Ein-<lb>heiten gezählt sind, die Unterabtheilungen (Strophen) als besondere<lb>Lieder zählt.		
+S494	VIŚVA bei MALLIN. zu ŚIŚ.	1				
+S495	Verz. d.Oxf. H.	9	Verz. d. Oxf. H.	Verz. d. Oxf. H. = AUFRECHT, Verzeichniss der Oxforder Handschriften, 1864.		
+S496	VYAVAHĀRAT.	13	VYAVAHĀRAT.	*VYAVAHĀRAT. = VYAVAHĀRATATTVA, ed. Calc. (GILD. Bibl. 342).		
+S497	HĀRĪTA in VIVĀDAC.	1				
+S498	KĀṬH	5	KĀṬH.	KĀṬH. = KĀṬHAKA-Recension des YĀJ. V.		
+S499	UṆ.	30	Uṇ.	Uṇ. = Die Uṇādi-Affixe. Herausgegeben und mit Anmerkungen und<lb>verschiedenen Indices versehen von OTTO BÖHTLINGK. St. Petersburg<lb>1844.		
+S500	UJJVAL. zu UṆĀDIS. Einl.	1				
+S501	WILSON, Hindu Th. II,	2	Hindu Th. (WILSON)	Hindu Th. (WILSON) = Select specimens of the Theatre of the Hindus,<lb>translated from the original Sanscrit, by HORACE HAYMAN WILSON.<lb>Second edition. London 1835.		
+S502	WILSON, Sel. Works, II,	1	WILSON, Sel. Works	WILSON, Sel. Works = Select Works of HORACE HAYMAN WILSON, herausgegeben von F. E. HALL.		
+S503	LĀṬY.	790	LĀṬY.	LĀṬY. = LĀṬYĀYANA'S SŪTRA zum SV. Hdschr.		
+S504	H. an.; WILSON	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S505	ŚKDR. und WILSON nach HĀR.	3	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S506	VĀCASP. bei BHAR	1	VĀCASP.	VĀCASP. = VĀCASPATI.		
+S507	Bed. R.	1				
+S508	NĀRADA in VIVĀDAC.	2				
+S509	TROYER in RĀJA-TAR. I, p.	1				
+S510	Schol. zu AMAR.	5				
+S511	BHĀG. P. im ŚKDR. ŚĀK.	1	BHĀG. P.	BHĀG. P. = BHĀGAVATAPURĀṆA, nach Anführungen im VP. und ŚKDR.<lb>Von {#U#} an sind die 9 von BURNOUF edirten Skandha (Gild. Bibl. 125)<lb>ausgebeutet worden.		
+S512	LALIT. calc.	4	LALIT. Calc.	*LALIT. Calc. = LALITAVISTARA in der Bibliotheca indica.		
+S513	MĀLAV	2	MĀLAV.	*MĀLAV. = MĀLAVIKĀGNIMITRA, ed. TULLBERG (GILD. Bibl. 209).		
+S514	YOHNS	5				
+S515	TRIK. H. an. MED. DAŚAR.	1	TRIK.	TRIK. = TRIKĀṆḌAŚEṢA, ed. Calc. (GILD. Bibl. 258).		
+S516	LOIS.) KULL. zu M.	1				
+S517	H. an.). H. an.	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S518	Schol. bei WILSON, SĀM̃KHYAK. p.	1				
+S519	Schol.) PAÑCAV. BR.	2				
+S520	SĀY. und DURGA ṚV.	1	SĀY.	SĀY. = SĀYAṆA.		
+S521	ŚĀNKH. ŚR.	1				
+S522	TAITT. PRĀT.	42	TAITT. PRĀT.	TAITT. PRĀT. = PRĀTIŚĀKHYA zur TAITTIRĪYASAM̃HITĀ. S. ROTH in der<lb>Einl. z. NIR. S. XLVII.		
+S523	DHAR. im ŚKDR. Nach P.	1	DHAR.	DHAR. = DHARAṆĪKOṢA, ein Wörterbuch; nach Anführungen im CKDR.		
+S524	YAJÑADATT.	1	YAJÑAD. (LOIS.)	YAJÑAD. (LOIS.) = YADYNADATTABADHA, ou la mort de YADYNADATTA, épisode<lb>du RAMAYANA, publié u. s. w. par AUGUSTE LOISELEUR DESLONGCHAMPS.<lb>Paris 1829.		
+S525	CANḌRA	1				
+S526	BURn. Intr.	1	BURN. Intr.	BURN. Intr. = BURNOUF, Introduction à l'histoire du Buddhisme indien.<lb>Tome premier. Paris 1844.		
+S527	Śl	1	Śl.	Śl. = Śloka.		
+S528	BROCKHAUS	11				
+S529	Gel. Anzz. d. k. b. Ak. d. Ww.	1	Gel. Anzz. d. k. b. Ak. d. Ww.	Gel. Anzz. d. k. b. Ak. d. Ww. = Gelehrte Anzeigen. Herausgegeben<lb>von Mitgliedern der k. bayer. Akademie der Wissenschaften. München.		
+S530	MED. HALĀY. im ŚKDR	1	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		
+S531	PAÑCAT. II,	199	PAÑCAT.	PAÑCAT. = PAÑCATANTRA. Pantschatantrum sive quinquepartitum de<lb>moribus exponens, ex codicibus manuscriptis edidit, commentariis<lb>criticis auxit IO. GODOFR. LUDOV. KOSEGARTEN. Pars prima, textum<lb>sanscritum simpliciorem tenens. Bonnae ad Rhenum 1848. 8º. Eine<lb>darauf folgende römische Zahl bezeichnet das Buch, eine arabische<lb>-- die Seite; die zweite Zahl bezeichnet hier die Zeile, dort den<lb>Śloka.		
+S532	BHARATA zu AK. nach ŚKDR	4				
+S533	TR.)	1				
+S534	KĀŚIKHAṆḌA im ŚKDR. GĀRUḌA-P.	1	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S535	BHAR. und RĀMĀŚRAMA zu AK.	1	BHAR.	BHAR. = BHARATA, ein Autor über Schauspielkunst, verschieden vom<lb>Scholiasten zum AK. (dieser nach Anführungen im ŚKDR.).		
+S536	UṆĀDIS.	944	UṆĀDIS.	UṆĀDIS. = UṆĀDISŪTRA.		
+S537	INDR.	169	INDR.	INDR. = INDRALOKĀGAMANA in BOPP'S Ardschuna's Reise zu Indra's Him-<lb>mel u. s. w.		
+S538	PRAVARĀDHY. in Verz. d. B. H.	304	PRAVARĀDHY.	PRAVAR. oder PRAVARĀDHY. = PRAVARĀDHYĀYA.		
+S539	RATNAM. im ŚKDR. (unsere Hdschr.	1	RATNAM.	RATNAM. = RATNAMĀLĀ, ein Wörterbuch; nach Anführungen im ŚKDR.		
+S540	ŚABDAM. im ŚKDR. Verz. d. Oxf. H.	1	ŚABDAM.	ŚABDAM. = ŚABDAMĀLĀ, ein Wörterbuch; nach Anführungen im ŚKDR.		
+S541	MADHUS. in Ind. St	12	MADHUS.	MADHUS. = MADHUSŪDANASARASVATĪ'S PRASTHĀNABHEDA in den Indischen<lb>Studien, I, S. 13--24.		
+S542	STENZLER zu lesen). R	1				
+S543	JAṬĀDH. im ŚKDR. M.	7	JAṬĀDH.	JAṬĀDH. = JAṬĀDHARA, ein Lexicograph; nach Anführungen im CKDR.		
+S544	WEST. I	1	WEST.	WEST. = WESTERGAARD'S Radices (GILD. Bibl. 42).		
+S545	PAÑCAV. BR.	886	PAÑCAV. BR.	PAÑCAV. BR. = PAÑCAVIM̃ŚABRĀHMAṆA.		
+S546	DAŚABH.	10	DAŚABH.	DAŚABH. = DAŚABHŪMĪŚVARA, handschriftlich in der Pariser Bibliothek,<lb>nach Mittheilungen von A. SCHIEFNER.		
+S547	VEDĀNTAS. No.	2	VEDĀNTAS.	*VEDĀNTAS. = VEDĀNTASĀRA, ed. Calc. (Gild. Bibl. 279).		
+S548	ŚKDR. nach den PURR	2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S549	MULLER, SL.	1				
+S550	TRIK. ŚABDAR. im ŚKDR	1	TRIK.	TRIK. = TRIKĀṆḌAŚEṢA, ed. Calc. (GILD. Bibl. 258).		
+S551	BṚH. ĀR. UP	6	BṚH. ĀR. UP.	BṚH. ĀR. UP. = BṚHADĀRAṆYAKOPANIṢAD, nach der Ausgabe von RÖER<lb>in der Bibliotheca indica.		
+S552	WINDISCHMANN, Sancara	5				
+S553	ŚATR.	327	ŚATR.	ŚATR. = ŚATRUM̃JAYAMĀHĀTMYA, nach den von A. WEBER herausgegebe-<lb>nen Fragmenten in den Abhandlungen für die Kunde des Morgen-<lb>landes.		
+S554	PAÑCAV. I,	1				
+S555	LĀṬY	14	LĀṬY.	LĀṬY. = LĀṬYĀYANA'S SŪTRA zum SV. Hdschr.		
+S556	GOLĀDHY. SPHUṬAGATIV.	1				
+S557	MBH. I	1	MBH.	MBH. = MAHĀBHĀRATA, ed. Calc. (GILD. Bibl. 93). Von S. 521 des Wörter-<lb>buchs sind die drei ersten Bücher, von S. 601 auch die fünf letzten,<lb>von {#U#} an auch das 13te Buch ausgebeutet worden.		
+S558	HĀR	29	HĀR.	HĀR. = HĀRĀVALĪ, ed. Calc. (GILD. Bibl. 258).		
+S559	RĀJAN. und ŚABDAR. im ŚKDR	1	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		
+S560	ĀPAST.	91	ĀPAST.	ĀPAST. = ĀPASTAMBA.		
+S561	Verz. d. Kopenh. H.	4	Verz. d. Kopenh. H.	Verz. d. Kopenh. H. = WESTERGAARD'S Verzeichniss der Kopenhagener<lb>Sanskrit-Handschriften in: Codices orientales bibliothecae regiae<lb>Havniensis yussu et auspiciis regis Daniae augustissimi Christiani<lb>octavi enumerati et descripti. Pars prior, codices indicos continens.<lb>Havniae 1846. 4º.		
+S562	TRIK. H. an. MED. VIŚVA a. a. O. MBH.	1	TRIK.	TRIK. = TRIKĀṆḌAŚEṢA, ed. Calc. (GILD. Bibl. 258).		
+S563	RĀJA-TAR. in den Unterschrr. LIA. II,	1	RĀJA-TAR.	*RĀJA-TAR. = RĀJATARAM̃GIṆĪ, ed. TROYER (GILD. Bibl. 148) für die 6<lb>ersten Taram̃ga's; für die folgenden die Calc. Ausg. (GILD. Bibl. 147).		
+S564	KĀTY. ŚR.	1897	KĀTY. ŚR.	KĀTY. ŚR. = KĀTYĀYANA'S ŚRAUTASŪTRĀṆI. 26 Adhyāya. Hdschr.		
+S565	HIT.  st. H. und füge II,	1	HIT.	HIT. = HITOPADEŚA, ed. SCHLEGEL und LASSEN (GILD. Bibl. 225). Eine<lb>darauf folgende römische Zahl bezeichnet das Buch, eine arabische<lb>--die Seite; die zweite Zahl bezeichnet dort den Śloka, hier die<lb>Zeile.		
+S566	MUGDHAB	1				
+S567	JYOTIST. im ŚKDR	8	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		
+S568	VĀYU-P. und MATSYA-P. in VP.	1	VĀYU-P.	VĀYU-P. = VĀYUPURĀṆA.		
+S569	Schol. ĀŚV. GṚHY.	1				
+S570	H. an. AJAYAPĀLA im ŚKDR	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S571	RATNAM. im ŚKDR. Unsere Hdschr.	1	RATNAM.	RATNAM. = RATNAMĀLĀ, ein Wörterbuch; nach Anführungen im ŚKDR.		
+S572	GṚHYASAM̃GR.	74	GṚHYASAM̃GR.	GṚHYASAM̃GR. = GṚHYASAM̃GRAHAPARIŚIṢTA, 2 Prapāṭhaka von 106 und<lb>103 Versen; vgl. ROTH, Zur L. u. G. d. W. S. 120. Hdschr.		
+S573	VARĀH. L. JĀT.	8	VARĀH. L. JĀT.	VARĀH. L. JĀT. = VARĀHAMIHIRA'S LAGHUJĀTAKA.		
+S574	T. VARĀH. BṚH. S.	1				
+S575	H. an.:	1	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		
+S576	HARIV.	7332	HARIV.	*HARIV. = HARIVAM̃ŚA im 4ten Bande des MBH. Aus diesem Werke haben<lb>wir die Nomina propria mit Benutzung des Index in der LANGLOIS'-<lb>schen Uebersetzung (GILD. Bibl. 122) aufgenommen.		
+S577	R.; vgl. Spr.	1				
+S578	Schol. zu ŚĀK.	56				
+S579	VĀCASP. beim Sch. zu H.	1	VĀCASP.	VĀCASP. = VĀCASPATI.		
+S580	DHĀRAṆĪSAM̃GRAHA	1				
+S581	Sch. in der Einl. zu JAIM	1	Sch.	Sch. oder Schol. = Scholiast.		
+S582	MATSYOP.	43	MATSYOP.	MATSYOP. = MATSYOPĀKHYĀNA, ed. BOPP (GILD. Bibl. 106).		
+S583	Schol. des R	1				
+S584	Schol.) KIR.	2				
+S585	CAREY	1				
+S586	ŚĀK.  CH.	1	ŚĀK. CH.	ŚĀK. CH. = CHEZY'S Ausgabe des ŚĀKUNTALA (GILD. Bibl. 187).		
+S587	HVRIV.	1				
+S588	WILSON, Sel. Works I,322. Verz. d. Oxf. H.	1	WILSON, Sel. Works	WILSON, Sel. Works = Select Works of HORACE HAYMAN WILSON, herausgegeben von F. E. HALL.		
+S589	HEM. YOGAŚ.	303	HEM. YOGAŚ.	HEM. YOGAŚ. = YOGAŚĀSTRA des HEMACANDRA.		
+S590	NĪTIPR.	3	NĪTIPR.	NĪTIPR. = NĪTIPRADĪPA in HAEB. Chr. S. 526--528.		
+S591	VĀMANA2,2,17. PAT. a. a. O	1				
+S592	GOLĀDHY.	62				
+S593	VIṢNU'S DHARMAŚ	1				
+S594	DURGĀD. zu VOP. ŚKDR	5				
+S595	SARVADARŚARNAS.	1				
+S596	KĀVYA-PR.	6	KĀVYA-PR.	*KĀVYA-PR. = KĀVYAPRAKĀŚA, ed. Calc. (GILD. Bibl. 265).		
+S597	Uṇ., Sch. AK.	4	Uṇ.	Uṇ. = Die Uṇādi-Affixe. Herausgegeben und mit Anmerkungen und<lb>verschiedenen Indices versehen von OTTO BÖHTLINGK. St. Petersburg<lb>1844.		
+S598	BHARTṚ. Suppl.	33	BHARTṚ.	BHARTṚ. = BHARTṚHARI, Ausg. von BOHLEN (GILD. Bibl. 156), mit Berück-<lb>sichtigung des Werkchens; Variae lectiones ad Bohlenii editionem<lb>Bhartriharis sententiarum pertinentes, e codicibus extractae per<lb>A. SCHIEFNER et A. WEBER. Berolini 1850.		
+S599	HĀRĀVALĪ HĀR.	1				
+S600	MED. RĀJAN. im ŚKDR	3	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		

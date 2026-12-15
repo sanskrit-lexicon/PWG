@@ -1,0 +1,601 @@
+sample_id	form	tier	match_type	assigned_code	assigned_expansion	shadow_code	instances	stratum_forms_total	stratum_instances_total
+S001	BENF. Chr.	exact	=	BENF. Chr.	BENF. Chr. = BENFEY' Chrestomathie aus Sanskritwerken. Leipzig. 1853.		17	279	275394
+S002	N. pr. R.	weak	~P	N.	N. = NALOPĀKHYĀNA in BÖHTLINGK'S Chrestomathie (GILD. Bibl. 49). Die<lb>BOPP'sche Ausgabe (GILD. Bibl. 99) ist durch N. (BOPP) bezeichnet.		1	4499	37998
+S003	BHĀG. P. nach ŚKDR	weak	~P	BHĀG. P.	BHĀG. P. = BHĀGAVATAPURĀṆA, nach Anführungen im VP. und ŚKDR.<lb>Von {#U#} an sind die 9 von BURNOUF edirten Skandha (Gild. Bibl. 125)<lb>ausgebeutet worden.		1	4499	37998
+S004	MṚCCH	normalized	~	MṚCCH.	MṚCCH. = MṚCCHAKAṬIKĀ, ed. STENZLER (GILD. Bibl. 186).		4	369	15441
+S005	ŚUK. Pet. Hdschr.	weak	~P	ŚUK.	ŚUK. oder ŚUKAS. = ŚUKASAPTATI in LASSEN'S Anthologie (GILD. Bibl. 48).		1	4499	37998
+S006	KARMALOCANA im ŚKDR. - SUŚR.	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S007	DHARMA-P. im ŚKDR. Spr.	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S008	SKANDA-P. in Verz. d. Oxf. H.	weak	~P	SKANDA-P.	SKANDA-P. = SKANDAPURĀṆA.		38	4499	37998
+S009	DHĀTUP. SIDDH. K. zu P.	weak	~P	DHĀTUP.	DHĀTUP. = DHĀTUPĀṬHA in WESTERGAARD'S Radices (GILD. Bibl. 42).		1	4499	37998
+S010	GOLĀDHY. TRIPRAŚN.	miss					3	4174	15396
+S011	TRIK. H. an. MED. HĀR. RATNAM.	weak	~P	TRIK.	TRIK. = TRIKĀṆḌAŚEṢA, ed. Calc. (GILD. Bibl. 258).		1	4499	37998
+S012	WILSON, Sel. Works,	normalized	=RN	WILSON, Sel. Works	WILSON, Sel. Works = Select Works of HORACE HAYMAN WILSON, herausgegeben von F. E. HALL.		1	369	15441
+S013	UŚANAS bei KULL. zu d. St	miss					1	4174	15396
+S014	WILSON'S SĀM̃KHYAK. S.	miss					2	4174	15396
+S015	RĀJAN. im ŚKDR. R.	weak	~P	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		5	4499	37998
+S016	BENFEY	weak	~2	BENF. Chr.	BENF. Chr. = BENFEY' Chrestomathie aus Sanskritwerken. Leipzig. 1853.		90	4499	37998
+S017	YĀJÑ. im ŚKDR	weak	~P	YĀJÑ.	YĀJÑ. = YĀJÑAVALKYA'S Gesetzbuch. Sanskrit und Deutsch herausge-<lb>geben von Dr. ADOLPH FRIEDRICH STENZLER. Berlin und London 1849.		1	4499	37998
+S018	MIT. II,71,a,7 und in VĪRAMITRODAYA	weak	~P	MIT.	*MIT. = MITĀKṢARĀ, ed. Calc. 1829 (GILD. Bibl. 314).		1	4499	37998
+S019	Schol. zu SĀM̃KHYAK. S.	miss					1	4174	15396
+S020	ŚĀK	normalized	~	ŚĀK.	ŚĀK. = ŚĀKUNTALA, das Drama in der Ausgabe von BÖHTLINGK (GILD.<lb>Bibl. 191). Eine einfache Zahl bezeichnet den Śloka, eine doppelte<lb>-- Seite und Zeile.		8	369	15441
+S021	HORĀŚ.	exact	=	HORĀŚ.	HORĀŚ. = HORĀŚĀSTRA.		4	279	275394
+S022	ŚKDR. u. WILS. nach RĀJAN	weak	~P	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S023	ŚĀRŃG. SAM̃H	normalized	~	ŚĀRŃG. SAM̃H.	ŚĀRŃG. SAM̃H. = SAM̃HITĀ des ŚĀRŃGADHARA. Bombai 1853. Citirt nach<lb>Kāṇḍa, Adhyāya und der Reihenfolge der in der Ausgabe angenom<lb>menen Paragraphen.	ŚĀRŃG.	26	369	15441
+S024	BHAVIṢYA-P. in Verz. d. B. H.	miss					1	4174	15396
+S025	ŚĀRŃGADHARA im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S026	KṢĪRASV	miss					1	4174	15396
+S027	AK. S. IX	weak	~!	AK.	AK. = AMARAKOṢA nach der Ausgabe von COLEBROOKE und LOISELEUR<lb>DESLONGCHAMPS (GILD. Bibl. 251. 253).		1	4499	37998
+S028	LAGHUJ	normalized	~	LAGHUJ.	LAGHUJ. = VARĀHAMIHIRA'S LAGHUJĀTAKA.		1	369	15441
+S029	BURNOUF. in Lot. de la b. l.	miss					1	4174	15396
+S030	BHĀG. P. I, LXV. N.	weak	~P	BHĀG. P.	BHĀG. P. = BHĀGAVATAPURĀṆA, nach Anführungen im VP. und ŚKDR.<lb>Von {#U#} an sind die 9 von BURNOUF edirten Skandha (Gild. Bibl. 125)<lb>ausgebeutet worden.		1	4499	37998
+S031	Y. MUIR in As. Y. new s. I,	miss					1	4174	15396
+S032	WEBER, JYOT.	exact	=	WEBER, JYOT.	WEBER, JYOT. = WEBER, Ueber den Vedakalender, Namens Jyoti-<lb>ṣam. Berlin, 1862.		221	279	275394
+S033	SCHIEFNER	miss					6	4174	15396
+S034	BHĀGAVṚTTI  in SIDDH. K. zu P.	miss					1	4174	15396
+S035	KĀTY. zu VS.	weak	~P	KĀTY.	KĀTY. = KĀTYĀYANA.		1	4499	37998
+S036	ŚRĪDHARASV. zu d. St. im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S037	BṚH. DEV	normalized	~	BṚH. DEV.	BṚH. DEV. = BṚHADDEVATĀ; S. R{%O%}TH, zur L. u. G. d. W. S. 49.		1	369	15441
+S038	SUŚRUTA zählt	miss					1	4174	15396
+S039	NIGH. PR. nach DHANV	weak	~!	NIGH. PR.	NIGH. PR. = NIGHAṆṬA PRAKĀŚA von BĀPŪ GAŃGĀDHARA. Bombay 1839. 4º.		1	4499	37998
+S040	SKANDAP. in Verz. d. Oxf. H.	miss					4	4174	15396
+S041	Titel einer Schrift	miss					1	4174	15396
+S042	ŚABDAR. im ŚKDR. Nach ŚKDR	weak	~P	ŚABDAR.	ŚABDAR. = ŚABDARATNĀVALĪ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		2	4499	37998
+S043	H. an	normalized	~	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	970	369	15441
+S044	TATTVAS.	exact	=	TATTVAS.	TATTVAS. = A Lecture on the Sánkhya Philosophy, embracing the text<lb>of the Tattwa Samása. Mirzapore 1850.		168	279	275394
+S045	COLEBR. Misc. Ess. I,236. II,298.	weak	~P	COLEBR. Misc. Ess.	COLEBR. Misc. Ess. = COLEBROOKE'S Miscellaneous Essays. 2 Bände. Lon-<lb>don 1837.		1	4499	37998
+S046	KĀTY. PADDH.	exact	=	KĀTY. PADDH.	KĀTY. PADDH. = YĀJÑIKADEVA'S PADDHATI zu KĀTYĀYANA'S ŚRAUTASŪTRA.		4	279	275394
+S047	MṚCCH. ebend. No.	weak	~P	MṚCCH.	MṚCCH. = MṚCCHAKAṬIKĀ, ed. STENZLER (GILD. Bibl. 186).		1	4499	37998
+S048	SKANDA-P. ebend.	weak	~P	SKANDA-P.	SKANDA-P. = SKANDAPURĀṆA.		3	4499	37998
+S049	ŚKDR. nach dem SĀRASAM̃GRAHA	weak	~P	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S050	PARIŚ. in Verz. d. B. H.	miss					1	4174	15396
+S051	MED.  Anh.	weak	~P	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		1	4499	37998
+S052	WILSON). DAŚAK.	miss					1	4174	15396
+S053	CHANDOM	normalized	~	CHANDOM.	CHANDOM. = CHANDOMAÑJARĪ, ein Werk über Metrik; nach Anführungen<lb>im ŚKDR.		1	369	15441
+S054	JUMARAVYĀKARAṆA	miss					1	4174	15396
+S055	AV. PARIŚ.	exact	=	AV. PARIŚ.	AV. PARIŚ. = PARIŚIṢṬA des ATHARVAVEDA.		13	279	275394
+S056	KĀṬH. a. a. O	weak	~P	KĀṬH.	KĀṬH. = KĀṬHAKA-Recension des YĀJ. V.		1	4499	37998
+S057	Verz. d. Pet. H.	exact	=	Verz. d. Pet. H.	Verz. d. Pet. H. = BÖHTLINGK'S Verzeichniss der Petersburger Sanskrit-<lb>Handschriften in: DORN, das Asiatische Museum der Kais. Akad. der<lb>Wiss. St. Petersburg 1846. S. 720. fgg.		2	279	275394
+S058	ŚKDR. nach dem JYOTIST	weak	~P	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S059	CHĀND. Up.	normalized	=N	CHĀND. UP.	CHĀND. UP. = KHĀNDOGYOPANIṢAD, nach der Ausgabe von RÖER in der<lb>Bibliotheca indica.		6	369	15441
+S060	COLEBR. Misc. Ess. II,49. Journ. of the Am. Or. S	weak	~P	COLEBR. Misc. Ess.	COLEBR. Misc. Ess. = COLEBROOKE'S Miscellaneous Essays. 2 Bände. Lon-<lb>don 1837.		1	4499	37998
+S061	ŚAUNAKA bei MALLIN. zu RAGH.	weak	~!	ŚAUN. CAT.	ŚAUN. CAT. = ŚAUNAKA'S CATURĀDHYĀYIKĀ, citirt nach Adhyāya und<lb>Sūtra. = Av. Prāt.		2	4499	37998
+S062	N. pr. eines Flusses R.	weak	~P	N.	N. = NALOPĀKHYĀNA in BÖHTLINGK'S Chrestomathie (GILD. Bibl. 49). Die<lb>BOPP'sche Ausgabe (GILD. Bibl. 99) ist durch N. (BOPP) bezeichnet.		1	4499	37998
+S063	ŚKDR.	exact	=	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		3	279	275394
+S064	RĀJAN. im ŚKDR. AUṢ.	weak	~P	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		11	4499	37998
+S065	RĀJAN. im ŚKDR. DHANV. in NIGH. PR	weak	~P	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		1	4499	37998
+S066	VYUTP	normalized	~	VYUTP.	VYUTP. = VYUTPATTI oder MAHĀVYUTPATTI (s. Mél. asiat. II, 382), ein<lb>sanskrit-tibetisches Wörterbuch aus dem TAÑJUR (Bd. 123 der Sūtra,<lb>S. 223--377). Die Mittheilungen aus diesem Werke nebst andern<lb>auf den Budhismus bezüglichen Notizen verdanken wir A. SCHIEFNER. [Pagè-b+ 32]		3	369	15441
+S067	ŚKDR. und WILSON v. l	weak	~P	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S068	VOP.) DHŪTUP.	miss					1	4174	15396
+S069	BHAR. beim Sch. zu ŚĀK.	weak	~P	BHAR.	BHAR. = BHARATA, ein Autor über Schauspielkunst, verschieden vom<lb>Scholiasten zum AK. (dieser nach Anführungen im ŚKDR.).		1	4499	37998
+S070	Schol. zu MEGH.	miss					2	4174	15396
+S071	ŚUK. ed. Bomb.	weak	~P	ŚUK.	ŚUK. oder ŚUKAS. = ŚUKASAPTATI in LASSEN'S Anthologie (GILD. Bibl. 48).		4	4499	37998
+S072	Dv. Verz. d. Oxf. H.	miss					2	4174	15396
+S073	ŚĀK. Ch.	normalized	=N	ŚĀK. CH.	ŚĀK. CH. = CHEZY'S Ausgabe des ŚĀKUNTALA (GILD. Bibl. 187).	ŚĀK.	7	369	15441
+S074	H. an.) MBH.	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	1	4499	37998
+S075	PAÑKAT.	miss					1	4174	15396
+S076	STENZ.	miss					1	4174	15396
+S077	VIKRAMAC.	miss					3	4174	15396
+S078	PĀR. GṚHY	normalized	~	PĀR. GṚHY.	PĀR. GṚHY. = PĀRASKARA'S GṚHYASŪTRĀṆI.		1	369	15441
+S079	PUR.	exact	=	PUR.	PUR. = PURĀṆA.		1	279	275394
+S080	VARĀH. BṚH. S	normalized	~	VARĀH. BṚH. S.	VARĀH. BṚH. S. = VARĀHAMIHIRA'S BṚHATSAM̃HITĀ.	VARĀH. BṚH.	79	369	15441
+S081	BHAR.	exact	=	BHAR.	BHAR. = BHARATA, ein Autor über Schauspielkunst, verschieden vom<lb>Scholiasten zum AK. (dieser nach Anführungen im ŚKDR.).		1	279	275394
+S082	ŚĀRŃG. PADDH	normalized	~	ŚĀRŃG. PADDH.	ŚĀRŃG. PADDH. = ŚĀRŃGADHARA'S PADDHATI; vgl. Bulletin historico-philo-<lb>logique de l'Académie Impériale des sciences de St.-Pétersbourg.<lb>T. VIII, S. 113. fgg. oder Mélanges asiatiques, T. I, S. 279. fgg.	ŚĀRŃG.	2	369	15441
+S083	KĪCAKAVADHA bei UJJVAL. zu UṆĀDIS.	miss					1	4174	15396
+S084	H. ś	normalized	~N	H. Ś.	H. Ś. = die Śeṣa's zu HEMACANDRA'S ABHIDHĀNACINTĀMAṆI (s. unter H.),<lb>S. 421--443.	H.	3	369	15441
+S085	KAṬHINĀV.	exact	=	KAṬHINĀV.	KAṬHINĀV. = KAṬHINĀVADĀNA, handschriftlich in der Pariser Bibliothek,<lb>nach Mittheilungen von SCHIEFNER.		3	279	275394
+S086	HARADATTA beim Schol. zu P.	miss					1	4174	15396
+S087	WILKINS' MS. bei HAUGHTON:	miss					1	4174	15396
+S088	ŚKDR. u. WILS. nach TRIK.	weak	~P	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S089	DEVĪBHĀG. P. in Verz. d. Oxf. H.	miss					3	4174	15396
+S090	BṚH. ĀR. UP.	exact	=	BṚH. ĀR. UP.	BṚH. ĀR. UP. = BṚHADĀRAṆYAKOPANIṢAD, nach der Ausgabe von RÖER<lb>in der Bibliotheca indica.		194	279	275394
+S091	LANGLOIS	miss					20	4174	15396
+S092	ŚABDAR. im ŚKDR. ŚĀK.	weak	~P	ŚABDAR.	ŚABDAR. = ŚABDARATNĀVALĪ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		4	4499	37998
+S093	Schol.).	miss					14	4174	15396
+S094	JĀTAKA im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S095	PRAB	normalized	~	PRAB.	PRAB. oder PRABODH. = PRABODHACANDRODAYA, ed. BROCKHAUS (GILD.<lb>Bibl. 216).		3	369	15441
+S096	VYĀḌIbeim Schol. zu H.	miss					1	4174	15396
+S097	DHŪRTAS	normalized	~	DHŪRTAS.	DHŪRTAS. = DHŪRTASAMĀGAMA in LASSEN'S Anthologie (GILD. Bibl. 48).		1	369	15441
+S098	BRAHMAVAIV. P. im ŚKDR.; vgl. Verz. d. Oxf. H.	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S099	Comm. zu TBR.	miss					12	4174	15396
+S100	AVAD. ŚAT.	exact	=	AVAD. ŚAT.	AVAD. ŚAT. = AVADĀNAŚATAKA, eine buddhistische Legendensammlung.		1	279	275394
+S101	VEDĀNTASŪTRA	miss					1	4174	15396
+S102	Verz. d. B. H. No. No.	weak	~!	Verz. d. B. H.	Verz. d. B. H. = WEBER'S Verzeichniss der Berliner Sanskrit-Hand-<lb>schriften. Bildet den ersten Band von: Die Handschriften-Verzeich-<lb>nisse der Königlichen Bibliothek, herausgegeben von dem König-<lb>lichen Oberbibliothekar, Geheimen Regierungsrath Dr. PERTZ. Berlin<lb>1853. 8º.		1	4499	37998
+S103	H. an.MED. VAIJ. a. a. O	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	1	4499	37998
+S104	R. Einl. ŚĀK.	weak	~P	R.	R. = RĀMĀYAṆA. Ohne eine nähere Angabe ist bei den zwei ersten<lb>Büchern die Ausgabe von SCHLEGEL (GILD. Bibl. 84), bei den vier<lb>letzten die von GORRESIO (GILD. Bibl. 85) gemeint.		1	4499	37998
+S105	ṚV.PRĀT.	normalized	=N	ṚV. PRĀT.	ṚV. PRĀT. oder PRĀTIŚ. = PRĀTIŚĀKHYA zun ṚGVEDA, citirt nach Paṭala<lb>und Versen. Hdschr. S. ROTH in der Einl z. NIR. S. XLVII.		3	369	15441
+S106	ŚĀRADĀT. in SARVADARŚANAS.	miss					1	4174	15396
+S107	Schol. BENFEY	miss					1	4174	15396
+S108	KANĀDA in ZdmG	miss					1	4174	15396
+S109	ŚABDAR. im ŚKDR. HIḌ.	weak	~P	ŚABDAR.	ŚABDAR. = ŚABDARATNĀVALĪ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		1	4499	37998
+S110	MBH. bei LASSEN, Pentap.	weak	~!	Pent. (LASSEN)	Pent. (LASSEN) = CHRISTIANI LASSENII commentatio geographica atque<lb>historica de Pentapotamia indica. Bonnae ad Rhenum 1827.	MBH.	1	4499	37998
+S111	LIA. I. Anh. XLI	weak	~P	LIA.	LIA. = LASSEN'S Indische Alterthumskunde.		1	4499	37998
+S112	BHĀṢĀPAR	miss					1	4174	15396
+S113	DEVARĀJA	miss					1	4174	15396
+S114	H	normalized	~	H.	H. = HEMACANDRA'S ABHIDHĀNACINTĀMAṆI, ein systematisch angeordnetes<lb>synonymisches Lexicon. Herausgegeben, übersetzt und mit Anmer-<lb>kungen begleitet von OTTO BÖHTLINGK und CHARLES RIEU. St. Peters-<lb>burg 1847.		25	369	15441
+S115	BṚHASP. in DĀY.	weak	~P	BṚHASP.	BṚHASP. = BṚHASPATI, Verfasser eines Gesetzbuchs; nach Anführungen<lb>in MIT. und DĀY.		2	4499	37998
+S116	HIT. Pr.	exact	=	HIT. Pr.	HIT. Pr. = Prooemium im HIT.		120	279	275394
+S117	BHAG.	exact	=	BHAG.	BHAG. = BHAGAVADGĪTĀ, Ausg. von SCHLEGEL (GILD. Bibl. 116).		1372	279	275394
+S118	KARAKA	miss					3	4174	15396
+S119	RĀVAṆA im ŚIVASTOTRA, ŚKDR	miss					1	4174	15396
+S120	P,	miss					1	4174	15396
+S121	KU- MĀRAS.	miss					1	4174	15396
+S122	SMṚTI Schol. zu H.	miss					1	4174	15396
+S123	MACK. Coll. I,62. Verz. d. Oxf. H.	miss					1	4174	15396
+S124	H. an. VAIJ. beim Sch. zu ŚIŚ.	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		2	4499	37998
+S125	Bibl. Ind. VII,	miss					1	4174	15396
+S126	PARAMAH. UP. in Ind. St.	weak	~!	PARAM. UP.	PARAM. UP. = PARAMAHAM̃SOPANIṢAD.		1	4499	37998
+S127	UJJVAL. a. a. O.) TRIK.	miss					1	4174	15396
+S128	YOGAS. in Verz. d. Oxf. H.	weak	~P	YOGAS.	YOGAS. = YOGASŪTRA (The Aphorisms of the Yoga Philosophy of Patan-<lb>jali. l. Allahabad 1852. II. ebend. 1853.).		2	4499	37998
+S129	BṚH. DEV.	exact	=	BṚH. DEV.	BṚH. DEV. = BṚHADDEVATĀ; S. R{%O%}TH, zur L. u. G. d. W. S. 49.		1	279	275394
+S130	ŚKDR.) dass. AK.	miss					1	4174	15396
+S131	MIT	normalized	~	MIT.	*MIT. = MITĀKṢARĀ, ed. Calc. 1829 (GILD. Bibl. 314).		7	369	15441
+S132	HIT	normalized	~	HIT.	HIT. = HITOPADEŚA, ed. SCHLEGEL und LASSEN (GILD. Bibl. 225). Eine<lb>darauf folgende römische Zahl bezeichnet das Buch, eine arabische<lb>--die Seite; die zweite Zahl bezeichnet dort den Śloka, hier die<lb>Zeile.		4	369	15441
+S133	PRAB.	exact	=	PRAB.	PRAB. oder PRABODH. = PRABODHACANDRODAYA, ed. BROCKHAUS (GILD.<lb>Bibl. 216).		1142	279	275394
+S134	Sch. zu DAŚAK.	weak	~P	Sch.	Sch. oder Schol. = Scholiast.		1	4499	37998
+S135	MACK. Coll. I,27. Verz. d. Oxf. H.	miss					1	4174	15396
+S136	NAVAR.	exact	=	NAVAR.	NAVAR. = NAVARATNA in HAEB. {%C%}hrest. S. 1--3.		3	279	275394
+S137	SĀY.	exact	=	SĀY.	SĀY. = SĀYAṆA.		1	279	275394
+S138	ŚĀK. CH	normalized	~	ŚĀK. CH.	ŚĀK. CH. = CHEZY'S Ausgabe des ŚĀKUNTALA (GILD. Bibl. 187).	ŚĀK.	1	369	15441
+S139	VARĀHA-P. imŚKDR	miss					1	4174	15396
+S140	MBH. III	normalized	=RN	MBH.	MBH. = MAHĀBHĀRATA, ed. Calc. (GILD. Bibl. 93). Von S. 521 des Wörter-<lb>buchs sind die drei ersten Bücher, von S. 601 auch die fünf letzten,<lb>von {#U#} an auch das 13te Buch ausgebeutet worden.		1	369	15441
+S141	PAÑCAT.:	miss					1	4174	15396
+S142	TROYER'S	miss					1	4174	15396
+S143	SAM̃SK. K	normalized	~	SAM̃SK. K.	SAM̃SK. K. = SAM̃SKĀRAKAUSTUBHA von ANANTADEVA. Lith. Ausg. in folio<lb>ohne Angabe des Ortes und des Yahres.		11	369	15441
+S144	BHĀG. P.	exact	=	BHĀG. P.	BHĀG. P. = BHĀGAVATAPURĀṆA, nach Anführungen im VP. und ŚKDR.<lb>Von {#U#} an sind die 9 von BURNOUF edirten Skandha (Gild. Bibl. 125)<lb>ausgebeutet worden.		10871	279	275394
+S145	DIVYĀVADĀNA	miss					1	4174	15396
+S146	VAIJ. bei WILSON, DAŚAK. S.	weak	~P	VAIJ.	VAIJ. = VAIJAYANTĪ, ein Wörterbuch. Excerpte daraus, angeführt in den<lb>Scholien zu KIR. und ŚIŚ., verdanken wir Professor STENZLER.		1	4499	37998
+S147	GAṆAPATIMUHŪRTA im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		2	4499	37998
+S148	ṚV. PRĀT	normalized	~	ṚV. PRĀT.	ṚV. PRĀT. oder PRĀTIŚ. = PRĀTIŚĀKHYA zun ṚGVEDA, citirt nach Paṭala<lb>und Versen. Hdschr. S. ROTH in der Einl z. NIR. S. XLVII.	ṚV.	9	369	15441
+S149	LALIT.	exact	=	LALIT.	LALIT. = RGYA TCH'ER ROL PA (LALITAVISTĀRA) ou Développement des<lb>yeux, traduit etc. par PH. ÉD. FOUCAUX. Deuxième partie--Traduc-<lb>tion franśaise. Paris 1848.		183	279	275394
+S150	BHAṬṬ	normalized	~	BHAṬṬ.	*BHAṬṬ. = BHAṬṬIKĀVYA, ed. Calc. (GILD. Bibl. 137).		5	369	15441
+S151	BOPP:	miss					1	4174	15396
+S152	RĀJAN. im ŚKDR. WILS	weak	~P	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		1	4499	37998
+S153	TANTRASĀRA in Verz. d. Oxf. H.	miss					3	4174	15396
+S154	RĀJAN. und ŚABDAM. im ŚKDR	weak	~P	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		1	4499	37998
+S155	ĀŚV. GṚHY	normalized	~	ĀŚV. GṚHY.	ĀŚV. GṚHY. = ĀŚVALĀYANA'S GṚHYASŪTRĀṆI in 4 Adhyāya. Hdschr.		16	369	15441
+S156	H. ś.	normalized	=N	H. Ś.	H. Ś. = die Śeṣa's zu HEMACANDRA'S ABHIDHĀNACINTĀMAṆI (s. unter H.),<lb>S. 421--443.	H.	976	369	15441
+S157	H. an. MED. BALA	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		1	4499	37998
+S158	GOBH.	exact	=	GOBH.	GOBH. = GOBHILA'S GṚHYASŪTRA; nach Mittheilungen von A. WEBER.		430	279	275394
+S159	ŚKDR.) H. an.	miss					3	4174	15396
+S160	Sch. zu SĀH. D.	weak	~P	Sch.	Sch. oder Schol. = Scholiast.		2	4499	37998
+S161	ŚABDAR. nach ŚKDR	weak	~P	ŚABDAR.	ŚABDAR. = ŚABDARATNĀVALĪ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		4	4499	37998
+S162	LA	normalized	~	LA.	LA. = LASSEN'S Anthologie (GILD. Bibl. 48).		1	369	15441
+S163	KAṬHOP.	exact	=	KAṬHOP.	KAṬHOP. = KAṬHOPANIṢAD in der Bibliotheca indica.		311	279	275394
+S164	H. an.	exact	=	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		1907	279	275394
+S165	BṚH. ĀR. UP. ed. POLEY S.	weak	~!	BṚH. ĀR. UP. (POL.)	BṚH, ĀR. UP. (POL.) = id., in der Ausgabe von POLEY (GILD. Bibl. 78).	BṚH. ĀR. UP.	1	4499	37998
+S166	DVIRŪPAK. im ŚKDR. Nach H. an.	weak	~P	DVIRŪPAK.	DVIRŪPAK. = DVIRŪPAKOṢA, eine Sammlung von Wörtern, die in Bezug<lb>auf die Orthographie in doppelter Gestalt erscheinen; nach Anfüh-<lb>rungen im ŚKDR.		1	4499	37998
+S167	HIT. IV,	normalized	=RN	HIT.	HIT. = HITOPADEŚA, ed. SCHLEGEL und LASSEN (GILD. Bibl. 225). Eine<lb>darauf folgende römische Zahl bezeichnet das Buch, eine arabische<lb>--die Seite; die zweite Zahl bezeichnet dort den Śloka, hier die<lb>Zeile.		42	369	15441
+S168	MAÑJUŚRĪN.	exact	=	MAÑJUŚRĪN.	MAÑJUŚRĪN. = ĀRYAMAÑJUŚRĪNĀMASAM̃GĪTI, s. Verz. d. Pet. H. No. 121.		2	279	275394
+S169	NĪLAK. N	weak	~P	NĪLAK.	NĪLAK. = A rational refutation of the Hindu philosophical systems by<lb>Nehemiah Nīlakaṇṭha, Śāstrí Gore, translated from the original Hindí,<lb>printed and manuscript, by Fitz-Edward HALL. Calcutta, 1862.		1	4499	37998
+S170	HIOUEN-THSANG II,	weak	~!	HIOUEN-THSANG I	HIOUEN-THSANG I = Mémoires sur les contrées occidentales, traduits<lb>du sanscrit en chinois, en l'an 648, par Hiouen-thsang, et du chinois<lb>en franśais par M. Stanislas Yulien. Tome premier.	HIOUEN-THSANG	17	4499	37998
+S171	ŚAM̃K	normalized	~	ŚAM̃K.	ŚAM̃K. oder ŚAM̃KAR. = ŚAM̃KARA (ein Scholiast des ŚĀKUNTALA) und ŚAM̃-<lb>KARĀCĀRYA.		42	369	15441
+S172	KAUŚ	normalized	~	KAUŚ.	KAUŚ. = KAUŚIKA'S SŪTRA zum ATHARVAVEDA. 14 Adhyāya. Die Kaṇ-<lb>ḍikā sind durchgezählt. Hdschr.		2	369	15441
+S173	GHAṬ.	exact	=	GHAṬ.	GHAṬ. = GHAṬAKARPARA, ed. Calc. (GILD. Bibl. 162).		31	279	275394
+S174	VARĀH. BṚH.	exact	=	VARĀH. BṚH.	VARĀH. BṚH. = VARĀHAMIHIRA'S BṚHAJJĀTAKA. [Pagè-a+ 33]		444	279	275394
+S175	KĀM.NĪTIS.	normalized	=N	KĀM. NĪTIS.	KĀM. NĪTIS. = KĀMANDAKĪYANĪTISĀRA.		3	369	15441
+S176	BRAHMAVAIV. P. im ŚKDR. H.	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S177	AV. PRĀT	normalized	~	AV. PRĀT.	AV. PRĀT. = PRĀTIŚĀKHYA zum ATHARVAVEDA. Citirt nach Adhyāya<lb>und Sūtra. Hdschr. Siehe ROTH'S Einl. z. NIRUKTA, S. XLVII.	AV.	3	369	15441
+S178	SĀRAS	normalized	~	SĀRAS.	SĀRAS. = SĀRASUNDARĪ, ein Commentar zum AMARAKOṢA; nach Anfüh-<lb>rungen im ŚKDR.		1	369	15441
+S179	AK. a. a. O	weak	~!	AK.	AK. = AMARAKOṢA nach der Ausgabe von COLEBROOKE und LOISELEUR<lb>DESLONGCHAMPS (GILD. Bibl. 251. 253).		2	4499	37998
+S180	BHARATA im DVIRŪPAK. nach ŚKDR. Spr.	miss					1	4174	15396
+S181	VP. I,	normalized	=RN	VP.	VP. = VIṢṆUPURĀṆA. Es wird die WILSON'sche Uebersetzung (GILD.<lb>Bibl. 133) citirt.		2	369	15441
+S182	GAṆAR	normalized	~	GAṆAR.	GAṆAR. = GAṆARATNAMAHODADHI, s. BÖHTLINGK, Einleitung zum PĀṆINI<lb>(GILD. Bibl. 244), II, S. XXXIX.		3	369	15441
+S183	KṚṢISAM̃GRAHA	miss					2	4174	15396
+S184	CAURAP.	exact	=	CAURAP.	CAURAP. = CAURAPAÑCĀŚIKĀ, ed. BOHLEN (GILD. Bibl. 156).		182	279	275394
+S185	VEDĀNTAPARIBHĀṢĀ	miss					1	4174	15396
+S186	DURGOTSAVAPRAYOGA	miss					1	4174	15396
+S187	KUMĀRAS.	exact	=	KUMĀRAS.	KUMĀRAS. = KUMĀRASAM̃BHAVA, ed. STENZLER (GILD. Bibl. 136).		1268	279	275394
+S188	ṢAḌV. BR.	exact	=	ṢAḌV. BR.	ṢAḌV. BR. = ṢAḌVIM̃ŚABRĀHMAṆA.		183	279	275394
+S189	JAṬĀDH	normalized	~	JAṬĀDH.	JAṬĀDH. = JAṬĀDHARA, ein Lexicograph; nach Anführungen im CKDR.		13	369	15441
+S190	H. Ś.	exact	=	H. Ś.	H. Ś. = die Śeṣa's zu HEMACANDRA'S ABHIDHĀNACINTĀMAṆI (s. unter H.),<lb>S. 421--443.		2	279	275394
+S191	TROYER in RĀJA-TAR. II,	miss					2	4174	15396
+S192	K. Pr. Ak. d. Ww.	miss					2	4174	15396
+S193	BRAHMOP	normalized	~	BRAHMOP.	BRAHMOP. = BRAHMOPANIṢAD.		1	369	15441
+S194	ZdmG.IX, LXXX	weak	~!	Z. d. d. m. G.	Z. d. d. m. G. = Zeitschrift der Deutschen morgenländischen Gesell-<lb>schaft. Leipzig.		1	4499	37998
+S195	H. an.) H. an. MED	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	1	4499	37998
+S196	TAITT. ĀR.	exact	=	TAITT. ĀR.	TAITT. ĀR. = TAITTIRĪYĀRAṆYAKA.		217	279	275394
+S197	RĀJAN. im ŚKDr	weak	~P	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		1	4499	37998
+S198	ŚABDAR. im ŚKDR. VOP.	weak	~P	ŚABDAR.	ŚABDAR. = ŚABDARATNĀVALĪ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		1	4499	37998
+S199	As. Res. I,	normalized	=RN	As. Res.	As. Res. = Asiatick Researches; or, transactions of the Society insti-<lb>tuted in Bengal, for inquiring into the History and Antiquities, the<lb>Arts, Sciences, and Literature, of Asia. London.		1	369	15441
+S200	MUKUṬA zu AK. im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S201	Sch.:	miss					7	4174	15396
+S202	ŚABDAR. im ŚKDR. NIR.	weak	~P	ŚABDAR.	ŚABDAR. = ŚABDARATNĀVALĪ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		2	4499	37998
+S203	PRAB. N	weak	~P	PRAB.	PRAB. oder PRABODH. = PRABODHACANDRODAYA, ed. BROCKHAUS (GILD.<lb>Bibl. 216).		1	4499	37998
+S204	CĀṆ	normalized	~	CĀṆ.	CĀṆ. = CĀṆAKYA in HAEB. Chrest. S. 312--322.		1	369	15441
+S205	COLEBR. a. a. O	miss					1	4174	15396
+S206	GRHYASAM̃GR.	miss					1	4174	15396
+S207	ĀŚV. ŚR.	exact	=	ĀŚV. ŚR.	ĀŚV. ŚR. = ĀŚVALĀYANA'S ŚRAUTASŪTRĀṆI in 12 Adhyāya. Handschrift.		890	279	275394
+S208	RĀJA-TAR.	exact	=	RĀJA-TAR.	*RĀJA-TAR. = RĀJATARAM̃GIṆĪ, ed. TROYER (GILD. Bibl. 148) für die 6<lb>ersten Taram̃ga's; für die folgenden die Calc. Ausg. (GILD. Bibl. 147).		4126	279	275394
+S209	VAHNI-P., SĀGARŪPĀKHYĀNA nach ŚKDR	miss					1	4174	15396
+S210	KAIV. UP. in Ind. St.	weak	~!	KAIV. UP.	KAIV. UP. = KAIVALYOPANIṢAD.		3	4499	37998
+S211	VIDYĀVINODA zu AK. nach ŚKDR	miss					1	4174	15396
+S212	As. Res. XX,	normalized	=RN	As. Res.	As. Res. = Asiatick Researches; or, transactions of the Society insti-<lb>tuted in Bengal, for inquiring into the History and Antiquities, the<lb>Arts, Sciences, and Literature, of Asia. London.		1	369	15441
+S213	SĀH. D.	exact	=	SĀH. D.	SĀH. D. = SĀHITYADARPAṆA, auf den 10 ersten Bogen nach der Ausgabe<lb>von 1828 (GILD. Bibl. 264), auf den folgenden Bogen, wenn nicht<lb>die Yahreszahl 1828 ausdrücklich bemerkt wird, nach der Ausgabe<lb>von RÖER in der Bibliotheca indica. Eine einfache Zahl verweist auf<lb>die Kārikā, eine doppelte auf Seite und Zeile.		2246	279	275394
+S214	KĀDAMB. I,	normalized	=RN	KĀDAMB.	KĀDAMB. = KĀDAMBARĪ.		1	369	15441
+S215	H. an.) MED	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	1	4499	37998
+S216	MED. die Bed	weak	~P	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		1	4499	37998
+S217	MAHĀNĀT.	miss					1	4174	15396
+S218	SĀY	normalized	~	SĀY.	SĀY. = SĀYAṆA.		502	369	15441
+S219	H. an. ŚABDAR. MBH.	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		1	4499	37998
+S220	TAITT. Up.	normalized	=N	TAITT. UP.	TAITT. UP. = TAITTIRĪYAOPAṆIṢAD.		1	369	15441
+S221	NIR.	exact	=	NIR.	NIR. = YĀSKA'S NIRUKTA sammt den NIGHAṆṬAVA'S herausgegeben und<lb>erklärt von RUDOLPH ROTH. Göttingen 1852.		1945	279	275394
+S222	ŚKDR. und WILS. nach HĀR.	weak	~P	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		2	4499	37998
+S223	TRIK. H. an. MED. ViŚVA im ŚKDR	weak	~P	TRIK.	TRIK. = TRIKĀṆḌAŚEṢA, ed. Calc. (GILD. Bibl. 258).		1	4499	37998
+S224	Schol. zu MUṆḌ. UP. S.	miss					1	4174	15396
+S225	KĀṬH.	exact	=	KĀṬH.	KĀṬH. = KĀṬHAKA-Recension des YĀJ. V.		651	279	275394
+S226	KULL.) M.	miss					10	4174	15396
+S227	Ak. d. Ww.	miss					3	4174	15396
+S228	JAIM.	exact	=	JAIM.	JAIM. = JAIMINI (The Aphorisms of the Mímánsá Philosophy by Yai-<lb>mini. With extracts from the commentaries. Allahabad. 1851. In<lb>unserm Besitz nur ein Fragment von 36 Seiten.).		29	279	275394
+S229	BṚHASPATI in VYAVAHĀRAT.	miss					1	4174	15396
+S230	Sch. zu. H.	weak	~P	Sch.	Sch. oder Schol. = Scholiast.		1	4499	37998
+S231	CHĀHND. UP.	miss					1	4174	15396
+S232	BHAṬṬOTPALA in Verz. d. B. H. S.	miss					1	4174	15396
+S233	St. P.	miss					1	4174	15396
+S234	BRAHMAV. P.	exact	=	BRAHMAV. P.	BRAHMAV. P. = BRAHMAVAIVARTAPURĀṆA.		2	279	275394
+S235	SUŚR.	exact	=	SUŚR.	SUŚR. = SUŚRUTA, ed. Calc. (GILD. Bibl. 367); citirt nach Band, Seite<lb>und Zeile. Den Titel der HESSLER'schen Uebersetzung s. bei GILD.<lb>Bibl. 368.		5976	279	275394
+S236	ST.	exact	=	ST.	ST. = STENZLER.		1	279	275394
+S237	VĀMANA - P.	miss					1	4174	15396
+S238	BANERYEA	weak	~!	BANERYEA und BANERYEA, Dial.	BANERYEA und BANERYEA, Dial. = Dialogues on the Hindu Philosophy,<lb>comprising the Nyaya, the Sankhya, the Vedant; to which is added<lb>a discussion of the authority of the Vedas. By Rev. K. M. BANERYEA.<lb>London, 1861.		3	4499	37998
+S239	JYOTISTATTVA im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		24	4499	37998
+S240	VṚDDHA-MANU in VIVĀDAC.	miss					1	4174	15396
+S241	SUMANTU in PRĀYAŚCITTAV. nach ŚKDR. MĀRK. P.	miss					1	4174	15396
+S242	ALBYROUNY'S	miss					1	4174	15396
+S243	DHŪRTAS.	exact	=	DHŪRTAS.	DHŪRTAS. = DHŪRTASAMĀGAMA in LASSEN'S Anthologie (GILD. Bibl. 48).		305	279	275394
+S244	ŚABDAC. im ŚKDR	weak	~P	ŚABDAC.	ŚABDAC. = ŚABDACANDRIKĀ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		1229	4499	37998
+S245	H. an.) RAGH.	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	1	4499	37998
+S246	Verz. d. OXf. H.	normalized	=N	Verz. d. Oxf. H.	Verz. d. Oxf. H. = AUFRECHT, Verzeichniss der Oxforder Handschriften, 1864.		1	369	15441
+S247	VIŚV	normalized	~	VIŚV.	VIŚV. = VIŚVĀMITRA'S Kampf in BÖHTLINGK'S Chrestomathie.		1	369	15441
+S248	SIDDHĀNTAŚIR,3,64. SĀM̃KHYAK.	miss					1	4174	15396
+S249	HAUGHTON	exact	=	HAUGHTON	A Dict. Beng. and S. (HAUGHTON,) = A Dictionary Bengali and Sanskrit,<lb>explained in English.		30	279	275394
+S250	SUŚR	normalized	~	SUŚR.	SUŚR. = SUŚRUTA, ed. Calc. (GILD. Bibl. 367); citirt nach Band, Seite<lb>und Zeile. Den Titel der HESSLER'schen Uebersetzung s. bei GILD.<lb>Bibl. 368.		76	369	15441
+S251	KĀŚ. in der SIDDH. K. zu P.	weak	~P	KĀŚ.	KĀŚ. = KĀŚIKĀVṚTTI; s. die Einleitung zu BÖHTLINGK'S Ausgabe des<lb>PĀṆINI, S. LIII.		1	4499	37998
+S252	PRAVAR. in Verz. d. B. H.	miss					1	4174	15396
+S253	G10AṬĀDH. im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		2	4499	37998
+S254	NIGH. PR.) SUŚR.	weak	~!	NIGH. PR.	NIGH. PR. = NIGHAṆṬA PRAKĀŚA von BĀPŪ GAŃGĀDHARA. Bombay 1839. 4º.		1	4499	37998
+S255	HALL in der Einl. zu SĀM̃KHYAPR. S.	weak	~P	HALL	HALL = A contribution towards an index to the Bibliography of the<lb>Indian philosophical systems. By Fitzedward HALL. Calcutta, 1859.		2	4499	37998
+S256	WILS.). TRIK.	miss					1	4174	15396
+S257	RATNAG.	exact	=	RATNAG.	RATNAG. = ĀRYAPRAJÑĀPĀRAMITĀRATNAGUṆASAM̃CAYAGĀTHĀ, handschriftlich<lb>im Asiat. Museum der Kais. Akad. d. Ww. in St. Petersburg, nach<lb>Mittheilungen von A. SCHIEFNER.		2	279	275394
+S258	Un.	miss					1	4174	15396
+S259	KAUṢ. UP	normalized	~	KAUṢ. UP.	KAUṢ. UP. = KAUṢĪTAKYUPANIṢAD.		4	369	15441
+S260	SĀY.)	miss					11	4174	15396
+S261	KĀR.	normalized	=N	Kār.	Kār. = Kārikā.		1	369	15441
+S262	DRAUP.	exact	=	DRAUP.	DRAUP. = DRAUPADĪPRAMĀTHA, ed. BOPP (GILD. Bibl. 106).		205	279	275394
+S263	KĀŚĪKH.	exact	=	KĀŚĪKH.	KĀŚĪKH. = KĀŚĪKHAṆḌA, nach Anführungen in AUFRECHT'S Index zum<lb>HALĀYUDHA.		80	279	275394
+S264	H. an. MED. SĀH. D.	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		1	4499	37998
+S265	POLEY	miss					3	4174	15396
+S266	DURGAS. im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S267	BHĀGURI beim Sch. zu H.	miss					1	4174	15396
+S268	H. an.) H. an.	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	1	4499	37998
+S269	ŚABDĀRṆ. beim Sch. zu ŚIŚ.	weak	~P	ŚABDĀRṆ.	ŚABDĀRṆ. = ŚABDĀRṆAVA, ein Wörterbuch; nach Anführungen im ŚKDR.		3	4499	37998
+S270	LĪLĀV. in Verz. d. B. H. No.	weak	~P	LĪLĀV.	LĪLĀV. = LĪLĀVATĪ.		1	4499	37998
+S271	Schol. zu H. bei AUFRECHT	miss					1	4174	15396
+S272	P.	exact	=	P.	P. = PĀṆINI'S acht Bücher grammatischer Regeln (GILD. Bibl. 244).		15908	279	275394
+S273	H. HALĀY	weak	~P	H.	H. = HEMACANDRA'S ABHIDHĀNACINTĀMAṆI, ein systematisch angeordnetes<lb>synonymisches Lexicon. Herausgegeben, übersetzt und mit Anmer-<lb>kungen begleitet von OTTO BÖHTLINGK und CHARLES RIEU. St. Peters-<lb>burg 1847.		1	4499	37998
+S274	Ind. ŚKDR. und WILS	miss					1	4174	15396
+S275	H. an. MED. VIŚVA bei UJJVAL. zu UṆĀDIS	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		1	4499	37998
+S276	VAIJ. bei WILSON, DAŚAK.	weak	~P	VAIJ.	VAIJ. = VAIJAYANTĪ, ein Wörterbuch. Excerpte daraus, angeführt in den<lb>Scholien zu KIR. und ŚIŚ., verdanken wir Professor STENZLER.		3	4499	37998
+S277	SV.	exact	=	SV.	SV. = SĀMAVEDA. Die Hymnen des SĀMA-VEDA, herausgegeben, übersetzt<lb>und mit Glossar versehen von THEODOR BENFEY. Leipzig 1848. 8º.<lb>Die Eintheilung BENFEY'S ist beibehalten.		3	279	275394
+S278	LAUGĀKṢI beim Sch. zu KĀTY. ŚR.	miss					1	4174	15396
+S279	G10YOT. im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		2	4499	37998
+S280	P.,	normalized	=RN	P.	P. = PĀṆINI'S acht Bücher grammatischer Regeln (GILD. Bibl. 244).		1	369	15441
+S281	ŚKDR. u. d. W	weak	~P	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		3	4499	37998
+S282	UPAPURĀṆA Ind. St.	miss					3	4174	15396
+S283	COLEBR. Misc. Ess. II,158 . a. c. d	weak	~P	COLEBR. Misc. Ess.	COLEBR. Misc. Ess. = COLEBROOKE'S Miscellaneous Essays. 2 Bände. Lon-<lb>don 1837.		1	4499	37998
+S284	ŚAT. BR	normalized	~	ŚAT. BR.	ŚAT. BR. = The ŚATAPATHABRĀHMAṆA in the Mādhyandina-Śākhā,<lb>with extracts made from the commentaries of SĀYAṆA, HARISVĀMIN<lb>and DVIVEDAGANGA, edited by Dr. ALBRECHT WEBER. Berlin FERD. DÜMM-<lb>LER'S Buchhandlung. London WILLIAMS and NORGATE. 1849.		66	369	15441
+S285	WASSILYEW	exact	=	WASSILYEW	WASSILYEW = W. WASSILJEW, Buddhismus, seine Dogmen, Geschichte und Literatur. Th. 1. St. Petersburg 1857.		332	279	275394
+S286	BHAVIṢYA-P.  in Verz. d. Oxf. H.	miss					1	4174	15396
+S287	KAUŚ. in Ind. St.	weak	~P	KAUŚ.	KAUŚ. = KAUŚIKA'S SŪTRA zum ATHARVAVEDA. 14 Adhyāya. Die Kaṇ-<lb>ḍikā sind durchgezählt. Hdschr.		1	4499	37998
+S288	DURGĀD. zu VOP. ŚKDR. VYUTP.	miss					1	4174	15396
+S289	VET.	exact	=	VET.	VET. = VETĀLAPAÑCAVIM̃ŚATI in LASSEN'S Anthologie (LA).		241	279	275394
+S290	DAKṢA	miss					1	4174	15396
+S291	CARAKA	exact	=	CARAKA	CARAKA = CARAKASAM̃HITĀ, ein medizinisches Werk.		429	279	275394
+S292	GĪT	normalized	~	GĪT.	*GĪT. oder GĪTAG. = GĪTAGOVINDA, ed. LASSEN (GILD. Bibl. 168).		8	369	15441
+S293	KEDĀRA	miss					1	4174	15396
+S294	ŚABDĀRṆ	normalized	~	ŚABDĀRṆ.	ŚABDĀRṆ. = ŚABDĀRṆAVA, ein Wörterbuch; nach Anführungen im ŚKDR.		1	369	15441
+S295	VOP	normalized	~	VOP.	VOP. oder VOPAD. = VOPADEVA'S Grammatik, nach BÖHTLINGK'S Ausgabe<lb>(GILD. Bibl. 249, {%a.%} S. 170).		95	369	15441
+S296	SOM. NAL.	exact	=	SOM. NAL.	SOM. NAL. = Die Sage von NALA und DAMAYANTI nach der Bearbeitung<lb>des SOMADEVA herausgegeben von HERMANN BROCKHAUS. Leipzig 1859.		13	279	275394
+S297	H. an. - HĀR.	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		1	4499	37998
+S298	LIA.	exact	=	LIA.	LIA. = LASSEN'S Indische Alterthumskunde.		56	279	275394
+S299	Lot. de la b. l.	exact	=!	BURN. Lot. de la b. l.	BURN. Lot. de la b. l. = Le Lotus de la bonne loi, traduit du Sanscrit<lb>etc. par M. E. BURNOUF. Paris 1852.		185	279	275394
+S300	PADMA-P. im ŚKDR. und VP.	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S301	ĀŚV. GṚHY. S.	weak	~P	ĀŚV. GṚHY.	ĀŚV. GṚHY. = ĀŚVALĀYANA'S GṚHYASŪTRĀṆI in 4 Adhyāya. Hdschr.		2	4499	37998
+S302	RĀJAN. u. d. W	weak	~P	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		1	4499	37998
+S303	JYOT	normalized	~	JYOT.	JYOT. = JYOTIṢA.		2	369	15441
+S304	NĪLAK. zu N.	weak	~P	NĪLAK.	NĪLAK. = A rational refutation of the Hindu philosophical systems by<lb>Nehemiah Nīlakaṇṭha, Śāstrí Gore, translated from the original Hindí,<lb>printed and manuscript, by Fitz-Edward HALL. Calcutta, 1862.		2	4499	37998
+S305	RATNAM.	exact	=	RATNAM.	RATNAM. = RATNAMĀLĀ, ein Wörterbuch; nach Anführungen im ŚKDR.		443	279	275394
+S306	DĀŚAK.	miss					1	4174	15396
+S307	BÜLLER	miss					1	4174	15396
+S308	TRIK.; die Calc. Ausg. und ŚKDR	miss					1	4174	15396
+S309	TEJOV. UP.	exact	=	TEJOV. UP.	TEJOV. UP. = TEJOVINDŪPANIṢAD.		1	279	275394
+S310	VARĀH. BṚH. S.	exact	=	VARĀH. BṚH. S.	VARĀH. BṚH. S. = VARĀHAMIHIRA'S BṚHATSAM̃HITĀ.		4384	279	275394
+S311	HIOUEN-THSANG III,175	weak	~!	HIOUEN-THSANG I	HIOUEN-THSANG I = Mémoires sur les contrées occidentales, traduits<lb>du sanscrit en chinois, en l'an 648, par Hiouen-thsang, et du chinois<lb>en franśais par M. Stanislas Yulien. Tome premier.	HIOUEN-THSANG	1	4499	37998
+S312	BRAHMAVAIV.-P., KṚṢṆAJANMAKH.	miss					2	4174	15396
+S313	HIT. PR.	normalized	=N	HIT. Pr.	HIT. Pr. = Prooemium im HIT.	HIT.	2	369	15441
+S314	NAYANĀNANDA	miss					2	4174	15396
+S315	KṢITIŚ.	miss					1	4174	15396
+S316	BHAṬṬ.	exact	=	BHAṬṬ.	*BHAṬṬ. = BHAṬṬIKĀVYA, ed. Calc. (GILD. Bibl. 137).		1428	279	275394
+S317	ĀRYABH.	miss					2	4174	15396
+S318	MOLESW.) RĀJAN.	miss					1	4174	15396
+S319	SAM̃GĪTADARPAṆA und SAM̃GĪTADĀM. im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S320	ŚKDR. nach dem YĀMITRAVEDHA und JYOTISTATTVA; VARĀH. BṚH.	weak	~P	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S321	NĀDAPURĀṆA ebend	miss					1	4174	15396
+S322	NAIṢ.	exact	=	NAIṢ.	*NAIṢ. = NAIṢADHACARITA, ed. Calc. (GILD. Bibl. 143).		158	279	275394
+S323	ŚABDĀRTHAKALPATARU	miss					1	4174	15396
+S324	MAŚ.	exact	=	MAŚ.	MAŚ. oder MAŚ. S. = MAŚAKA'S KALPASŪTRĀṆI.		4	279	275394
+S325	CAKRAD. zu SUŚR.	miss					2	4174	15396
+S326	Verz. d. B. H	normalized	~	Verz. d. B. H.	Verz. d. B. H. = WEBER'S Verzeichniss der Berliner Sanskrit-Hand-<lb>schriften. Bildet den ersten Band von: Die Handschriften-Verzeich-<lb>nisse der Königlichen Bibliothek, herausgegeben von dem König-<lb>lichen Oberbibliothekar, Geheimen Regierungsrath Dr. PERTZ. Berlin<lb>1853. 8º.		3	369	15441
+S327	Comm. zu CHĀND. UP. S.	miss					1	4174	15396
+S328	GOPATHA-BR.	miss					1	4174	15396
+S329	Sch. zu AK	weak	~P	Sch.	Sch. oder Schol. = Scholiast.		4	4499	37998
+S330	GRAHAYAJÑAT. im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S331	ADHIKARAṆAMĀLĀ im ŚKDR. COLEBR. Misc. Ess. I,	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S332	SĀM̃KHYAPRAV. Einl.	miss					1	4174	15396
+S333	UJJVAL. m	miss					1	4174	15396
+S334	DAŚAK. S.	weak	~P	DAŚAK.	*DAŚAK. = DAŚAKUMĀRACARITA, ed. WILSON (GILD. Bibl. 236).		1	4499	37998
+S335	MED. in NIGH. PR	weak	~P	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		2	4499	37998
+S336	BENF. Gr.	exact	=	BENF. Gr.	BENF. Gr. = BENFEY, Vollständige Grammatik der Sanskritsprache. Leip-<lb>zig 1852.		1	279	275394
+S337	N. einer Schule KĀṬH. in Ind. St.	weak	~P	N.	N. = NALOPĀKHYĀNA in BÖHTLINGK'S Chrestomathie (GILD. Bibl. 49). Die<lb>BOPP'sche Ausgabe (GILD. Bibl. 99) ist durch N. (BOPP) bezeichnet.		1	4499	37998
+S338	BRAHMA-P.	exact	=	BRAHMA-P.	BRAHMA-P. = BRAHMAPURĀṆA in LASSEN'S Anthologie (GILD. Bibl. 48).		24	279	275394
+S339	Śiv	normalized	~N	ŚIV.	ŚIV. = ŚIVANĀMASAHASRA, handschriftlich im Asiatischen Museum der<lb>Kais. Ak. der Wissenschaften.		5	369	15441
+S340	BALLANT). SĀH. D.	miss					1	4174	15396
+S341	HARIV. LANGL. II,	weak	~P	HARIV.	*HARIV. = HARIVAM̃ŚA im 4ten Bande des MBH. Aus diesem Werke haben<lb>wir die Nomina propria mit Benutzung des Index in der LANGLOIS'-<lb>schen Uebersetzung (GILD. Bibl. 122) aufgenommen.		22	4499	37998
+S342	BRAHMA-P., UTTAR.	weak	~P	BRAHMA-P.	BRAHMA-P. = BRAHMAPURĀṆA in LASSEN'S Anthologie (GILD. Bibl. 48).		1	4499	37998
+S343	BRĀHMAṆ.	exact	=	BRĀHMAṆ.	BRĀHMAṆ. = BRĀHMAṆAVILĀPA in BOPP'S Ardschuna's Reise zu Indra's<lb>Himmel u. s. w. Berlin 1824.		121	279	275394
+S344	NĀRADA in MIT.	miss					19	4174	15396
+S345	ŚABDAC. im ŚKDR. M.	weak	~P	ŚABDAC.	ŚABDAC. = ŚABDACANDRIKĀ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		2	4499	37998
+S346	SKANDA-P., ŚĪTALĀSTOTRA im ŚKDR	weak	~P	SKANDA-P.	SKANDA-P. = SKANDAPURĀṆA.		1	4499	37998
+S347	BĀLAB.	exact	=	BĀLAB.	BĀLAB. = BĀLABODHANĪ in WINDISCHMANN'S Sancara (GILD. Bibl. 275).		52	279	275394
+S348	H. an. VIŚVA. a. a. O	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		1	4499	37998
+S349	BRAHMAVAIV. P., ŚRĪKṚṢṆAJANMAKH., DHENUKĀSURAV.	miss					1	4174	15396
+S350	TAITT. UP. p.	weak	~P	TAITT. UP.	TAITT. UP. = TAITTIRĪYAOPAṆIṢAD.		1	4499	37998
+S351	ŚABDAR. im ŚKDR. KĀM. NĪTIS.	weak	~P	ŚABDAR.	ŚABDAR. = ŚABDARATNĀVALĪ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		1	4499	37998
+S352	NYĀYASŪTRA	miss					1	4174	15396
+S353	BHĀG. P.), HARIV.	miss					1	4174	15396
+S354	MED.	exact	=	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		30	279	275394
+S355	VIŚVAPR. bei WILS	miss					2	4174	15396
+S356	VARĀHAMIHIRA	miss					2	4174	15396
+S357	SĀM̃KHYAK.	exact	=	SĀM̃KHYAK.	SĀM̃KHYAK. = SĀM̃KHYAKĀRIKĀ, ed. WILSON (GILD. Bibl. 271), mit Benutzung<lb>des Index in LASSEN'S Ausgabe (GILD. Bibl. 270).		171	279	275394
+S358	UJJVAL. KĀṬH.	miss					1	4174	15396
+S359	Schol. zu TS.	miss					1	4174	15396
+S360	PRĀT	normalized	~	PRĀT.	PRĀT. oder PRĀTIŚ. = PRĀTIŚĀKHYA.		6	369	15441
+S361	H. an.MED. t.	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	1	4499	37998
+S362	PRĀT.	exact	=	PRĀT.	PRĀT. oder PRĀTIŚ. = PRĀTIŚĀKHYA.		1	279	275394
+S363	SĀY.) AIT. BR.	miss					9	4174	15396
+S364	KĀTY. ŚR	normalized	~	KĀTY. ŚR.	KĀTY. ŚR. = KĀTYĀYANA'S ŚRAUTASŪTRĀṆI. 26 Adhyāya. Hdschr.	KĀTY.	3	369	15441
+S365	Schol. zu SĀH. D.	miss					1	4174	15396
+S366	ŚKDR. nach H	weak	~P	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S367	SUBHŪTI zu AK. im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S368	Ś	normalized	~N	ś.	ś. = śeṣa (s. H.).		1	369	15441
+S369	WILSON, Sel. Works	exact	=	WILSON, Sel. Works	WILSON, Sel. Works = Select Works of HORACE HAYMAN WILSON, herausgegeben von F. E. HALL.		556	279	275394
+S370	Mél. asiat.	exact	=	Mél. asiat.	Mél. asiat. = Mélanges asiatiques tirés du Bulletin historico-philologique<lb>de l'Académie Impériale des sciences de St.-Pétersbourg.		9	279	275394
+S371	MONIER WILLIAMS S.	miss					1	4174	15396
+S372	PARĀŚARAP. im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		2	4499	37998
+S373	HIOUEN-THSANG I,442. fg. KATHĀS.	weak	~!	HIOUEN-THSANG I	HIOUEN-THSANG I = Mémoires sur les contrées occidentales, traduits<lb>du sanscrit en chinois, en l'an 648, par Hiouen-thsang, et du chinois<lb>en franśais par M. Stanislas Yulien. Tome premier.	HIOUEN-THSANG	1	4499	37998
+S374	SĀH. D	normalized	~	SĀH. D.	SĀH. D. = SĀHITYADARPAṆA, auf den 10 ersten Bogen nach der Ausgabe<lb>von 1828 (GILD. Bibl. 264), auf den folgenden Bogen, wenn nicht<lb>die Yahreszahl 1828 ausdrücklich bemerkt wird, nach der Ausgabe<lb>von RÖER in der Bibliotheca indica. Eine einfache Zahl verweist auf<lb>die Kārikā, eine doppelte auf Seite und Zeile.		15	369	15441
+S375	MAHIDH.) VS.	miss					2	4174	15396
+S376	TAITT. Br.	normalized	=N	TAITT. BR.	TAITT. BR. = TAITTIRĪYABRĀHMAṆA.		1	369	15441
+S377	MBH. R. und BHĀG. P	weak	~P	MBH.	MBH. = MAHĀBHĀRATA, ed. Calc. (GILD. Bibl. 93). Von S. 521 des Wörter-<lb>buchs sind die drei ersten Bücher, von S. 601 auch die fünf letzten,<lb>von {#U#} an auch das 13te Buch ausgebeutet worden.		3	4499	37998
+S378	WILSON, Sel.Works	normalized	=N	WILSON, Sel. Works	WILSON, Sel. Works = Select Works of HORACE HAYMAN WILSON, herausgegeben von F. E. HALL.		1	369	15441
+S379	RĀMĀŚR. zu AK. ŚKDR. VARĀH. BṚH. S.	miss					1	4174	15396
+S380	SUVARṆAPR	normalized	~	SUVARṆAPR.	SUVARṆAPR. = SUVARṆAPRABHĀSA, ein buddhistisches Werk.		1	369	15441
+S381	MALLIN	normalized	~	MALLIN.	MALLIN. = MALLINĀTHA.		22	369	15441
+S382	AV. PARIŚ	normalized	~	AV. PARIŚ.	AV. PARIŚ. = PARIŚIṢṬA des ATHARVAVEDA.	AV.	1	369	15441
+S383	AK. H. an. MED. HĀR.	weak	~!	AK.	AK. = AMARAKOṢA nach der Ausgabe von COLEBROOKE und LOISELEUR<lb>DESLONGCHAMPS (GILD. Bibl. 251. 253).		2	4499	37998
+S384	TBR. II,	normalized	=RN	TBR.	TBR. = TAITTIRĪYABRĀHMAṆA.		4	369	15441
+S385	KUMĀRAS	normalized	~	KUMĀRAS.	KUMĀRAS. = KUMĀRASAM̃BHAVA, ed. STENZLER (GILD. Bibl. 136).		13	369	15441
+S386	ŚĀŃKH. BR. bei WEBER, Nax.	weak	~P	ŚĀŃKH. BR.	ŚĀŃKH. BR. = ŚĀŃKHĀYANA'S BRĀHMAṆA.		1	4499	37998
+S387	KULL.	exact	=	KULL.	*KULL. = KULLŪKA, ein Scholiast des MANU, vollständig abgedruckt unter<lb>andern in der Calc. Ausg. von 1830 (GILD. Bibl. 288).		1	279	275394
+S388	DAṆḌIN im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		2	4499	37998
+S389	MÜLLER in ZdmG.IX, L	miss					1	4174	15396
+S390	ROXB. Fl. ind. I,	normalized	=RN	ROXB. Fl. ind.	ROXB. Fl. ind. = Flora indica or Description of Indian plants. By the<lb>late WILLIAM ROXBURGH. Serampore 1832. Vol. I. II. III. 8º.		1	369	15441
+S391	RĀJAṆ.	miss					1	4174	15396
+S392	JAGADDHARA zu MĀLATĪM. bei HALL, DAŚAR.	miss					1	4174	15396
+S393	NĀR. zu ŚĀŃKH. GṚHY.	weak	~P	NĀR.	NĀR. = NĀRĀYAṆA, ein Scholiast von ŚAŃKH. GṚHY.		2	4499	37998
+S394	Cit. bei KULL. zu M.	miss					4	4174	15396
+S395	MAD. in NIGH. PR	miss					8	4174	15396
+S396	H. an.) AK.	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	3	4499	37998
+S397	TITHYĀDIT.im ŚKDR	miss					1	4174	15396
+S398	KĀLAS.	exact	=	KĀLAS.	KĀLAS. = KĀLASAM̃KALITA, citirt nach HAUGHTON'S Wörterbuch.		17	279	275394
+S399	BALLANT.	miss					1	4174	15396
+S400	PADMAN	miss					1	4174	15396
+S401	BHAR	normalized	~	BHAR.	BHAR. = BHARATA, ein Autor über Schauspielkunst, verschieden vom<lb>Scholiasten zum AK. (dieser nach Anführungen im ŚKDR.).		32	369	15441
+S402	VIŚVA bei WILSON	miss					2	4174	15396
+S403	NĀRADA'S PAÑCARĀTRA,	miss					1	4174	15396
+S404	ŚĀRŃG. PADDH.	exact	=	ŚĀRŃG. PADDH.	ŚĀRŃG. PADDH. = ŚĀRŃGADHARA'S PADDHATI; vgl. Bulletin historico-philo-<lb>logique de l'Académie Impériale des sciences de St.-Pétersbourg.<lb>T. VIII, S. 113. fgg. oder Mélanges asiatiques, T. I, S. 279. fgg.		16	279	275394
+S405	VAJRĀSANASĀDHANAMĀLĀ	miss					1	4174	15396
+S406	MED. (Calc. Ausg	weak	~P	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		1	4499	37998
+S407	VEDĀNTAS.	exact	=	VEDĀNTAS.	*VEDĀNTAS. = VEDĀNTASĀRA, ed. Calc. (Gild. Bibl. 279).		20	279	275394
+S408	COLEBR.Alg.	normalized	=N	COLEBR. Alg.	COLEBR. Alg. = Algebra, with Arithmetic and Mensuration, from the<lb>Sanscrit of BRAHMEGUPTA and BHÁSCARA. Translated by H. TH. COLE-<lb>BROOKE. London 1817. Nach Anführungen in HAUGHTON, A Dict.<lb>Beng. and S.		1	369	15441
+S409	NYĀYAMĀLĀV.	exact	=	NYĀYAMĀLĀV.	NYĀYAMĀLĀV. = NYĀYAMĀLĀVISTARA, nach Anführungen bei MUIR, Sans- [Page1219-1b+ 21]<lb>krit Texts.		12	279	275394
+S410	KĀṬHAKA-Rec	miss					1	4174	15396
+S411	BHAR. zu AK. ŚKDR.):	weak	~P	BHAR.	BHAR. = BHARATA, ein Autor über Schauspielkunst, verschieden vom<lb>Scholiasten zum AK. (dieser nach Anführungen im ŚKDR.).		1	4499	37998
+S412	BHAVIṢYOTTARA-P	miss					2	4174	15396
+S413	VIŚVA:	miss					1	4174	15396
+S414	ŚVETĀŚV. UP	normalized	~	ŚVETĀŚV. UP.	ŚVETĀŚV. UP. = ŚVETĀŚVATAROPANIṢAD in der Bibliotheca indica.		7	369	15441
+S415	P.; vgl. MĀRK. P.	miss					1	4174	15396
+S416	HALĀY. zu CHANDAS in Ind. St.	weak	~P	HALĀY.	HALĀY. = HALĀYUDHA, ein Lexicograph; nach Anführungen im ŚKDR.		1	4499	37998
+S417	KAIY. ebend	weak	~P	KAIY.	KAIY. = KAIYAṬA, ein Erklärer von PATAÑJALI'S MAHĀBHĀṢYA.		1	4499	37998
+S418	SV. II,5,	weak	~P	SV.	SV. = SĀMAVEDA. Die Hymnen des SĀMA-VEDA, herausgegeben, übersetzt<lb>und mit Glossar versehen von THEODOR BENFEY. Leipzig 1848. 8º.<lb>Die Eintheilung BENFEY'S ist beibehalten.		1	4499	37998
+S419	UTPATTITANTRA	miss					1	4174	15396
+S420	VP. II,	normalized	=RN	VP.	VP. = VIṢṆUPURĀṆA. Es wird die WILSON'sche Uebersetzung (GILD.<lb>Bibl. 133) citirt.		8	369	15441
+S421	ŚATR	normalized	~	ŚATR.	ŚATR. = ŚATRUM̃JAYAMĀHĀTMYA, nach den von A. WEBER herausgegebe-<lb>nen Fragmenten in den Abhandlungen für die Kunde des Morgen-<lb>landes.		2	369	15441
+S422	HEMAC. in Verz. d. Oxf. H. No.	miss					1	4174	15396
+S423	HARIV. und VP	weak	~P	HARIV.	*HARIV. = HARIVAM̃ŚA im 4ten Bande des MBH. Aus diesem Werke haben<lb>wir die Nomina propria mit Benutzung des Index in der LANGLOIS'-<lb>schen Uebersetzung (GILD. Bibl. 122) aufgenommen.		3	4499	37998
+S424	SAM̃GĪTANĀRĀYAṆA im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S425	SV	normalized	~	SV.	SV. = SĀMAVEDA. Die Hymnen des SĀMA-VEDA, herausgegeben, übersetzt<lb>und mit Glossar versehen von THEODOR BENFEY. Leipzig 1848. 8º.<lb>Die Eintheilung BENFEY'S ist beibehalten.		18	369	15441
+S426	SĀM̃KHYA - Lehre gilt, TRIK.	miss					1	4174	15396
+S427	JĀMBAVATIVIJAYAKĀVYA bei BHAR. zu AK. ŚKDR	miss					1	4174	15396
+S428	AUFRECHT) Verz. d. Oxf. H	miss					1	4174	15396
+S429	H. an.) MED. h.	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	1	4499	37998
+S430	NĪLAK.	exact	=	NĪLAK.	NĪLAK. = A rational refutation of the Hindu philosophical systems by<lb>Nehemiah Nīlakaṇṭha, Śāstrí Gore, translated from the original Hindí,<lb>printed and manuscript, by Fitz-Edward HALL. Calcutta, 1862.		118	279	275394
+S431	H. an. SĀRAKAUMUDĪ und SUKHABODHA im ŚKDR	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		1	4499	37998
+S432	H. an.) AK. MED	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	1	4499	37998
+S433	H. an.) COLEBR. Alg.	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	1	4499	37998
+S434	BṚHASP. beim Schol. zu KĀTY. ŚR.	weak	~P	BṚHASP.	BṚHASP. = BṚHASPATI, Verfasser eines Gesetzbuchs; nach Anführungen<lb>in MIT. und DĀY.		1	4499	37998
+S435	H. an.MED	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	1	4499	37998
+S436	VS. PRĀT	normalized	~	VS. PRĀT.	VS. PRĀT. = PRĀTIŚĀKHYA zur VĀJASANEYISAM̃HITĀ, citirt nach Adhyāya<lb>und Sūtra. Hdschr. S. ROTH in der Einl. z. NIR. S. XLVI.	VS.	6	369	15441
+S437	AV. PRĀT.	exact	=	AV. PRĀT.	AV. PRĀT. = PRĀTIŚĀKHYA zum ATHARVAVEDA. Citirt nach Adhyāya<lb>und Sūtra. Hdschr. Siehe ROTH'S Einl. z. NIRUKTA, S. XLVII.		236	279	275394
+S438	AV. ANUKR	normalized	~	AV. ANUKR.	AV. ANUKR. = ANUKRAMAṆIKĀ des ATHARVAVEDA, 10 Paṭala. Hdschr.	AV.	2	369	15441
+S439	CHAND. UP.	weak	~!	CHĀND. UP.	CHĀND. UP. = KHĀNDOGYOPANIṢAD, nach der Ausgabe von RÖER in der<lb>Bibliotheca indica.		1	4499	37998
+S440	AJAYAPĀLA im  ŚKDR	miss					1	4174	15396
+S441	UJJVAL. H. an.	miss					2	4174	15396
+S442	MĀRK. P.	exact	=	MĀRK. P.	MĀRK. P. = MĀRKĀṆḌEYAPURĀṆA in der Bibliotheca indica.		2389	279	275394
+S443	HIT. III,	normalized	=RN	HIT.	HIT. = HITOPADEŚA, ed. SCHLEGEL und LASSEN (GILD. Bibl. 225). Eine<lb>darauf folgende römische Zahl bezeichnet das Buch, eine arabische<lb>--die Seite; die zweite Zahl bezeichnet dort den Śloka, hier die<lb>Zeile.		62	369	15441
+S444	GAṆIṬĀDHY. BHAGAṆĀDHY.	miss					1	4174	15396
+S445	GAṆIT. SPAṢṬĀDH.	miss					7	4174	15396
+S446	H. an. MED. ĀŚV. ŚR.	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		1	4499	37998
+S447	WILS.):	miss					1	4174	15396
+S448	ŚKDR. nach RĀMĀŚRAMA zu AK.	weak	~P	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S449	PRĀYAŚCITTEND	miss					12	4174	15396
+S450	H. an.; m. nach MED	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	1	4499	37998
+S451	ŚABDAC. bei WILSON	weak	~P	ŚABDAC.	ŚABDAC. = ŚABDACANDRIKĀ, ein Wörterbuch; nach Anführungen im<lb>ŚKDR.		14	4499	37998
+S452	TRIK. H. an. f. MED. VAIJ. und VIŚVA a. a. O. ŚIŚ.	weak	~P	TRIK.	TRIK. = TRIKĀṆḌAŚEṢA, ed. Calc. (GILD. Bibl. 258).		1	4499	37998
+S453	Schol. zu BHAṬṬ.	miss					12	4174	15396
+S454	SĀY. in der Einl. zu AIT. BR.; vgl. BURNOUF in der Einl. zu BHĀG. P. I, X	weak	~P	SĀY.	SĀY. = SĀYAṆA.		1	4499	37998
+S455	WILS. SUŚR.	weak	~P	WILS.	WILS. = WILSON'S Wörterbuch (GILD. Bibl. 37).		1	4499	37998
+S456	SV.).	miss					1	4174	15396
+S457	ŚAM̃K. zu BĀDAR.	weak	~P	ŚAM̃K.	ŚAM̃K. oder ŚAM̃KAR. = ŚAM̃KARA (ein Scholiast des ŚĀKUNTALA) und ŚAM̃-<lb>KARĀCĀRYA.		1	4499	37998
+S458	NĀNĀRTHARATNAM	miss					3	4174	15396
+S459	BURNOUF in BHĀG. P. I, XLVIII	miss					1	4174	15396
+S460	BURN.	miss					1	4174	15396
+S461	VP.). SAM̃SK. K.	miss					1	4174	15396
+S462	MBH. bei LASSEN, De Pent.	weak	~!	Pent. (LASSEN)	Pent. (LASSEN) = CHRISTIANI LASSENII commentatio geographica atque<lb>historica de Pentapotamia indica. Bonnae ad Rhenum 1827.	MBH.	1	4499	37998
+S463	SCHIEFNER, Leb.	miss					1	4174	15396
+S464	LĪLĀV.	exact	=	LĪLĀV.	LĪLĀV. = LĪLĀVATĪ.		1	279	275394
+S465	MIT. zu YĀJÑ.	weak	~P	MIT.	*MIT. = MITĀKṢARĀ, ed. Calc. 1829 (GILD. Bibl. 314).		2	4499	37998
+S466	WILS. nach HĀR.	weak	~P	WILS.	WILS. = WILSON'S Wörterbuch (GILD. Bibl. 37).		1	4499	37998
+S467	H. an. MED. KATHĀS.	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		2	4499	37998
+S468	RATNAK	normalized	~	RATNAK.	RATNAK. = RATNAKOṢA, ein Wörterbuch; nach Anführungen im ŚKDR.		1	369	15441
+S469	an.	exact	=	an.	an. = ANEKĀRTHASAM̃GRAHA (s. H. an.).		20	279	275394
+S470	R. ed. Ser.	weak	~P	R.	R. = RĀMĀYAṆA. Ohne eine nähere Angabe ist bei den zwei ersten<lb>Büchern die Ausgabe von SCHLEGEL (GILD. Bibl. 84), bei den vier<lb>letzten die von GORRESIO (GILD. Bibl. 85) gemeint.		3	4499	37998
+S471	SAMPUṬODBHAVA	miss					1	4174	15396
+S472	MED. im ŚKDR. und bei WILSON	weak	~P	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		1	4499	37998
+S473	WILSON, Sel. Works I,	normalized	=RN	WILSON, Sel. Works	WILSON, Sel. Works = Select Works of HORACE HAYMAN WILSON, herausgegeben von F. E. HALL.		79	369	15441
+S474	JÑĀNABHAIRAVATANTRA im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S475	BRAHMAV. P	normalized	~	BRAHMAV. P.	BRAHMAV. P. = BRAHMAVAIVARTAPURĀṆA.		1	369	15441
+S476	ZdmG.IX, LXXIII. ŚĀŃKH. ŚR	weak	~!	Z. d. d. m. G.	Z. d. d. m. G. = Zeitschrift der Deutschen morgenländischen Gesell-<lb>schaft. Leipzig.		1	4499	37998
+S477	DHĀTUP	normalized	~	DHĀTUP.	DHĀTUP. = DHĀTUPĀṬHA in WESTERGAARD'S Radices (GILD. Bibl. 42).		62	369	15441
+S478	MADHYAM.	exact	=	MADHYAM.	MADHYAM. = MADHYAMAKAVṚTTI, handschriftlich in der Kais. Bibl. zu<lb>Paris, nach Mittheilungen von A. SCHIEFNER.		25	279	275394
+S479	AGNI-P. beim Schol. zu KĀVYĀD.	miss					1	4174	15396
+S480	Schol.) HARIV.	miss					9	4174	15396
+S481	TRIK.:	miss					1	4174	15396
+S482	MED.KAUŚ.	miss					1	4174	15396
+S483	ŚKDR. VARĀH. BṚH. S	weak	~P	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S484	UTPALA zu	miss					2	4174	15396
+S485	VIŚVASĀRAT. im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		2	4499	37998
+S486	HIT. II,	normalized	=RN	HIT.	HIT. = HITOPADEŚA, ed. SCHLEGEL und LASSEN (GILD. Bibl. 225). Eine<lb>darauf folgende römische Zahl bezeichnet das Buch, eine arabische<lb>--die Seite; die zweite Zahl bezeichnet dort den Śloka, hier die<lb>Zeile.		96	369	15441
+S487	Comm.). M	miss					1	4174	15396
+S488	ANEKĀRTHADHVANIM	miss					2	4174	15396
+S489	YĀJÑ.	exact	=	YĀJÑ.	YĀJÑ. = YĀJÑAVALKYA'S Gesetzbuch. Sanskrit und Deutsch herausge-<lb>geben von Dr. ADOLPH FRIEDRICH STENZLER. Berlin und London 1849.		1921	279	275394
+S490	RAGH. ed. Calc.	weak	~!	RAGH. (ed. Calc.)	RAGH. (ed. Calc.) = RAGHUVAM̃ŚA, ed. Calc. (GILD. Bibl. 135).	RAGH.	74	4499	37998
+S491	Schol.). WILSON, Sel. Works	miss					1	4174	15396
+S492	TARĀN.	miss					1	4174	15396
+S493	AV. oxyt. ŚAT. BR. parox. P.	weak	~P	AV.	AV. = ATHARVAVEDASAM̃HITĀ, herausg. von R. ROTH und W. D. WHITNEY.<lb>Berlin bei F. DÜMMLER. 1855. 8º. In den ersten Bogen des Wörter-<lb>buchs finden sich mehrere Citate, deren Zahlen mit der in der Aus-<lb>gabe angenommenen Zählung nicht ganz zusammentreffen. Man kann<lb>den Unterschied dadurch ausgleichen, dass man in den zusammen-<lb>gesetzten Liedern (Paryāyasūkta), welche in der Ausgabe als Ein-<lb>heiten gezählt sind, die Unterabtheilungen (Strophen) als besondere<lb>Lieder zählt.		1	4499	37998
+S494	VIŚVA bei MALLIN. zu ŚIŚ.	miss					1	4174	15396
+S495	Verz. d.Oxf. H.	normalized	=N	Verz. d. Oxf. H.	Verz. d. Oxf. H. = AUFRECHT, Verzeichniss der Oxforder Handschriften, 1864.		9	369	15441
+S496	VYAVAHĀRAT.	exact	=	VYAVAHĀRAT.	*VYAVAHĀRAT. = VYAVAHĀRATATTVA, ed. Calc. (GILD. Bibl. 342).		13	279	275394
+S497	HĀRĪTA in VIVĀDAC.	miss					1	4174	15396
+S498	KĀṬH	normalized	~	KĀṬH.	KĀṬH. = KĀṬHAKA-Recension des YĀJ. V.		5	369	15441
+S499	UṆ.	normalized	=N	Uṇ.	Uṇ. = Die Uṇādi-Affixe. Herausgegeben und mit Anmerkungen und<lb>verschiedenen Indices versehen von OTTO BÖHTLINGK. St. Petersburg<lb>1844.		30	369	15441
+S500	UJJVAL. zu UṆĀDIS. Einl.	miss					1	4174	15396
+S501	WILSON, Hindu Th. II,	weak	~!	Hindu Th. (WILSON)	Hindu Th. (WILSON) = Select specimens of the Theatre of the Hindus,<lb>translated from the original Sanscrit, by HORACE HAYMAN WILSON.<lb>Second edition. London 1835.		2	4499	37998
+S502	WILSON, Sel. Works, II,	normalized	=RN	WILSON, Sel. Works	WILSON, Sel. Works = Select Works of HORACE HAYMAN WILSON, herausgegeben von F. E. HALL.		1	369	15441
+S503	LĀṬY.	exact	=	LĀṬY.	LĀṬY. = LĀṬYĀYANA'S SŪTRA zum SV. Hdschr.		790	279	275394
+S504	H. an.; WILSON	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	1	4499	37998
+S505	ŚKDR. und WILSON nach HĀR.	weak	~P	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		3	4499	37998
+S506	VĀCASP. bei BHAR	weak	~P	VĀCASP.	VĀCASP. = VĀCASPATI.		1	4499	37998
+S507	Bed. R.	miss					1	4174	15396
+S508	NĀRADA in VIVĀDAC.	miss					2	4174	15396
+S509	TROYER in RĀJA-TAR. I, p.	miss					1	4174	15396
+S510	Schol. zu AMAR.	miss					5	4174	15396
+S511	BHĀG. P. im ŚKDR. ŚĀK.	weak	~P	BHĀG. P.	BHĀG. P. = BHĀGAVATAPURĀṆA, nach Anführungen im VP. und ŚKDR.<lb>Von {#U#} an sind die 9 von BURNOUF edirten Skandha (Gild. Bibl. 125)<lb>ausgebeutet worden.		1	4499	37998
+S512	LALIT. calc.	normalized	=N	LALIT. Calc.	*LALIT. Calc. = LALITAVISTARA in der Bibliotheca indica.	LALIT.	4	369	15441
+S513	MĀLAV	normalized	~	MĀLAV.	*MĀLAV. = MĀLAVIKĀGNIMITRA, ed. TULLBERG (GILD. Bibl. 209).		2	369	15441
+S514	YOHNS	miss					5	4174	15396
+S515	TRIK. H. an. MED. DAŚAR.	weak	~P	TRIK.	TRIK. = TRIKĀṆḌAŚEṢA, ed. Calc. (GILD. Bibl. 258).		1	4499	37998
+S516	LOIS.) KULL. zu M.	miss					1	4174	15396
+S517	H. an.). H. an.	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	1	4499	37998
+S518	Schol. bei WILSON, SĀM̃KHYAK. p.	miss					1	4174	15396
+S519	Schol.) PAÑCAV. BR.	miss					2	4174	15396
+S520	SĀY. und DURGA ṚV.	weak	~P	SĀY.	SĀY. = SĀYAṆA.		1	4499	37998
+S521	ŚĀNKH. ŚR.	miss					1	4174	15396
+S522	TAITT. PRĀT.	exact	=	TAITT. PRĀT.	TAITT. PRĀT. = PRĀTIŚĀKHYA zur TAITTIRĪYASAM̃HITĀ. S. ROTH in der<lb>Einl. z. NIR. S. XLVII.		42	279	275394
+S523	DHAR. im ŚKDR. Nach P.	weak	~P	DHAR.	DHAR. = DHARAṆĪKOṢA, ein Wörterbuch; nach Anführungen im CKDR.		1	4499	37998
+S524	YAJÑADATT.	weak	~!	YAJÑAD. (LOIS.)	YAJÑAD. (LOIS.) = YADYNADATTABADHA, ou la mort de YADYNADATTA, épisode<lb>du RAMAYANA, publié u. s. w. par AUGUSTE LOISELEUR DESLONGCHAMPS.<lb>Paris 1829.		1	4499	37998
+S525	CANḌRA	miss					1	4174	15396
+S526	BURn. Intr.	normalized	=N	BURN. Intr.	BURN. Intr. = BURNOUF, Introduction à l'histoire du Buddhisme indien.<lb>Tome premier. Paris 1844.		1	369	15441
+S527	Śl	normalized	~	Śl.	Śl. = Śloka.		1	369	15441
+S528	BROCKHAUS	miss					11	4174	15396
+S529	Gel. Anzz. d. k. b. Ak. d. Ww.	exact	=	Gel. Anzz. d. k. b. Ak. d. Ww.	Gel. Anzz. d. k. b. Ak. d. Ww. = Gelehrte Anzeigen. Herausgegeben<lb>von Mitgliedern der k. bayer. Akademie der Wissenschaften. München.		1	279	275394
+S530	MED. HALĀY. im ŚKDR	weak	~P	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		1	4499	37998
+S531	PAÑCAT. II,	normalized	=RN	PAÑCAT.	PAÑCAT. = PAÑCATANTRA. Pantschatantrum sive quinquepartitum de<lb>moribus exponens, ex codicibus manuscriptis edidit, commentariis<lb>criticis auxit IO. GODOFR. LUDOV. KOSEGARTEN. Pars prima, textum<lb>sanscritum simpliciorem tenens. Bonnae ad Rhenum 1848. 8º. Eine<lb>darauf folgende römische Zahl bezeichnet das Buch, eine arabische<lb>-- die Seite; die zweite Zahl bezeichnet hier die Zeile, dort den<lb>Śloka.		199	369	15441
+S532	BHARATA zu AK. nach ŚKDR	miss					4	4174	15396
+S533	TR.)	miss					1	4174	15396
+S534	KĀŚIKHAṆḌA im ŚKDR. GĀRUḌA-P.	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		1	4499	37998
+S535	BHAR. und RĀMĀŚRAMA zu AK.	weak	~P	BHAR.	BHAR. = BHARATA, ein Autor über Schauspielkunst, verschieden vom<lb>Scholiasten zum AK. (dieser nach Anführungen im ŚKDR.).		1	4499	37998
+S536	UṆĀDIS.	exact	=	UṆĀDIS.	UṆĀDIS. = UṆĀDISŪTRA.		944	279	275394
+S537	INDR.	exact	=	INDR.	INDR. = INDRALOKĀGAMANA in BOPP'S Ardschuna's Reise zu Indra's Him-<lb>mel u. s. w.		169	279	275394
+S538	PRAVARĀDHY. in Verz. d. B. H.	weak	~P	PRAVARĀDHY.	PRAVAR. oder PRAVARĀDHY. = PRAVARĀDHYĀYA.		304	4499	37998
+S539	RATNAM. im ŚKDR. (unsere Hdschr.	weak	~P	RATNAM.	RATNAM. = RATNAMĀLĀ, ein Wörterbuch; nach Anführungen im ŚKDR.		1	4499	37998
+S540	ŚABDAM. im ŚKDR. Verz. d. Oxf. H.	weak	~P	ŚABDAM.	ŚABDAM. = ŚABDAMĀLĀ, ein Wörterbuch; nach Anführungen im ŚKDR.		1	4499	37998
+S541	MADHUS. in Ind. St	weak	~P	MADHUS.	MADHUS. = MADHUSŪDANASARASVATĪ'S PRASTHĀNABHEDA in den Indischen<lb>Studien, I, S. 13--24.		12	4499	37998
+S542	STENZLER zu lesen). R	miss					1	4174	15396
+S543	JAṬĀDH. im ŚKDR. M.	weak	~P	JAṬĀDH.	JAṬĀDH. = JAṬĀDHARA, ein Lexicograph; nach Anführungen im CKDR.		7	4499	37998
+S544	WEST. I	normalized	=RN	WEST.	WEST. = WESTERGAARD'S Radices (GILD. Bibl. 42).		1	369	15441
+S545	PAÑCAV. BR.	exact	=	PAÑCAV. BR.	PAÑCAV. BR. = PAÑCAVIM̃ŚABRĀHMAṆA.		886	279	275394
+S546	DAŚABH.	exact	=	DAŚABH.	DAŚABH. = DAŚABHŪMĪŚVARA, handschriftlich in der Pariser Bibliothek,<lb>nach Mittheilungen von A. SCHIEFNER.		10	279	275394
+S547	VEDĀNTAS. No.	weak	~P	VEDĀNTAS.	*VEDĀNTAS. = VEDĀNTASĀRA, ed. Calc. (Gild. Bibl. 279).		2	4499	37998
+S548	ŚKDR. nach den PURR	weak	~P	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		2	4499	37998
+S549	MULLER, SL.	miss					1	4174	15396
+S550	TRIK. ŚABDAR. im ŚKDR	weak	~P	TRIK.	TRIK. = TRIKĀṆḌAŚEṢA, ed. Calc. (GILD. Bibl. 258).		1	4499	37998
+S551	BṚH. ĀR. UP	normalized	~	BṚH. ĀR. UP.	BṚH. ĀR. UP. = BṚHADĀRAṆYAKOPANIṢAD, nach der Ausgabe von RÖER<lb>in der Bibliotheca indica.		6	369	15441
+S552	WINDISCHMANN, Sancara	miss					5	4174	15396
+S553	ŚATR.	exact	=	ŚATR.	ŚATR. = ŚATRUM̃JAYAMĀHĀTMYA, nach den von A. WEBER herausgegebe-<lb>nen Fragmenten in den Abhandlungen für die Kunde des Morgen-<lb>landes.		327	279	275394
+S554	PAÑCAV. I,	miss					1	4174	15396
+S555	LĀṬY	normalized	~	LĀṬY.	LĀṬY. = LĀṬYĀYANA'S SŪTRA zum SV. Hdschr.		14	369	15441
+S556	GOLĀDHY. SPHUṬAGATIV.	miss					1	4174	15396
+S557	MBH. I	normalized	=RN	MBH.	MBH. = MAHĀBHĀRATA, ed. Calc. (GILD. Bibl. 93). Von S. 521 des Wörter-<lb>buchs sind die drei ersten Bücher, von S. 601 auch die fünf letzten,<lb>von {#U#} an auch das 13te Buch ausgebeutet worden.		1	369	15441
+S558	HĀR	normalized	~	HĀR.	HĀR. = HĀRĀVALĪ, ed. Calc. (GILD. Bibl. 258).		29	369	15441
+S559	RĀJAN. und ŚABDAR. im ŚKDR	weak	~P	RĀJAN.	RĀJAN. = RĀJANIRGHAṆṬA, ein medicinisches Wörterbuch; nach An-<lb>führungen im ŚKDR.		1	4499	37998
+S560	ĀPAST.	exact	=	ĀPAST.	ĀPAST. = ĀPASTAMBA.		91	279	275394
+S561	Verz. d. Kopenh. H.	exact	=	Verz. d. Kopenh. H.	Verz. d. Kopenh. H. = WESTERGAARD'S Verzeichniss der Kopenhagener<lb>Sanskrit-Handschriften in: Codices orientales bibliothecae regiae<lb>Havniensis yussu et auspiciis regis Daniae augustissimi Christiani<lb>octavi enumerati et descripti. Pars prior, codices indicos continens.<lb>Havniae 1846. 4º.		4	279	275394
+S562	TRIK. H. an. MED. VIŚVA a. a. O. MBH.	weak	~P	TRIK.	TRIK. = TRIKĀṆḌAŚEṢA, ed. Calc. (GILD. Bibl. 258).		1	4499	37998
+S563	RĀJA-TAR. in den Unterschrr. LIA. II,	weak	~P	RĀJA-TAR.	*RĀJA-TAR. = RĀJATARAM̃GIṆĪ, ed. TROYER (GILD. Bibl. 148) für die 6<lb>ersten Taram̃ga's; für die folgenden die Calc. Ausg. (GILD. Bibl. 147).		1	4499	37998
+S564	KĀTY. ŚR.	exact	=	KĀTY. ŚR.	KĀTY. ŚR. = KĀTYĀYANA'S ŚRAUTASŪTRĀṆI. 26 Adhyāya. Hdschr.		1897	279	275394
+S565	HIT.  st. H. und füge II,	weak	~P	HIT.	HIT. = HITOPADEŚA, ed. SCHLEGEL und LASSEN (GILD. Bibl. 225). Eine<lb>darauf folgende römische Zahl bezeichnet das Buch, eine arabische<lb>--die Seite; die zweite Zahl bezeichnet dort den Śloka, hier die<lb>Zeile.		1	4499	37998
+S566	MUGDHAB	miss					1	4174	15396
+S567	JYOTIST. im ŚKDR	weak	~2	ŚKDR.	ŚKDR. = ŚABDAKALPADRUMA (GILD. Bibl. 371).		8	4499	37998
+S568	VĀYU-P. und MATSYA-P. in VP.	weak	~P	VĀYU-P.	VĀYU-P. = VĀYUPURĀṆA.		1	4499	37998
+S569	Schol. ĀŚV. GṚHY.	miss					1	4174	15396
+S570	H. an. AJAYAPĀLA im ŚKDR	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).		1	4499	37998
+S571	RATNAM. im ŚKDR. Unsere Hdschr.	weak	~P	RATNAM.	RATNAM. = RATNAMĀLĀ, ein Wörterbuch; nach Anführungen im ŚKDR.		1	4499	37998
+S572	GṚHYASAM̃GR.	exact	=	GṚHYASAM̃GR.	GṚHYASAM̃GR. = GṚHYASAM̃GRAHAPARIŚIṢTA, 2 Prapāṭhaka von 106 und<lb>103 Versen; vgl. ROTH, Zur L. u. G. d. W. S. 120. Hdschr.		74	279	275394
+S573	VARĀH. L. JĀT.	exact	=	VARĀH. L. JĀT.	VARĀH. L. JĀT. = VARĀHAMIHIRA'S LAGHUJĀTAKA.		8	279	275394
+S574	T. VARĀH. BṚH. S.	miss					1	4174	15396
+S575	H. an.:	weak	~!	H. an.	H. an. = HEMACANDRA'S ANEKĀRTHASAM̃GRAHA, ed. Calc. (GILD. Bibl. 259).	H.	1	4499	37998
+S576	HARIV.	exact	=	HARIV.	*HARIV. = HARIVAM̃ŚA im 4ten Bande des MBH. Aus diesem Werke haben<lb>wir die Nomina propria mit Benutzung des Index in der LANGLOIS'-<lb>schen Uebersetzung (GILD. Bibl. 122) aufgenommen.		7332	279	275394
+S577	R.; vgl. Spr.	miss					1	4174	15396
+S578	Schol. zu ŚĀK.	miss					56	4174	15396
+S579	VĀCASP. beim Sch. zu H.	weak	~P	VĀCASP.	VĀCASP. = VĀCASPATI.		1	4499	37998
+S580	DHĀRAṆĪSAM̃GRAHA	miss					1	4174	15396
+S581	Sch. in der Einl. zu JAIM	weak	~P	Sch.	Sch. oder Schol. = Scholiast.		1	4499	37998
+S582	MATSYOP.	exact	=	MATSYOP.	MATSYOP. = MATSYOPĀKHYĀNA, ed. BOPP (GILD. Bibl. 106).		43	279	275394
+S583	Schol. des R	miss					1	4174	15396
+S584	Schol.) KIR.	miss					2	4174	15396
+S585	CAREY	miss					1	4174	15396
+S586	ŚĀK.  CH.	normalized	=N	ŚĀK. CH.	ŚĀK. CH. = CHEZY'S Ausgabe des ŚĀKUNTALA (GILD. Bibl. 187).	ŚĀK.	1	369	15441
+S587	HVRIV.	miss					1	4174	15396
+S588	WILSON, Sel. Works I,322. Verz. d. Oxf. H.	weak	~P	WILSON, Sel. Works	WILSON, Sel. Works = Select Works of HORACE HAYMAN WILSON, herausgegeben von F. E. HALL.		1	4499	37998
+S589	HEM. YOGAŚ.	exact	=	HEM. YOGAŚ.	HEM. YOGAŚ. = YOGAŚĀSTRA des HEMACANDRA.		303	279	275394
+S590	NĪTIPR.	exact	=	NĪTIPR.	NĪTIPR. = NĪTIPRADĪPA in HAEB. Chr. S. 526--528.		3	279	275394
+S591	VĀMANA2,2,17. PAT. a. a. O	miss					1	4174	15396
+S592	GOLĀDHY.	miss					62	4174	15396
+S593	VIṢNU'S DHARMAŚ	miss					1	4174	15396
+S594	DURGĀD. zu VOP. ŚKDR	miss					5	4174	15396
+S595	SARVADARŚARNAS.	miss					1	4174	15396
+S596	KĀVYA-PR.	exact	=	KĀVYA-PR.	*KĀVYA-PR. = KĀVYAPRAKĀŚA, ed. Calc. (GILD. Bibl. 265).		6	279	275394
+S597	Uṇ., Sch. AK.	weak	~P	Uṇ.	Uṇ. = Die Uṇādi-Affixe. Herausgegeben und mit Anmerkungen und<lb>verschiedenen Indices versehen von OTTO BÖHTLINGK. St. Petersburg<lb>1844.		4	4499	37998
+S598	BHARTṚ. Suppl.	weak	~P	BHARTṚ.	BHARTṚ. = BHARTṚHARI, Ausg. von BOHLEN (GILD. Bibl. 156), mit Berück-<lb>sichtigung des Werkchens; Variae lectiones ad Bohlenii editionem<lb>Bhartriharis sententiarum pertinentes, e codicibus extractae per<lb>A. SCHIEFNER et A. WEBER. Berolini 1850.		33	4499	37998
+S599	HĀRĀVALĪ HĀR.	miss					1	4174	15396
+S600	MED. RĀJAN. im ŚKDR	weak	~P	MED.	MED. = MEDINĪKOṢA, ed. Calc. (GILD. Bibl. 258). Die Wörter sind zu-<lb>nächst nach dem letzten Consonanten im Worte angeordnet: also<lb>{#kAnta#} (k), {#khAnta#} (kh), {#gAnta#} (g) u. s. w. Die Partikeln (avyaya) bilden<lb>einen besondern Abschnitt am Ende, den wir durch avy. bezeichnet<lb>haben.		3	4499	37998
