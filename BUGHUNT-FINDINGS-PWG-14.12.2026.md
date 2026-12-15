@@ -526,4 +526,33 @@ Night machinery verified by live probes and one fresh census snapshot:
 - **Fleet freeze stayed lifted**: drain-always lanes observed live and
   landing all morning (live process probes, not logs).
 
+### Afternoon arc — 15-12 (follow-ups per «go» / «yes, go»)
+
+- **Dependabot HIGH #46 CLOSED by merge**: MG «yes» → [Systema
+  #4843](https://github.com/gasyoun/Systema-Sanscriticum/pull/4843) merged
+  (symfony/yaml v7.4.24→v7.4.26, composer.lock-only, audit clean). Both red
+  checks proven base debt: the changelog-gate complaint self-repaired
+  (v1.90.69 tag landed; lint SUCCESS on main), and the 14 CI test errors
+  traced to e67ffb10 (Livewire sweep fix carried by #4842) referencing
+  `App\Support\RecallContext` without committing the class — a broken CI
+  window [22:04 14-12 → 12:02 15-12], closed by 7c8378de inside #4847.
+  **Recurring pattern**: 7c8378de's message says «вернуть НЕДОСТАЮЩИЙ
+  RecallContext» — the class was lost once before; sweep-detected Livewire
+  fixes must carry their classes.
+- **Veche reconciled by automation**: a 20-min shell-action automation with
+  the twin-proof protocol caught a drain-quiet window, ff'd main to origin
+  tip, preserved hub state in stashes («restore only by owners»); GTD ZJZ
+  resolved with evidence, automation deleted after success.
+- **csl-standards reconciled**: stale lane branch `ai-state-h6447-51527`
+  pushed to origin (unique H6447 commit preserved), .ai_state stashed,
+  main ff (707ece1).
+- **Uprava 2473-file residue**: the corrupt 07:18 fleet-wide rewrite sweep
+  (mangled provenance strings; '[main,master]'→'[main,main]' workflows) sat
+  uncommitted in the hub tree; the MSI-lane recovery pass discarded it;
+  origin verified clean (AGENTS.md / H009 / workflows untouched — corruption
+  never landed).
+- **Census at day close**: 18 RED (14-12 first run) → ~11 projected; the
+  remainder is the 8 beaverbeard repos (access ruling pending), 3 no-origin
+  scratch sandboxes, and Uprava-relanding-49555 (ZEW, OxAlpha).
+
 _Dr. Mārcis Gasūns_
