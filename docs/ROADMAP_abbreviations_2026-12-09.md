@@ -1,6 +1,6 @@
 # Abbreviations roadmap
 
-_Created: 09-12-2026 · Last updated: 11-12-2026_
+_Created: 09-12-2026 · Last updated: 15-12-2026_
 
 Program for PWG's literary-source abbreviation apparatus: extraction, markup,
 matching, bibliography, display and link targets. Grounded in the committed
@@ -130,6 +130,17 @@ no longer a matcher problem: every row has an authority entry, 18 are `?` placeh
 print candidate - they belong to authority curation in csl-pywork, not to
 another alias batch.
 
+**Status 15-12-2026 (acl-uplift shape 2):** `abbrv9_fresh_run.py` now emits
+detection metrics per match tier with stated denominators (coverage by
+forms and by instances, weak-tier harm-risk mass, longest-prefix shadow
+disagreement, measured authority-reattribution harm) on both the frozen
+corpus (CI-pinned: 55.22% of forms / 95.53% of instances covered;
+weak tier = 11.56% of matched instances) and the fresh surface (35.56% /
+93.43% print-only; authority harm measured 0/530,206 instances). Reporting
+only — frozen split, V2 identity gate and V5 verdicts unchanged. True
+detection precision/recall/F0.5 await an adjudicated correctness seed
+(Uprava GTD row). Record:
+[abbrv_detection_metrics_2026-12-15.md](https://github.com/sanskrit-lexicon/PWG/blob/main/pwg_ls/pwg_dhaval/abbrvwork/abbrv_detection_metrics_2026-12-15.md).
 
 ### W3 — Bibliography reconciliation
 
