@@ -465,6 +465,19 @@ rescue pass. Per-class outcomes:
 - **Veche detached HEAD + Systema-Sanscriticum (behind=54, dirty=3, ahead=2, prod)** —
   untouched by design: claim-held / production; heal legs exist, ruling stays with MG.
 
+### V2 status (15-12-2026 lane, Muse Ember 1.1 Free `opencode/muse-ember-1.1-free`; MG: go): LANDED as gate
+
+The identity half of the frozen split is now pinned: `tests/test_matcher_drift_gate.py`
+runs the default no-authority abbrv4 match over the committed `sortedcrefs.txt` and
+diffs the missed clean-ref set (4,174 unique codes, 0 duplicates measured) against
+`tests/fixtures/matcher_drift_baseline.json`. New unknown code → red until matched or
+accepted after review; a code that starts matching → red until its row is retired.
+Both directions live-probed by name (synthetic `BRANDNEW.` / retired `A`); a synthetic
+unit pin locks the drift helper. The fresh-run surface (live `pwg.txt` from csl-orig)
+stays with V5's scheduled eval — it is not committed input and cannot gate CI here.
+O5 (18 `?` authority placeholders in csl-pywork) is untouched by design: data curation,
+not matcher code.
+
 _Dr. Mārcis Gasūns_
 
 ## Acceptance — morning 15-12-2026 (night machinery + reconcile verification)
