@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-_Created: 06-05-2026 · Last updated: 15-12-2026 (V2 matcher-drift gate; tech-debt drain truth-pass 14-12; prev H8662 01-12-2026, Y6Y 08-11-2026, H5885 09-10-2026)_
+_Created: 06-05-2026 · Last updated: 15-12-2026 (V2 gate + V5 fresh-run drift tooling; tech-debt drain truth-pass 14-12; prev H8662 01-12-2026, Y6Y 08-11-2026, H5885 09-10-2026)_
 
 Recent state (as of 14-12-2026): per-repo `handoffs/` holds H5465+H5466 (moved in
 from Uprava, MG 24-09-2026 — PWG handoffs live here, #239); the H5465
@@ -19,7 +19,11 @@ N0 HIGH fixed in-run, N1–N6 + S1/S2 fixed as follow-ups (#292–#301,
 #306–#307), O1/O1b curation-overlay engine renumbering landed (#313, #315;
 overlay 251 → 43 rows), validators V1/V3/V4/V6 gates landed (#310, #312),
 V2 matcher-drift gate landed 15-12-2026 (identity pin over the 4,174
-unknown codes; regenerate via `tests/test_matcher_drift_gate.py --update`).
+unknown codes; regenerate via `tests/test_matcher_drift_gate.py --update`),
+V5 fresh-run drift tooling landed 15-12-2026 (`abbrv9_fresh_run.py
+--json-out/--compare` snapshot verdicts; weekly launchd registration in
+Uprava). Remaining from the ledger: V8 page-marker validator (LOW), O5
+authority curation (MG-owned data in csl-pywork).
 Same-day tech-debt drain: repo gates walk git-tracked files only
 (`tests/conftest.py` `tracked_files`), `abbrv3.py` resolves its transcoder
 from its own script dir (any CWD), V7 transcoder non-involution baseline
