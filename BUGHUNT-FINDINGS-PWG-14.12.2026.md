@@ -466,4 +466,35 @@ rescue pass. Per-class outcomes:
   untouched by design: claim-held / production; heal legs exist, ruling stays with MG.
 
 _Dr. Mārcis Gasūns_
+
+## Acceptance — morning 15-12-2026 (night machinery + reconcile verification)
+
+Night machinery verified by live probes and one fresh census snapshot:
+
+- **kosha #794 MERGED overnight** (auto-merge 22:49): MG's human W1
+  branded-complete tick is verbatim on origin; the shared tree reconciled
+  (c6ab322ad, dirty 0, ahead 0; a 71h-old stale 0-byte index.lock removed
+  per the H7980 predicate).
+- **SanskritGrammar GREEN since 14-12 late evening**: reset to origin/main
+  (34365ed1 = squash of #1282), dirty 0, ahead 0.
+- **Systema-Sanscriticum reconciled 15-12 morning**: 12.2h stale lock
+  removed per H7980; reset to origin/main (c284e6bf = squash of #4842);
+  the 3 changelog-queue deletions restored from origin (35 files present).
+- **Veche — deferred on contention by design**: the drain-always lanes
+  (oxalpha/deepseek/glm) mint and push through the shared tree
+  continuously (an H9011 push observed in flight during two probes);
+  reconcile filed as GTD @DO for a drain-quiet window.
+- **Census arc: 18 RED (14-12 20:01) → 15 RED (15-12 06:53), runner rc=0 —
+  the first green exit** (109 green / 15 yellow / 15 red). Remaining REDs
+  sit outside this sweep's arc: MWderivations (behind=22), claude-config
+  (behind=38), Veche (drains), a relanding worktree, the 8-repo
+  beaverbeard family (612–1333h dirty, access ruling pending), and 3
+  metadoctest sandboxes without an origin default.
+- **Dependabot HIGH identified and routed**: symfony/yaml unbounded
+  recursion (single YAML doc crashes the process) on the Systema default
+  branch, alert #46, no fix PR open — @DECIDE minted for MG with a
+  recommended composer bump.
+- **Fleet freeze stayed lifted**: drain-always lanes observed live and
+  landing all morning (live process probes, not logs).
+
 _Dr. Mārcis Gasūns_
