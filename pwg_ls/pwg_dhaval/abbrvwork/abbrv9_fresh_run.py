@@ -31,6 +31,18 @@ the verified-authority residual when ``--authority`` is given);
 NEW unknown codes appear, YELLOW when the text moved, codes retired, or
 counts moved, GREEN when identical. The weekly launchd lane
 (Uprava-registered) drives these flags; defaults above are unchanged.
+
+Detection metrics (acl-uplift shape 2, 15-12-2026): every run also emits
+``detection_metrics`` per match stage/tier with stated denominators
+(unique cleaned forms and proper instances), coverage (type- and
+instance-weighted), a weak-stage harm share, a longest-prefix shadow
+disagreement count, and (with ``--authority``) a measured
+authority-reattribution harm against the print-only assignment.
+Reporting only: the frozen-split counts, the V2 unknown-identity gate
+and the V5 RED/YELLOW/GREEN verdict are unchanged hard gates
+(two-gates principle). Coverage is NOT recall — no adjudicated gold
+seed for matcher correctness exists yet, so detection
+precision/recall/F0.5 are not computed (see the metrics doc).
 """
 import argparse
 import datetime
@@ -126,6 +138,136 @@ def match_run(crefs, bibrecs, keep_auth=False):
     return recs, matched, missed
 
 
+# Match-type -> precision-risk tier (acl-uplift shape 2, 15-12-2026).
+# Tier order follows abbrv4.match_one precedence: identity against the
+# bibliography code list first, then reviewed aliases/normalization,
+# then prefix/weak heuristics, then the opt-in authority registry.
+TIER_OF = {
+    "=": "exact", "=!": "exact",
+    "=N": "normalized", "~": "normalized", "~N": "normalized",
+    "=RN": "normalized",
+    "~P": "weak", "=1": "weak", "~2": "weak", "~!": "weak",
+    "=A": "authority", "~A": "authority", "~AP": "authority",
+}
+
+
+def assigned_code(rec):
+    """Bibliography/authority code a Match rec was assigned to, or None."""
+    if rec.bibrec is not None:
+        return rec.bibrec.code
+    if rec.authrec is not None:
+        return rec.authrec.code
+    return None
+
+
+def shadow_prefix_code(form, bib_codes):
+    """Longest token-boundary prefix of ``form`` that is a bib code.
+
+    Independent of abbrv4 precedence: the candidate the longest-prefix
+    stage alone would assign. Disagreement with the assigned code marks
+    refs whose attribution precedence silently decides (ambiguity mass).
+    """
+    tokens = form.split(" ")
+    for end in range(len(tokens), 0, -1):
+        cand = " ".join(tokens[:end]).rstrip(",")
+        if cand in bib_codes:
+            return cand
+    return None
+
+
+def detection_metrics(recs, bib_codes=None):
+    """Field-standard reporting over Match recs, denominators stated.
+
+    Returns totals (unique cleaned forms = records, proper instances),
+    per-type and per-tier records+instances, type/instance coverage,
+    the weak-tier share of matched instances (harm-risk mass; roadmap
+    fence: a wrong source match is worse than no match), and — when
+    ``bib_codes`` is given — longest-prefix shadow disagreement over
+    print-matched recs. Coverage is not recall: without an adjudicated
+    gold seed, precision/recall/F0.5 are honestly not computable.
+    """
+    by_type = {}
+    by_tier = {}
+
+    def bump(table, key, n):
+        cell = table.setdefault(key, {"records": 0, "instances": 0})
+        cell["records"] += 1
+        cell["instances"] += n
+
+    total_instances = 0
+    matched_records = matched_instances = 0
+    print_matched_records = print_matched_instances = 0
+    shadow_records = shadow_instances = 0
+    for r in recs:
+        n = int(r.c)
+        total_instances += n
+        label = r.type or "miss"
+        bump(by_type, label, n)
+        tier = TIER_OF.get(r.type, "miss" if r.type is None else "other")
+        bump(by_tier, tier, n)
+        if r.bibrec is not None or r.authrec is not None:
+            matched_records += 1
+            matched_instances += n
+        if bib_codes is not None and r.bibrec is not None:
+            print_matched_records += 1
+            print_matched_instances += n
+            shadow = shadow_prefix_code(r.a, bib_codes)
+            if shadow is not None and shadow != r.bibrec.code:
+                shadow_records += 1
+                shadow_instances += n
+    total = len(recs)
+    weak_instances = by_tier.get("weak", {}).get("instances", 0)
+    out = {
+        "total_records": total,
+        "total_instances": total_instances,
+        "matched_records": matched_records,
+        "matched_instances": matched_instances,
+        "missed_records": total - matched_records,
+        "missed_instances": total_instances - matched_instances,
+        "coverage_records": (matched_records / total) if total else 0.0,
+        "coverage_instances": (
+            matched_instances / total_instances) if total_instances else 0.0,
+        "by_type": by_type,
+        "by_tier": by_tier,
+        "weak_share_of_matched_instances": (
+            weak_instances / matched_instances) if matched_instances else 0.0,
+    }
+    if bib_codes is not None:
+        out["shadow_disagreement"] = {
+            "records": shadow_records,
+            "instances": shadow_instances,
+            "of_print_matched_records": print_matched_records,
+            "of_print_matched_instances": print_matched_instances,
+        }
+    return out
+
+
+def reattribution_harm(print_recs, other_recs):
+    """Refs whose assigned code changed between print-only and a later run.
+
+    Measured, not assumed: print precedence claims authority never
+    re-attributes a print match; this counts violations (records and
+    instances) over refs matched in both runs.
+    """
+    before = {r.a: assigned_code(r) for r in print_recs}
+    records = instances = compared_records = compared_instances = 0
+    for r in other_recs:
+        code_before = before.get(r.a)
+        code_after = assigned_code(r)
+        if code_before is not None and code_after is not None:
+            compared_records += 1
+            compared_instances += int(r.c)
+            if code_before != code_after:
+                records += 1
+                instances += int(r.c)
+    return {
+        "changed_records": records,
+        "changed_instances": instances,
+        "of_matched_in_both_records": compared_records,
+        "of_matched_in_both_instances": compared_instances,
+    }
+
+
 def run_fresh(text_path, authority_path=None):
     """Full replay; returns a dict of everything the report renders."""
     refs, xstats = extract_refs(text_path)
@@ -145,6 +287,8 @@ def run_fresh(text_path, authority_path=None):
         "missed_instances": sum(int(r.c) for r in missed),
         "used_codes": sum(1 for b in bibrecs if b.used),
         "types": Counter(r.type for r in matched),
+        "detection": detection_metrics(recs, set(abbrv4.Bibrec.d)),
+        "detection_auth": None,
         "auth": None,
         "recs": recs,
         "crefs": crefs,
@@ -160,6 +304,11 @@ def run_fresh(text_path, authority_path=None):
         out["auth_recs"] = [
             r for r in amatched if r.bibrec is not None or r.authrec is not None
         ] + amissed
+        auth_detection = detection_metrics(out["auth_recs"],
+                                           set(abbrv4.Bibrec.d))
+        auth_detection["reattribution_harm"] = reattribution_harm(
+            recs, out["auth_recs"])
+        out["detection_auth"] = auth_detection
         out["auth"] = {
             "codes": len(abbrv4.AUTH_INDEX),
             "matched_records": len(amatched),
@@ -236,6 +385,8 @@ def snapshot(result, text_path):
         "unknown_codes": _unknown_codes(result["recs"]),
         "unknown_codes_authority": (
             _unknown_codes(result["auth_recs"]) if "auth_recs" in result else None),
+        "detection": result.get("detection"),
+        "detection_authority": result.get("detection_auth"),
     }
 
 
@@ -286,6 +437,75 @@ def compare_snapshots(previous, current):
     }
 
 
+def detection_lines(det, label):
+    """Markdown detection-metrics section (acl-uplift shape 2).
+
+    Denominators are stated on every row family; coverage is labelled
+    coverage, never recall — no adjudicated gold seed exists yet.
+    """
+    lines = [
+        f"## Detection metrics ({label})",
+        "",
+        f"Denominators: {det['total_records']:,} unique cleaned forms; "
+        f"{det['total_instances']:,} proper instances. "
+        f"Coverage (matched share, NOT recall): "
+        f"{det['matched_records']:,}/{det['total_records']:,} forms "
+        f"({det['coverage_records']:.4%}); "
+        f"{det['matched_instances']:,}/{det['total_instances']:,} instances "
+        f"({det['coverage_instances']:.4%}).",
+        "",
+        "| tier | records | instances | share of proper instances |",
+        "|---|---|---|---|",
+    ]
+    for tier in ("exact", "normalized", "weak", "authority", "miss", "other"):
+        cell = det["by_tier"].get(tier)
+        if not cell:
+            continue
+        share = (cell["instances"] / det["total_instances"]
+                 if det["total_instances"] else 0.0)
+        lines.append(
+            f"| {tier} | {cell['records']:,} | {cell['instances']:,} "
+            f"| {share:.4%} |")
+    lines += [
+        "",
+        f"Weak-tier (prefix/first-word/embedded) mass: "
+        f"{det['by_tier'].get('weak', {}).get('instances', 0):,} instances = "
+        f"{det['weak_share_of_matched_instances']:.4%} of matched instances "
+        f"(harm-risk mass under the roadmap fence: a wrong source match "
+        f"is worse than no match).",
+    ]
+    shadow = det.get("shadow_disagreement")
+    if shadow:
+        lines += [
+            f"Longest-prefix shadow disagreement: {shadow['records']:,}/"
+            f"{shadow['of_print_matched_records']:,} print-matched forms "
+            f"({shadow['instances']:,}/"
+            f"{shadow['of_print_matched_instances']:,} instances) where the "
+            f"shadow candidate differs from the assigned code — attribution "
+            f"precedence silently decides these; correctness unvalidated.",
+        ]
+    harm = det.get("reattribution_harm")
+    if harm:
+        lines += [
+            f"Authority reattribution harm vs print-only: "
+            f"{harm['changed_records']:,}/{harm['of_matched_in_both_records']:,} "
+            f"forms ({harm['changed_instances']:,}/"
+            f"{harm['of_matched_in_both_instances']:,} instances) changed "
+            f"assigned code (measured; print precedence is a claim, this "
+            f"is the check).",
+        ]
+    lines += [
+        "",
+        "Caveat: no adjudicated gold seed for matcher correctness exists, "
+        "so detection precision/recall/F0.5 (the BEA-2019 reporting shape) "
+        "are not computed here; exact-tier rows are identity matches "
+        "against the bibliography code list, weaker tiers are unvalidated. "
+        "The V2/V5 hard gates are unaffected (reporting only).",
+        "",
+    ]
+    return lines
+
+
 def render(result, text_path, date):
     x = result["extract"]
     size, sha = file_fingerprint(text_path)
@@ -328,6 +548,12 @@ def render(result, text_path, date):
             f"missed {a['missed_records']:,} / {a['missed_instances']:,}.",
             "",
         ]
+    det = result.get("detection")
+    if det:
+        lines += detection_lines(det, "print-only")
+    if result.get("detection_auth"):
+        lines += detection_lines(result["detection_auth"],
+                                 "verified-authority")
     lines += [
         "## The 23 UNUSED codes on current text",
         "",
