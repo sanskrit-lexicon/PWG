@@ -19,14 +19,24 @@ Usage::
 
     python3 abbrv9_fresh_run.py --pwg-text ~/Documents/GitHub/csl-orig/v02/pwg/pwg.txt
     python3 abbrv9_fresh_run.py --pwg-text ... --authority ~/Documents/GitHub/csl-pywork/v02/distinctfiles/pwg/pywork/pwgauth/pwgbib_input.txt
+    python3 abbrv9_fresh_run.py --pwg-text ... --json-out snap.json --compare prev.json --compare-out verdict.json
 
 Writes abbrv_w5_fresh_<date>.md. Read-only over every input; never writes
 abbrvoutput/.
+
+V5 (bughunt 14-12-2026): ``--json-out`` writes a drift snapshot (text
+fingerprint, stage counts, sorted unknown-code sets — print-only, plus
+the verified-authority residual when ``--authority`` is given);
+``--compare PREV`` diffs against a previous snapshot: RED (exit 1) when
+NEW unknown codes appear, YELLOW when the text moved, codes retired, or
+counts moved, GREEN when identical. The weekly launchd lane
+(Uprava-registered) drives these flags; defaults above are unchanged.
 """
 import argparse
 import datetime
 import hashlib
 import html
+import json
 import os
 import re
 from collections import Counter
@@ -201,6 +211,81 @@ def file_fingerprint(text_path):
     return size, h.hexdigest()[:12]
 
 
+def _unknown_codes(recs):
+    return sorted({r.a for r in recs
+                   if r.bibrec is None and r.authrec is None})
+
+
+def snapshot(result, text_path):
+    """JSON-serializable drift snapshot of one fresh run (V5 weekly eval)."""
+    size, sha = file_fingerprint(text_path)
+    return {
+        "pwg_text_size": size,
+        "pwg_text_sha256_12": sha,
+        "counts": {
+            "ls_extracted": result["extract"]["ls_extracted"],
+            "proper": result["proper"],
+            "improper": result["improper"],
+            "unique": result["unique"],
+            "matched_records": result["matched_records"],
+            "matched_instances": result["matched_instances"],
+            "missed_records": result["missed_records"],
+            "missed_instances": result["missed_instances"],
+            "used_codes": result["used_codes"],
+        },
+        "unknown_codes": _unknown_codes(result["recs"]),
+        "unknown_codes_authority": (
+            _unknown_codes(result["auth_recs"]) if "auth_recs" in result else None),
+    }
+
+
+_COUNT_KEYS = ("ls_extracted", "proper", "improper", "unique",
+               "matched_records", "matched_instances", "missed_records",
+               "missed_instances", "used_codes")
+
+
+def compare_snapshots(previous, current):
+    """Drift verdict between two snapshots (V5).
+
+    The primary unknown set is the verified-authority residual when both
+    snapshots carry one, else the print-only set. RED: new unknown codes
+    (the matcher regressed against the current text). YELLOW: the text
+    fingerprint moved, codes retired, or stage counts moved. GREEN:
+    identical fingerprint and unknown set.
+    """
+    if (previous.get("unknown_codes_authority") is not None
+            and current.get("unknown_codes_authority") is not None):
+        primary = "unknown_codes_authority"
+    else:
+        primary = "unknown_codes"
+    prev_codes = set(previous.get(primary) or [])
+    cur_codes = set(current.get(primary) or [])
+    added = sorted(cur_codes - prev_codes)
+    retired = sorted(prev_codes - cur_codes)
+    text_moved = (previous.get("pwg_text_sha256_12")
+                  != current.get("pwg_text_sha256_12"))
+    deltas = {}
+    for key in _COUNT_KEYS:
+        delta = (int(current.get("counts", {}).get(key, 0))
+                 - int(previous.get("counts", {}).get(key, 0)))
+        if delta:
+            deltas[key] = delta
+    if added:
+        verdict = "RED"
+    elif retired or text_moved or deltas:
+        verdict = "YELLOW"
+    else:
+        verdict = "GREEN"
+    return {
+        "verdict": verdict,
+        "primary_set": primary,
+        "added_codes": added,
+        "retired_codes": retired,
+        "text_moved": text_moved,
+        "count_deltas": deltas,
+    }
+
+
 def render(result, text_path, date):
     x = result["extract"]
     size, sha = file_fingerprint(text_path)
@@ -284,7 +369,15 @@ def main():
     ap.add_argument("--authority", default=None, help="pwgbib_input.txt (verified mode)")
     ap.add_argument("--date", default=datetime.date.today().isoformat())
     ap.add_argument("--out", default=None)
+    ap.add_argument("--json-out", default=None,
+                    help="write the drift snapshot JSON here")
+    ap.add_argument("--compare", default=None,
+                    help="previous snapshot JSON to drift against")
+    ap.add_argument("--compare-out", default=None,
+                    help="write the compare verdict JSON here (needs --compare)")
     args = ap.parse_args()
+    if args.compare_out and not args.compare:
+        ap.error("--compare-out requires --compare")
     result = run_fresh(args.pwg_text, args.authority)
     out = args.out or os.path.join(HERE, f"abbrv_w5_fresh_{args.date}.md")
     with open(out, "w", encoding="utf-8") as f:
@@ -294,7 +387,35 @@ def main():
           f"matched={result['matched_records']:,}/{result['matched_instances']:,} "
           f"missed={result['missed_records']:,}/{result['missed_instances']:,} "
           f"used_codes={result['used_codes']}")
+    if args.json_out or args.compare:
+        snap = snapshot(result, args.pwg_text)
+    if args.json_out:
+        with open(args.json_out, "w", encoding="utf-8") as f:
+            json.dump(snap, f, ensure_ascii=False, indent=2, sort_keys=True)
+            f.write("\n")
+        print(f"wrote snapshot {args.json_out}: "
+              f"unknown={len(snap['unknown_codes']):,} "
+              f"unknown_authority="
+              f"{len(snap['unknown_codes_authority']) if snap['unknown_codes_authority'] is not None else '-'}")
+    if args.compare:
+        with open(args.compare, encoding="utf-8") as f:
+            previous = json.load(f)
+        verdict = compare_snapshots(previous, snap)
+        if args.compare_out:
+            with open(args.compare_out, "w", encoding="utf-8") as f:
+                json.dump(verdict, f, ensure_ascii=False, indent=2, sort_keys=True)
+                f.write("\n")
+        print(f"drift {verdict['verdict']}: primary={verdict['primary_set']} "
+              f"added={len(verdict['added_codes'])} "
+              f"retired={len(verdict['retired_codes'])} "
+              f"text_moved={verdict['text_moved']}")
+        for code in verdict["added_codes"][:20]:
+            print(f"  new unknown: {code}")
+        for code in verdict["retired_codes"][:20]:
+            print(f"  retired: {code}")
+        return 1 if verdict["verdict"] == "RED" else 0
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

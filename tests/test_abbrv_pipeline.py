@@ -278,6 +278,99 @@ def test_abbrv9_fresh_run_matches_fixture(tmp_path):
     assert by_clean["ṚV."].bibrec is not None
 
 
+def _fresh_fixture_with_unknown(tmp_path):
+    """FRESH_FIXTURE plus one proper ref no bibliography code can match."""
+    text = tmp_path / "pwg_unknown.txt"
+    text.write_text(
+        FRESH_FIXTURE.replace("<ls>ṚV. 1,1</ls>",
+                              "<ls>ṚV. 1,1</ls> <ls>ZZZUNKNOWN. 1</ls>"),
+        encoding="utf-8")
+    return text
+
+
+def test_abbrv9_snapshot_and_compare_verdicts(tmp_path):
+    """V5 weekly-eval core: snapshot shape + RED/YELLOW/GREEN verdicts."""
+    import copy
+    import json
+
+    a9 = load("abbrv9_fresh_run")
+    base_text = tmp_path / "pwg.txt"
+    base_text.write_text(FRESH_FIXTURE, encoding="utf-8")
+    snap = a9.snapshot(a9.run_fresh(base_text), str(base_text))
+    json.dumps(snap)  # snapshot must be JSON-serializable as-is
+    assert snap["unknown_codes"] == []
+    assert snap["unknown_codes_authority"] is None
+
+    same = a9.compare_snapshots(snap, copy.deepcopy(snap))
+    assert same["verdict"] == "GREEN" and same["added_codes"] == []
+
+    moved = copy.deepcopy(snap)
+    moved["pwg_text_sha256_12"] = "000000000000"
+    moved["counts"]["unique"] = snap["counts"]["unique"] + 5
+    v = a9.compare_snapshots(snap, moved)
+    assert v["verdict"] == "YELLOW" and v["text_moved"] is True
+    assert v["count_deltas"] == {"unique": 5}
+
+    regressed = copy.deepcopy(snap)
+    regressed["unknown_codes"] = ["ZZZUNKNOWN."]
+    v = a9.compare_snapshots(snap, regressed)
+    assert v["verdict"] == "RED" and v["added_codes"] == ["ZZZUNKNOWN."]
+
+    retired = a9.compare_snapshots(regressed, snap)
+    assert retired["verdict"] == "YELLOW"
+    assert retired["retired_codes"] == ["ZZZUNKNOWN."]
+
+    # both snapshots carry an authority residual -> it becomes primary
+    prev_a = copy.deepcopy(snap)
+    prev_a["unknown_codes_authority"] = []
+    cur_a = copy.deepcopy(snap)
+    cur_a["unknown_codes"] = ["PRINTONLY."]
+    cur_a["unknown_codes_authority"] = ["AUTHONLY."]
+    v = a9.compare_snapshots(prev_a, cur_a)
+    assert v["primary_set"] == "unknown_codes_authority"
+    assert v["added_codes"] == ["AUTHONLY."] and v["verdict"] == "RED"
+
+    # the unknown fixture really lands in the snapshot's unknown set
+    unk_text = _fresh_fixture_with_unknown(tmp_path)
+    unk_snap = a9.snapshot(a9.run_fresh(unk_text), str(unk_text))
+    assert unk_snap["unknown_codes"] == ["ZZZUNKNOWN."]
+
+
+def test_abbrv9_cli_json_out_and_compare(tmp_path):
+    """V5 CLI contract the weekly lane drives: files written, RED exits 1."""
+    import json
+
+    base_text = tmp_path / "pwg.txt"
+    base_text.write_text(FRESH_FIXTURE, encoding="utf-8")
+    snap1, cmp1 = tmp_path / "snap1.json", tmp_path / "cmp1.json"
+    r = run_py(ABBRVWORK / "abbrv9_fresh_run.py",
+               ["--pwg-text", base_text, "--out", tmp_path / "r1.md",
+                "--json-out", snap1],
+               cwd=ABBRVWORK)
+    assert r.returncode == 0, r.stdout + r.stderr
+    # seed written; the same text again must compare GREEN against it
+    r = run_py(ABBRVWORK / "abbrv9_fresh_run.py",
+               ["--pwg-text", base_text, "--out", tmp_path / "r1b.md",
+                "--compare", snap1, "--compare-out", cmp1],
+               cwd=ABBRVWORK)
+    assert r.returncode == 0, r.stdout + r.stderr
+    assert json.loads(cmp1.read_text(encoding="utf-8"))["verdict"] == "GREEN"
+
+    unk_text = _fresh_fixture_with_unknown(tmp_path)
+    snap2, cmp2 = tmp_path / "snap2.json", tmp_path / "cmp2.json"
+    r = run_py(ABBRVWORK / "abbrv9_fresh_run.py",
+               ["--pwg-text", unk_text, "--out", tmp_path / "r2.md",
+                "--json-out", snap2, "--compare", snap1,
+                "--compare-out", cmp2],
+               cwd=ABBRVWORK)
+    assert r.returncode == 1, r.stdout + r.stderr
+    verdict = json.loads(cmp2.read_text(encoding="utf-8"))
+    assert verdict["verdict"] == "RED"
+    assert verdict["added_codes"] == ["ZZZUNKNOWN."]
+    assert json.loads(snap2.read_text(encoding="utf-8"))["unknown_codes"] == [
+        "ZZZUNKNOWN."]
+
+
 def test_abbrv1_unicode_capitals_are_proper():
     """Regression: /^[A-Z]/ sent 76,764 diacritic-capital refs to improper."""
     a1 = load("abbrv1")

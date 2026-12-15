@@ -478,6 +478,22 @@ stays with V5's scheduled eval — it is not committed input and cannot gate CI 
 O5 (18 `?` authority placeholders in csl-pywork) is untouched by design: data curation,
 not matcher code.
 
+### V5 status (15-12-2026 lane, Muse Ember 1.1 Free `opencode/muse-ember-1.1-free`; MG: go): tooling LANDED, lane registration in Uprava
+
+`abbrv9_fresh_run.py` now emits a drift snapshot (`--json-out`: pwg.txt size +
+sha256 prefix, stage counts, sorted unknown-code sets print-only and
+verified-authority) and compares two snapshots (`--compare PREV
+--compare-out VERDICT.json`): RED + exit 1 on new unknown codes, YELLOW on text
+movement / retired codes / count deltas, GREEN when identical. Authority
+residual is the primary set when both snapshots carry one. Live-probed over
+csl-orig `pwg.txt` @ 39ba1f78493f (54,603,996 bytes): ~7 s end-to-end,
+804,017 `<ls>`, 4,350 unique forms, 2,562 authority-unknown codes seeded to
+`~/DataLake/Uprava/digests/pwg_fresh_eval_previous.json` and re-compared GREEN.
+The weekly launchd registration (plist + runner + manifest/roles rows) lands
+in Uprava as the second leg; install/load is gated on this tooling merging
+here first (runner archives origin/main, so a pre-merge lane would fail
+closed on the missing flags by design).
+
 _Dr. Mārcis Gasūns_
 
 ## Acceptance — morning 15-12-2026 (night machinery + reconcile verification)
