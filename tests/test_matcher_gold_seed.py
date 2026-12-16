@@ -165,3 +165,28 @@ def test_committed_seed_artifacts_shape_and_blinding():
     assert Counter(r["tier"] for r in shadow) == {"weak": 23,
                                                    "normalized": 17}
     assert sum(int(r["instances"]) for r in shadow) == 2209
+
+
+def test_committed_adjudication_scores_recompute():
+    """ZL8 sitting (MG, 15–16-12-2026): pin the scored headline numbers."""
+    sampler = load("abbrv10_seed_sampler")
+    key = sampler.read_tsv(str(SEED_DIR / "key.tsv"))
+    filled = sampler.read_tsv(str(SEED_DIR / "adjudicated.tsv"))
+    assert all(r["verdict"] for r in filled)  # 600/600 adjudicated
+    out = sampler.score_adjudication(key, filled)
+    pt = out["per_tier"]
+    assert pt["exact"]["judged"] == 99 and pt["exact"]["precision"] == 1.0
+    assert pt["normalized"]["judged"] == 83
+    assert pt["normalized"]["precision"] == 1.0
+    assert pt["weak"]["judged"] == 177
+    assert pt["weak"]["precision"] == 140 / 177
+    assert pt["miss"]["judged"] == 199
+    assert pt["miss"]["recoverable_share"] == 1 / 199
+    shadow = out["shadow_census"]
+    assert shadow["correct_forms"] == 34 and shadow["judged_forms"] == 40
+    assert shadow["correct_instances"] == 2187
+    iw, fw = out["instance_weighted"], out["form_weighted"]
+    assert abs(iw["f05"] - 0.9805) < 5e-4
+    assert abs(fw["f05"] - 0.8474) < 5e-4
+    assert iw["population_matched"] == 328833
+    assert fw["population_matched"] == 5147

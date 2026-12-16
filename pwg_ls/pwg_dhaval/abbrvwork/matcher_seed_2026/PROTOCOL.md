@@ -68,9 +68,12 @@ overall TP — certainty inclusion never silently biases a tier rate.
 
 ## Status
 
-Sampler + scorer built and test-pinned 15-12-2026 (this PR). Adjudication
-sitting pending (Uprava GTD follow-up row, same pass as this PR).
-Until adjudication lands, detection P/R/F0.5 remain honestly
-uncomputed — coverage numbers from PR #323 stand as the interim report.
+Sampler + scorer built and test-pinned 15-12-2026 (PR
+[#324](https://github.com/sanskrit-lexicon/PWG/pull/324)). Adjudication
+sitting executed 15–16-12-2026 under GTD `ZL8` (600/600 verdicts in
+`adjudicated.tsv`): exact/normalized precision 1.000 in-sample, weak
+0.791, miss recoverable share 1/199; instance-weighted F0.5 0.9805,
+form-weighted 0.8474 — full numbers, denominators, and the `?`-flag
+sensitivity bound in [`RESULTS.md`](RESULTS.md).
 
 _Dr. Mārcis Gasūns_
