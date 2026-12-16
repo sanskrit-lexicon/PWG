@@ -1,6 +1,8 @@
 # PWG research agenda — DH design memo
 
-_Created: 12-12-2026 · Last updated: 12-12-2026_
+_Created: 12-12-2026 · Last updated: 16-12-2026_
+
+**v2 (16-12-2026):** execution verdicts (H1/H2/H6 TRUE with measured numbers), four new hypotheses (PWG-H10–H13), viz deltas V7–V9, and the refreshed backlog live in [docs/PWG_RESEARCH_AGENDA_V2_16-12-2026.md](https://github.com/sanskrit-lexicon/PWG/blob/main/docs/PWG_RESEARCH_AGENDA_V2_16-12-2026.md). The text below is preserved verbatim from the 12-12-2026 version.
 
 **Provenance:** authored by GLM 5.3 Flash (`zai-coding-plan/glm-5.3-flash`), 12-12-2026, per the /dh-memo spec (H265 fleet descendant). Memo-only: no pipeline was run and no `data/` layer was mutated; every number below is quoted from committed artifacts verified in the tree on 12-12-2026. Programme context: [docs/ROADMAP_abbreviations_2026-12-09.md](https://github.com/sanskrit-lexicon/PWG/blob/main/docs/ROADMAP_abbreviations_2026-12-09.md) (W1–W7, live) and [docs/PIPELINE_MANUAL.md](https://github.com/sanskrit-lexicon/PWG/blob/main/docs/PIPELINE_MANUAL.md) (operator truth) are the two antecedent docs; this memo adds the **hypothesis + visualisation + method layer** they do not carry. It does not duplicate either. Venue strategy (WSC-CSDH / ISCLS / LaTeCH-CLfL liveness, verified 07-07-2026) is reused from [H265](https://github.com/gasyoun/Uprava/blob/main/handoffs/archive/H265-Fable_SanskritLexicography_acl-anthology-dh-standards-reverse-dict_07.07.26.md) rather than re-fetched.
 
