@@ -1,6 +1,6 @@
 # Abbreviations roadmap
 
-_Created: 09-12-2026 · Last updated: 15-12-2026_
+_Created: 09-12-2026 · Last updated: 16-12-2026_
 
 Program for PWG's literary-source abbreviation apparatus: extraction, markup,
 matching, bibliography, display and link targets. Grounded in the committed
@@ -161,6 +161,8 @@ heuristic), miss recoverable share 1/199. Instance-weighted F0.5 0.9805,
 form-weighted 0.8474 (worst-case `?`-flag bound ≈0.81 form / ≈0.978
 instance). Record:
 [`matcher_seed_2026/RESULTS.md`](https://github.com/sanskrit-lexicon/PWG/blob/main/pwg_ls/pwg_dhaval/abbrvwork/matcher_seed_2026/RESULTS.md).
+
+**Status 16-12-2026 (NCC triage, ZN5).** After the 600-form adjudication ([#330](https://github.com/sanskrit-lexicon/PWG/pull/330)), the census covered 198 irreducible forms, 531 instances ([#331](https://github.com/sanskrit-lexicon/PWG/pull/331)). It found 51 exact NCC matches, 9 unique prefixes, 46 ambiguous prefixes, 4 reverse prefixes and 88 without a hit. These are leads, not approved bibliography entries. Keep the 25 new-code and 11 alias candidates separate from the 92 composites on the W4 track.
 
 ### W3 — Bibliography reconciliation
 
