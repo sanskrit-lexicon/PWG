@@ -1,0 +1,199 @@
+sample_id	form	instances	shape	bucket	ncc_tier	ncc_key	ncc_prefix_keys	ncc_hits	bib_code_for_form	note
+S010	GOLĀDHY. TRIPRAŚN.	3	composite	composite_w4	prefix_ambig	goladhyaya	2	6_180_a_2881:Golādhyāya; 6_180_a_2882:Golādhyāya; 6_180_b_2883:Golādhyāya; 6_180_b_2884:Golādhyāya		two Siddhāntaśiromaṇi chapter titles enumerated
+S013	UŚANAS bei KULL. zu d. St	1	composite	composite_w4	exact	usanas	1	2_399_b_6759:Uśanas; 2_400_a_6760:Uśanas		Uśanas quoted in Kullūka's commentary
+S019	Schol. zu SĀM̃KHYAK. S.	1	composite	composite_w4	none		0			Scholion on Sāṃkhyakārikā-sūtra
+S024	BHAVIṢYA-P. in Verz. d. B. H.	1	composite	composite_w4	exact	bhavisya	1	16_197_b_1421:Bhaviṣya		work inside the Verz. d. B. H. catalogue container; embedded BHAV. P. is coded
+S026	KṢĪRASV	1	author_only	author_only_no_row	prefix_ambig	ksirasvamidatta	4	5_152_b_2197:Kṣīrasvāmidatta(carakavārttikakāra)		Kṣīrasvāmin, truncated author name
+S029	BURNOUF. in Lot. de la b. l.	1	composite	composite_w4	none		0			Burnouf inside the Lotus de la bonne loi
+S031	Y. MUIR in As. Y. new s. I,	1	composite	composite_w4	none		0			Y. Muir inside Asiatic Journal citation
+S033	SCHIEFNER	6	author_only	author_only_no_row	none		0			Anton Schiefner
+S034	BHĀGAVṚTTI  in SIDDH. K. zu P.	1	composite	composite_w4	exact	bhagavrtti	1	16_327_a_1800:Bhāgavṛtti		Bhāgavatīvṛtti inside Siddhāntakaumudī on Pāṇini
+S038	SUŚRUTA zählt	1	author_only	author_only_no_row	exact	susruta	1	39_372_b_4039:Suśruta; 39_372_b_4040:Suśruta; 39_372_b_4041:Suśruta		Suśruta + prose verb fragment
+S040	SKANDAP. in Verz. d. Oxf. H.	4	composite	composite_w4	none		0			catalogue container; embedded SKANDA-P. is coded
+S050	PARIŚ. in Verz. d. B. H.	1	composite	composite_w4	prefix_ambig	parisadadhyayana	39	11_233_b_3294:Pariṣada(hā_?)dhyayana		catalogue container
+S052	WILSON). DAŚAK.	1	fragment	fragment_w4	prefix_ambig	dasakala	45	8_359_b_5466:Daśākāla		broken composite tail; DAŚAK. head is the coded *DAŚAK.
+S054	JUMARAVYĀKARAṆA	1	prose_work	new_code_candidate	none		0			Jumara-school grammar; cf. Saṃkṣiptasāra (NCC XXXVII p. 93b)
+S068	VOP.) DHŪTUP.	1	fragment	fragment_w4	none		0			broken composite tail (Vopadeva dhātupāṭha)
+S070	Schol. zu MEGH.	2	composite	composite_w4	none		0			Scholion on Meghadūta
+S072	Dv. Verz. d. Oxf. H.	2	fragment	fragment_w4	none		0			unresolved 'Dv.' + catalogue container
+S075	PAÑKAT.	1	prose_work	new_code_candidate	none		0			Pañcatantra abbreviation, misspelled PAN-KAT (K for C; hence NCC-none while S141 PAÑCAT.: prefix-hits); no PAÑCAT. print code (441 codes probed)
+S076	STENZ.	1	author_only	author_only_no_row	none		0			Stenzler abbreviation
+S077	VIKRAMAC.	3	prose_work	new_code_candidate	prefix_ambig	vikramacampuvrtti	8	29_12_a_184:Vikramacampūvṛtti		Vikramacarita/-campū abbreviation; expansion ambiguous
+S083	KĪCAKAVADHA bei UJJVAL. zu UṆĀDIS.	1	composite	composite_w4	exact	kicakavadha	1	4_166_b_1740:Kīcakavadha; 4_166_b_1741:Kīcakavadha; 4_166_b_1742:Kīcakavadha		Kīcakavadha quoted by Ujjvaladatta on Uṇādisūtra
+S086	HARADATTA beim Schol. zu P.	1	composite	composite_w4	none		0			Haradatta in the scholion on Pāṇini
+S087	WILKINS' MS. bei HAUGHTON:	1	composite	composite_w4	none		0			Wilkins ms. in Haughton
+S089	DEVĪBHĀG. P. in Verz. d. Oxf. H.	3	composite	composite_w4	prefix_ambig	devibhagavata	4	9_139_b_2373:Devībhāgavata		catalogue container; embedded Devībhāgavatapurāṇa uncodified
+S091	LANGLOIS	20	author_only	author_only_no_row	none		0			Loiseleur Deslongchamps
+S093	Schol.).	14	fragment	fragment_w4	none		0			bare Schol. fragment
+S096	VYĀḌIbeim Schol. zu H.	1	composite	composite_w4	none		0			Vyāḍi in the scholion on Hemacandra
+S099	Comm. zu TBR.	12	composite	composite_w4	none		0			commentary on Taittirīya-brāhmaṇa
+S101	VEDĀNTASŪTRA	1	prose_work	new_code_candidate	exact	vedantasutra	1	31_245_b_2279:Vedāntasūtra; 31_245_b_2280:Vedāntasūtra		full title; bib VEDĀNTAS. is the different Vedāntasāra
+S106	ŚĀRADĀT. in SARVADARŚANAS.	1	composite	composite_w4	prefix_ambig	saradatanaya	12	33_263_a_2886:Śāradātanaya		inside the coded SARVADARŚANAS.
+S107	Schol. BENFEY	1	composite	composite_w4	none		0			scholion by Benfey
+S108	KANĀDA in ZdmG	1	composite	composite_w4	exact	kanada	1	3_125_b_1807:Kaṇāda; 3_125_b_1808:Kaṇāda; 3_126_b_1814:Kaṇāda		Kaṇāda in ZDMG; journal head is coded Z. d. d. m. G.
+S112	BHĀṢĀPAR	1	coded_variant	alias_candidate	prefix_unique	bhasapariccheda	1	17_99_b_916:Bhāṣāpariccheda; 17_99_b_917:Bhāṣāpariccheda; 17_111_b_918:Bhāṣāpariccheda		truncated spelling of *BHĀṢĀP. (1.040)
+S113	DEVARĀJA	1	author_only	author_only_no_row	exact	devaraja	1	9_118_a_1983:Devarāja; 9_118_a_1984:Devarāja; 9_118_a_1985:Devarāja; 9_118_a_1986:Devarāja		Devarāja (person; NCC homonym risk)
+S118	KARAKA	3	author_only	author_only_no_row	exact	karaka	1	3_372_a_5178:Kāraka		bare name; NCC holds a homonymous grammar-chapter title — MG to confirm person vs work
+S119	RĀVAṆA im ŚIVASTOTRA, ŚKDR	1	composite	composite_w4	exact	ravana	1	25_88_a_508:Rāvaṇa; 25_88_a_509:Rāvaṇa; 25_88_a_510:Rāvaṇa; 25_88_a_511:Rāvaṇa		enumeration Rāvaṇa / Śivastotra in ŚKDR
+S120	P,	1	fragment	fragment_w4	none		0			single letter + comma
+S121	KU- MĀRAS.	1	fragment	fragment_w4	prefix_ambig	marasalamahatmya	4	20_158_a_1475:Māraśālāmāhātmya		line-break split KU- MĀRAS.; head recoverable as KUMĀRAS.
+S122	SMṚTI Schol. zu H.	1	composite	composite_w4	none		0			Smṛti scholion on Hemacandra
+S123	MACK. Coll. I,62. Verz. d. Oxf. H.	1	composite	composite_w4	none		0			Mackenzie Collection inside Oxford catalogue
+S125	Bibl. Ind. VII,	1	fragment	fragment_w4	none		0			journal + volume tail, head missing
+S127	UJJVAL. a. a. O.) TRIK.	1	composite	composite_w4	prefix_ambig	ujjvala	14	2_288_a_5037:Ujjvalā; 2_288_b_5038:Ujjvalā; 2_288_b_5039:Ujjvalā; 2_288_b_5040:Ujjvalā		Ujjvala a.a.O. + TRIK.
+S130	ŚKDR.) dass. AK.	1	fragment	fragment_w4	none		0			anaphoric 'dass.' between coded heads
+S135	MACK. Coll. I,27. Verz. d. Oxf. H.	1	composite	composite_w4	none		0			Mackenzie Collection inside Oxford catalogue
+S139	VARĀHA-P. imŚKDR	1	composite	composite_w4	exact	varaha	1	27_146_b_1867:Varāha; 27_146_b_1868:Varāha; 27_146_b_1869:Varāha; 27_146_b_1870:Varāha		Varāha-purāṇa in ŚKDR
+S141	PAÑCAT.:	1	prose_work	new_code_candidate	prefix_ambig	pancatantra	45	11_14_a_270:Pañcatantra; 11_14_a_271:Pañcatantra		Pañcatantra abbreviation, colon variant of S075
+S142	TROYER'S	1	author_only	author_only_no_row	none		0			Troyer possessive
+S145	DIVYĀVADĀNA	1	prose_work	new_code_candidate	exact	divyavadana	1	9_52_b_858:Divyāvadāna		Divyāvadāna, full title
+S151	BOPP:	1	author_only	author_only_no_row	none		0			Franz Bopp
+S153	TANTRASĀRA in Verz. d. Oxf. H.	3	composite	composite_w4	exact	tantrasara	1	8_98_b_1166:Tantrasāra_(?); 8_98_b_1167:Tantrasāra; 8_99_a_1168:Tantrasāra; 8_99_a_1169:Tantrasāra		catalogue container; embedded Tantrasāra uncoded
+S159	ŚKDR.) H. an.	3	fragment	fragment_w4	none		0			broken composite of coded heads ŚKDR. / H. an.
+S180	BHARATA im DVIRŪPAK. nach ŚKDR. Spr.	1	composite	composite_w4	exact	bharata	1	16_145_a_1013:Bharata; 16_145_a_1014:Bharata; 16_145_b_1015:Bharata; 16_145_b_1016:(ṃālava)bharata		Bharata in Dvirūpakośa after ŚKDR
+S183	KṚṢISAM̃GRAHA	2	prose_work	new_code_candidate	none		0			Kṛṣisaṃgraha, full title
+S185	VEDĀNTAPARIBHĀṢĀ	1	prose_work	new_code_candidate	exact	vedantaparibhasa	1	31_209_a_2003:Vedāntaparibhāṣā; 31_209_a_2004:Vedāntaparibhāṣā		Vedāntaparibhāṣā, full title
+S186	DURGOTSAVAPRAYOGA	1	prose_work	new_code_candidate	exact	durgotsavaprayoga	1	9_86_b_1392:Durgotsavaprayoga		Durgotsavaprayoga, full title
+S191	TROYER in RĀJA-TAR. II,	2	composite	composite_w4	exact	raja	1	23_292_a_2726:Rājā; 23_292_b_2727:Rājā		Troyer in Rājataraṅgiṇī
+S192	K. Pr. Ak. d. Ww.	2	fragment	fragment_w4	none		0			academy series siglum fragment (K. Pr. Ak. d. Ww.)
+S201	Sch.:	7	fragment	fragment_w4	none		0			bare Sch. fragment
+S205	COLEBR. a. a. O	1	composite	composite_w4	none		0			Colebrooke a.a.O. anaphora
+S206	GRHYASAM̃GR.	1	coded_variant	alias_candidate	none		0			ASCII-Ĥ spelling of GṚHYASAM̃GR. (1.115)
+S209	VAHNI-P., SĀGARŪPĀKHYĀNA nach ŚKDR	1	composite	composite_w4	exact	vahni	1	27_281_a_3320:Vahni		enumeration after ŚKDR
+S211	VIDYĀVINODA zu AK. nach ŚKDR	1	composite	composite_w4	exact	vidyavinoda	1	29_152_a_1673:Vidyāvinoda; 29_152_a_1674:Vidyāvinoda; 29_152_a_1675:Vidyāvinoda; 29_152_a_1676:Vidyāvinoda		Vidyāvinoda to AK. after ŚKDR
+S217	MAHĀNĀT.	1	prose_work	new_code_candidate	prefix_ambig	mahanataka	7	19_72_a_869:Mahānāṭaka; 19_75_b_870:Mahānāṭaka		Mahānāṭaka abbreviation
+S224	Schol. zu MUṆḌ. UP. S.	1	composite	composite_w4	none		0			Scholion on Muṇḍaka-upaniṣad
+S226	KULL.) M.	10	fragment	fragment_w4	none		0			broken KULL.) M. composite
+S227	Ak. d. Ww.	3	fragment	fragment_w4	none		0			academy series siglum fragment (Ak. d. Ww.)
+S229	BṚHASPATI in VYAVAHĀRAT.	1	composite	composite_w4	exact	brhaspati	1	14_92_a_963:Bṛhaspati; 14_92_a_964:Bṛhaspati; 14_92_a_965:Bṛhaspati; 14_92_a_966:Bṛhaspati		Bṛhaspati in Vyavahāratattva
+S231	CHĀHND. UP.	1	coded_variant	alias_candidate	none		0			typo CHĀHND. for CHĀND. UP.
+S232	BHAṬṬOTPALA in Verz. d. B. H. S.	1	composite	composite_w4	exact	bhattotpala	1	16_122_a_769:Bhaṭṭotpala(deva)		Bhaṭṭotpala in catalogue container
+S233	St. P.	1	fragment	fragment_w4	none		0			unresolved St. P.
+S237	VĀMANA - P.	1	prose_work	new_code_candidate	exact	vamana	1	28_118_b_1099:Vāmana; 28_119_a_1100:Vāmana; 28_119_a_1101:Vāmana; 28_119_a_1102:Vāmana		Vāmanapurāṇa spaced spelling; no VĀMANA-P. print code
+S240	VṚDDHA-MANU in VIVĀDAC.	1	composite	composite_w4	exact	vrddha	1	31_29_a_261:Vṛddha; 31_29_a_262:Vṛddha; 31_29_a_263:Vṛddha		Vṛddha-Manu in Vivādacandrodaya
+S241	SUMANTU in PRĀYAŚCITTAV. nach ŚKDR. MĀRK. P.	1	composite	composite_w4	exact	sumantu	1	39_342_b_3646:Sumantu		Sumantu in Prāyaścittaviveka after ŚKDR / Mārkaṇḍeya-purāṇa
+S242	ALBYROUNY'S	1	author_only	author_only_no_row	none		0			Al-Bīrūnī possessive; work unnamed
+S248	SIDDHĀNTAŚIR,3,64. SĀM̃KHYAK.	1	composite	composite_w4	prefix_ambig	siddhantasiromani	2	39_148_a_1399:Siddhāntaśiromaṇi; 39_156_a_1400:Siddhāntaśiromaṇi; 39_156_a_1401:Siddhāntaśiromaṇi; 39_156_a_1402:Siddhāntaśiromaṇi		coded SIDDHĀNTAŚIR. + locus + second fragment
+S252	PRAVAR. in Verz. d. B. H.	1	composite	composite_w4	prefix_ambig	pravara	43	13_82_a_877:Pravara; 13_82_a_878:Pravara		catalogue container
+S256	WILS.). TRIK.	1	fragment	fragment_w4	none		0			broken WILS.). TRIK. composite
+S258	Un.	1	fragment	fragment_w4	none		0			bare Un. fragment
+S260	SĀY.)	11	fragment	fragment_w4	none		0			truncated SĀY.) composite tail
+S265	POLEY	3	author_only	author_only_no_row	none		0			Pole(y)
+S267	BHĀGURI beim Sch. zu H.	1	composite	composite_w4	exact	bhaguri	1	16_328_b_1818:Bhāguri		Bhāguri in the scholion on Hemacandra
+S271	Schol. zu H. bei AUFRECHT	1	composite	composite_w4	none		0			scholion on Hemacandra in Aufrecht
+S274	Ind. ŚKDR. und WILS	1	composite	composite_w4	none		0			enumeration of coded heads
+S278	LAUGĀKṢI beim Sch. zu KĀTY. ŚR.	1	composite	composite_w4	exact	laugaksi	1	26_321_a_3394:Laugākṣi; 26_321_a_3395:Laugākṣi; 26_321_a_3396:Laugākṣi		Laugākṣi in the scholion on Kātyāyana-śrauta
+S282	UPAPURĀṆA Ind. St.	3	composite	composite_w4	exact	upapurana	1	2_368_b_6250:Upapurāṇa		generic Upapurāṇa class + journal, no specific title
+S286	BHAVIṢYA-P.  in Verz. d. Oxf. H.	1	composite	composite_w4	exact	bhavisya	1	16_197_b_1421:Bhaviṣya		catalogue container; embedded BHAV. P. is coded
+S288	DURGĀD. zu VOP. ŚKDR. VYUTP.	1	composite	composite_w4	prefix_ambig	durgadadinamastotra	20	9_78_a_1226:Durgādādināmastotra		Durgādāsa on Vopadeva, in ŚKDR / Vyutpatti
+S290	DAKṢA	1	author_only	author_only_no_row	exact	daksa	1	8_288_b_4297:Dakṣa; 8_288_b_4298:Dakṣa(prajāpati)		Dakṣa (person; homonym works)
+S293	KEDĀRA	1	author_only	author_only_no_row	exact	kedara	1	5_30_a_382:Kedāra		Kedāra (person)
+S306	DĀŚAK.	1	coded_variant	alias_candidate	prefix_ambig	dasakala	45	8_359_b_5466:Daśākāla		spelling of *DAŚAK. (1.088)
+S307	BÜLLER	1	author_only	author_only_no_row	none		0			Georg Bühler
+S308	TRIK.; die Calc. Ausg. und ŚKDR	1	composite	composite_w4	none		0			Trikāṇḍaśeṣa, Calcutta edition sentence
+S312	BRAHMAVAIV.-P., KṚṢṆAJANMAKH.	2	composite	composite_w4	prefix_unique	krsnajanmakhanda	1	4_310_a_3707:Kṛṣṇajanmakhaṇḍa		enumeration; head is variant of coded BRAHMAV. P. (1.048)
+S314	NAYANĀNANDA	2	author_only	author_only_no_row	exact	nayanananda	1	9_347_a_5906:Nayanānanda		bare name; person vs work ambiguous — MG to confirm
+S315	KṢITIŚ.	1	author_only	author_only_no_row	prefix_ambig	ksitisa	3	5_151_a_2163:Kṣitīśa		Kṣitīśa abbreviation
+S317	ĀRYABH.	2	author_only	author_only_no_row	prefix_ambig	aryabhasya	11	2_172_b_3036:Āryabhāṣya_(?)		Āryabhaṭa abbreviation; works unnamed
+S318	MOLESW.) RĀJAN.	1	fragment	fragment_w4	prefix_ambig	rajana	51	22_291_b_2527:Rajana_(ka)		broken MOLESW.) RĀJAN. composite
+S321	NĀDAPURĀṆA ebend	1	composite	composite_w4	none		0			Nādapurāṇa ebend. under a coded head
+S323	ŚABDĀRTHAKALPATARU	1	prose_work	new_code_candidate	exact	sabdarthakalpataru	1	33_122_b_1269:Śabdārthakalpataru		Śabdārthakalpataru, full title; sibling of parked ŚABDĀRTHAK. bei WILSON
+S325	CAKRAD. zu SUŚR.	2	composite	composite_w4	prefix_ambig	cakradasa	17	6_281_b_4658:Cakradāsa; 6_281_b_4659:Cakradāsa		Cakradatta on Suśruta
+S327	Comm. zu CHĀND. UP. S.	1	composite	composite_w4	prefix_ambig	chanda	207	7_93_a_1706:Chandaḥ_(ārcika)		commentary on Chāndogya-upaniṣad
+S328	GOPATHA-BR.	1	prose_work	new_code_candidate	exact	gopatha	1	6_128_a_2062:Gopatha		Gopatha-brāhmaṇa title
+S332	SĀM̃KHYAPRAV. Einl.	1	composite	composite_w4	none		0			Sāṃkhyapravacana introduction bound
+S333	UJJVAL. m	1	fragment	fragment_w4	prefix_ambig	ujjvala	14	2_288_a_5037:Ujjvalā; 2_288_b_5038:Ujjvalā; 2_288_b_5039:Ujjvalā; 2_288_b_5040:Ujjvalā		truncated UJJVAL. m tail
+S340	BALLANT). SĀH. D.	1	fragment	fragment_w4	none		0			broken BALLANT). SĀH. D. composite
+S344	NĀRADA in MIT.	19	composite	composite_w4	exact	narada	1	10_52_b_871:Nārada; 10_52_b_872:Nārada; 10_52_b_873:Nārada; 10_52_b_874:Nārada		Nārada in Mitākṣarā
+S349	BRAHMAVAIV. P., ŚRĪKṚṢṆAJANMAKH., DHENUKĀSURAV.	1	composite	composite_w4	prefix_ambig	brahmavaivartapurana	3	14_195_b_2100:Brahmavaivartapurāṇa		enumeration; first head is a variant of coded BRAHMAV. P.
+S352	NYĀYASŪTRA	1	coded_variant	alias_candidate	exact	nyayasutra	1	10_276_b_4264:Nyāyasūtra; 10_276_b_4265:Nyāyasūtra		full-title spelling of *NYĀYA-S. (1.233)
+S353	BHĀG. P.), HARIV.	1	composite	composite_w4	prefix_unique	harivamsaparvan	1	19_121_a_1166:Harivaṃśaparvan		broken enumeration of coded heads BHĀG. P. / HARIV.
+S355	VIŚVAPR. bei WILS	2	composite	composite_w4	prefix_ambig	visvapradipa	12	30_84_b_820:Viśvapradīpa; 30_84_b_821:Viśvapradīpa		Viśvaprakāśa in Wilson; embedded work uncoded
+S356	VARĀHAMIHIRA	2	author_only	author_only_no_row	exact	varahamihira	1	27_156_a_1912:Varāhamihira_; 27_156_a_1913:Varāhamihira; 27_156_a_1914:Varāhamihira; 27_160_b_1915:Varāhamihira		Varāhamihira
+S358	UJJVAL. KĀṬH.	1	composite	composite_w4	prefix_ambig	ujjvala	14	2_288_a_5037:Ujjvalā; 2_288_b_5038:Ujjvalā; 2_288_b_5039:Ujjvalā; 2_288_b_5040:Ujjvalā		Ujjvala + Kāṭhaka abbreviation
+S359	Schol. zu TS.	1	composite	composite_w4	none		0			Scholion on Taittirīya-saṃhitā
+S363	SĀY.) AIT. BR.	9	fragment	fragment_w4	none		0			broken SĀY.) AIT. BR. composite
+S365	Schol. zu SĀH. D.	1	composite	composite_w4	none		0			Scholion on Sāhityadarpaṇa
+S371	MONIER WILLIAMS S.	1	author_only	author_only_no_row	none		0			Monier Williams
+S375	MAHIDH.) VS.	2	fragment	fragment_w4	prefix_ambig	mahidhara	5	19_288_b_2555:Mahīdhara; 19_288_b_2556:Mahīdhara(vyāsa); 19_288_b_2557:Mahīdhara; 19_288_b_2558:Mahīdhara		broken MAHIDH.) VS. composite
+S379	RĀMĀŚR. zu AK. ŚKDR. VARĀH. BṚH. S.	1	composite	composite_w4	prefix_ambig	ramasrama	7	25_64_b_282:Rāmāśrama; 25_64_b_283:Rāmāśrama; 25_64_b_284:Rāmāśrama; 25_64_b_285:Rāmāśrama		Rāmāśrama to AK. + enumeration
+S389	MÜLLER in ZdmG.IX, L	1	composite	composite_w4	none		0			Müller in ZDMG
+S391	RĀJAṆ.	1	author_only	author_only_no_row	prefix_ambig	rajana	51	22_291_b_2527:Rajana_(ka)		Rājanaka abbreviation; author/work ambiguous — MG to confirm
+S392	JAGADDHARA zu MĀLATĪM. bei HALL, DAŚAR.	1	composite	composite_w4	exact	jagaddhara	1	7_130_b_2211:Jagaddhara; 7_130_b_2212:Jagaddhara; 7_130_b_2213:Jagaddhara; 7_131_a_2215:Jagaddhara(paṇḍita)		Jagaddhara on Mālatīmādhava in Hall / Daśarūpa
+S394	Cit. bei KULL. zu M.	4	composite	composite_w4	none		0			citation in Kullūka on Manu
+S395	MAD. in NIGH. PR	8	composite	composite_w4	none		0			Madanapāla in Nighaṇṭuprakāśa
+S397	TITHYĀDIT.im ŚKDR	1	composite	composite_w4	prefix_ambig	tithyaditattva	3	8_177_b_2363:Tithyāditattva; 8_177_b_2364:Tithyāditattva		Tithyāditattva in ŚKDR; embedded work uncoded
+S399	BALLANT.	1	author_only	author_only_no_row	none		0			Ballantyne abbreviation
+S400	PADMAN	1	author_only	author_only_no_row	prefix_ambig	padmanabha	50	11_124_a_1932:Padmanābha; 11_124_a_1933:Padmanābha; 11_124_a_1934:Padmanābha; 11_124_a_1935:Padmanābha		Padman truncated name
+S402	VIŚVA bei WILSON	2	composite	composite_w4	exact	visva	1	30_37_b_458:Viśva; 30_38_a_459:Viśva; 30_38_a_460:Viśva		Viśva in Wilson
+S403	NĀRADA'S PAÑCARĀTRA,	1	coded_variant	alias_candidate	exact	narada	1	10_52_b_871:Nārada; 10_52_b_872:Nārada; 10_52_b_873:Nārada; 10_52_b_874:Nārada		possessive full title of coded PAÑCAR. (H8894)
+S405	VAJRĀSANASĀDHANAMĀLĀ	1	coded_variant	alias_candidate	revprefix	vajrasana	1	27_59_a_818:Vajrāsana; 27_59_a_819:Vajrāsana; 27_59_a_820:Vajrāsana		fuller spelling of VAJRĀSANASĀDHANAM. (3.016)
+S410	KĀṬHAKA-Rec	1	coded_variant	alias_candidate	exact	kathaka	1	3_301_a_4376:Kāṭhaka		fuller spelling of coded KĀṬH. (1.157)
+S412	BHAVIṢYOTTARA-P	2	prose_work	new_code_candidate	prefix_unique	bhavisyottarapurana	1	16_203_b_1439:Bhaviṣyottarapurāṇa		Bhaviṣyottarapurāṇa title
+S413	VIŚVA:	1	author_only	author_only_no_row	exact	visva	1	30_37_b_458:Viśva; 30_38_a_459:Viśva; 30_38_a_460:Viśva		bare Viśva name
+S415	P.; vgl. MĀRK. P.	1	fragment	fragment_w4	none		0			anaphoric vgl. fragment
+S419	UTPATTITANTRA	1	prose_work	new_code_candidate	exact	utpattitantra	1	2_315_b_5380:Utpattitantra		Utpattitantra, full title
+S422	HEMAC. in Verz. d. Oxf. H. No.	1	composite	composite_w4	none		0			Hemacandra in Oxford catalogue
+S426	SĀM̃KHYA - Lehre gilt, TRIK.	1	fragment	fragment_w4	none		0			prose sentence fragment
+S427	JĀMBAVATIVIJAYAKĀVYA bei BHAR. zu AK. ŚKDR	1	composite	composite_w4	revprefix	jambavativijaya	1	7_244_b_4056:Jāmbavatīvijaya		Jāmbavatīvijayakāvya in Bharata on AK. / ŚKDR
+S428	AUFRECHT) Verz. d. Oxf. H	1	composite	composite_w4	none		0			Aufrecht in Oxford catalogue, broken
+S440	AJAYAPĀLA im  ŚKDR	1	composite	composite_w4	exact	ajayapala	1	1_81_a_1363:Ajayapāla; 1_81_a_1364:Ajayapāla; 1_81_a_1365:Ajayapāla		Ajayapāla in ŚKDR
+S441	UJJVAL. H. an.	2	composite	composite_w4	prefix_ambig	ujjvala	14	2_288_a_5037:Ujjvalā; 2_288_b_5038:Ujjvalā; 2_288_b_5039:Ujjvalā; 2_288_b_5040:Ujjvalā		Ujjvala + H. an. enumeration
+S444	GAṆIṬĀDHY. BHAGAṆĀDHY.	1	composite	composite_w4	prefix_unique	ganitadhyaya	1	5_264_b_3778:Gaṇitādhyāya; 5_265_a_3779:Gaṇitādhyāya		enumeration of Siddhāntaśiromaṇi chapter titles
+S445	GAṆIT. SPAṢṬĀDH.	7	composite	composite_w4	prefix_ambig	ganita	64	5_260_b_3717:Gaṇita(grantha,_Viṣaya)		enumeration of Siddhāntaśiromaṇi chapter titles
+S447	WILS.):	1	fragment	fragment_w4	none		0			broken WILS.): fragment
+S449	PRĀYAŚCITTEND	12	prose_work	new_code_candidate	prefix_unique	prayascittendusekhara	1	13_185_a_2179:Prāyaścittenduśekhara; 13_185_a_2180:Prāyaścittenduśekhara; 13_185_b_2181:Prāyaścittenduśekhara		Prāyaścittendusekhara truncated abbreviation
+S453	Schol. zu BHAṬṬ.	12	composite	composite_w4	prefix_ambig	bhatta	464	16_3_b_34:Bhaṭṭa; 16_3_b_35:Bhaṭṭa; 16_3_b_36:Bhaṭṭa; 16_3_b_37:Bhaṭṭa		Scholion on Bhaṭṭi(kāvya)
+S456	SV.).	1	fragment	fragment_w4	none		0			bare SV.). fragment
+S458	NĀNĀRTHARATNAM	3	prose_work	new_code_candidate	prefix_ambig	nanartharatnamala	2	10_37_a_528:Nānārtharatnamālā; 10_37_a_529:Nānārtharatnamālā; 10_37_b_530:Nānārtharatnamālā		Nānārtharatnamālā truncated (-M); not the coded NĀNĀRTHAK.
+S459	BURNOUF in BHĀG. P. I, XLVIII	1	composite	composite_w4	none		0			Burnouf in Bhāgavatapurāṇa preface
+S460	BURN.	1	author_only	author_only_no_row	none		0			Burnouf abbreviation
+S461	VP.). SAM̃SK. K.	1	fragment	fragment_w4	none		0			broken VP.). SAM̃SK. K. composite
+S463	SCHIEFNER, Leb.	1	composite	composite_w4	none		0			Schiefner + Leb. work tail
+S471	SAMPUṬODBHAVA	1	prose_work	new_code_candidate	exact	samputodbhava	1	38_27_a_399:Sampuṭodbhava		Samputodbhava, full title
+S479	AGNI-P. beim Schol. zu KĀVYĀD.	1	composite	composite_w4	prefix_ambig	kavyadakini	10	4_88_a_1072:Kāvyaḍākinī		Agnipurāṇa in the scholion on Kāvyādarśa
+S480	Schol.) HARIV.	9	fragment	fragment_w4	prefix_unique	harivamsaparvan	1	19_121_a_1166:Harivaṃśaparvan		broken Schol.) HARIV. composite
+S481	TRIK.:	1	fragment	fragment_w4	none		0			coded TRIK. + colon, broken
+S482	MED.KAUŚ.	1	fragment	fragment_w4	none		0			unresolved MED.KAUŚ. abbreviation
+S484	UTPALA zu	2	composite	composite_w4	exact	utpala	1	2_315_b_5384:Utpala; 2_315_b_5385:Utpala; 2_316_a_5386:Utpala; 2_316_a_5387:Utpala		Utpala zu truncates mid-phrase
+S487	Comm.). M	1	fragment	fragment_w4	none		0			broken Comm.). M composite
+S488	ANEKĀRTHADHVANIM	2	coded_variant	alias_candidate	prefix_unique	anekarthadhvanimanjari	1	1_221_a_3575:Anekārthadhvanimañjarī; 1_221_a_3576:Anekārthadhvanimañjarī; 1_221_a_3577:Anekārthadhvanimañjarī; 1_221_a_3578:Anekārthadhvanimañjarī		fuller stem of coded ANEKĀRTHADHV. (1.017)
+S491	Schol.). WILSON, Sel. Works	1	fragment	fragment_w4	none		0			broken Schol.). composite; embedded WILSON, Sel. Works is coded (H8894)
+S492	TARĀN.	1	author_only	author_only_no_row	prefix_ambig	taranadurgalankaraajitasvamistotra	21	8_152_a_1867:Tāraṇadurgālaṅkāra_Ajitasvāmistotra		Tāranātha abbreviation; works unnamed
+S494	VIŚVA bei MALLIN. zu ŚIŚ.	1	composite	composite_w4	exact	visva	1	30_37_b_458:Viśva; 30_38_a_459:Viśva; 30_38_a_460:Viśva		Viśva in Mallinātha on Śiśupālavadha
+S497	HĀRĪTA in VIVĀDAC.	1	composite	composite_w4	prefix_ambig	vivadacandra	3	29_281_b_3226:Vivādacandra		Hārīta in Vivādacandrodaya
+S500	UJJVAL. zu UṆĀDIS. Einl.	1	composite	composite_w4	prefix_ambig	ujjvala	14	2_288_a_5037:Ujjvalā; 2_288_b_5038:Ujjvalā; 2_288_b_5039:Ujjvalā; 2_288_b_5040:Ujjvalā		Ujjvala on Uṇādisūtra, introduction bound
+S507	Bed. R.	1	fragment	fragment_w4	none		0			unresolved Bed. R.
+S508	NĀRADA in VIVĀDAC.	2	composite	composite_w4	exact	narada	1	10_52_b_871:Nārada; 10_52_b_872:Nārada; 10_52_b_873:Nārada; 10_52_b_874:Nārada		Nārada in Vivādacandrodaya
+S509	TROYER in RĀJA-TAR. I, p.	1	composite	composite_w4	exact	raja	1	23_292_a_2726:Rājā; 23_292_b_2727:Rājā		Troyer in Rājataraṅgiṇī
+S510	Schol. zu AMAR.	5	composite	composite_w4	none		0			Scholion on Amarakośa
+S514	YOHNS	5	author_only	author_only_no_row	none		0			Yohns
+S516	LOIS.) KULL. zu M.	1	fragment	fragment_w4	none		0			broken LOIS.) KULL. zu M. composite
+S518	Schol. bei WILSON, SĀM̃KHYAK. p.	1	composite	composite_w4	none		0			Scholion in Wilson on Sāṃkhyakārikā
+S519	Schol.) PAÑCAV. BR.	2	fragment	fragment_w4	prefix_ambig	pancavada	75	11_53_b_820:Pañcavāda; 11_53_b_821:Pañcavāda		broken Schol.) PAÑCAV. BR. composite
+S521	ŚĀNKH. ŚR.	1	prose_work	new_code_candidate	prefix_ambig	sankha	169	33_10_b_85:Śaṅkha; 33_10_b_86:(Bhāgavata)Śaṅkha; 33_10_b_87:Śaṅkha; 33_10_b_88:Śaṅkha(muni)		Śāṅkhāyana-śrauta abbreviation; expansion unverified
+S525	CANḌRA	1	author_only	author_only_no_row	exact	candra	1	6_344_a_5843:Candra; 6_344_a_5844:Candra; 6_344_a_5845:Candra; 6_344_a_5846:Candra		Candra (person; homonym risk)
+S528	BROCKHAUS	11	author_only	author_only_no_row	none		0			Hermann Brockhaus
+S532	BHARATA zu AK. nach ŚKDR	4	composite	composite_w4	exact	bharata	1	16_145_a_1013:Bharata; 16_145_a_1014:Bharata; 16_145_b_1015:Bharata; 16_145_b_1016:(ṃālava)bharata		Bharata on AK. after ŚKDR
+S533	TR.)	1	fragment	fragment_w4	none		0			bare TR.) fragment
+S542	STENZLER zu lesen). R	1	composite	composite_w4	prefix_unique	lesenasuri	1	26_295_a_3034:Leseṇa_Sūri; 26_295_a_3035:Leseṇa_Sūri		Stenzler 'zu lesen' editorial note
+S549	MULLER, SL.	1	prose_work	new_code_candidate	none		0			author-bound Müller + SL. tail; expansion unverified
+S552	WINDISCHMANN, Sancara	5	prose_work	new_code_candidate	prefix_ambig	sancarakalpa	3	37_166_b_1930:Sañcārakalpa		author-bound Windischmann, Sancara; expansion unverified
+S554	PAÑCAV. I,	1	fragment	fragment_w4	prefix_ambig	pancavada	75	11_53_b_820:Pañcavāda; 11_53_b_821:Pañcavāda		coded-section head + volume tail, truncated
+S556	GOLĀDHY. SPHUṬAGATIV.	1	composite	composite_w4	prefix_ambig	goladhyaya	2	6_180_a_2881:Golādhyāya; 6_180_a_2882:Golādhyāya; 6_180_b_2883:Golādhyāya; 6_180_b_2884:Golādhyāya		enumeration of Siddhāntaśiromaṇi chapter titles
+S566	MUGDHAB	1	prose_work	new_code_candidate	prefix_ambig	mugdhabalavabodha	13	20_304_b_2818:Mugdhabālāvabodha		Mugdhabodha truncated abbreviation
+S569	Schol. ĀŚV. GṚHY.	1	composite	composite_w4	none		0			Scholion Āśvalāyana-gṛhya
+S574	T. VARĀH. BṚH. S.	1	fragment	fragment_w4	prefix_ambig	varaha	161	27_146_b_1867:Varāha; 27_146_b_1868:Varāha; 27_146_b_1869:Varāha; 27_146_b_1870:Varāha		broken enumeration tail T. VARĀH. BṚH. S.
+S577	R.; vgl. Spr.	1	fragment	fragment_w4	none		0			anaphoric vgl. fragment
+S578	Schol. zu ŚĀK.	56	composite	composite_w4	none		0			Scholion on Śakuntalā
+S580	DHĀRAṆĪSAM̃GRAHA	1	prose_work	new_code_candidate	revprefix	dharani	1	9_297_b_4960:Dhāraṇī		Dhāraṇīsaṃgraha, full title
+S583	Schol. des R	1	fragment	fragment_w4	none		0			Schol. des R fragment
+S584	Schol.) KIR.	2	fragment	fragment_w4	none		0			broken Schol.) KIR. composite
+S585	CAREY	1	author_only	author_only_no_row	none		0			Carey
+S587	HVRIV.	1	coded_variant	alias_candidate	none		0			typo HVRIV. for *HARIV.
+S591	VĀMANA2,2,17. PAT. a. a. O	1	composite	composite_w4	revprefix	vamana	1	28_118_b_1099:Vāmana; 28_119_a_1100:Vāmana; 28_119_a_1101:Vāmana; 28_119_a_1102:Vāmana		Vāmana loci + Patañjali a.a.O. anaphora
+S592	GOLĀDHY.	62	prose_work	new_code_candidate	prefix_ambig	goladhyaya	2	6_180_a_2881:Golādhyāya; 6_180_a_2882:Golādhyāya; 6_180_b_2883:Golādhyāya; 6_180_b_2884:Golādhyāya		Golādhyāya chapter-title siglum (62 inst.); parent work coded SIDDHĀNTAŚIR. — alias vs new code is MG's fork
+S593	VIṢNU'S DHARMAŚ	1	prose_work	new_code_candidate	exact	visnu	1	30_143_b_1455:Viṣṇu; 30_143_b_1456:Viṣṇu; 30_143_b_1457:Viṣṇu; 30_143_b_1458:Viṣṇu_(Viṣṇupūjā_?)		seed example: Viṣṇu's Dharmaś- (author-bound work abbreviation; expansion unverified)
+S594	DURGĀD. zu VOP. ŚKDR	5	composite	composite_w4	prefix_ambig	durgadadinamastotra	20	9_78_a_1226:Durgādādināmastotra		Durgādāsa on Vopadeva, in ŚKDR
+S595	SARVADARŚARNAS.	1	coded_variant	alias_candidate	none		0			typo SARVADARŚARNAS. of coded SARVADARŚANAS. (H8894)
+S599	HĀRĀVALĪ HĀR.	1	composite	composite_w4	none		0			enumeration Hārāvalī / HĀR. (HĀR. coded 1.121)

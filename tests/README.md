@@ -15,7 +15,7 @@ machinery (a bounded transducer over measured corpus classes), not a one-off, an
 a silent regression there would mis-encode Vedic accents; the lint exclusion is
 unchanged, only the test scope grows._
 
-## Entry points exercised (137 tests)
+## Entry points exercised (142 tests)
 
 | Entry point (script) | Tests | What is exercised |
 | --- | --- | --- |
@@ -30,6 +30,7 @@ unchanged, only the test scope grows._
 | `misc/accentdisplay/example2.py`, `make_deva3.py` | 11 | deva3 reorders all 11 measured accent/mark classes (`^H` -> `0903 0951`, `^\H` -> `0903 0951 0952`, ...); deva2 control still emits the accent first; deva3 is a pure permutation of deva2 (no code point lost); control rows (`da\rta`, `rAma`, unaccented prose) stay byte-identical; committed `example2.html` and `slp1_deva3.xml` are byte-identical to regeneration; deva3 keeps every deva2 entry and adds exactly 11 edges; the generator guard rejects an unmeasured class (`x^^^H`) |
 | `tests/test_varttika_split.py` | 7 | Vārttika composite split (issue160 W4): the splitter rewrites a tag only when the Vārttika ref is the single `<is>` and the tail is a bare number sequence; ambiguous shapes stay untouched and are reported |
 | `tests/test_pref_legend_parity.py` | 3 | pref abbreviation-key and `pwgbib14_roman.txt` code inventories locked against `tests/fixtures/pref_abbr_parity_baseline.json` (regenerate after review with `--update`), legend rows point at existing pref files (skipped without a local `pwg_legend.json`) |
+| `pwg_ls/pwg_dhaval/abbrvwork/abbrv11_zn5_ncc_census.py` | 5 | ZN5 census gates: committed `zn5_ncc_census.tsv` pinned against the adjudicated irreducibles (198 forms / 531 instances, shape census PW 25 · CV 11 · CO 92 · AU 29 · FR 41, seed row S593), coded-variant targets verified against pwgbib14 codes, mechanical NCC tier matcher (exact/prefix_unique/prefix_ambig/revprefix/none) on a synthetic fixture, byte-identical regeneration where the SanskritLexicography NCC clone is present (skipped otherwise) |
 
 ## Known behaviors locked on purpose
 
