@@ -1,4 +1,4 @@
-_Created: 13-06-2026 · Last updated: 14-12-2026_
+_Created: 13-06-2026 · Last updated: 16-12-2026_
 
 # Changelog
 
@@ -10,6 +10,8 @@ ready for a dated entry.
 
 ## [Unreleased]
 <!-- O6 (bughunt 14-12-2026): no changelog hook is wired in this repo (no .githooks, no hooksPath — probed), so direct [Unreleased] bullets are the working convention; the changelog_queue tooling remains available for release-cut batching -->
+
+- **ZN5 census: gold-seed irreducible misses vs NCC (16-12-2026 lane, Muse Ember 1.1 Free `opencode/muse-ember-1.1-free`; MG: execute ZN5 agent-side)** — `abbrv11_zn5_ncc_census.py` matches all 198 irreducible seed forms (531 instances) against the SanskritLexicography works_catalogue `ncc.jsonl` (152,526 records) under crosswalk keying (IAST→SLP1→`slp1_simplify`; tiers exact 51 / prefix_unique 9 / prefix_ambig 46 / revprefix 4 / none 88) and shape-adjudicates each form (agent draft labels, MG verdicts untouched): prose_work 25 forms/107 inst. (new-code candidates, pop. estimate ~524 of 4,174 miss forms, Wilson 361–747; dominated by S592 `GOLĀDHY.` 62 inst. — alias-vs-new-code fork vs coded parent `SIDDHĀNTAŚIR.` flagged for MG), coded_variant 11 (alias candidates vs verified pwgbib14 codes), composite 92/234 (W4 lane), author_only 29/74 (VYĀḌI pattern, no row), fragment 41/104 (markup lane). Draft triage lists A+B for MG ruling in [`abbrv_zn5_ncc_census_2026-12-16.md`](pwg_ls/pwg_dhaval/abbrvwork/abbrv_zn5_ncc_census_2026-12-16.md); per-form rows in `matcher_seed_2026/zn5_ncc_census.tsv`. **No bibliography rows or aliases added — MG rules.** 5 new tests (142 passed), ruff clean; regeneration byte-identical where the NCC clone is present.
 
 - **Evening rulings arc (15-12, day lane, GLM 5.3 Flash `zai-coding-plan/glm-5.3-flash`; MG: interactive ×3)** — beaverbeard: push YES ruled, then premise CORRECTED — `beaverbeard` = third-party GitHub user Rodion (8 PUBLIC Russian-skill repos; local clones authored upstream); grant moot, patches + original local diffs preserved as evidence at `~/DataLake/PWG/beaverbeard_landing/`, landing cancelled (`ZJB` resolved; `ZLA`/`ZL9` moot); the 8 clones were RESET to pristine per MG the same evening (local edits recoverable from `~/DataLake/PWG/beaverbeard_landing/original_local/`); Veche treadmill quantified (drains ~30 commits/h vs census RED behind>20 → one-off heals decay <1h; `veche-quiet-reconcile-v3` re-armed: quiet-window + H7980 lock predicate + twin-proof reset, expires 22:00); claude-config corrupt 07:18-sweep residue fingerprint-confirmed (7 `[main, main]` workflow hits) and left for the live H5711 lane; stray `./origin/main/` dir in Uprava gone (pathspec healed, another actor). Ledger: [BUGHUNT-FINDINGS-PWG-14.12.2026.md](BUGHUNT-FINDINGS-PWG-14.12.2026.md) evening arc.
 
