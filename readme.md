@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22170439.svg)](https://doi.org/10.5281/zenodo.22170439)
 
-_Created: 17-12-2017 · Last updated: 02-08-2026_
+_Created: 17-12-2017 · Last updated: 23-12-2026_
 
 **PWG** (*Sanskrit-Wörterbuch*, Böhtlingk & Roth, 1855–1875) is the large,
 seven-volume "Great Petersburg Dictionary" — the foundational Sanskrit–German
@@ -153,6 +153,7 @@ This runs: `abbrv.py` → AS→IAST transliteration → `php displayhtml.php` �
 | 2024 | Link target work: KATHAS, MANU, VN, and many more sources |
 | 2025 | Link-splitting (#160) completed for 30+ sources: RAGH., MBH, M., KATHĀS., ŚĀK., TAITTIRĪYA texts, ŚAT. BR., MEGH., MĀLAV., and more; image quality improvements for vol. 6 (#161); additional link targets (#168, #169); automated index checking by Dhaval Patel |
 | 2026 H1 | Repository organisation ([`CLAUDE.md`](https://github.com/sanskrit-lexicon/PWG/blob/main/CLAUDE.md), issue labelling, severity/milestone/project triage); AB (Andhrabharati) version reconciliation (#163, #180, #191); PWG front-matter OCR + EN/RU translations shipped ([`prefaces/`](https://github.com/sanskrit-lexicon/PWG/tree/main/prefaces)); repo-hygiene pass (structured PR template, changelog v1, Dependabot automerge, GitHub Pages landing page); an experimental DeepSeek-assisted pilot run over one dictionary slice on the [`deepseek-pilot`](https://github.com/sanskrit-lexicon/PWG/tree/deepseek-pilot) branch, then paused mid-scale-up |
+| 2026 H2 | Abbreviation-matching program ([roadmap W1–W5](https://github.com/sanskrit-lexicon/PWG/blob/main/docs/ROADMAP_abbreviations_2026-12-09.md)): abbrv chain ported to Python 3, matcher fallbacks (alias table, longest-prefix, nasal fold), authority crosswalk + verified mode, fresh-run replay over the current csl-orig `pwg.txt` with drift-snapshot tooling; pwgbib digitization-chain reproducibility gate repaired (add-row curation overlay, collapsed to its honest 43 rows); nightly bug hunts ([05-11](https://github.com/sanskrit-lexicon/PWG/blob/main/BUGHUNT-FINDINGS-PWG-05.11.2026.md), [14-12](https://github.com/sanskrit-lexicon/PWG/blob/main/BUGHUNT-FINDINGS-PWG-14.12.2026.md)) with fix chain N0–N6 and validators V1–V8; front-matter headword-locus legend anchors (#305); test suite 30 → 142, ruff clean |
 
 ---
 
