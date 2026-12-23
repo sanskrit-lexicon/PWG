@@ -404,6 +404,25 @@ surfacing as silent output drift.
 `[Page…]` markers monotonic per volume, gaps beyond a known set → flag: catches scan-drop
 errors in future csl-orig ingests. Nice-to-have.
 
+### V8 status (23-12-2026 lane, GLM 5.3 Flash `opencode/z-ai/glm-5.3-flash`; MG: «close tech debt»): LANDED as gate
+
+The naive «monotonic per volume» reading was measured first and is FALSE for this corpus:
+all 473 non-monotonic transitions live inside rev sections — float-L Nachtrag entries
+(`14148.004`) anchored at the body-end column whose bodies cite pages BACKWARD
+(`[<ab>vgl.</ab> [Page1-0010]]`). The real invariant: the NORMAL (integer-L) stream is per
+volume perfectly monotonic with exactly ONE forward gap (vol 5, columns 938–940 skipped —
+the homonym-3 "a" block starts at col 0941 after col 0937), one cross-volume
+`[PageV+1-0001]` boundary marker per volume transition, every volume starting at column 1,
+and the 636 rev entries pinned by per-volume anchor-column histograms.
+`scripts/validate_page_markers.py` enforces exactly that (report-all-errors, exit 0/1;
+structure frozen in `tests/fixtures/page_marker_baseline.json`, regenerate after review
+with `--update-baseline`; 16 pins in `tests/test_page_markers.py` incl. a live sibling
+gate that skips in CI). Live-probed: exit 0 on csl-orig `pwg.txt` @
+sha256:39ba1f78493f2e3b (54,603,996 bytes); hand-injected drop / unknown-gap /
+missing-known-gap / anchor-drift / boundary-shape probes all trip the gate by name.
+**158 passed**, ruff clean.
+
+
 ### O1b status (14-12 late lane): measured, designed, implementation owed
 
 The re-derived 216-row overlay decomposes (measured by content-strip + committed-position
