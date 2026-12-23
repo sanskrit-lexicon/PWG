@@ -14,3 +14,17 @@ __pycache__
 .contributing_old.md
 .contributing_audit.txt
 *.DS_Store
+
+# local data layer: byte-identical copy of csl-orig v02/pwg/pwg.txt
+# (54,603,996 bytes) consumed by pywork/redo_hw.sh, pywork/redo_xml.sh,
+# downloads/redo_txt.sh; canonical source: sanskrit-lexicon/csl-orig
+orig/
+# local webtc display env (131M: fonts, images, sqlite; recreate it per
+# web/readme.txt, which IS tracked). MG-authored originals stay visible
+# (untracked, not ignored): og_meta.php (H7901), security_headers.php,
+# pwgheader.xml
+web/*
+!web/readme.txt
+!web/og_meta.php
+!web/security_headers.php
+!web/pwgheader.xml
