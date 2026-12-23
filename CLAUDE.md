@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-_Created: 06-05-2026 · Last updated: 15-12-2026 (V2 gate + V5 fresh-run drift tooling; tech-debt drain truth-pass 14-12; prev H8662 01-12-2026, Y6Y 08-11-2026, H5885 09-10-2026)_
+_Created: 06-05-2026 · Last updated: 23-12-2026 (V8 page-marker continuity gate; prev 15-12-2026 V2 gate + V5 fresh-run drift tooling, tech-debt drain truth-pass 14-12; prev H8662 01-12-2026, Y6Y 08-11-2026, H5885 09-10-2026)_
 
 Recent state (as of 14-12-2026): per-repo `handoffs/` holds H5465+H5466 (moved in
 from Uprava, MG 24-09-2026 — PWG handoffs live here, #239); the H5465
@@ -22,8 +22,14 @@ V2 matcher-drift gate landed 15-12-2026 (identity pin over the 4,174
 unknown codes; regenerate via `tests/test_matcher_drift_gate.py --update`),
 V5 fresh-run drift tooling landed 15-12-2026 (`abbrv9_fresh_run.py
 --json-out/--compare` snapshot verdicts; weekly launchd registration in
-Uprava). Remaining from the ledger: V8 page-marker validator (LOW), O5
-authority curation (MG-owned data in csl-pywork).
+Uprava). V8 page-marker continuity gate landed 23-12-2026
+(`scripts/validate_page_markers.py` + frozen
+`tests/fixtures/page_marker_baseline.json`: the normal integer-L stream is
+per-volume monotonic with exactly ONE known gap — vol 5, cols 938–940; all
+473 non-monotonic transitions are float-L rev-section back-references,
+pinned by per-volume anchor histograms; regenerate after review with
+`--update-baseline`). Remaining from the ledger: O5 authority curation only
+(MG-owned data in csl-pywork).
 Same-day tech-debt drain: repo gates walk git-tracked files only
 (`tests/conftest.py` `tracked_files`), `abbrv3.py` resolves its transcoder
 from its own script dir (any CWD), V7 transcoder non-involution baseline
@@ -117,7 +123,7 @@ Full correction sequence (snapshot → apply → regenerate → validate):
 Run from the repo root — no install step beyond `pytest` / `ruff`:
 
 ```sh
-python3 -m pytest tests/ -v   # 142 smoke tests (active pipeline + gates, ~9 s)
+python3 -m pytest tests/ -v   # 158 smoke tests (active pipeline + gates, ~16 s)
 ruff check .                  # config: ruff.toml, legacy Python-2 dirs excluded
 ```
 
