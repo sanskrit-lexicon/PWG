@@ -117,7 +117,7 @@ Full correction sequence (snapshot → apply → regenerate → validate):
 Run from the repo root — no install step beyond `pytest` / `ruff`:
 
 ```sh
-python3 -m pytest tests/ -v   # 124 smoke tests (active pipeline + gates, ~7 s)
+python3 -m pytest tests/ -v   # 142 smoke tests (active pipeline + gates, ~9 s)
 ruff check .                  # config: ruff.toml, legacy Python-2 dirs excluded
 ```
 
