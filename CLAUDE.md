@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-_Created: 06-05-2026 · Last updated: 23-12-2026 (V8 page-marker continuity gate; prev 15-12-2026 V2 gate + V5 fresh-run drift tooling, tech-debt drain truth-pass 14-12; prev H8662 01-12-2026, Y6Y 08-11-2026, H5885 09-10-2026)_
+_Created: 06-05-2026 · Last updated: 28-12-2026 (tech-debt drain: changelog queue flushed; prev 23-12-2026 V8 page-marker continuity gate; prev 15-12-2026 V2 gate + V5 fresh-run drift tooling, tech-debt drain truth-pass 14-12; prev H8662 01-12-2026, Y6Y 08-11-2026, H5885 09-10-2026)_
 
 Recent state (as of 14-12-2026): per-repo `handoffs/` holds H5465+H5466 (moved in
 from Uprava, MG 24-09-2026 — PWG handoffs live here, #239); the H5465
@@ -34,6 +34,10 @@ Same-day tech-debt drain: repo gates walk git-tracked files only
 (`tests/conftest.py` `tracked_files`), `abbrv3.py` resolves its transcoder
 from its own script dir (any CWD), V7 transcoder non-involution baseline
 pinned — see [CHANGELOG.md](https://github.com/sanskrit-lexicon/PWG/blob/main/CHANGELOG.md).
+On 28-12-2026 the stale `changelog_queue/` fragments (14 files, 13-12→16-12,
+never promoted) were flushed verbatim into the `[Unreleased]` bullets and the
+directory deleted — the next `/cut-release` would have re-promoted them as
+duplicate bullets; org-deployed CI action-pin SHA residual → Uprava GTD.
 
 **PWG** is the correction and enrichment layer for the large Petersburger
 Wörterbuch (Böhtlingk & Roth, 1855–1875). Primary input is
