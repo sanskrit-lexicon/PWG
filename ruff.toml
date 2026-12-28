@@ -17,7 +17,12 @@ exclude = [
 target-version = "py311"
 
 [lint]
-# Only check for actual syntax errors and undefined critical imports.
+# E9/F63/F7: actual syntax errors and undefined critical imports.
 # F82 (undefined names) is disabled due to conditional imports and late-bound
 # variables common in this codebase.
-select = ["E9", "F63", "F7"]
+# W605 (invalid escape sequence, added 28-12-2026 tech-debt drain): Python 3.12+
+# emits SyntaxWarning for these (3.11: DeprecationWarning) and a future release
+# turns them into SyntaxError. The 207 findings in pwg_ls2/ were fixed by
+# raw-string spelling with identical string values (AST-identical), and the
+# rule stays on so a new one fails `ruff check` (CI lint-python job).
+select = ["E9", "F63", "F7", "W605"]

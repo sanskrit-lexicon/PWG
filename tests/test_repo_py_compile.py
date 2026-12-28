@@ -59,3 +59,28 @@ def test_every_maintained_python_file_parses_under_py3():
     # The maintained surface is nonempty — guards against the walk silently
     # degenerating (e.g. a prefix typo excluding everything).
     assert n >= 40, "only %d files walked — DECLARED_PY2_PREFIXES over-matches" % n
+
+
+def test_no_invalid_escape_sequences_on_maintained_surface():
+    """W605 gate (tech-debt drain 28-12-2026).
+
+    Python 3.12+ emits SyntaxWarning for invalid escape sequences (3.11:
+    DeprecationWarning) and a future Python turns them into SyntaxError. The
+    207 W605 findings across 15 pwg_ls2/ files were fixed by raw-string
+    spelling with identical string values (AST-identical); this gate keeps
+    the class closed on the maintained surface (ruff.toml also selects W605
+    for the CI lint job).
+    """
+    offenders = []
+    for rel, path in _maintained_py_files():
+        src = path.read_text(encoding="utf-8")
+        with warnings.catch_warnings(record=True) as caught:
+            warnings.simplefilter("always")
+            compile(src, rel, "exec")
+        hits = [w for w in caught
+                if "invalid escape sequence" in str(w.message)]
+        if hits:
+            offenders.append("%s (%d)" % (rel, len(hits)))
+    assert not offenders, (
+        "invalid escape sequence(s) — spell them raw/escaped: %s"
+        % ", ".join(offenders[:5]))

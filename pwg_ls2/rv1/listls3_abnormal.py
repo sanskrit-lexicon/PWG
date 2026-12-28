@@ -89,12 +89,12 @@ def regexdata_extra1(ls,tmp):
   return [(r'<ls>%s[^<]*ed[.] Bomb[.].*?</ls>'%tmp , '1xa')]
  if (ls == 'ṚV.'):
   return [
-   ('<ls>ṚV. ANUKRAMAṆIKĀ\.?</ls>','<ls>ṚV. ANUKRAMAṆIKĀ.</ls>'),
-   ('<ls>ṚV. ANUKR\.</ls>','<ls>ṚV. ANUKR.</ls>'),
-   ('<ls>ṚV. PRĀT\.</ls>','<ls>ṚV. PRĀT\.</ls>'),
-   ('<ls>ṚV. PRĀT\. ([0-9]+), ([0-9]+[.]?)</ls>','<ls>ṚV. PRĀT\. #, #.</ls>'),
-   ('<ls>ṚV. PRĀTIŚ\.</ls>','<ls>ṚV. PRĀTIŚ.</ls>'),
-   ('<ls>ṚV. PRĀTIŚ\. ([0-9]+), ([0-9]+[.]?)</ls>','<ls>ṚV. PRĀTIŚ. #, #.</ls>'),
+   (r'<ls>ṚV. ANUKRAMAṆIKĀ\.?</ls>','<ls>ṚV. ANUKRAMAṆIKĀ.</ls>'),
+   (r'<ls>ṚV. ANUKR\.</ls>','<ls>ṚV. ANUKR.</ls>'),
+   (r'<ls>ṚV. PRĀT\.</ls>',r'<ls>ṚV. PRĀT\.</ls>'),
+   (r'<ls>ṚV. PRĀT\. ([0-9]+), ([0-9]+[.]?)</ls>',r'<ls>ṚV. PRĀT\. #, #.</ls>'),
+   (r'<ls>ṚV. PRĀTIŚ\.</ls>','<ls>ṚV. PRĀTIŚ.</ls>'),
+   (r'<ls>ṚV. PRĀTIŚ\. ([0-9]+), ([0-9]+[.]?)</ls>','<ls>ṚV. PRĀTIŚ. #, #.</ls>'),
   ]
  return []
 
@@ -113,7 +113,7 @@ def regexdata_extra2(ls,tmp):
  return []
 
 def get_regexdata(lspfx):
- replacements = (('.','[.]'), ('(','\('),  (')','\)'))
+ replacements = (('.','[.]'), ('(',r'\('),  (')',r'\)'))
  tmp = lspfx
  for old,new in replacements:
   tmp = tmp.replace(old,new)
@@ -216,9 +216,9 @@ def write_abnormals(fileout,abnormals):
 
 def skip_abnormals(abnormals):
  regexes = [
-    '<ls>ṚV\. [0-9]+, [0-9]+\.?</ls>',
-    '<ls n="ṚV\.">[0-9]+, [0-9]+\.?</ls>',
-    '<ls n="ṚV\. [0-9]+,">[0-9]+\.?</ls>',
+    r'<ls>ṚV\. [0-9]+, [0-9]+\.?</ls>',
+    r'<ls n="ṚV\.">[0-9]+, [0-9]+\.?</ls>',
+    r'<ls n="ṚV\. [0-9]+,">[0-9]+\.?</ls>',
  ]
  ans = [] # abnormals that are not skipped
  for x in abnormals:

@@ -85,7 +85,7 @@ class LSinstance(object):
   self.type = lstype  # type of 
   
 def find_abnormals_sprII(lspfx,entries):
- replacements = (('.','[.]'), ('(','\('),  (')','\)'))
+ replacements = (('.','[.]'), ('(',r'\('),  (')',r'\)'))
  tmp = lspfx
  for old,new in replacements:
   tmp = tmp.replace(old,new)

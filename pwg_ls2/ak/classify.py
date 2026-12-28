@@ -30,7 +30,7 @@ def replace_line_0(line):
  return newline
 
 rnum = '[0-9]+'
-rnum4 = '%s, %s, %s, %s\.' %(rnum,rnum,rnum,rnum)
+rnum4 = r'%s, %s, %s, %s\.' %(rnum,rnum,rnum,rnum)
 def replace_line_1a(line):
  # sort of irregular. Will be changed later.
  regex = '^ (%s) (%s)$' % (rnum4,rnum4)

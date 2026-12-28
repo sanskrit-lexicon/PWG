@@ -89,26 +89,26 @@ def regexdata_extra1(ls,tmp):
   return [(r'<ls>%s[^<]*ed[.] Bomb[.].*?</ls>'%tmp , '1xa')]
  if (ls == 'ṚV.'):
   return [
-   ('<ls>ṚV. ANUKRAMAṆIKĀ\.?</ls>','<ls>ṚV. ANUKRAMAṆIKĀ.</ls>'),
-   ('<ls>ṚV. ANUKR\.</ls>','<ls>ṚV. ANUKR.</ls>'),
-   ('<ls>ṚV. PRĀT\.</ls>','<ls>ṚV. PRĀT.</ls>'),
-   ('<ls>ṚV. PRĀT\. ([0-9]+), ([0-9]+[.]?)</ls>','<ls>ṚV. PRĀT. #, #.</ls>'),
-   ('<ls>ṚV. PRĀTIŚ\.</ls>','<ls>ṚV. PRĀTIŚ.</ls>'),
-   ('<ls>ṚV. PRĀTIŚ\. ([0-9]+), ([0-9]+[.]?)</ls>','<ls>ṚV. PRĀTIŚ. #, #.</ls>'),
+   (r'<ls>ṚV. ANUKRAMAṆIKĀ\.?</ls>','<ls>ṚV. ANUKRAMAṆIKĀ.</ls>'),
+   (r'<ls>ṚV. ANUKR\.</ls>','<ls>ṚV. ANUKR.</ls>'),
+   (r'<ls>ṚV. PRĀT\.</ls>','<ls>ṚV. PRĀT.</ls>'),
+   (r'<ls>ṚV. PRĀT\. ([0-9]+), ([0-9]+[.]?)</ls>','<ls>ṚV. PRĀT. #, #.</ls>'),
+   (r'<ls>ṚV. PRĀTIŚ\.</ls>','<ls>ṚV. PRĀTIŚ.</ls>'),
+   (r'<ls>ṚV. PRĀTIŚ\. ([0-9]+), ([0-9]+[.]?)</ls>','<ls>ṚV. PRĀTIŚ. #, #.</ls>'),
   ]
  if (ls == 'AV.'):
   return [
-   ('<ls>AV. ANUKR\.</ls>','<ls>AV. ANUKR.</ls>'),
-   ('<ls>AV. ANUKR\. ([0-9]+), ([0-9]+[.]?)</ls>','<ls>AV. ANUKR. #, #.</ls>'),
+   (r'<ls>AV. ANUKR\.</ls>','<ls>AV. ANUKR.</ls>'),
+   (r'<ls>AV. ANUKR\. ([0-9]+), ([0-9]+[.]?)</ls>','<ls>AV. ANUKR. #, #.</ls>'),
 
-   ('<ls>AV. PRĀT\.</ls>','<ls>AV. PRĀT\.</ls>'),
-   ('<ls>AV. PRĀT\. ([0-9]+), ([0-9]+[.]?)</ls>','<ls>AV. PRĀT. #, #.</ls>'),
+   (r'<ls>AV. PRĀT\.</ls>',r'<ls>AV. PRĀT\.</ls>'),
+   (r'<ls>AV. PRĀT\. ([0-9]+), ([0-9]+[.]?)</ls>','<ls>AV. PRĀT. #, #.</ls>'),
 
-   ('<ls>AV. PARIŚ\.</ls>','<ls>AV. PARIŚ.</ls>'),
-   ('<ls>AV. PARIŚ\. ([0-9]+[.]?)</ls>','<ls>AV. PARIŚ. #.</ls>'),
-   ('<ls>AV. PARIŚ\. ([0-9]+), ([0-9]+[.]?)</ls>','<ls>AV. PARIŚ. #, #.</ls>'),
-   ('<ls>AV. PARIŚ\. ([0-9]+), ([0-9]+), ([0-9]+[.]?)</ls>','<ls>AV. PARIŚ. #, #, #.</ls>'),
-   ('<ls>AV. PAR\.</ls>','<ls>AV. PAR.</ls>'),
+   (r'<ls>AV. PARIŚ\.</ls>','<ls>AV. PARIŚ.</ls>'),
+   (r'<ls>AV. PARIŚ\. ([0-9]+[.]?)</ls>','<ls>AV. PARIŚ. #.</ls>'),
+   (r'<ls>AV. PARIŚ\. ([0-9]+), ([0-9]+[.]?)</ls>','<ls>AV. PARIŚ. #, #.</ls>'),
+   (r'<ls>AV. PARIŚ\. ([0-9]+), ([0-9]+), ([0-9]+[.]?)</ls>','<ls>AV. PARIŚ. #, #, #.</ls>'),
+   (r'<ls>AV. PAR\.</ls>','<ls>AV. PAR.</ls>'),
   ]
  return []
 
@@ -134,7 +134,7 @@ def regexdata_extra2(ls,tmp):
  return []
 
 def get_regexdata(lspfx):
- replacements = (('.','[.]'), ('(','\('),  (')','\)'))
+ replacements = (('.','[.]'), ('(',r'\('),  (')',r'\)'))
  tmp = lspfx
  for old,new in replacements:
   tmp = tmp.replace(old,new)
@@ -238,14 +238,14 @@ def write_abnormals(fileout,abnormals):
 def skip_abnormals(abnormals,lsabr):
  regexdict = {
    'ṚV.': [
-     '<ls>ṚV\. [0-9]+, [0-9]+\.?</ls>',
-     '<ls n="ṚV\.">[0-9]+, [0-9]+\.?</ls>',
-     '<ls n="ṚV\. [0-9]+,">[0-9]+\.?</ls>',
+     r'<ls>ṚV\. [0-9]+, [0-9]+\.?</ls>',
+     r'<ls n="ṚV\.">[0-9]+, [0-9]+\.?</ls>',
+     r'<ls n="ṚV\. [0-9]+,">[0-9]+\.?</ls>',
     ],
    'AV.': [
-     '<ls>AV\. [0-9]+, [0-9]+\.?</ls>',
-     '<ls n="AV\.">[0-9]+, [0-9]+\.?</ls>',
-     '<ls n="AV\. [0-9]+,">[0-9]+\.?</ls>',
+     r'<ls>AV\. [0-9]+, [0-9]+\.?</ls>',
+     r'<ls n="AV\.">[0-9]+, [0-9]+\.?</ls>',
+     r'<ls n="AV\. [0-9]+,">[0-9]+\.?</ls>',
     ],
    }
  if lsabr in regexdict:
