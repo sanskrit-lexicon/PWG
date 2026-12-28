@@ -181,7 +181,7 @@ def replace_line_1d(line):
 
 def replace_line_1e(line):
  rnum = '[0-9]+'
- rnum4 = '%s, %s, %s, %s\.' %(rnum,rnum,rnum,rnum)
+ rnum4 = r'%s, %s, %s, %s\.' %(rnum,rnum,rnum,rnum)
  
  regex = '^ (%s) (%s)$' % (rnum4,rnum4)
  def f_1(m):
@@ -201,8 +201,8 @@ def replace_line_1e(line):
 
 def replace_line_1f(line):
  rnum = '[0-9]+'
- rnum3 = '%s, %s, %s\.' %(rnum,rnum,rnum)
- rnum4 = '%s, %s, %s, %s\.' %(rnum,rnum,rnum,rnum)
+ rnum3 = r'%s, %s, %s\.' %(rnum,rnum,rnum)
+ rnum4 = r'%s, %s, %s, %s\.' %(rnum,rnum,rnum,rnum)
  
  regex = '^ (%s) (%s)$' % (rnum3,rnum4)
  def f_1(m):
@@ -222,7 +222,7 @@ def replace_line_1f(line):
 
 def replace_line_1g(line):
  rnum = '[0-9]+'
- rnum3 = '%s, %s, %s\.' %(rnum,rnum,rnum)
+ rnum3 = r'%s, %s, %s\.' %(rnum,rnum,rnum)
  #rnum4 = '%s, %s, %s, %s\.' %(rnum,rnum,rnum,rnum)
  
  regex = '^ (%s) (%s)$' % (rnum3,rnum3)
@@ -243,8 +243,8 @@ def replace_line_1g(line):
 
 def replace_line_1h(line):
  rnum = '[0-9]+'
- rnum3 = '%s, %s, %s\.' %(rnum,rnum,rnum)
- rnum4 = '%s, %s, %s, %s\.' %(rnum,rnum,rnum,rnum)
+ rnum3 = r'%s, %s, %s\.' %(rnum,rnum,rnum)
+ rnum4 = r'%s, %s, %s, %s\.' %(rnum,rnum,rnum,rnum)
  
  regex = '^ (%s) (%s)$' % (rnum4,rnum3)
  def f_1(m):
@@ -264,11 +264,11 @@ def replace_line_1h(line):
 
 def replace_line_1i(line):
  rnum = '[0-9]+'
- rnum3 = '%s, %s, %s\.' %(rnum,rnum,rnum)
- rnum4 = '%s, %s, %s, %s\.' %(rnum,rnum,rnum,rnum)
+ rnum3 = r'%s, %s, %s\.' %(rnum,rnum,rnum)
+ rnum4 = r'%s, %s, %s, %s\.' %(rnum,rnum,rnum,rnum)
  rnum2 = '%s, %s' % (rnum,rnum)
  
- regex = '^ (%s), (%s)\. (%s)\.$' % (rnum2,rnum2,rnum2)
+ regex = r'^ (%s), (%s)\. (%s)\.$' % (rnum2,rnum2,rnum2)
  def f_1(m):
   all = m.group(0) # no change
   abbrev = m.group(1)
@@ -287,11 +287,11 @@ def replace_line_1i(line):
 
 def replace_line_1j(line):
  rnum = '[0-9]+'
- rnum3 = '%s, %s, %s\.' %(rnum,rnum,rnum)
- rnum4 = '%s, %s, %s, %s\.' %(rnum,rnum,rnum,rnum)
+ rnum3 = r'%s, %s, %s\.' %(rnum,rnum,rnum)
+ rnum4 = r'%s, %s, %s, %s\.' %(rnum,rnum,rnum,rnum)
  rnum2 = '%s, %s' % (rnum,rnum)
  
- regex = '^ (%s), (%s), (%s)\. (%s)\.$' % (rnum,rnum,rnum,rnum)
+ regex = r'^ (%s), (%s), (%s)\. (%s)\.$' % (rnum,rnum,rnum,rnum)
  def f_1(m):
   all = m.group(0) # no change
   abbrev = m.group(1)
@@ -311,11 +311,11 @@ def replace_line_1j(line):
 
 def replace_line_1k(line):
  rnum = '[0-9]+'
- rnum3 = '%s, %s, %s\.' %(rnum,rnum,rnum)
- rnum4 = '%s, %s, %s, %s\.' %(rnum,rnum,rnum,rnum)
+ rnum3 = r'%s, %s, %s\.' %(rnum,rnum,rnum)
+ rnum4 = r'%s, %s, %s, %s\.' %(rnum,rnum,rnum,rnum)
  rnum2 = '%s, %s' % (rnum,rnum)
  
- regex = '^ (%s), (%s), (%s), (%s)\. (%s)\.$' % (rnum,rnum,rnum,rnum,rnum)
+ regex = r'^ (%s), (%s), (%s), (%s)\. (%s)\.$' % (rnum,rnum,rnum,rnum,rnum)
  def f_1(m):
   all = m.group(0) # no change
   abbrev = m.group(1)
@@ -337,7 +337,7 @@ def replace_line_1l(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum2 = '%s, %s' % (rnum,rnum)
 
- regex = '^ (%s)\. (%s), (%s)\. (%s)\.$' %(rnum4,rnum2,rnum2,rnum2)
+ regex = r'^ (%s)\. (%s), (%s)\. (%s)\.$' %(rnum4,rnum2,rnum2,rnum2)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -362,7 +362,7 @@ def replace_line_1m(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum2 = '%s, %s' % (rnum,rnum)
 
- regex = '^ (%s), (%s)\. (%s)\.$' %(rnum,rnum2,rnum2)
+ regex = r'^ (%s), (%s)\. (%s)\.$' %(rnum,rnum2,rnum2)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -404,7 +404,7 @@ def replace_line_1o(line):
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' % (rnum,rnum)
 
- regex = '^ (%s)\. (%s), (%s)\. (%s)\.$' %(rnum3,rnum2,rnum2,rnum2)
+ regex = r'^ (%s)\. (%s), (%s)\. (%s)\.$' %(rnum3,rnum2,rnum2,rnum2)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -426,7 +426,7 @@ def replace_line_1o(line):
 def replace_line_1p(line):
  rnum = '[0-9]+'
 
- regex = '^ (%s)\. (%s), (%s), (%s)\.$' %(rnum,rnum,rnum,rnum)
+ regex = r'^ (%s)\. (%s), (%s), (%s)\.$' %(rnum,rnum,rnum,rnum)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -447,7 +447,7 @@ def replace_line_1p(line):
 
 def replace_line_1q(line):
  rnum = '[0-9]+'
- regex = '^ (%s), (%s)\. (%s), (%s)\.$' %(rnum,rnum,rnum,rnum)
+ regex = r'^ (%s), (%s)\. (%s), (%s)\.$' %(rnum,rnum,rnum,rnum)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -468,7 +468,7 @@ def replace_line_1q(line):
 
 def replace_line_1r(line):
  rnum = '[0-9]+'
- regex = '^ (%s), (%s)\. (%s)\.$' %(rnum,rnum,rnum)
+ regex = r'^ (%s), (%s)\. (%s)\.$' %(rnum,rnum,rnum)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -491,7 +491,7 @@ def replace_line_1s(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
 
- regex = '^ (%s), (%s)\. (%s)\. (%s)\.$' %(rnum,rnum3,rnum3,rnum4)
+ regex = r'^ (%s), (%s)\. (%s)\. (%s)\.$' %(rnum,rnum3,rnum3,rnum4)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -515,7 +515,7 @@ def replace_line_1t(line):
  rnum = '[0-9]+'
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
- regex = '^ (%s). (%s)\. (%s)\.$' %(rnum3,rnum,rnum4)
+ regex = r'^ (%s). (%s)\. (%s)\.$' %(rnum3,rnum,rnum4)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -535,7 +535,7 @@ def replace_line_1u(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. (%s)\. (%s)\.$' %(rnum4,rnum2,rnum2)
+ regex = r'^ (%s)\. (%s)\. (%s)\.$' %(rnum4,rnum2,rnum2)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -555,7 +555,7 @@ def replace_line_1v(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. (%s)\. (%s)\.$' %(rnum3,rnum3,rnum)
+ regex = r'^ (%s)\. (%s)\. (%s)\.$' %(rnum3,rnum3,rnum)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -575,7 +575,7 @@ def replace_line_1w(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. (%s)\. (%s)\.$' %(rnum4,rnum3,rnum)
+ regex = r'^ (%s)\. (%s)\. (%s)\.$' %(rnum4,rnum3,rnum)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -595,7 +595,7 @@ def replace_line_1x(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. (%s)\. (%s)\.$' %(rnum4,rnum4,rnum3)
+ regex = r'^ (%s)\. (%s)\. (%s)\.$' %(rnum4,rnum4,rnum3)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -615,7 +615,7 @@ def replace_line_1y(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. (%s)\. (%s)\. (%s)\.$' %(rnum4,rnum3,rnum4, rnum2)
+ regex = r'^ (%s)\. (%s)\. (%s)\. (%s)\.$' %(rnum4,rnum3,rnum4, rnum2)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -641,7 +641,7 @@ def replace_line_1z(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. (%s)\. (%s)\. (%s)\.$' %(rnum4,rnum4,rnum2,rnum2)
+ regex = r'^ (%s)\. (%s)\. (%s)\. (%s)\.$' %(rnum4,rnum4,rnum2,rnum2)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -666,7 +666,7 @@ def replace_line_2a(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s) \(28\), (%s)\. (%s)\.$' %(rnum3,rnum,rnum3)
+ regex = r'^ (%s) \(28\), (%s)\. (%s)\.$' %(rnum3,rnum,rnum3)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -690,7 +690,7 @@ def replace_line_2b(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. (%s), (%s)\.$' %(rnum,rnum,rnum)
+ regex = r'^ (%s)\. (%s), (%s)\.$' %(rnum,rnum,rnum)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -714,7 +714,7 @@ def replace_line_2c(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. (%s)\. (%s)\.$' %(rnum3,rnum2,rnum)
+ regex = r'^ (%s)\. (%s)\. (%s)\.$' %(rnum3,rnum2,rnum)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -738,7 +738,7 @@ def replace_line_2d(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s), (%s)\. (%s)$' %(rnum2,rnum,rnum)
+ regex = r'^ (%s), (%s)\. (%s)$' %(rnum2,rnum,rnum)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -763,7 +763,7 @@ def replace_line_2e(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. ([^0-9f].*)$' %(rnum4,)
+ regex = r'^ (%s)\. ([^0-9f].*)$' %(rnum4,)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -787,7 +787,7 @@ def replace_line_2f(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. (%s)$' %(rnum4,rnum3)
+ regex = r'^ (%s)\. (%s)$' %(rnum4,rnum3)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -816,7 +816,7 @@ def replace_line_2h(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s), (%s)\. (%s)\. (%s)\.$' %(rnum2,rnum2,rnum2,rnum3)
+ regex = r'^ (%s), (%s)\. (%s)\. (%s)\.$' %(rnum2,rnum2,rnum2,rnum3)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -842,7 +842,7 @@ def replace_line_2i(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s), (%s)\. (%s)$' %(rnum3,rnum,rnum)
+ regex = r'^ (%s), (%s)\. (%s)$' %(rnum3,rnum,rnum)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -867,7 +867,7 @@ def replace_line_2j(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s), (%s)\. (%s)\. (%s)\.$' %(rnum,rnum,rnum,rnum)
+ regex = r'^ (%s), (%s)\. (%s)\. (%s)\.$' %(rnum,rnum,rnum,rnum)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -888,7 +888,7 @@ def replace_line_2j(line):
 
 def replace_line_2k(line):
  # contains (COLEBR
- regex = '\(COLEBR\.' 
+ regex = r'\(COLEBR\.'
 
  def f_1(m):
   all = m.group(0) # no change
@@ -909,7 +909,7 @@ def replace_line_2l(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. (%s), (%s)\. (%s). (%s)\.$' %(rnum3,rnum2,rnum2,rnum2,rnum2)
+ regex = r'^ (%s)\. (%s), (%s)\. (%s). (%s)\.$' %(rnum3,rnum2,rnum2,rnum2,rnum2)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -935,7 +935,7 @@ def replace_line_2m(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s), (%s)\. (%s). (%s)\.$' %(rnum3,rnum,rnum,rnum4)
+ regex = r'^ (%s), (%s)\. (%s). (%s)\.$' %(rnum3,rnum,rnum,rnum4)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -960,7 +960,7 @@ def replace_line_2n(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. (%s)$' %(rnum3,rnum4)
+ regex = r'^ (%s)\. (%s)$' %(rnum3,rnum4)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -983,7 +983,7 @@ def replace_line_2o(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s), (%s)\. (%s)\. (%s)\.$' %(rnum2,rnum2,rnum2,rnum4)
+ regex = r'^ (%s), (%s)\. (%s)\. (%s)\.$' %(rnum2,rnum2,rnum2,rnum4)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -1008,7 +1008,7 @@ def replace_line_2p(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. (%s)\. (%s)\.$' %(rnum4,rnum4,rnum4)
+ regex = r'^ (%s)\. (%s)\. (%s)\.$' %(rnum4,rnum4,rnum4)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -1034,7 +1034,7 @@ def replace_line_2q(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. (%s)\. (%s)\.$' %(rnum3,rnum3,rnum4)
+ regex = r'^ (%s)\. (%s)\. (%s)\.$' %(rnum3,rnum3,rnum4)
  
  def f_1(m):
   all = m.group(0) # no change
@@ -1055,7 +1055,7 @@ def replace_line_2r(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ \('
+ regex = r'^ \('
  
  def f_1(m):
   all = m.group(0) # no change
@@ -1076,7 +1076,7 @@ def replace_line_2s(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s), (%s)\. (%s)\. (%s)\.$' %(rnum,rnum2,rnum2,rnum2)
+ regex = r'^ (%s), (%s)\. (%s)\. (%s)\.$' %(rnum,rnum2,rnum2,rnum2)
  
  def f_1(m):
   all = m.group(0) # no change
@@ -1097,7 +1097,7 @@ def replace_line_2t(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s), (%s), (%s) (%s)\.$' %(rnum,rnum,rnum,rnum)
+ regex = r'^ (%s), (%s), (%s) (%s)\.$' %(rnum,rnum,rnum,rnum)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -1122,7 +1122,7 @@ def replace_line_2u(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. (%s), (%s)\. (%s)\. (%s)\.$' %(rnum4,rnum2,rnum,rnum,rnum)
+ regex = r'^ (%s)\. (%s), (%s)\. (%s)\. (%s)\.$' %(rnum4,rnum2,rnum,rnum,rnum)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -1148,7 +1148,7 @@ def replace_line_2v(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s)\. (%s), (%s)\. (%s)\.$' %(rnum4,rnum,rnum2,rnum2)
+ regex = r'^ (%s)\. (%s), (%s)\. (%s)\.$' %(rnum4,rnum,rnum2,rnum2)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -1323,7 +1323,7 @@ def replace_line_2o(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '^ (%s), (%s)\. (%s)\. (%s)\.$' %(rnum2,rnum2,rnum2,rnum4)
+ regex = r'^ (%s), (%s)\. (%s)\. (%s)\.$' %(rnum2,rnum2,rnum2,rnum4)
 
  def f_1(m):
   all = m.group(0) # no change
@@ -1348,7 +1348,7 @@ def replace_line_2x(line):
  rnum4 = '%s, %s, %s, %s' %(rnum,rnum,rnum,rnum)
  rnum3 = '%s, %s, %s' %(rnum,rnum,rnum)
  rnum2 = '%s, %s' %(rnum,rnum)
- regex = '32, \(COL(EBR)?. 28,\)'
+ regex = r'32, \(COL(EBR)?. 28,\)'
 
  def f_1(m):
   all = m.group(0) # no change

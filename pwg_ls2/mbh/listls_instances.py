@@ -85,7 +85,7 @@ class LSinstance(object):
   self.verse = verse
   
 def find_instances(lspfx,entries):
- replacements = (('.','[.]'), ('(','\('),  (')','\)'))
+ replacements = (('.','[.]'), ('(',r'\('),  (')',r'\)'))
  tmp = lspfx
  for old,new in replacements:
   tmp = tmp.replace(old,new)

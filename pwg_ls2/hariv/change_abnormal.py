@@ -87,7 +87,7 @@ class LSchange(object):
   self.ls = ls
   
 def find_abnormals_hariv(lspfx,entries):
- replacements = (('.','[.]'), ('(','\('),  (')','\)'))
+ replacements = (('.','[.]'), ('(',r'\('),  (')',r'\)'))
  tmp = lspfx
  for old,new in replacements:
   tmp = tmp.replace(old,new)

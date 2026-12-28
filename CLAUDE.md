@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-_Created: 06-05-2026 · Last updated: 28-12-2026 (tech-debt drain: changelog queue flushed; prev 23-12-2026 V8 page-marker continuity gate; prev 15-12-2026 V2 gate + V5 fresh-run drift tooling, tech-debt drain truth-pass 14-12; prev H8662 01-12-2026, Y6Y 08-11-2026, H5885 09-10-2026)_
+_Created: 06-05-2026 · Last updated: 28-12-2026 (tech-debt drain: W605 invalid-escape sweep + gate, changelog queue flushed; prev 23-12-2026 V8 page-marker continuity gate; prev 15-12-2026 V2 gate + V5 fresh-run drift tooling, tech-debt drain truth-pass 14-12; prev H8662 01-12-2026, Y6Y 08-11-2026, H5885 09-10-2026)_
 
 Recent state (as of 14-12-2026): per-repo `handoffs/` holds H5465+H5466 (moved in
 from Uprava, MG 24-09-2026 — PWG handoffs live here, #239); the H5465
@@ -38,6 +38,10 @@ On 28-12-2026 the stale `changelog_queue/` fragments (14 files, 13-12→16-12,
 never promoted) were flushed verbatim into the `[Unreleased]` bullets and the
 directory deleted — the next `/cut-release` would have re-promoted them as
 duplicate bullets; org-deployed CI action-pin SHA residual → Uprava GTD.
+Same-day: 207 invalid escape sequences (ruff W605) across 15 `pwg_ls2/` files
+were fixed by raw-string spelling (every file AST-identical to its parent),
+`W605` added to `ruff.toml` (CI lint) and a maintained-surface compile gate
+added in `tests/test_repo_py_compile.py` — 159 tests.
 
 **PWG** is the correction and enrichment layer for the large Petersburger
 Wörterbuch (Böhtlingk & Roth, 1855–1875). Primary input is
@@ -127,7 +131,7 @@ Full correction sequence (snapshot → apply → regenerate → validate):
 Run from the repo root — no install step beyond `pytest` / `ruff`:
 
 ```sh
-python3 -m pytest tests/ -v   # 158 smoke tests (active pipeline + gates, ~16 s)
+python3 -m pytest tests/ -v   # 159 smoke tests (active pipeline + gates, ~16 s)
 ruff check .                  # config: ruff.toml, legacy Python-2 dirs excluded
 ```
 
